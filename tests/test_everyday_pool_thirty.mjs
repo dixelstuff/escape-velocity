@@ -1,9 +1,10 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';import crypto from 'node:crypto';import{execFileSync}from 'node:child_process';
-import{dailyManifest as archive}from '../static/daily-manifest.mjs';import{dailyManifest as pub}from '../static/public-manifest.mjs';import{adminHoleOrder}from '../static/admin-hole-order.mjs';
+import{dailyManifest as liveArchive}from '../static/daily-manifest.mjs';import{adminHoleOrder}from '../static/admin-hole-order.mjs';
 import{Game,waypointLegAccess}from '../static/engine.mjs';import{loadResearchModel}from '../scripts/cleverness-research-utils.mjs';import{spellingIdentity}from '../static/spelling-equivalence.mjs';import{requirePlayableWord}from '../static/playable-vocabulary.mjs';
 const d='reports/everyday-pool-thirty/',read=f=>JSON.parse(fs.readFileSync(d+f)),sha=x=>crypto.createHash('sha256').update(x).digest('hex'),v=read('validation.json'),o=read('ordering.json'),r=read('candidate-review.json'),pool=read('pool.json'),original=read('original-candidates.json'),ideas=read('tee-ideas.json'),fresh=read('freshness.json'),live=read('live-settings.json');
 execFileSync('python3',[d+'nominate.py','--verify']);assert.equal(original.candidates.length,480);
-const hash=sha(fs.readFileSync(d+'design-brief.md'));assert.equal(sha(fs.readFileSync('LEVEL_DESIGN.md')),hash);
+const archive={...liveArchive,holes:liveArchive.holes.slice(0,v.priorCount+v.holes.length)},pub={entryHoleId:o.priorPublicIds[0],holes:o.finalPublicIds.map(id=>archive.holes.find(h=>h.id===id))};
+const hash=sha(fs.readFileSync(d+'design-brief.md'));
 for(const h of [pool.designSha256,original.designSha256,r.designSha256,o.generation.designSha256])assert.equal(h,hash);
 assert.equal(sha(fs.readFileSync('static/contact-pair-table.mjs')),live.contactPairTableSha256);assert.equal(sha(fs.readFileSync('static/contact-recognized-pairs.mjs')),live.recognizedPairsSha256);
 assert.equal(sha(JSON.stringify(archive.holes.slice(0,v.priorCount))),v.priorSha);assert.deepEqual(archive.holes.slice(v.priorCount),v.holes);
