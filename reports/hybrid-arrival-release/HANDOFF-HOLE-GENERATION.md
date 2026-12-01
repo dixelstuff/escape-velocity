@@ -1,0 +1,11 @@
+Hybrid arrival finishing is implemented in this release. Read the updated LEVEL_DESIGN.md before generating.
+
+For each candidate, use the shared authoritative evaluator over every allowed direct tee shot. Let M be the highest flag connection among legal dogleg arrivals. Reject the whole triple when M >= 0.50. Otherwise assign max(0.40, M + 0.01), keeping full precision, as dogleg_finish_rule = {version: 'hybrid-arrival-v2', threshold: T, after: 0}. Replay all direct arrivals under T and require zero albatrosses. No editorial exemption, slot tuning or route engineering.
+
+Candidate CLI: node scripts/check-hybrid-hole.mjs TEE DOGLEG FLAG. Shared evaluator: static/hybrid-arrival-evaluator.mjs. After adding permanent archive definitions and updating the intended curated view, rebuild certificates with node scripts/build-hybrid-arrival.mjs; then run node scripts/build-hybrid-arrival.mjs --check. Do not use --initial for later batches: that flag reproduces this release's original public selection. The Pages workflow independently verifies all public holes, not just the opening probes. Browser selection also checks certificate/triple/settings/threshold consistency.
+
+The full audit covered all 1,454 archived definitions: 1,427 are eligible for current standard play. Nineteen of the previous 765 public holes fail; the new public collection has 746, preserving relative order and the entry hole. IDs and historical archive definitions are unchanged. Withdrawals with previous app numbers are in reports/hybrid-arrival-release/withdrawals.json. Do not automatically republish previously editorially withdrawn holes merely because they now pass.
+
+Public and admin standard views use certified current settings; raw archive settings remain historical. New standard custom holes go through the same evaluator. Existing bunker controls and legacy experiments retain their own rules; unpublished prototypes are not included in this release.
+
+The user approved a clean migration: invalid routes and scores are removed; valid routes/scores remain, with Cleverness recalculated on revisit. Preserve this implementation when integrating changes. Publish the engine, certificates, current manifests and migration together; publishing only the new hole definitions against the old engine would be incorrect.

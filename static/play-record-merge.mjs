@@ -1,4 +1,4 @@
-import {invalidateStaleCleverness} from './current-cleverness.mjs?v=finishing-role82-v1';
+import {invalidateStaleCleverness} from './current-cleverness.mjs?v=hybrid-arrival-v2';
 import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=finishing-role82-v1';
 import {mergeHoleFeedback} from './hole-feedback.mjs?v=four-styles-v1';
 const timestamp=o=>String(o?.updatedAt??o?.updated_at??o?.completedAt??o?.startedAt??'');
@@ -6,6 +6,7 @@ const score=b=>Number.isFinite(b?.unrounded)?b.unrounded:Number.isFinite(b?.clev
 const current=b=>(b?.scoreVersion??b?.version)===BAND_FREE_VERSION;
 function quality(a,b){
  if(!a)return b;if(!b)return a;
+ if(!!a.clevernessNeedsRefresh!==!!b.clevernessNeedsRefresh)return a.clevernessNeedsRefresh?b:a;
  const winner=current(a)!==current(b)?(current(b)?b:a):(a.version??a.scoreVersion)===(b.version??b.scoreVersion)?(score(b)>=score(a)?b:a):b,other=winner===a?b:a;
  if(winner.strokes!==other.strokes||JSON.stringify(winner.route)!==JSON.stringify(other.route))return winner;
  const enriched={...other,...winner};if(!enriched.state&&other.state)enriched.state=other.state;return enriched;
@@ -21,7 +22,7 @@ export function mergeDailyRecords(stored,incoming){
   const localTime=String(local.lastPlayedAt??local.updatedAt??local.completedAt??''),oldTime=String(old.lastPlayedAt??old.updatedAt??old.completedAt??'');
   const merged={...(oldTime>localTime?local:old),...(oldTime>localTime?old:local)};
   for(const [field,pick]of [['bestStrokes',strokes],['bestCleverness',quality],['pendingCleverness',quality]]){const best=pick(old[field],local[field]);if(best)merged[field]=best;}
-  if(current(merged.bestCleverness)&&current(merged.pendingCleverness)&&score(merged.bestCleverness)>=score(merged.pendingCleverness))delete merged.pendingCleverness;
+  if(current(merged.bestCleverness)&&!merged.bestCleverness.clevernessNeedsRefresh&&current(merged.pendingCleverness)&&score(merged.bestCleverness)>=score(merged.pendingCleverness))delete merged.pendingCleverness;
   for(const field of ['completedAt','updatedAt','lastPlayedAt'])if(old[field]||local[field])merged[field]=[old[field],local[field]].filter(Boolean).sort().at(-1);
   Object.assign(local,merged);if(!('pendingCleverness'in merged))delete local.pendingCleverness;holes[id]=local; // preserve callers holding this record
  }

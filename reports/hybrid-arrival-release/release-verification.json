@@ -1,0 +1,26 @@
+{
+  "baseCommit": "15aba9e6660e490a2c3844d5f53da83ab8388a27",
+  "regressions": {
+    "total": 166,
+    "passed": 166,
+    "failed": 0
+  },
+  "catalogue": {
+    "archive": 1454,
+    "public": 746,
+    "withdrawn": 19,
+    "bindingsValid": true,
+    "zeroDirectAlbatrosses": true
+  },
+  "browser": {
+    "isolatedTemporaryProfiles": true,
+    "results": [
+      "Desktop: clean migration, invalid best/withdrawn-hole removal, valid 84 score retained until visit, stable focus/blur scroll.",
+      "Desktop: actual worker recalculated retained Cleverness on hole revisit under unchanged formula identity.",
+      "Desktop: reload preserves cleaned state.",
+      "Mobile emulation: empty focus/blur preserves map labels; hole navigation remains functional."
+    ],
+    "errors": []
+  },
+  "status": "validated-for-pages-deployment"
+}

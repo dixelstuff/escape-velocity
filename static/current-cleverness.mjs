@@ -1,5 +1,6 @@
 import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=finishing-role82-v1';
 export const currentScore=b=>(b?.scoreVersion??b?.version)===BAND_FREE_VERSION;
+export const needsClevernessRefresh=b=>!!b?.clevernessNeedsRefresh||!currentScore(b);
 export const hasCurrentCleverness=h=>currentScore(h?.bestStrokes)&&Number.isFinite(h.bestStrokes.cleverness);
 export function currentBestCleverness(h){
  const candidates=[h?.bestCleverness,h?.pendingCleverness,hasCurrentCleverness(h)?{...h.bestStrokes,score:Math.round(h.bestStrokes.cleverness),unrounded:h.bestStrokes.cleverness}:null].filter(b=>currentScore(b)&&Number.isFinite(b.unrounded));

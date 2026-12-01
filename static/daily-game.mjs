@@ -1,7 +1,8 @@
-import {bunkerExperimentId} from './semantic-bunker.mjs?v=bunker-two-legs-v1';
-import {mergeDailyRecords} from './play-record-merge.mjs?v=finishing-role82-v1';
+import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=hybrid-arrival-v2';
+import {bunkerExperimentId} from './semantic-bunker.mjs?v=hybrid-arrival-v2';
+import {mergeDailyRecords} from './play-record-merge.mjs?v=hybrid-arrival-v2';
 import {isRetiredHole} from './hole-retirement.mjs?v=fixed-waypoint-lie-v1';
-import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness} from './current-cleverness.mjs?v=finishing-role82-v1';
+import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=hybrid-arrival-v2';
 import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=finishing-role82-v1';
 /** Personal daily archive. No attempt budgets, submission state or scoring formulas. */
 export const DAILY_KEY='word-golf.personal-daily.v1';
@@ -35,7 +36,7 @@ export class DailyGame{
  available(){return this.manifest.holes.concat(this.manifest.includeCustom===false?[]:this.data.customHoles??[]).filter(h=>!isRetiredHole(h));}
  visibleRecords(){const ids=this.manifest.scopeToManifest?new Set(this.available().map(h=>h.id)):null;return Object.values(this.data.holes).filter(h=>!h.id.startsWith('custom-bunker-')&&!isRetiredHole(h)&&(!ids||ids.has(h.id)));}
  definition(day){return this.available().find(h=>h.date===day);}
- addCustom(settings){if(isRetiredHole(settings))throw Error('This hole has been retired. Choose a different combination.');const key=settings.bunker_experiment?bunkerExperimentId(settings):'custom-'+[settings.start,settings.waypoint.word,settings.target].map(encodeURIComponent).join('~');this.data.customHoles??=[];let def=this.data.customHoles.find(h=>h.id===key);if(!def){def={id:key,date:key,custom:true,settings:{...settings,par:5,continuous_play:true,golden_paths:[]}};this.data.customHoles.push(def);this.save();}return def;}
+ addCustom(settings){if(this.manifest.hybridPolicy&&settings.waypoint&&!settings.semantic_bunker&&!settings.bunker_experiment&&!validHybridCertificate(settings.hybrid_certificate,settings))throw Error('This hole needs a passing hybrid finishing check.');if(isRetiredHole(settings))throw Error('This hole has been retired. Choose a different combination.');const key=settings.bunker_experiment?bunkerExperimentId(settings):'custom-'+[settings.start,settings.waypoint.word,settings.target].map(encodeURIComponent).join('~');this.data.customHoles??=[];let def=this.data.customHoles.find(h=>h.id===key);if(!def){def={id:key,date:key,custom:true,settings:{...settings,par:5,continuous_play:true,golden_paths:[]}};this.data.customHoles.push(def);this.save();}return def;}
  latest(){return this.manifest.entryHoleId?this.available().find(h=>h.id===this.manifest.entryHoleId):this.published().at(-1);}
  selected(){return this.definition(this.data.selected)??this.latest();}
  save(){try{if(!this.storage||this.unreadable)throw Error();const raw=this.storage.getItem(DAILY_KEY);if(raw)this.data=mergeDailyRecords(JSON.parse(raw),this.data);const encoded=JSON.stringify(this.data);this.storage.setItem(DAILY_KEY,encoded);this.savedRaw=encoded;this.warning='';this.saveError='';}catch(error){this.saveError=error.name+': '+error.message;this.warning=error.code==='STALE_PLAY_BATCH'?error.message:error.name==='QuotaExceededError'?'Device storage is full. Export your play data before closing this page.':'Progress could not be saved on this device. Export your play data before closing this page.';}}
@@ -68,13 +69,14 @@ export class DailyGame{
   const known=[h.bestStrokes,h.bestCleverness,h.pendingCleverness].find(matches);
   if(!known&&!journey)return false;
   const candidate={...(known??{}),state:structuredClone(state),journeyId:known?.journeyId??journey.id,strokes:state.attempts,route:[...state.route],attempt:state.challenge.attempt,completedAt:known?.completedAt??journey?.updatedAt,cleverness:score.unrounded_score,scoreVersion:BAND_FREE_VERSION,score:score.score,unrounded:score.unrounded_score,version:BAND_FREE_VERSION};
+  delete candidate.clevernessNeedsRefresh;
   if(matches(h.bestStrokes)||state.attempts===h.bestStrokes?.strokes&&score.unrounded_score>(h.bestStrokes.cleverness??-1))h.bestStrokes={...candidate};
   // Keep the previous best route until it too has a current score. A delayed
   // report for another route must not erase a potentially stronger old best.
-  if(h.bestCleverness&&h.bestCleverness.version!==BAND_FREE_VERSION&&!matches(h.bestCleverness)){
+  if(h.bestCleverness&&needsClevernessRefresh(h.bestCleverness)&&!matches(h.bestCleverness)){
    if(!h.pendingCleverness||!currentScore(h.pendingCleverness)||candidate.unrounded>h.pendingCleverness.unrounded)h.pendingCleverness=candidate;
   }else{
-   const candidates=[candidate,h.bestCleverness,h.pendingCleverness,h.bestStrokes?.scoreVersion===BAND_FREE_VERSION?{...h.bestStrokes,score:Math.round(h.bestStrokes.cleverness),unrounded:h.bestStrokes.cleverness,version:BAND_FREE_VERSION}:null].filter(b=>b?.version===BAND_FREE_VERSION);
+   const candidates=[candidate,h.bestCleverness,h.pendingCleverness,h.bestStrokes?.scoreVersion===BAND_FREE_VERSION?{...h.bestStrokes,score:Math.round(h.bestStrokes.cleverness),unrounded:h.bestStrokes.cleverness,version:BAND_FREE_VERSION}:null].filter(b=>b?.version===BAND_FREE_VERSION&&!b.clevernessNeedsRefresh);
    h.bestCleverness=candidates.sort((a,b)=>b.unrounded-a.unrounded)[0];delete h.pendingCleverness;
   }
   this.save();return true;

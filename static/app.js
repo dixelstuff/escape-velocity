@@ -1,23 +1,26 @@
-import {currentBestCleverness} from './current-cleverness.mjs?v=finishing-role82-v1';
-import {bunkerExamples} from './bunker-examples.mjs?v=bunker-two-legs-v1';
-import {mountBunkerPrototype} from './bunker-prototype.mjs?v=bunker-hit-only-v1';
-import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=bunker-two-legs-v1';
+import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=hybrid-arrival-v2';
+import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=hybrid-arrival-v2';
+import {HYBRID_POLICY_VERSION,hybridSettings} from './hybrid-arrival-policy.mjs?v=hybrid-arrival-v2';
+import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=hybrid-arrival-v2';
+import {bunkerExamples} from './bunker-examples.mjs?v=hybrid-arrival-v2';
+import {mountBunkerPrototype} from './bunker-prototype.mjs?v=hybrid-arrival-v2';
+import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=hybrid-arrival-v2';
 import {SPELLING_EQUIVALENCE,stateSpelling} from './spelling-equivalence.mjs?v=vocabulary-expansion-v1';
 import {createResultMapCamera} from './result-map-camera.mjs?v=quick-result-camera-v1';
-import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=finishing-role82-v1';
-import {simulationSettingsKey} from './simulation-comparison.mjs?v=simulation-pilot-v1';
-import {bestRouteCard} from './best-route-card.mjs?v=finishing-role82-v1';
+import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=hybrid-arrival-v2';
+import {simulationSettingsKey} from './simulation-comparison.mjs?v=hybrid-arrival-v2';
+import {bestRouteCard} from './best-route-card.mjs?v=hybrid-arrival-v2';
 import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=finishing-role82-v1';
 import {bestResultState,recoverBestState} from './daily-results.mjs?v=cubic-results-v1';
 import {howToPlay} from './how-to-play.mjs?v=help-scores-trophy-v1';
 import {animateLabelBody} from './label-motion.mjs?v=stable-frame-v1';
-import {openPlayArchive} from './play-archive.mjs?v=finishing-role82-v1';
-import {featuredRoutes} from './best-route-selection.mjs?v=finishing-role82-v1';
+import {openPlayArchive} from './play-archive.mjs?v=hybrid-arrival-v2';
+import {featuredRoutes} from './best-route-selection.mjs?v=hybrid-arrival-v2';
 import {PersonalPlayStorage,PERSONAL_BATCH_KEY,personalPlayExport} from './personal-play-storage.mjs?v=four-styles-v1';
-import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=finishing-role82-v1';
-import {DailyGame,golfResult} from './daily-game.mjs?v=finishing-role82-v1';
+import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=hybrid-arrival-v2';
+import {DailyGame,golfResult} from './daily-game.mjs?v=hybrid-arrival-v2';
 import {isNewBestFinish} from './new-best-finish.mjs?v=finishing-role82-v1';
-import {mountDailyUI} from './daily-ui.mjs?v=archive-ui-linear-v1';
+import {mountDailyUI} from './daily-ui.mjs?v=hybrid-arrival-v2';
 import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=vocabulary-expansion-v1';
 import {completedPlaytests,playtestKey} from './cleverness-playtest-data.mjs?v=vocabulary-expansion-v1';
 import {openCourseDialog} from './course-dialog.mjs?v=golf-v189';
@@ -28,7 +31,7 @@ import {bestHoleResult} from './practice-scorecard.mjs?v=golf-v189';
 import {treeOverlapsControls} from './control-trees.mjs?v=golf-v189';
 import {holeAttemptLog,remainingHoleAttempts} from './hole-attempt-log.mjs?v=golf-v189';
 import {wordLieKey,currentLieKey} from './word-lies.mjs?v=fixed-waypoint-lie-v1';
-import {collectSavedHoles} from './saved-holes.mjs?v=semantic-bunker-v1';
+import {collectSavedHoles} from './saved-holes.mjs?v=hybrid-arrival-v2';
 import {STROKE_PLAY,attemptLimit as baseAttemptLimit,maximumStrokes,isStrokePlay,exhausted,retryLieThrough,returnsToOriginalLie} from './stroke-play.mjs?v=personal-daily-v1';
 import {waypointLayout,waypointLake,waypointAnchors,waypointPosition,waypointLandscape,waypointGreen,waypointZone,waypointChipGuide} from './waypoint-map.mjs?v=strong-arrival-v1';
 import {CourseRounds,bestAttempt,postedAttempt,attemptResult,roundTotal,scoreText,resultText} from './course-round.mjs?v=golf-v189';
@@ -37,10 +40,10 @@ import {courseSurrounds,courseTrees,par3PathArt,courseBunkers,courseLake,courseA
 import { pinPlacement, greenPath, greenContains, courseStyle, lakeGeometry } from './course-appearance.mjs?v=quick-result-camera-v1';
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=golf-v189';
 import { hubWarningText } from './hub-warning.mjs?v=golf-v189';
-import { createBrowserClient } from './engine.mjs?v=contact-floor18-v1';
+import { createBrowserClient } from './engine.mjs?v=hybrid-arrival-v2';
 import { mapLayout, par3CentreTrace, projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=golf-v189';
-import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=semantic-bunker-v1';
-import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=contact-floor18-v1';
+import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=hybrid-arrival-v2';
+import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=hybrid-arrival-v2';
 import {mountHoleFeedback} from './hole-feedback-ui.mjs?v=four-styles-v1';
 import { bridgeKey, openingGreenShots } from './bridge-feedback.mjs?v=golf-v189';
 import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=semantic-bunker-v1';
@@ -48,8 +51,8 @@ import {attemptNotice,usefulForwardMiss,entryNotice,shortSecondShot} from './pla
 import {nearestWordTarget} from './word-taps.mjs?v=golf-v189';
 const $=id=>document.getElementById(id);
 const rollingParams=new URLSearchParams(location.search),adminMode=rollingParams.get('admin')==='1',simpleDaily=!adminMode||!rollingParams.has('lab'),competitiveMode=!simpleDaily&&rollingParams.get('mode')==='competitive',tourMode=!simpleDaily&&(competitiveMode||rollingParams.get('mode')==='tour'),rollingMode=!simpleDaily&&(tourMode||rollingParams.get('mode')==='rolling');
-const {dailyManifest:publicCollection}=await import('./public-manifest.mjs?v=broad-watch-thirty-v1');
-const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=rich-associations-thirty-v1')).adminHoleOrder((await import('./daily-manifest.mjs?v=broad-watch-thirty-v1')).dailyManifest,publicCollection):publicCollection;
+const publicCollection=certifiedCollection((await import('./public-manifest.mjs?v=hybrid-arrival-v2')).dailyManifest);
+const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=hybrid-arrival-v2')).adminHoleOrder((await import('./daily-manifest.mjs?v=broad-watch-thirty-v1')).dailyManifest,publicCollection):publicCollection;
 document.body.classList.toggle('admin-mode',adminMode);
 document.body.classList.toggle('personal-daily',simpleDaily);document.body.classList.toggle('developer-mode',!simpleDaily);
 const rollingTestDay=rollingParams.get('date'),rollingSimulation=rollingMode&&/^\d{4}-\d{2}-\d{2}$/.test(rollingTestDay??'')&&Number.isFinite(Date.parse(rollingTestDay+'T00:00:00Z'));
@@ -982,7 +985,7 @@ function refreshRetainedCleverness(){
  if(!simpleDaily||!client)return;
  const record=daily.current();
  for(const best of [record?.bestStrokes,record?.bestCleverness,record?.pendingCleverness]){
-  if(!best?.state?.won||(best.scoreVersion??best.version)===BAND_FREE_VERSION)continue;
+  if(!best?.state?.won||!needsClevernessRefresh(best))continue;
   const saved=structuredClone(best.state),key=playtestKey(saved,modelHash(saved));
   if(retainedClevernessTasks.has(key))continue;
   retainedClevernessTasks.add(key);if(retainedClevernessTasks.size>48)retainedClevernessTasks.delete(retainedClevernessTasks.values().next().value);
@@ -1354,7 +1357,10 @@ $('custom-form').onsubmit=async event=>{
    const settings=customWaypointSettings(start,middle,target),validation=await api('waypoint-access',settings);
    if(key!==customWordsKey())return;
    if(!validation.allowed)throw Error(validation.message);
-   const def=daily.addCustom(settings);await navigateDaily(def.date);
+   const certificate=await api('hybrid-eligibility',settings);
+   if(key!==customWordsKey())return;
+   if(!certificate.allowed)throw Error('Choose another hole. '+certificate.reason);
+   const def=daily.addCustom({...hybridSettings(settings),dogleg_finish_rule:certificate.rule,hybrid_certificate:certificate});await navigateDaily(def.date);
    $('custom-feedback').textContent='Your Par 5 hole is saved and ready to play.';return;
   }
   let settings;
@@ -1418,9 +1424,21 @@ if(simpleDaily){
  try{
   lock(true);$('status').textContent='Preparing the hole…';
   client=await createBrowserClient({onProgress:p=>{const note=$('word-loading-note');note.hidden=p.complete;note.textContent=p.error?'Some words are still loading.':'More words are loading in the background…';}});config=client.config;lock(false);
+  if(config.vector_sha256!==hybridCatalogue.model)throw Error('The hole collection and word data are updating. Reload to continue.');
   $('personal-create-hole').hidden=!adminMode;$('personal-testing').querySelector('summary').textContent=adminMode?'Choose or create a hole':'Choose a hole';
   $('personal-create-hole').append($('create-journey'));$('custom-waypoint').required=true;$('custom-waypoint').parentElement.firstChild.textContent='Dogleg word';$('create-journey').querySelector('p').textContent='Choose three words for a Par 5 hole. Your holes are saved on this device.';
   dailyUI=mountDailyUI(daily,{storageWarning:()=>({message:flightLog.warning||personalStorage?.root?.archiveWarning||'',detail:flightLog.saveError}),onNavigate:navigateDaily,onToday:()=>navigateDaily(daily.latest().date)});
+  if((daily.data.hybridMigration!==HYBRID_POLICY_VERSION||flightLog.data.hybridMigration!==HYBRID_POLICY_VERSION)){
+   lock(true);$('status').textContent='Updating saved routes…';
+   // Paint a certified tee before loading any additional rows needed for migration.
+   const preview=daily.latest();state=(await api('new',{...preview.settings,challenge:{id:preview.id,version:STROKE_PLAY,par:5,attempt:1,unlimited:true}})).state;
+   for(const label of document.querySelectorAll('[data-current-word]'))label.textContent=state.current.toUpperCase();
+   for(const label of document.querySelectorAll('[data-target-word]'))label.textContent=state.target.toUpperCase();
+   map();dailyUI.render();await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+   const archive=(await import('./daily-manifest.mjs?v=hybrid-arrival-v2')).dailyManifest;
+   await migrateHybridPlay(daily,flightLog,api,archive.holes.map(certifiedDefinition).filter(Boolean),{certifyCustom:async h=>{const c=await api('hybrid-eligibility',h.settings);return c.allowed?{...h,settings:{...hybridSettings(h.settings),dogleg_finish_rule:c.rule,hybrid_certificate:c}}:null;}});
+   state=null;lock(false);$('status').textContent='';
+  }
   if(adminMode)bunkerPrototype=mountBunkerPrototype({examples:bunkerExamples(dailyManifest),onExample:async example=>{const definitions=bunkerExamples(dailyManifest).map(e=>daily.addCustom(e.settings));await navigateDaily(definitions[example.number-1].date);if(daily.selected()?.id!==definitions[example.number-1].id)throw Error('The example hole could not open.');},parent:$('personal-testing'),isBusy:()=>busy,getCurrent:()=>daily.selected(),getSource:()=>{const selected=daily.selected();return daily.available().find(h=>h.id===selected?.settings.bunker_experiment?.source_id)??selected;},onTest:async(source,settings)=>{
    if(!settings){await navigateDaily(source.date);return;}
    if(settings.semantic_bunker)settings.semantic_bunker=(await api('bunker-check',{semantic_bunker:settings.semantic_bunker})).bunker;

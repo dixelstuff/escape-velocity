@@ -21,6 +21,7 @@ export function bunkerCatch(settings,word,embeddings){
 /** Configurations have separate identities; regular three-word IDs remain untouched. */
 export function bunkerExperimentSettings(source,enabled,word,threshold,exactOnly){
  const settings=structuredClone(source.settings);
+ if(settings.dogleg_finish_rule?.version==='hybrid-arrival-v2')settings.dogleg_finish_rule={version:'strong-arrival-v1',after:0};
  delete settings.semantic_bunker;
  settings.bunker_experiment={version:BUNKER_VERSION,source_id:source.id};
  if(enabled)settings.semantic_bunker={version:BUNKER_VERSION,word:String(word).trim().toLowerCase(),threshold,exact_only:exactOnly};

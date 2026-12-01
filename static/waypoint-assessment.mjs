@@ -1,4 +1,4 @@
-import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=contact-floor18-v1';
+import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=hybrid-arrival-v2';
 export const WAYPOINT_PAR_VERSION='waypoint-par-v1';
 const caches=new WeakMap();
 function similarityRow(e,word){

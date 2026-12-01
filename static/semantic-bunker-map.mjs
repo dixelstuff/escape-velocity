@@ -1,4 +1,4 @@
-import {bunkerActive} from './semantic-bunker.mjs?v=bunker-two-legs-v1';
+import {bunkerActive} from './semantic-bunker.mjs?v=hybrid-arrival-v2';
 import {waypointBunkers} from './waypoint-map.mjs?v=strong-arrival-v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function semanticBunkerPosition(d,stage=0){const b=waypointBunkers(d,d.style)[stage===1?1:0];return {x:b.x*d.width,y:d.reflectY?430-b.y:b.y};}

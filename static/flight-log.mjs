@@ -1,5 +1,5 @@
 import {VOCABULARY_REFERENCE,EXPANDED_MODEL_SHA} from './vocabulary-release.mjs?v=vocabulary-expansion-v1';
-import {mergeFlightRecords} from './play-record-merge.mjs?v=finishing-role82-v1';
+import {mergeFlightRecords} from './play-record-merge.mjs?v=hybrid-arrival-v2';
 import {mergeHoleFeedback} from './hole-feedback.mjs?v=four-styles-v1';
 import {playtestKey,compactPlaytestReport,PLAYTEST_VERSION} from './cleverness-playtest-data.mjs?v=vocabulary-expansion-v1';
 import {STROKE_PLAY,maximumStrokes,attemptLimit,challengeAttemptLimit} from './stroke-play.mjs?v=personal-daily-v1';
@@ -47,7 +47,7 @@ export class FlightLog {
   async refreshClevernessScores(){
     const pending=this.data.journeys.filter(j=>j.state?.won&&['band-free-harmonic-v2-one-stroke','band-free-harmonic-v3-opportunity08-bonus2','band-free-harmonic-v4-relaxed-legs'].includes(j.cleverness_playtest?.band_free?.version));
     if(!pending.length)return 0;
-    let applyLiveCleverness;try{({applyLiveCleverness}=await import('./cleverness-live-score.mjs?v=contact-floor18-v1'));}catch{return 0;}let updated=0;
+    let applyLiveCleverness;try{({applyLiveCleverness}=await import('./cleverness-live-score.mjs?v=hybrid-arrival-v2'));}catch{return 0;}let updated=0;
     for(const j of pending){try{const report=applyLiveCleverness(j.cleverness_playtest);report.version=PLAYTEST_VERSION;report.key=playtestKey(j.state,j.model_sha);j.cleverness_playtest=compactPlaytestReport(report);updated++;}catch{/* Incomplete old evidence is recalculated by the worker when reopened. */}}
     if(updated)this.save();return updated;
   }
@@ -78,7 +78,7 @@ export class FlightLog {
   }
   reset(state,model,modelSha=null,{persistBackup=true}={}) {
     const journey=this.makeJourney(state,model,modelSha);
-    const next={version:1,activeId:journey.id,batchStartedAt:journey.startedAt,journeys:[journey],bridgeFeedback:[],bridgeViews:[]};
+    const next={version:1,activeId:journey.id,batchStartedAt:journey.startedAt,journeys:[journey],bridgeFeedback:[],bridgeViews:[],...(this.data.hybridMigration?{hybridMigration:this.data.hybridMigration}:{})};
     const backup=persistBackup?{...structuredClone(this.data),...(this.unreadableRaw?{unreadableOriginal:this.unreadableRaw}:{})}:this.data;if(persistBackup)delete backup.bridge_comparison;
     let previousRaw,wroteNext=false;
     try {
