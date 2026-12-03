@@ -1,4 +1,4 @@
-import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=hybrid-arrival-v2';
+import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=hybrid-discovery-thirty-v1';
 import {HYBRID_POLICY_VERSION,hybridSettings,validHybridCertificate,validHybridRule} from './hybrid-arrival-policy.mjs?v=hybrid-arrival-v2';
 export {hybridCatalogue};
 export function certifiedDefinition(h){

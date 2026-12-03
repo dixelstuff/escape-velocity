@@ -1,0 +1,722 @@
+[
+  {
+    "candidate": 3,
+    "words": [
+      "dry",
+      "bus",
+      "lead"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "dry|bus|lead",
+      "settingsKey": "[\"dry|bus|lead\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.4074911094412528,
+      "witness": "run",
+      "arrivals": 44,
+      "threshold": 0.4174911094412528,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4174911094412528,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 18,
+    "words": [
+      "mistake",
+      "gate",
+      "life"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "mistake|gate|life",
+      "settingsKey": "[\"mistake|gate|life\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.29573926904049586,
+      "witness": "side",
+      "arrivals": 3,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 32,
+    "words": [
+      "coat",
+      "centre",
+      "apply"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "coat|centre|apply",
+      "settingsKey": "[\"coat|centre|apply\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.22629245875759807,
+      "witness": "large",
+      "arrivals": 6,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 64,
+    "words": [
+      "film",
+      "adopt",
+      "effect"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "film|adopt|effect",
+      "settingsKey": "[\"film|adopt|effect\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.466176091471425,
+      "witness": "example",
+      "arrivals": 52,
+      "threshold": 0.47617609147142503,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.47617609147142503,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 68,
+    "words": [
+      "remain",
+      "reset",
+      "plain"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "remain|reset|plain",
+      "settingsKey": "[\"remain|reset|plain\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.1266598878150944,
+      "witness": "zero",
+      "arrivals": 4,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 89,
+    "words": [
+      "burn",
+      "meet",
+      "opinion"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "burn|meet|opinion",
+      "settingsKey": "[\"burn|meet|opinion\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.323333207401447,
+      "witness": "does",
+      "arrivals": 42,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 152,
+    "words": [
+      "board",
+      "toe",
+      "web"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "board|toe|web",
+      "settingsKey": "[\"board|toe|web\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.21328961170002003,
+      "witness": "hand",
+      "arrivals": 8,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 156,
+    "words": [
+      "inform",
+      "dog",
+      "gas"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "inform|dog|gas",
+      "settingsKey": "[\"inform|dog|gas\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.2571570044856344,
+      "witness": "can",
+      "arrivals": 30,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 190,
+    "words": [
+      "trick",
+      "shore",
+      "phone"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "trick|shore|phone",
+      "settingsKey": "[\"trick|shore|phone\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.34847204144261923,
+      "witness": "way",
+      "arrivals": 18,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 214,
+    "words": [
+      "bite",
+      "bar",
+      "complex"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "bite|bar|complex",
+      "settingsKey": "[\"bite|bar|complex\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.3109577771047043,
+      "witness": "too",
+      "arrivals": 26,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 243,
+    "words": [
+      "actor",
+      "window",
+      "lean"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "actor|window|lean",
+      "settingsKey": "[\"actor|window|lean\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.3334044715265918,
+      "witness": "looks",
+      "arrivals": 23,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 244,
+    "words": [
+      "sir",
+      "swing",
+      "sell"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "sir|swing|sell",
+      "settingsKey": "[\"sir|swing|sell\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": null,
+      "witness": null,
+      "arrivals": 0,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 267,
+    "words": [
+      "brush",
+      "pitch",
+      "share"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "brush|pitch|share",
+      "settingsKey": "[\"brush|pitch|share\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.3891241325645751,
+      "witness": "down",
+      "arrivals": 27,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 271,
+    "words": [
+      "fix",
+      "nurse",
+      "reveal"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "fix|nurse|reveal",
+      "settingsKey": "[\"fix|nurse|reveal\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.3577618582639843,
+      "witness": "tell",
+      "arrivals": 9,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 293,
+    "words": [
+      "wild",
+      "pipe",
+      "suffer"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "wild|pipe|suffer",
+      "settingsKey": "[\"wild|pipe|suffer\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.16130535586853512,
+      "witness": "water",
+      "arrivals": 5,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 396,
+    "words": [
+      "gift",
+      "forest",
+      "return"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "gift|forest|return",
+      "settingsKey": "[\"gift|forest|return\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.18757398359775834,
+      "witness": "nature",
+      "arrivals": 8,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 404,
+    "words": [
+      "practice",
+      "ship",
+      "knock"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "practice|ship|knock",
+      "settingsKey": "[\"practice|ship|knock\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.46974764706828864,
+      "witness": "off",
+      "arrivals": 84,
+      "threshold": 0.47974764706828865,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.47974764706828865,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 502,
+    "words": [
+      "mine",
+      "enjoy",
+      "pump"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "mine|enjoy|pump",
+      "settingsKey": "[\"mine|enjoy|pump\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.25184004706716223,
+      "witness": "huge",
+      "arrivals": 12,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 505,
+    "words": [
+      "cliff",
+      "fortune",
+      "message"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "cliff|fortune|message",
+      "settingsKey": "[\"cliff|fortune|message\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": null,
+      "witness": null,
+      "arrivals": 0,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 513,
+    "words": [
+      "brief",
+      "prize",
+      "nation"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "brief|prize|nation",
+      "settingsKey": "[\"brief|prize|nation\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.4667859849805609,
+      "witness": "one",
+      "arrivals": 35,
+      "threshold": 0.4767859849805609,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4767859849805609,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 558,
+    "words": [
+      "motor",
+      "urban",
+      "pan"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "motor|urban|pan",
+      "settingsKey": "[\"motor|urban|pan\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.1256580106819456,
+      "witness": "plans",
+      "arrivals": 23,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 565,
+    "words": [
+      "pick",
+      "soil",
+      "capital"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "pick|soil|capital",
+      "settingsKey": "[\"pick|soil|capital\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.3315892894725039,
+      "witness": "well",
+      "arrivals": 42,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 590,
+    "words": [
+      "ceiling",
+      "rice",
+      "climb"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "ceiling|rice|climb",
+      "settingsKey": "[\"ceiling|rice|climb\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.3414789273356291,
+      "witness": "prices",
+      "arrivals": 12,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 595,
+    "words": [
+      "divide",
+      "sail",
+      "conduct"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "divide|sail|conduct",
+      "settingsKey": "[\"divide|sail|conduct\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.4038249999375694,
+      "witness": "will",
+      "arrivals": 10,
+      "threshold": 0.4138249999375694,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4138249999375694,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 596,
+    "words": [
+      "marry",
+      "lack",
+      "flight"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "marry|lack|flight",
+      "settingsKey": "[\"marry|lack|flight\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.33417276086220227,
+      "witness": "take",
+      "arrivals": 89,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 603,
+    "words": [
+      "mention",
+      "dead",
+      "cap"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "mention|dead|cap",
+      "settingsKey": "[\"mention|dead|cap\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.3414897213222048,
+      "witness": "put",
+      "arrivals": 241,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 614,
+    "words": [
+      "claim",
+      "jam",
+      "shine"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "claim|jam|shine",
+      "settingsKey": "[\"claim|jam|shine\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.10111877663530322,
+      "witness": "records",
+      "arrivals": 1,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 657,
+    "words": [
+      "wake",
+      "hip",
+      "smooth"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "wake|hip|smooth",
+      "settingsKey": "[\"wake|hip|smooth\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.20206998020148603,
+      "witness": "back",
+      "arrivals": 6,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 700,
+    "words": [
+      "steel",
+      "stamp",
+      "late"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "steel|stamp|late",
+      "settingsKey": "[\"steel|stamp|late\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.17591361576705822,
+      "witness": "paper",
+      "arrivals": 11,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  },
+  {
+    "candidate": 741,
+    "words": [
+      "bee",
+      "wood",
+      "hold"
+    ],
+    "certificate": {
+      "version": "hybrid-arrival-policy-v1",
+      "triple": "bee|wood|hold",
+      "settingsKey": "[\"bee|wood|hold\",0.27,0.265,0.095,0.215,true,true,0.025]",
+      "allowed": true,
+      "maximum": 0.16679328595955667,
+      "witness": "flower",
+      "arrivals": 5,
+      "threshold": 0.4,
+      "rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "reason": null
+    }
+  }
+]

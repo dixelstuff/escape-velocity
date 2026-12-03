@@ -1,0 +1,20 @@
+{
+  "token": "hybrid-discovery-thirty-v1",
+  "changedEntries": {
+    "static/index.html": [
+      "app.js"
+    ],
+    "static/app.js": [
+      "public-manifest.mjs",
+      "daily-manifest.mjs",
+      "admin-hole-order.mjs",
+      "hybrid-arrival-collection.mjs"
+    ],
+    "static/admin-hole-order.mjs": [
+      "hybrid-arrival-collection.mjs"
+    ],
+    "static/hybrid-arrival-collection.mjs": [
+      "hybrid-arrival-catalogue.mjs"
+    ]
+  }
+}

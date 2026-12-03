@@ -1,0 +1,16 @@
+import fs from 'node:fs';import crypto from 'node:crypto';
+import{dailyManifest as archive}from '../../static/daily-manifest.mjs';import{dailyManifest as pub}from '../../static/public-manifest.mjs';
+import{spellingIdentity}from '../../static/spelling-equivalence.mjs';import{requirePlayableWord}from '../../static/playable-vocabulary.mjs';
+const d='reports/hybrid-discovery-thirty/',sha=x=>crypto.createHash('sha256').update(x).digest('hex'),write=(f,x)=>fs.writeFileSync(d+f,JSON.stringify(x,null,2)+'\n');
+if(fs.existsSync(d+'pool.json'))throw Error('Preparation already recorded; refusing to overwrite the frozen generation inputs.');
+const source=JSON.parse(fs.readFileSync('reports/everyday-pool-thirty/pool.json')),excludedHoles=archive.holes.slice(-180),excluded=new Set(excludedHoles.flatMap(h=>[h.settings.start,h.settings.waypoint.word,h.settings.target]).map(spellingIdentity)),words=new Set(JSON.parse(fs.readFileSync('static/model/config.json')).words_file?JSON.parse(fs.readFileSync('static/model/'+JSON.parse(fs.readFileSync('static/model/config.json')).words_file)):[]);
+const nominated=fs.readFileSync('reports/everyday-pool-thirty/word-nominations.txt','utf8').trim().split(/\s+/);
+const pool=nominated.filter(w=>{try{requirePlayableWord(w);return words.has(w)&&!excluded.has(spellingIdentity(w));}catch{return false;}});
+fs.copyFileSync('LEVEL_DESIGN.md',d+'design-brief.md');
+write('pool.json',{designSha256:sha(fs.readFileSync('LEVEL_DESIGN.md')),source:'Existing broad everyday nominations from reports/everyday-pool-thirty/pool.json; recent archive freshness, no whole-public exclusion',nominated,pool,nominationWeights:Object.fromEntries(pool.filter(w=>source.nominationWeights[w]).map(w=>[w,source.nominationWeights[w]])),weightPolicy:source.weightPolicy});
+write('freshness.json',{comparison:'Latest 180 archived holes, including public withdrawals',excludedHoleIds:excludedHoles.map(h=>h.id),excludedWords:[...excluded].sort()});
+write('before.json',{archiveCount:archive.holes.length,archivePrefixSha256:sha(JSON.stringify(archive.holes)),archiveMetadata:Object.fromEntries(Object.entries(archive).filter(([k])=>k!=='holes')),publicMetadata:Object.fromEntries(Object.entries(pub).filter(([k])=>k!=='holes')),priorPublicIds:pub.holes.map(h=>h.id)});
+const sources=['/Users/andrew/Downloads/word-golf-play-2026-12-03T00-24-57-877Z.json'],feedback=new Map();
+for(const f of sources)for(const row of JSON.parse(fs.readFileSync(f)).play.holeFeedback)if(pub.holes.some(h=>h.id===row.hole_id))feedback.set(row.hole_id,row);
+write('curation.json',{sources:sources.map(f=>f.split('/').at(-1)),feedback:[...feedback.values()],promotedIds:[...feedback.values()].filter(f=>Number(f.enjoyment)>=4).map(f=>f.hole_id),withdrawnPublicIds:[...feedback.values()].filter(f=>f.enjoyment&&Number(f.enjoyment)<=2).map(f=>f.hole_id),watchIds:[...feedback.values()].filter(f=>Number(f.enjoyment)===3).map(f=>f.hole_id),placement:'Preserve first four; mix 33 good holes at positions 5,11,...197 inside top 200; append 30 after retained public holes.'});
+console.log({nominated:nominated.length,eligible:pool.length,feedback:feedback.size});
