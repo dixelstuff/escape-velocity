@@ -1,0 +1,20 @@
+{
+  "token": "family-discovery-thirty-v1",
+  "changedEntries": {
+    "static/index.html": [
+      "app.js"
+    ],
+    "static/app.js": [
+      "hybrid-arrival-collection.mjs",
+      "public-manifest.mjs",
+      "admin-hole-order.mjs",
+      "daily-manifest.mjs"
+    ],
+    "static/admin-hole-order.mjs": [
+      "hybrid-arrival-collection.mjs"
+    ],
+    "static/hybrid-arrival-collection.mjs": [
+      "hybrid-arrival-catalogue.mjs"
+    ]
+  }
+}

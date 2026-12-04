@@ -1,0 +1,15 @@
+# Family discovery thirty — 4 December 2026
+
+The design MD received one clarification: “Treat an obvious dogleg word-family substitution as an obvious opening; retain the hole only when the onward choice still offers worthwhile discovery.” No other editorial guidance or live mechanics changed.
+
+The latest `word-golf-play-2026-12-04T06-02-00-893Z.json` feedback supplies 22 four-star promotions, spread at positions 5 through 205 within the top 210. REMAIN → RESET → PLAIN and INFORM → DOG → GAS are withdrawn from public play. Their permanent archive records remain. Five three-star holes and the unrated hole remain available later. The first four holes and other retained relative ordering are preserved.
+
+Thirty new holes are appended at **#768–797**, beginning **ACHE → ACTIVE → COVER**. Final public count: **797**. Archive count: **1,514**, with the original 1,484 definitions unchanged. Progress remains keyed by permanent IDs.
+
+Generation used the exact updated `LEVEL_DESIGN.md` captured in `design-brief.md`, SHA-256 **55e3183686133aa48de4ee7baf28bd8a28815db7df0601157848ef063ad15a11**, seed **2026120430**. The recorded broad everyday nominations produce 715 eligible familiar words after excluding endpoints from the latest 180 archived holes, including withdrawals. Mild existing nomination weights are retained. The initial 800 triples were frozen before checks; after they proved insufficient, 400 further triples were recorded from the unchanged RNG continuation. Neither slots nor weights were tuned. The first 30 accepted candidates occur through candidate 1106.
+
+Six tee ideas were fixed independently before inspecting each segment's triples. The fixed six and fourteen watch words were checked once, reusing overlaps and cached evidence; actual arrivals and useful setup movement were judged editorially. No continuations, route searches, scoring analysis or difficulty quotas were used. `candidate-review.json` records original-order outcomes and rejection reasons; `original-candidates.json`, `additional-candidates.json`, `pool.json` and `nominate.py --verify` preserve reproduction.
+
+Every new hole has a shared exhaustive-evaluator certificate and independent zero-direct-albatross replay. `certificates.json` retains exact maxima, witnesses and full-precision assigned rules. `hybrid-bindings.json` records the unchanged rule/model/data binding. The catalogue preserves existing bound certificates and adds only the new permanent definitions. The recognised-expression arrival allowance remains an experiment.
+
+Local verification covers the batch's ordering, archive integrity, fixed probes, exact certificates and memory-only persistence, plus the related hybrid, migration and collection regressions. The full public `build-hybrid-arrival.mjs --check` and all Pages regression checks block deployment in CI. Final workflow and fetched live-asset evidence are recorded in `live-verification.json` after deployment. This report records the batch; `LEVEL_DESIGN.md` remains the sole editorial brief.

@@ -1,0 +1,28 @@
+{
+  "commands": [
+    {
+      "command": "node tests/test_hybrid_discovery_thirty.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/test_hybrid_arrival.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/test_hybrid_collection.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/test_hybrid_migration.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/test_public_selection.mjs",
+      "exitCode": 0
+    }
+  ],
+  "passed": 5,
+  "failed": 0,
+  "seconds": 4.630059003829956,
+  "additionalCheck": "tests/test_family_discovery_thirty.mjs passed separately; full public hybrid gate and full Pages suite block deployment in CI."
+}
