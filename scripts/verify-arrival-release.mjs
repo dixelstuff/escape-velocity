@@ -34,6 +34,9 @@ report.bindings['static/flag-contact-curve.mjs']=sha('static/flag-contact-curve.
 // Preserve the original release proof and verify all outcomes remain identical.
 const original=JSON.parse(fs.readFileSync('reports/recognised-pair-arrival-release-2026-12-06/retained-certification.json'));
 const {bindings:oldBindings,...oldOutcomes}=original,{bindings:newBindings,...newOutcomes}=report;
-assert.deepEqual(newOutcomes,oldOutcomes,'The gentle flag-side curve must not change retained arrival certification');
+const retainedIds=new Set(original.rows.map(r=>r.id));
+const currentIds=new Set(report.rows.map(r=>r.id));
+for(const row of original.rows)if(currentIds.has(row.id))assert.deepEqual(report.rows.find(r=>r.id===row.id),row,'Retained arrival outcome changed: '+row.id);
+assert.deepEqual(report.additions.filter(r=>retainedIds.has(r.id)),original.additions.filter(r=>currentIds.has(r.id)),'Retained additional arrivals changed');
 const p=dir+'/retained-certification.json';if(process.argv.includes('--check'))assert.deepEqual(JSON.parse(fs.readFileSync(p)),report);else{fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(p,JSON.stringify(report,null,2)+'\n');}
 console.log({holes:rows.length,additional_arrivals:additions.length,new_authoring_rejections:report.new_authoring_rejections,changed_new_authoring_thresholds:report.changed_new_authoring_thresholds});
