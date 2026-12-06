@@ -103,7 +103,7 @@ The frozen native identity is **`band-free-harmonic-v9-finishing-role82`**, defi
 
 - **Read `LEVEL_DESIGN.md` from disk before every batch. It is the single editorial generation brief.** Do not reconstruct a second brief from chat history, favourite routes, historical reports or this reference. Explicit current user instructions take precedence; incorporate design changes into that file before generation.
 - Follow its light random nomination and rejection process, and record the design-file hash, candidate pool/seed/order and rejection reasons. Do not tune triples to pass opening checks or engineer intended routes, landings or scores.
-- Follow the requested publishing order. Unless specified otherwise, prepend new batches while retaining existing public holes. `static/public-manifest.mjs` is the curated view, `static/daily-manifest.mjs` the permanent archive and `static/admin-hole-order.mjs` the admin ordering. Preserve definitions, IDs and progress; public withdrawal alone does not retire a hole globally.
+- Follow the requested publishing order. Reviewed promotions go early in the app; append new playtest batches after all retained public holes, preserving their relative order. `static/public-manifest.mjs` is the curated view, `static/daily-manifest.mjs` the permanent archive and `static/admin-hole-order.mjs` the admin ordering. Preserve definitions, IDs and progress; public withdrawal alone does not retire a hole globally.
 
 ## Identity, persistence and exports
 
