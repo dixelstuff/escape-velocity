@@ -1,14 +1,17 @@
 {
   "baseline": "f5448306ea8187a3cadf4fb38cdd7f51c0a2acd4",
   "staticTree": "8ad57b5fb8895f3ad625f29d5c0dbb26e1fa33ce",
-  "staticChanges": [],
+  "staticChanges": [
+    "static/hybrid-arrival-evaluator.mjs"
+  ],
   "files": {
-    "scripts/authoring-checks.mjs": "8739de53b7aa0c3b6775543a6624182276fd76cdbf3deab86ce7078103d41e32",
+    "scripts/authoring-checks.mjs": "a43540f4c7a45630c517d6385e12e09c93e1afb6aab1af10d9e950569c4c80f5",
     "scripts/check-hybrid-hole.mjs": "ee863ae466d54e2a57f718505aebbc41eac7acb2131cfa717cc11da6fa721b93",
     "scripts/audit-authoring-batch.mjs": "6184d0dc24205d0985661cfa784a1202eab683a62ea608024f0326d69c87b269",
-    "tests/test_authoring_checks.mjs": "ca96ba8a651a5d880b2054f68eb7b32535ce561becd568bc598653a9f2cb445e",
+    "tests/test_authoring_checks.mjs": "9d8c1ab1a764fff5b97f45e7d173e635b4a6f53d044d051785c590d4fdfcfe3b",
     "LEVEL_DESIGN.md": "298f5daa789328145008b9730d63025e687e2b7bf26830a16f4c2e3d7a550e4f",
-    ".github/workflows/pages.yml": "35656423e643a0cae6f99e58384463cfbd1fe17c16e7fca948b859b3bcc78f16"
+    ".github/workflows/pages.yml": "35656423e643a0cae6f99e58384463cfbd1fe17c16e7fca948b859b3bcc78f16",
+    "static/hybrid-arrival-evaluator.mjs": "7c2cda036d13c4ecbfc3f0385fc173cd0d7eb33bb6e537684f4072b47537237e"
   },
   "targetedFinal": {
     "command": "node tests/test_authoring_checks.mjs",
@@ -26,5 +29,5 @@
     },
     "directCompletions": 0
   },
-  "scope": "Tooling repair only. No browser/player storage accessed, no static assets or hole definitions changed."
+  "scope": "Offline full-game authoring repair with an optional evaluator hook; browser default evaluation and all live mechanics unchanged."
 }

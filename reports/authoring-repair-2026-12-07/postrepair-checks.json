@@ -1,0 +1,27 @@
+[
+  {
+    "command": "node tests/test_authoring_checks.mjs",
+    "exit": 0,
+    "output": "Authoring checks passed: independent full Game oracles, both diagnosed defects, positive controls, exact saved replay, bounded probe reuse and stale-cache rejection.\n"
+  },
+  {
+    "command": "node tests/test_hybrid_arrival.mjs",
+    "exit": 0,
+    "output": "Hybrid arrival passed: exhaustive real-word certification, exact cutoff/margin, deferred arrival, legacy replay, ordinary second-leg finish and scoring-cache separation.\n"
+  },
+  {
+    "command": "node tests/test_hybrid_collection.mjs",
+    "exit": 0,
+    "output": "Hybrid collection passed: complete public/admin eligibility, fixed thresholds, preserved IDs/archive, wrong-rule fallback and mandatory design brief.\n"
+  },
+  {
+    "command": "node tests/test_hybrid_migration.mjs",
+    "exit": 0,
+    "output": "Hybrid migration passed with isolated stores: selective pruning/promotion, valid score retention, visit-time lower-score replacement, stale tabs, idempotence and failed-transaction rollback.\n"
+  },
+  {
+    "command": "node scripts/build-hybrid-arrival.mjs --check",
+    "exit": 0,
+    "output": "{\n  holes: 852,\n  additional_arrivals: 2,\n  new_authoring_rejections: [],\n  changed_new_authoring_thresholds: []\n}\n"
+  }
+]

@@ -4,10 +4,10 @@ import {Game,waypointLegAccess} from './engine.mjs?v=reviewed497-recovery-v2';
 import {isBlockedPlayWord} from './playable-vocabulary.mjs?v=blocked-connectors-v1';
 import {PAIR_HYBRID_POLICY_VERSION,HYBRID_POLICY_VERSION,HYBRID_REJECT,hybridRule,hybridTriple,hybridSettings,pairHybridSettings,hybridSettingsKey} from './hybrid-arrival-policy.mjs?v=pair-arrival-v1';
 export {hybridSettings};
-export function evaluateHybridArrival(e,settings,{verify=true,legacy=false}={}){
+export function evaluateHybridArrival(e,settings,{verify=true,legacy=false,accessCheck=waypointLegAccess}={}){
  const s=legacy?{...hybridSettings(settings),no_direct_completion:false,pair_arrival:null}:pairHybridSettings(settings),certificate={version:legacy?HYBRID_POLICY_VERSION:PAIR_HYBRID_POLICY_VERSION,...(legacy?{}:{arrival_version:ARRIVAL_VERSION,arrival_data:ARRIVAL_DATA_ID}),triple:hybridTriple(s),settingsKey:hybridSettingsKey(s),allowed:false,maximum:null,witness:null,arrivals:0};
  if([s.start,s.waypoint?.word,s.target].some(w=>!e.index.has(w)||isBlockedPlayWord(w)))return {...certificate,reason:'Unsupported or blocked endpoint'};
- const access=waypointLegAccess(e,s);if(!access.allowed)return {...certificate,reason:access.message};
+ const access=accessCheck(e,s);if(!access.allowed)return {...certificate,reason:access.message};
  const make=options=>new Game(e,s.start,s.target,s.threshold,options??s),arrivals=[];
  for(const word of e.words){
   if(isBlockedPlayWord(word))continue;

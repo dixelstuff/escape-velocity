@@ -75,7 +75,7 @@ export function checkAuthoringHole(e,settings,ideas,options={}){
   result.access=fullGameLegAccess(e,s);if(!result.access.allowed)result.reasons.push(result.access.message);
   // Exhaustive gate is independent of the bounded checks. It never grants
   // editorial approval, nor replaces any retained historical certificate.
-  result.certificate=evaluateHybridArrival(e,s);
+  result.certificate=evaluateHybridArrival(e,s,{accessCheck:fullGameLegAccess});
   if(!result.certificate.allowed)result.reasons.push(result.certificate.reason);
   if(result.certificate.allowed){
    const certified={...s,dogleg_finish_rule:result.certificate.rule};

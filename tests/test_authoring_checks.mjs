@@ -60,4 +60,11 @@ assert.match(checkAuthoringHole(e,settings('camp'),ideas.camp).result.reasons.jo
 const invalid=checkAuthoringHole(e,researchSettings('yes','pattern','show'),ideas.roof);assert.match(invalid.result.reasons.join(),/not allowed/);
 assert.throws(()=>boundedOpeningChecks(e,roof,ideas.roof.slice(1)),/six distinct/);
 const reused=boundedOpeningChecks(e,roof,['light',...ideas.roof.slice(0,5)]);assert.deepEqual(reused.shots[0],reused.watchShots[WATCH_WORDS.indexOf('light')]);
+// A straight-leg surrogate can also falsely veto an otherwise eligible hole.
+// The current exhaustive authoring call must use its full-game hook, not call
+// the historical surrogate a second time internally.
+const toyWords=['tee','bend','flag','landing'],toy={words:toyWords,index:new Map(toyWords.map((w,i)=>[w,i])),hub:()=>0,cosine(a,b){if(a===b)return 1;return ({'bend|flag':.3,'bend|landing':.3,'landing|tee':.3,'flag|landing':.05})[[a,b].sort().join('|')]??.01;}};
+const toySettings=authoringSettings({...researchSettings('tee','bend','flag'),plural_rescue:false,family_rescue:false});
+assert.equal(evaluateHybridArrival(toy,toySettings).allowed,false,'Historical surrogate veto is preserved for historical callers');
+assert.equal(evaluateHybridArrival(toy,toySettings,{accessCheck:fullGameLegAccess}).allowed,true,'Current authoring has no indirect surrogate veto');
 console.log('Authoring checks passed: independent full Game oracles, both diagnosed defects, positive controls, exact saved replay, bounded probe reuse and stale-cache rejection.');
