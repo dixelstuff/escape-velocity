@@ -33,6 +33,8 @@ assert.equal(bounded.followups.filter(f=>f.word==='tiles').length,1);
 for(const tee of ['camp','quit']){
  const s=settings(tee),before=JSON.stringify(s),g=new Game(e,s.start,s.target,s.threshold,s);
  const literal=g.submit(s.waypoint.word);assert.equal(literal.success,false);
+ assert.equal(fullGameLegAccess(e,s).legs.length,2);
+ assert.equal(fullGameLegAccess(e,s).legs[1].direct,false,'Passing control independently passes leg two');
  if(tee==='quit'){const control=new Game(e,s.start,s.target,s.threshold,s);assert.equal(control.submit('stop').waypoint_reached,true);control.submit(s.waypoint.word);assert.equal(control.won,false);}
  const receipt=checkAuthoringHole(e,s,ideas[tee],fixtureOptions);assert.equal(receipt.result.allowed,true,receipt.result.reasons.join('; '));assert.equal(receipt.result.editorialReviewRequired,true);
  // Independent complete-vocabulary oracle under the assigned saved rule.
@@ -49,6 +51,7 @@ for(const tee of ['camp','quit']){
  const binding=authoringBinding(authoringSettings(s),ideas[tee],fixtureOptions);assert.equal(receiptIsCurrent(receipt,binding),true);
  assert.equal(checkAuthoringHole(e,s,ideas[tee],{...fixtureOptions,cached:receipt}),receipt);
  assert.equal(receiptIsCurrent({result:receipt.result},binding),false,'Unbound historical caches are invalid');
+ assert.equal(receiptIsCurrent({...receipt,version:'full-game-authoring-v1'},binding),false,'Prior weakened-policy receipts are invalid');
  for(const edit of [b=>b.settings.launch_min+=.001,b=>b.settings.contact_adjustment.version='frequency-phrases-v2',b=>b.settings.short_leg_recovery.after=1,b=>b.bindings['static/engine.mjs']='changed',b=>b.bindings['static/arrival-pair-data.mjs']='changed',b=>b.bindings['static/contact-recognized-pairs.mjs']='changed',b=>b.designSha256='changed',b=>b.ideas.reverse(),b=>b.existingTriples.push('new|duplicate|triple')]){
   const changed=structuredClone(binding);edit(changed);assert.equal(receiptIsCurrent(receipt,changed),false);
  }
@@ -60,11 +63,15 @@ assert.match(checkAuthoringHole(e,settings('camp'),ideas.camp).result.reasons.jo
 const invalid=checkAuthoringHole(e,researchSettings('yes','pattern','show'),ideas.roof);assert.match(invalid.result.reasons.join(),/not allowed/);
 assert.throws(()=>boundedOpeningChecks(e,roof,ideas.roof.slice(1)),/six distinct/);
 const reused=boundedOpeningChecks(e,roof,['light',...ideas.roof.slice(0,5)]);assert.deepEqual(reused.shots[0],reused.watchShots[WATCH_WORDS.indexOf('light')]);
-// A straight-leg surrogate can also falsely veto an otherwise eligible hole.
-// The current exhaustive authoring call must use its full-game hook, not call
-// the historical surrogate a second time internally.
+// The dedicated independent regression verifies SIGHT–TRUST–STAKE physics.
+// Ensure the shared exhaustive path applies that rejection as well.
+const sight=authoringSettings(researchSettings('sight','trust','stake'));
+assert.equal(evaluateHybridArrival(e,sight,{accessCheck:fullGameLegAccess}).allowed,false);
+// The previous repair explicitly expected this toy's second-leg veto to vanish.
+// That expectation weakened policy; both historical and current screening reject.
 const toyWords=['tee','bend','flag','landing'],toy={words:toyWords,index:new Map(toyWords.map((w,i)=>[w,i])),hub:()=>0,cosine(a,b){if(a===b)return 1;return ({'bend|flag':.3,'bend|landing':.3,'landing|tee':.3,'flag|landing':.05})[[a,b].sort().join('|')]??.01;}};
 const toySettings=authoringSettings({...researchSettings('tee','bend','flag'),plural_rescue:false,family_rescue:false});
-assert.equal(evaluateHybridArrival(toy,toySettings).allowed,false,'Historical surrogate veto is preserved for historical callers');
-assert.equal(evaluateHybridArrival(toy,toySettings,{accessCheck:fullGameLegAccess}).allowed,true,'Current authoring has no indirect surrogate veto');
+assert.equal(evaluateHybridArrival(toy,toySettings).allowed,false);
+assert.equal(evaluateHybridArrival(toy,toySettings,{accessCheck:fullGameLegAccess}).allowed,false);
+assert.equal(fullGameLegAccess(toy,toySettings).legs[1].direct,true);
 console.log('Authoring checks passed: independent full Game oracles, both diagnosed defects, positive controls, exact saved replay, bounded probe reuse and stale-cache rejection.');

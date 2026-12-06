@@ -9,7 +9,7 @@ import {pairHybridSettings} from '../static/hybrid-arrival-policy.mjs';
 import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
 import {requirePlayableWord} from '../static/playable-vocabulary.mjs';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
-export const AUTHORING_VERSION='full-game-authoring-v1';
+export const AUTHORING_VERSION='full-game-authoring-v2-independent-legs';
 export const WATCH_WORDS=Object.freeze(['light','money','love','long','short','high','low','big','large','small','good','bad','happy','sad']);
 const archiveTriples=dailyManifest.holes.map(h=>[h.settings.start,h.settings.waypoint.word,h.settings.target].map(spellingIdentity).join('|'));
 const root=new URL('../',import.meta.url);
@@ -18,12 +18,22 @@ const canonical=x=>JSON.stringify(x,(_,v)=>v&&typeof v==='object'&&!Array.isArra
 export const authoringSettings=s=>({...pairHybridSettings(s),short_leg_recovery:newShortLegRecovery(0)});
 export const authoringGame=(e,s)=>new Game(e,s.start,s.target,s.threshold,s);
 function submit(g,word){try{requirePlayableWord(word);return {event:g.submit(word),won:g.won,strokes:g.state().attempts};}catch(error){return {error:error.message,won:g.won,strokes:g.state().attempts};}}
-/** Probe the literal endpoint in the full dogleg, never a straight-leg surrogate.
- * The flag submission is forbidden by the saved finish rule; retain that evidence.
- * There is no invented second-leg state if the literal dogleg cannot be reached. */
+/** Screen both original endpoint connections independently in the full saved
+ * dogleg context. The first leg is an actual tee submission. The second is an
+ * explicitly hypothetical editorial lie at the literal dogleg, evaluated by
+ * Game's shot physics before submit()'s flag-entry prohibition. This is not a
+ * reachable-route claim, and neither an input guard nor completion guard can
+ * waive the independent dogleg-to-flag connection screen. */
 export function fullGameLegAccess(e,s){
- const g=authoringGame(e,s),first=submit(g,s.waypoint.word),legs=[{start:s.start,target:s.waypoint.word,direct:!!first.event?.success,...first}];
- if(first.event?.waypoint_reached&&!g.won){const second=submit(g,s.target);legs.push({start:g.current,target:s.target,direct:!!second.event?.success,...second});}
+ const firstGame=authoringGame(e,s),first=submit(firstGame,s.waypoint.word);
+ const secondGame=authoringGame(e,s),start=secondGame.waypoint.word,target=secondGame.final_target;
+ const baseline=secondGame.e.cosine(start,target);
+ Object.assign(secondGame,{stage:1,current:start,leg_start:start,target,threshold:secondGame.final_threshold,baseline,best_progress:baseline});
+ const event=secondGame.pluralShot(target);
+ const legs=[
+  {start:s.start,target:s.waypoint.word,direct:!!first.event?.success,screen:'tee-submission',...first},
+  {start,target,direct:!!event.success,screen:'independent-endpoint-connection',hypothetical_lie:true,event}
+ ];
  const invalid=legs.filter(l=>l.direct);
  return {allowed:!invalid.length,legs,message:invalid.map(l=>`${l.target.toUpperCase()} can be played directly from ${l.start.toUpperCase()}.`).join(' ')};
 }

@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "prior-repair",
+    "expectedFailure": true,
+    "exit": 1,
+    "assertion": "SIGHT\u2013TRUST\u2013STAKE must fail its independent second-leg screen"
+  },
+  {
+    "variant": "conditional-second",
+    "expectedFailure": true,
+    "exit": 1,
+    "assertion": "SIGHT\u2013TRUST\u2013STAKE must fail its independent second-leg screen"
+  },
+  {
+    "variant": "flag-prohibition",
+    "expectedFailure": true,
+    "exit": 1,
+    "assertion": "SIGHT\u2013TRUST\u2013STAKE must fail its independent second-leg screen"
+  }
+]

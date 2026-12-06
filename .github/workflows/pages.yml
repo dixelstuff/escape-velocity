@@ -21,6 +21,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check browser scoring against Python fixtures
         run: |
+          node tests/test_authoring_direct_legs.mjs
           node tests/test_authoring_checks.mjs
           node scripts/build-arrival-pairs.mjs --check
           node tests/test_arrival_pairs.mjs

@@ -1,0 +1,33 @@
+{
+  "baseline": "0d8ddfb795ab2118807bcdfe58e4a2d8a52bd891",
+  "staticTree": "04819dfbf14c89a0fcebc0f8116899dc132263ff",
+  "staticDiff": [],
+  "authoringVersion": "full-game-authoring-v2-independent-legs",
+  "files": {
+    "scripts/authoring-checks.mjs": "cee753a2349f27265c42de40c85222d4545cdb8710b961cbe30d5da19138a8b8",
+    "tests/test_authoring_direct_legs.mjs": "48c32abffd5fa3d1c7b95f1ef46ac5a02403360e0f306aacad3a09438954eb6b",
+    "tests/test_authoring_checks.mjs": "051067f301f78dfe478eaaf24d2a1b0293ce7f9536ce5e454a53c0e86ec52e96",
+    "LEVEL_DESIGN.md": "2d5ffbbdb4985e6a21c721b1cff0ae373a1056d2048823f7dcc627c6f44f092d",
+    ".github/workflows/pages.yml": "3c42f15cab0654203565f52b5c3a45c7b2ac5dcb9e66142d2109943a190c4eb8"
+  },
+  "independentEvidence": {
+    "sight_trust_stake": {
+      "firstLegSuccess": false,
+      "secondEndpointContact": 0.32107696887032944,
+      "requiredContact": 0.095,
+      "secondEndpointSuccess": true,
+      "typingFlagThrows": true,
+      "screenResults": [
+        false,
+        true
+      ],
+      "allowed": false
+    },
+    "bothLegsRejected": "cat|dog|puppy",
+    "passingControls": [
+      "camp|affair|ticket",
+      "quit|power|pop"
+    ]
+  },
+  "workspaceTests": "Both repaired authoring test files passed independently in the original workspace as well as the isolated publication checkout."
+}

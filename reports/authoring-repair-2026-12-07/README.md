@@ -1,5 +1,7 @@
 # Authoring repair and preflight — 7 December 2026
 
+Superseded for current authoring readiness by [the independent-leg correction](../authoring-independent-legs-2026-12-07/README.md). This version skipped an independently required second-leg screen and treated the flag-entry prohibition as screening evidence; those mistakes are corrected in the linked report.
+
 The supported new-batch authoring path is now `scripts/authoring-checks.mjs`, called by `scripts/check-hybrid-hole.mjs`. It runs literal endpoint submissions in the actual dogleg `Game`, keeps current contact v3, spelling/family rescue, pair arrival, no-direct-completion, fixed destinations and short-leg finishing recovery, obtains the exhaustive pair-aware hybrid certificate, then runs the fixed six tee ideas and fourteen watch words. Each distinct successful direct arrival receives exactly one literal-dogleg follow-up under the assigned certified threshold. A successful completing follow-up rejects the triple, including the automatic stroke.
 
 The CLI requires the six independently nominated ideas; omitting them fails rather than issuing incomplete authoring approval:
