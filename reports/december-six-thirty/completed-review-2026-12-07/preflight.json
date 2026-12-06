@@ -1,0 +1,18 @@
+{
+  "baseline": "d82afef18df7d4aed8a2cb8daaa4fdf7716e36be",
+  "files": {
+    "LEVEL_DESIGN.md": "c832c70f6b80a1ff2f05168c143fd067190f8bd57495e56dde24dbe50421c9d3",
+    "static/public-manifest.mjs": "cbe01a2cfd6d0173aeb5e44420c54c21226a5aebf3112f5b0123269951a2d517",
+    "static/app.js": "644f575207da91f0275c746598f4552bb8df378b4ccb5cdd6a7b2db791f49035",
+    "static/index.html": "7de6f90669a9422a8b2db008dc4551e59b9864380a7891531e2758fd537db84c",
+    "tests/test_completed_december_six_curation.mjs": "0663c403ea86451b0c73fc71d8243d86e1467d009b4e59ab73f4e4ac0a3f14d2",
+    "tests/test_december_six_thirty.mjs": "ad783651b6bf1d5888e826bcde2fe61d973e3e97ec2641ecefcae515ad39d551"
+  },
+  "noMechanicsChange": true,
+  "archiveAndCatalogueUnchanged": true,
+  "savedProgressTests": "Memory-only records retain best strokes, Cleverness, routes and custom definitions across public/admin reopening. Integrity checks run against the isolated live baseline; unrelated dirty-workspace engine/catalogue bindings are preserved rather than relabelled as production.",
+  "finalTargetedChecks": [
+    "node tests/test_december_six_thirty.mjs: passed",
+    "node tests/test_completed_december_six_curation.mjs: passed"
+  ]
+}

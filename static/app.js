@@ -52,7 +52,7 @@ import {attemptNotice,usefulForwardMiss,entryNotice,shortSecondShot} from './pla
 import {nearestWordTarget} from './word-taps.mjs?v=golf-v189';
 const $=id=>document.getElementById(id);
 const rollingParams=new URLSearchParams(location.search),adminMode=rollingParams.get('admin')==='1',simpleDaily=!adminMode||!rollingParams.has('lab'),competitiveMode=!simpleDaily&&rollingParams.get('mode')==='competitive',tourMode=!simpleDaily&&(competitiveMode||rollingParams.get('mode')==='tour'),rollingMode=!simpleDaily&&(tourMode||rollingParams.get('mode')==='rolling');
-const publicCollection=certifiedCollection((await import('./public-manifest.mjs?v=december-six-thirty-v1')).dailyManifest);
+const publicCollection=certifiedCollection((await import('./public-manifest.mjs?v=december-six-reviewed-v1')).dailyManifest);
 const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=pair-arrival-v1')).adminHoleOrder((await import('./daily-manifest.mjs?v=december-six-thirty-v1')).dailyManifest,publicCollection):publicCollection;
 document.body.classList.toggle('admin-mode',adminMode);
 document.body.classList.toggle('personal-daily',simpleDaily);document.body.classList.toggle('developer-mode',!simpleDaily);

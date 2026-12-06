@@ -1,0 +1,3147 @@
+{
+  "sources": [
+    {
+      "name": "word-golf-play-2026-12-06T19-27-31-567Z.json",
+      "sha256": "36337c828c26eae54dbff209a86d15efeaf10f58847f112c8b0b3b64ff66ac3e",
+      "bytes": 2753157,
+      "exportedAt": "2026-12-06T19:27:31.547Z",
+      "batch": "d0338881-bb82-49c0-a7e0-60963684b7ad",
+      "journeys": 259
+    },
+    {
+      "name": "word-golf-play-2026-12-06T21-33-27-483Z.json",
+      "sha256": "30cae36c2822b3afa102f7602c7d86b46a697b00bec80a8a47a1f4ed7b04bd45",
+      "bytes": 715673,
+      "exportedAt": "2026-12-06T21:33:27.478Z",
+      "batch": "d7257560-9651-41fb-9678-ebc52df1b193",
+      "journeys": 88
+    }
+  ],
+  "scope": "Only the original #823–852, latest feedback per permanent ID, journeys deduplicated by ID across two cleared research batches. Exact observed finishes replayed with their saved rules; no alternatives searched and no scores recalculated. Export comments are evidence, not instructions to change rules.",
+  "summary": {
+    "holes": 30,
+    "completed": 30,
+    "ratings": {
+      "1": 4,
+      "2": 4,
+      "3": 3,
+      "4": 18,
+      "unrated": 1
+    },
+    "bestStrokeCounts": {
+      "3": 22,
+      "4": 8
+    },
+    "distinctJourneys": 346,
+    "finishedRoutes": 55,
+    "allFinishesReplayed": true,
+    "opening": {
+      "unrated": 1,
+      "about_right": 22,
+      "too_obvious": 7
+    },
+    "transitions": {
+      "unrated": 1,
+      "ordinary": 28,
+      "forced": 1
+    }
+  },
+  "holes": [
+    {
+      "id": "daily-2031-01-11",
+      "previousNumber": 823,
+      "words": [
+        "camp",
+        "affair",
+        "ticket"
+      ],
+      "rating": null,
+      "feedback": null,
+      "completedRoutes": 1,
+      "bestStrokes": 4,
+      "disposition": "retain",
+      "reason": "Completed but no rating; retain outside the top 240 without inventing a preference.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-12",
+      "previousNumber": 824,
+      "words": [
+        "post",
+        "satisfy",
+        "bed"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-12",
+        "words": [
+          "post",
+          "satisfy",
+          "bed"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 2
+        },
+        "route": [
+          "post",
+          "finish",
+          "complete",
+          "darkness",
+          "bed"
+        ],
+        "strokes": 4,
+        "note": "",
+        "created_at": "2026-12-06T06:17:15.281Z",
+        "updated_at": "2026-12-06T06:17:17.603Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 2,
+      "bestStrokes": 4,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-13",
+      "previousNumber": 825,
+      "words": [
+        "exchange",
+        "number",
+        "witness"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-13",
+        "words": [
+          "exchange",
+          "number",
+          "witness"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 3
+        },
+        "route": [
+          "exchange",
+          "money",
+          "signature",
+          "witness"
+        ],
+        "strokes": 3,
+        "note": "",
+        "created_at": "2026-12-06T06:19:01.522Z",
+        "updated_at": "2026-12-06T06:19:03.787Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 2,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": {
+        "id": "daily-2031-01-13",
+        "number": 825,
+        "words": [
+          "exchange",
+          "number",
+          "witness"
+        ],
+        "reasons": [
+          "Literal dogleg follow-up completes the hole"
+        ]
+      }
+    },
+    {
+      "id": "daily-2031-01-14",
+      "previousNumber": 826,
+      "words": [
+        "sun",
+        "context",
+        "mass"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-14",
+        "words": [
+          "sun",
+          "context",
+          "mass"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 4
+        },
+        "route": [
+          "sun",
+          "full",
+          "force",
+          "mass"
+        ],
+        "strokes": 3,
+        "note": "",
+        "created_at": "2026-12-06T06:25:55.921Z",
+        "updated_at": "2026-12-06T06:25:58.052Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 2,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-15",
+      "previousNumber": 827,
+      "words": [
+        "quit",
+        "power",
+        "pop"
+      ],
+      "rating": 2,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-15",
+        "words": [
+          "quit",
+          "power",
+          "pop"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 5
+        },
+        "route": [
+          "quit",
+          "off",
+          "bubble",
+          "pop"
+        ],
+        "strokes": 3,
+        "note": "Quit and power a bit obvious and pop is bad word for this.",
+        "created_at": "2026-12-06T06:32:39.210Z",
+        "updated_at": "2026-12-06T06:33:16.003Z",
+        "enjoyment": "2",
+        "opening": "too_obvious",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "withdraw",
+      "reason": "Player rating 1–2/5; public withdrawal only.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-16",
+      "previousNumber": 828,
+      "words": [
+        "sense",
+        "wheel",
+        "loan"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-16",
+        "words": [
+          "sense",
+          "wheel",
+          "loan"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 6
+        },
+        "route": [
+          "sense",
+          "road",
+          "home",
+          "loan"
+        ],
+        "strokes": 3,
+        "note": "First car loan route felt like more clever than the “over” route.",
+        "created_at": "2026-12-06T07:12:01.207Z",
+        "updated_at": "2026-12-06T07:13:15.601Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 3,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-17",
+      "previousNumber": 829,
+      "words": [
+        "lip",
+        "fall",
+        "treat"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-17",
+        "words": [
+          "lip",
+          "fall",
+          "treat"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 7
+        },
+        "route": [
+          "lip",
+          "stick",
+          "cut",
+          "cake",
+          "treat"
+        ],
+        "strokes": 4,
+        "note": "",
+        "created_at": "2026-12-06T07:17:01.819Z",
+        "updated_at": "2026-12-06T07:17:04.117Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 3,
+      "bestStrokes": 4,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-18",
+      "previousNumber": 830,
+      "words": [
+        "part",
+        "punch",
+        "complete"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-18",
+        "words": [
+          "part",
+          "punch",
+          "complete"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 8
+        },
+        "route": [
+          "part",
+          "hit",
+          "finish",
+          "complete"
+        ],
+        "strokes": 3,
+        "note": "",
+        "created_at": "2026-12-06T07:20:40.796Z",
+        "updated_at": "2026-12-06T07:20:43.393Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 2,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-19",
+      "previousNumber": 831,
+      "words": [
+        "war",
+        "shirt",
+        "dear"
+      ],
+      "rating": 3,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-19",
+        "words": [
+          "war",
+          "shirt",
+          "dear"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 9
+        },
+        "route": [
+          "war",
+          "dirty",
+          "woman",
+          "dear"
+        ],
+        "strokes": 3,
+        "note": "",
+        "created_at": "2026-12-06T07:30:13.197Z",
+        "updated_at": "2026-12-06T07:30:16.235Z",
+        "enjoyment": "3",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 4,
+      "bestStrokes": 3,
+      "disposition": "retain",
+      "reason": "Neutral player rating (3/5); retain outside the top 240.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-20",
+      "previousNumber": 832,
+      "words": [
+        "block",
+        "degree",
+        "cotton"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-20",
+        "words": [
+          "block",
+          "degree",
+          "cotton"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 10
+        },
+        "route": [
+          "block",
+          "work",
+          "shirt",
+          "cotton"
+        ],
+        "strokes": 3,
+        "note": "I thought block work deserved more.",
+        "created_at": "2026-12-06T07:35:03.530Z",
+        "updated_at": "2026-12-06T07:35:23.975Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-21",
+      "previousNumber": 833,
+      "words": [
+        "story",
+        "reduce",
+        "string"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-21",
+        "words": [
+          "story",
+          "reduce",
+          "string"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 11
+        },
+        "route": [
+          "story",
+          "end",
+          "tight",
+          "string"
+        ],
+        "strokes": 3,
+        "note": "",
+        "created_at": "2026-12-06T10:48:45.516Z",
+        "updated_at": "2026-12-06T10:48:47.787Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 3,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-22",
+      "previousNumber": 834,
+      "words": [
+        "stage",
+        "shoulder",
+        "float"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-22",
+        "words": [
+          "stage",
+          "shoulder",
+          "float"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 12
+        },
+        "route": [
+          "stage",
+          "back",
+          "ship",
+          "float"
+        ],
+        "strokes": 3,
+        "note": "",
+        "created_at": "2026-12-06T10:52:11.738Z",
+        "updated_at": "2026-12-06T10:52:13.950Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 3,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-23",
+      "previousNumber": 835,
+      "words": [
+        "hat",
+        "want",
+        "ice"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-23",
+        "words": [
+          "hat",
+          "want",
+          "ice"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 13
+        },
+        "route": [
+          "hat",
+          "stand",
+          "slide",
+          "ice"
+        ],
+        "strokes": 3,
+        "note": "",
+        "created_at": "2026-12-06T10:57:02.504Z",
+        "updated_at": "2026-12-06T10:57:05.356Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 4,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": {
+        "id": "daily-2031-01-23",
+        "number": 835,
+        "words": [
+          "hat",
+          "want",
+          "ice"
+        ],
+        "reasons": [
+          "Literal dogleg follow-up completes the hole"
+        ]
+      }
+    },
+    {
+      "id": "daily-2031-01-24",
+      "previousNumber": 836,
+      "words": [
+        "let",
+        "grain",
+        "forward"
+      ],
+      "rating": 1,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-24",
+        "words": [
+          "let",
+          "grain",
+          "forward"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 14
+        },
+        "route": [
+          "let",
+          "grow",
+          "out",
+          "forward"
+        ],
+        "strokes": 3,
+        "note": "Let and forward are just bad words for most holes.",
+        "created_at": "2026-12-06T12:15:34.563Z",
+        "updated_at": "2026-12-06T12:16:02.612Z",
+        "enjoyment": "1",
+        "opening": "about_right",
+        "transitions": "forced"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "withdraw",
+      "reason": "Player rating 1–2/5; public withdrawal only.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-25",
+      "previousNumber": 837,
+      "words": [
+        "roof",
+        "pattern",
+        "show"
+      ],
+      "rating": 1,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-25",
+        "words": [
+          "roof",
+          "pattern",
+          "show"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 15
+        },
+        "route": [
+          "roof",
+          "tiles",
+          "pattern",
+          "show"
+        ],
+        "strokes": 3,
+        "note": "I could play tiles (one of most obvious words for food and pattern) to the dogleg and then use the dogleg word itself for the second leg. This should probably be something that is checked. Firstly we don’t the really ovvious word to make it to the dogleg, but if it does we need to make sure it doesn’t place the original dogleg word in a position on the second leg such that it auto finishes as that is not fun to discover.",
+        "created_at": "2026-12-06T12:16:38.760Z",
+        "updated_at": "2026-12-06T19:27:04.213Z",
+        "enjoyment": "1",
+        "opening": "too_obvious",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "withdraw",
+      "reason": "Player rating 1–2/5; public withdrawal only.",
+      "boundedShortcutFlag": {
+        "id": "daily-2031-01-25",
+        "number": 837,
+        "words": [
+          "roof",
+          "pattern",
+          "show"
+        ],
+        "reasons": [
+          "Literal dogleg follow-up completes the hole"
+        ]
+      }
+    },
+    {
+      "id": "daily-2031-01-26",
+      "previousNumber": 838,
+      "words": [
+        "vote",
+        "room",
+        "author"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-26",
+        "words": [
+          "vote",
+          "room",
+          "author"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 16
+        },
+        "route": [
+          "vote",
+          "meeting",
+          "short",
+          "author"
+        ],
+        "strokes": 3,
+        "note": "",
+        "created_at": "2026-12-06T12:43:04.453Z",
+        "updated_at": "2026-12-06T12:43:07.115Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 4,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-27",
+      "previousNumber": 839,
+      "words": [
+        "opposite",
+        "bare",
+        "sea"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-27",
+        "words": [
+          "opposite",
+          "bare",
+          "sea"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 17
+        },
+        "route": [
+          "opposite",
+          "empty",
+          "vessel",
+          "sea"
+        ],
+        "strokes": 3,
+        "note": "Empty seems slightly odd for opposite connection. Was it only borderline? How far over the threshold was it? Empty vessel is great.",
+        "created_at": "2026-12-06T12:46:32.419Z",
+        "updated_at": "2026-12-06T12:49:11.306Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 2,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-28",
+      "previousNumber": 840,
+      "words": [
+        "core",
+        "play",
+        "supply"
+      ],
+      "rating": 2,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-28",
+        "words": [
+          "core",
+          "play",
+          "supply"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 18
+        },
+        "route": [
+          "core",
+          "work",
+          "business",
+          "supply"
+        ],
+        "strokes": 3,
+        "note": "Too many first leg direct to way point followed by easy second leg.",
+        "created_at": "2026-12-06T12:50:12.099Z",
+        "updated_at": "2026-12-06T12:51:36.299Z",
+        "enjoyment": "2",
+        "opening": "too_obvious",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "withdraw",
+      "reason": "Player rating 1–2/5; public withdrawal only.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-29",
+      "previousNumber": 841,
+      "words": [
+        "prove",
+        "front",
+        "cat"
+      ],
+      "rating": 1,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-29",
+        "words": [
+          "prove",
+          "front",
+          "cat"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 19
+        },
+        "route": [
+          "prove",
+          "forward",
+          "back",
+          "cat"
+        ],
+        "strokes": 3,
+        "note": "Too easy and boring.",
+        "created_at": "2026-12-06T12:52:29.324Z",
+        "updated_at": "2026-12-06T12:52:55.997Z",
+        "enjoyment": "1",
+        "opening": "too_obvious",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "withdraw",
+      "reason": "Player rating 1–2/5; public withdrawal only.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-01-30",
+      "previousNumber": 842,
+      "words": [
+        "imagine",
+        "edge",
+        "gold"
+      ],
+      "rating": 2,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-30",
+        "words": [
+          "imagine",
+          "edge",
+          "gold"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 20
+        },
+        "route": [
+          "imagine",
+          "closer",
+          "win",
+          "gold"
+        ],
+        "strokes": 3,
+        "note": "Still too easy to hit dogleg in one.",
+        "created_at": "2026-12-06T12:54:36.785Z",
+        "updated_at": "2026-12-06T12:55:07.209Z",
+        "enjoyment": "2",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "withdraw",
+      "reason": "Player rating 1–2/5; public withdrawal only.",
+      "boundedShortcutFlag": {
+        "id": "daily-2031-01-30",
+        "number": 842,
+        "words": [
+          "imagine",
+          "edge",
+          "gold"
+        ],
+        "reasons": [
+          "Literal dogleg follow-up completes the hole"
+        ]
+      }
+    },
+    {
+      "id": "daily-2031-01-31",
+      "previousNumber": 843,
+      "words": [
+        "money",
+        "box",
+        "upset"
+      ],
+      "rating": 1,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-01-31",
+        "words": [
+          "money",
+          "box",
+          "upset"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 21
+        },
+        "route": [
+          "money",
+          "box",
+          "close",
+          "upset"
+        ],
+        "strokes": 3,
+        "note": "wtf the dogleg word was close enough to play itself from tee. This is absolutely against the design md.",
+        "created_at": "2026-12-06T12:56:32.564Z",
+        "updated_at": "2026-12-06T12:57:29.919Z",
+        "enjoyment": "1",
+        "opening": "too_obvious",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "withdraw",
+      "reason": "Player rating 1–2/5; public withdrawal only.",
+      "boundedShortcutFlag": {
+        "id": "daily-2031-01-31",
+        "number": 843,
+        "words": [
+          "money",
+          "box",
+          "upset"
+        ],
+        "reasons": [
+          "BOX can be played directly from MONEY."
+        ]
+      }
+    },
+    {
+      "id": "daily-2031-02-01",
+      "previousNumber": 844,
+      "words": [
+        "stake",
+        "remove",
+        "weather"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-02-01",
+        "words": [
+          "stake",
+          "remove",
+          "weather"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 22
+        },
+        "route": [
+          "stake",
+          "take",
+          "holiday",
+          "weather"
+        ],
+        "strokes": 3,
+        "note": "Pretty easy but okay.",
+        "created_at": "2026-12-06T19:16:50.525Z",
+        "updated_at": "2026-12-06T19:17:06.277Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-02-02",
+      "previousNumber": 845,
+      "words": [
+        "arm",
+        "risk",
+        "noise"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-02-02",
+        "words": [
+          "arm",
+          "risk",
+          "noise"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 23
+        },
+        "route": [
+          "arm",
+          "cut",
+          "out",
+          "noise"
+        ],
+        "strokes": 3,
+        "note": "Still pretty easy. Not sure out noise was most clever. What would old scorer say.",
+        "created_at": "2026-12-06T19:20:05.930Z",
+        "updated_at": "2026-12-06T19:22:18.534Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 3,
+      "bestStrokes": 3,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": {
+        "id": "daily-2031-02-02",
+        "number": 845,
+        "words": [
+          "arm",
+          "risk",
+          "noise"
+        ],
+        "reasons": [
+          "Literal dogleg follow-up completes the hole"
+        ]
+      }
+    },
+    {
+      "id": "daily-2031-02-03",
+      "previousNumber": 846,
+      "words": [
+        "distance",
+        "jar",
+        "delay"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-02-03",
+        "words": [
+          "distance",
+          "jar",
+          "delay"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 24
+        },
+        "route": [
+          "distance",
+          "break",
+          "glass",
+          "frame",
+          "delay"
+        ],
+        "strokes": 4,
+        "note": "",
+        "created_at": "2026-12-06T20:57:17.597Z",
+        "updated_at": "2026-12-06T20:57:20.557Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 2,
+      "bestStrokes": 4,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-02-04",
+      "previousNumber": 847,
+      "words": [
+        "chair",
+        "start",
+        "brick"
+      ],
+      "rating": 2,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-02-04",
+        "words": [
+          "chair",
+          "start",
+          "brick"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 25
+        },
+        "route": [
+          "chair",
+          "take",
+          "build",
+          "brick"
+        ],
+        "strokes": 3,
+        "note": "Still finding first leg too easy.",
+        "created_at": "2026-12-06T21:00:29.707Z",
+        "updated_at": "2026-12-06T21:00:45.814Z",
+        "enjoyment": "2",
+        "opening": "too_obvious",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "withdraw",
+      "reason": "Player rating 1–2/5; public withdrawal only.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-02-05",
+      "previousNumber": 848,
+      "words": [
+        "card",
+        "path",
+        "mill"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-02-05",
+        "words": [
+          "card",
+          "path",
+          "mill"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 26
+        },
+        "route": [
+          "card",
+          "play",
+          "ground",
+          "flour",
+          "mill"
+        ],
+        "strokes": 4,
+        "note": "",
+        "created_at": "2026-12-06T21:03:56.777Z",
+        "updated_at": "2026-12-06T21:03:59.058Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 4,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-02-06",
+      "previousNumber": 849,
+      "words": [
+        "wire",
+        "index",
+        "create"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-02-06",
+        "words": [
+          "wire",
+          "index",
+          "create"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 27
+        },
+        "route": [
+          "wire",
+          "metal",
+          "price",
+          "product",
+          "create"
+        ],
+        "strokes": 4,
+        "note": "",
+        "created_at": "2026-12-06T21:16:08.438Z",
+        "updated_at": "2026-12-06T21:16:10.433Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 4,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-02-07",
+      "previousNumber": 850,
+      "words": [
+        "sleep",
+        "shape",
+        "trial"
+      ],
+      "rating": 3,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-02-07",
+        "words": [
+          "sleep",
+          "shape",
+          "trial"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 28
+        },
+        "route": [
+          "sleep",
+          "back",
+          "end",
+          "trial"
+        ],
+        "strokes": 3,
+        "note": "",
+        "created_at": "2026-12-06T21:16:41.196Z",
+        "updated_at": "2026-12-06T21:16:49.029Z",
+        "enjoyment": "3",
+        "opening": "too_obvious",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 3,
+      "disposition": "retain",
+      "reason": "Neutral player rating (3/5); retain outside the top 240.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-02-08",
+      "previousNumber": 851,
+      "words": [
+        "mount",
+        "borrow",
+        "change"
+      ],
+      "rating": 3,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-02-08",
+        "words": [
+          "mount",
+          "borrow",
+          "change"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 29
+        },
+        "route": [
+          "mount",
+          "high",
+          "debt",
+          "level",
+          "change"
+        ],
+        "strokes": 4,
+        "note": "",
+        "created_at": "2026-12-06T21:27:44.848Z",
+        "updated_at": "2026-12-06T21:27:47.044Z",
+        "enjoyment": "3",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 4,
+      "disposition": "retain",
+      "reason": "Neutral player rating (3/5); retain outside the top 240.",
+      "boundedShortcutFlag": null
+    },
+    {
+      "id": "daily-2031-02-09",
+      "previousNumber": 852,
+      "words": [
+        "sale",
+        "attitude",
+        "art"
+      ],
+      "rating": 4,
+      "feedback": {
+        "version": 1,
+        "hole_id": "daily-2031-02-09",
+        "words": [
+          "sale",
+          "attitude",
+          "art"
+        ],
+        "experiment": {
+          "experiment": "december-six-thirty-2026-12-06",
+          "style": "familiar-random-current-brief",
+          "position": 30
+        },
+        "route": [
+          "sale",
+          "average",
+          "mean",
+          "impact",
+          "art"
+        ],
+        "strokes": 4,
+        "note": "",
+        "created_at": "2026-12-06T21:33:20.163Z",
+        "updated_at": "2026-12-06T21:33:22.226Z",
+        "enjoyment": "4",
+        "opening": "about_right",
+        "transitions": "ordinary"
+      },
+      "completedRoutes": 1,
+      "bestStrokes": 4,
+      "disposition": "promote",
+      "reason": "Positive player rating (4/5); retain its observed enjoyment despite ordinary transitions.",
+      "boundedShortcutFlag": {
+        "id": "daily-2031-02-09",
+        "number": 852,
+        "words": [
+          "sale",
+          "attitude",
+          "art"
+        ],
+        "reasons": [
+          "Literal dogleg follow-up completes the hole"
+        ]
+      }
+    }
+  ],
+  "finishes": [
+    {
+      "journeyId": "88e3e733-9489-4578-87bf-8cf251d43393",
+      "holeId": "daily-2031-01-11",
+      "route": [
+        "camp",
+        "teen",
+        "love",
+        "holiday",
+        "ticket"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T05:13:48.172Z",
+      "updatedAt": "2026-12-06T05:13:51.893Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "d48c28e3-ae3c-42e4-ad51-53aca04fe35c",
+      "holeId": "daily-2031-01-12",
+      "route": [
+        "post",
+        "finish",
+        "achieve",
+        "dream",
+        "bed"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T05:47:56.388Z",
+      "updatedAt": "2026-12-06T05:47:59.129Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "1392d239-0a0a-4ebc-8239-3f826a9441f2",
+      "holeId": "daily-2031-01-12",
+      "route": [
+        "post",
+        "finish",
+        "complete",
+        "darkness",
+        "bed"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T06:16:58.548Z",
+      "updatedAt": "2026-12-06T06:17:04.740Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "05c90f09-2b82-4de0-bbd6-304574c9284b",
+      "holeId": "daily-2031-01-13",
+      "route": [
+        "exchange",
+        "even",
+        "evidence",
+        "witness"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T06:18:03.736Z",
+      "updatedAt": "2026-12-06T06:18:11.303Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.48004760707386596,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "7de4b112-3c16-42cb-87c4-c5e52aeb572c",
+      "holeId": "daily-2031-01-13",
+      "route": [
+        "exchange",
+        "money",
+        "signature",
+        "witness"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T06:18:40.483Z",
+      "updatedAt": "2026-12-06T06:18:46.689Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.48004760707386596,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "0490ed7d-f575-45c5-9530-885c4eebaaf6",
+      "holeId": "daily-2031-01-14",
+      "route": [
+        "sun",
+        "full",
+        "massive",
+        "mass"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T06:25:21.678Z",
+      "updatedAt": "2026-12-06T06:25:25.984Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "c4e11b93-d972-424c-8672-e43ba389e9aa",
+      "holeId": "daily-2031-01-14",
+      "route": [
+        "sun",
+        "full",
+        "force",
+        "mass"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T06:25:37.886Z",
+      "updatedAt": "2026-12-06T06:25:46.479Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "3710d01b-593f-401a-a522-debc6ad3e699",
+      "holeId": "daily-2031-01-15",
+      "route": [
+        "quit",
+        "off",
+        "bubble",
+        "pop"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T06:27:10.565Z",
+      "updatedAt": "2026-12-06T06:27:14.337Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "b25368b7-42a9-450a-9acf-ce404345d0aa",
+      "holeId": "daily-2031-01-16",
+      "route": [
+        "sense",
+        "road",
+        "car",
+        "loan"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T06:41:26.733Z",
+      "updatedAt": "2026-12-06T07:10:16.362Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "35aede62-757b-4839-b715-12d9fecf1228",
+      "holeId": "daily-2031-01-16",
+      "route": [
+        "sense",
+        "turn",
+        "over",
+        "loan"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T07:10:55.039Z",
+      "updatedAt": "2026-12-06T07:11:13.901Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "108c1c05-fa70-4f54-908a-8de7f2754086",
+      "holeId": "daily-2031-01-16",
+      "route": [
+        "sense",
+        "road",
+        "home",
+        "loan"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T07:12:26.953Z",
+      "updatedAt": "2026-12-06T07:12:37.753Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "bc5c5427-4ad4-4efa-acbc-10ca688d9040",
+      "holeId": "daily-2031-01-17",
+      "route": [
+        "lip",
+        "stick",
+        "cut",
+        "sugar",
+        "treat"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T07:15:46.925Z",
+      "updatedAt": "2026-12-06T07:15:52.615Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "a13af0e6-d05f-48c3-8639-fc7d1deb067c",
+      "holeId": "daily-2031-01-17",
+      "route": [
+        "lip",
+        "stick",
+        "cut",
+        "fat",
+        "treat"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T07:16:10.170Z",
+      "updatedAt": "2026-12-06T07:16:10.175Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "e8864b0c-817d-4f71-87c8-55a59e146c63",
+      "holeId": "daily-2031-01-17",
+      "route": [
+        "lip",
+        "stick",
+        "cut",
+        "cake",
+        "treat"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T07:16:29.074Z",
+      "updatedAt": "2026-12-06T07:16:45.762Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "38d6f104-cce9-4112-8d3b-a1b1d5a4f8e9",
+      "holeId": "daily-2031-01-18",
+      "route": [
+        "part",
+        "liquid",
+        "drink",
+        "fill",
+        "complete"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T07:18:16.138Z",
+      "updatedAt": "2026-12-06T07:18:39.161Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.418552416596649,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "f7ab308d-e950-499b-8976-260a14bf61a2",
+      "holeId": "daily-2031-01-18",
+      "route": [
+        "part",
+        "hit",
+        "finish",
+        "complete"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T07:19:01.930Z",
+      "updatedAt": "2026-12-06T07:19:36.314Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.418552416596649,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "fc388ed8-85da-48cb-840c-820ab8bf9925",
+      "holeId": "daily-2031-01-19",
+      "route": [
+        "war",
+        "dirty",
+        "love",
+        "dear"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T07:22:52.752Z",
+      "updatedAt": "2026-12-06T07:23:33.562Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "fc19b8b9-a6eb-4bab-8cb0-41f0f75014c4",
+      "holeId": "daily-2031-01-19",
+      "route": [
+        "war",
+        "dirty",
+        "writing",
+        "dear"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T07:24:41.512Z",
+      "updatedAt": "2026-12-06T07:24:46.540Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "ecd74235-2fe2-453f-8a36-877aeef111fe",
+      "holeId": "daily-2031-01-19",
+      "route": [
+        "war",
+        "dirty",
+        "girl",
+        "dear"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T07:25:20.504Z",
+      "updatedAt": "2026-12-06T07:25:33.308Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "f66eaffb-6cb6-4937-a94c-9dda136d3bee",
+      "holeId": "daily-2031-01-19",
+      "route": [
+        "war",
+        "dirty",
+        "woman",
+        "dear"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T07:25:49.275Z",
+      "updatedAt": "2026-12-06T07:25:51.873Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "3e67c584-eee8-4a6c-ab0d-a67828583aaa",
+      "holeId": "daily-2031-01-20",
+      "route": [
+        "block",
+        "work",
+        "shirt",
+        "cotton"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T07:31:04.424Z",
+      "updatedAt": "2026-12-06T07:31:34.541Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "c96cd26f-fbb8-4239-9f75-0a8011c639be",
+      "holeId": "daily-2031-01-21",
+      "route": [
+        "story",
+        "end",
+        "along",
+        "string"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T09:13:50.995Z",
+      "updatedAt": "2026-12-06T09:14:02.335Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4536751220509905,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "82177a23-45ab-49bd-b2ca-f7c545994c39",
+      "holeId": "daily-2031-01-21",
+      "route": [
+        "story",
+        "end",
+        "short",
+        "string"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T10:48:03.397Z",
+      "updatedAt": "2026-12-06T10:48:14.184Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4536751220509905,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "3dadb2ab-8272-4041-9abe-63aa1e6e6c0f",
+      "holeId": "daily-2031-01-21",
+      "route": [
+        "story",
+        "end",
+        "tight",
+        "string"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T10:48:24.100Z",
+      "updatedAt": "2026-12-06T10:48:24.108Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4536751220509905,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "cb5c11f1-943e-4bd2-811f-39b25bf11335",
+      "holeId": "daily-2031-01-22",
+      "route": [
+        "stage",
+        "back",
+        "festival",
+        "float"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T10:51:04.227Z",
+      "updatedAt": "2026-12-06T10:51:08.277Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "8c31c772-66df-477b-855f-72155422f774",
+      "holeId": "daily-2031-01-22",
+      "route": [
+        "stage",
+        "back",
+        "boat",
+        "float"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T10:51:33.538Z",
+      "updatedAt": "2026-12-06T10:51:40.678Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "a236cc19-da33-40a4-ade2-1f1fe026e494",
+      "holeId": "daily-2031-01-22",
+      "route": [
+        "stage",
+        "back",
+        "ship",
+        "float"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T10:51:52.694Z",
+      "updatedAt": "2026-12-06T10:51:59.715Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "9be57bc7-4515-4a3c-af9b-6bc9fb66edd3",
+      "holeId": "daily-2031-01-23",
+      "route": [
+        "hat",
+        "style",
+        "cocktail",
+        "ice"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T10:53:01.141Z",
+      "updatedAt": "2026-12-06T10:53:12.596Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "566a3ac1-cc15-4971-8ca1-89bfb82b3bfe",
+      "holeId": "daily-2031-01-23",
+      "route": [
+        "hat",
+        "stand",
+        "solid",
+        "ice"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T10:55:20.233Z",
+      "updatedAt": "2026-12-06T10:55:32.784Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "adfd14be-a4b0-4243-a6fb-b07cf9021bdd",
+      "holeId": "daily-2031-01-23",
+      "route": [
+        "hat",
+        "stand",
+        "down",
+        "ice"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T10:56:12.944Z",
+      "updatedAt": "2026-12-06T10:56:19.756Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "a623aade-4de4-4e1a-8945-19d494c904f4",
+      "holeId": "daily-2031-01-23",
+      "route": [
+        "hat",
+        "stand",
+        "slide",
+        "ice"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T10:56:48.161Z",
+      "updatedAt": "2026-12-06T10:56:48.171Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "cf4d82e9-89b0-4f4f-bdca-0dc2c83eced1",
+      "holeId": "daily-2031-01-24",
+      "route": [
+        "let",
+        "grow",
+        "out",
+        "forward"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:15:18.940Z",
+      "updatedAt": "2026-12-06T12:15:27.712Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "eef371b2-a014-41a6-83b7-ba562f24d865",
+      "holeId": "daily-2031-01-25",
+      "route": [
+        "roof",
+        "tiles",
+        "pattern",
+        "show"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:16:04.253Z",
+      "updatedAt": "2026-12-06T12:16:23.491Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "7a820abb-d4ec-4dfc-b205-3253bff6c1f2",
+      "holeId": "daily-2031-01-26",
+      "route": [
+        "vote",
+        "meeting",
+        "late",
+        "author"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:40:56.259Z",
+      "updatedAt": "2026-12-06T12:40:59.323Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4597627374585136,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "b9671e04-b8a0-40d7-8296-63447c624133",
+      "holeId": "daily-2031-01-26",
+      "route": [
+        "vote",
+        "meeting",
+        "early",
+        "author"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:41:34.207Z",
+      "updatedAt": "2026-12-06T12:41:45.798Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4597627374585136,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "8c659720-0f6a-4290-9243-62fbcdf2b9ba",
+      "holeId": "daily-2031-01-26",
+      "route": [
+        "vote",
+        "meeting",
+        "long",
+        "author"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:42:22.640Z",
+      "updatedAt": "2026-12-06T12:42:27.135Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4597627374585136,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "56bb093e-6d68-4334-bd45-5549a9885dd8",
+      "holeId": "daily-2031-01-26",
+      "route": [
+        "vote",
+        "meeting",
+        "short",
+        "author"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:42:45.428Z",
+      "updatedAt": "2026-12-06T12:42:45.441Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4597627374585136,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "8ad471f5-611a-41ed-a183-5deb9fcf7b70",
+      "holeId": "daily-2031-01-27",
+      "route": [
+        "opposite",
+        "wall",
+        "empty",
+        "vessel",
+        "sea"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T12:43:46.731Z",
+      "updatedAt": "2026-12-06T12:44:30.097Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.44764177859429766,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "71d78d7c-ee57-4071-b78c-575a32087053",
+      "holeId": "daily-2031-01-27",
+      "route": [
+        "opposite",
+        "empty",
+        "vessel",
+        "sea"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:45:09.530Z",
+      "updatedAt": "2026-12-06T12:45:18.433Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.44764177859429766,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "e9a8dbc3-fa8d-4148-b089-f6bdeb86610a",
+      "holeId": "daily-2031-01-28",
+      "route": [
+        "core",
+        "work",
+        "business",
+        "supply"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:49:18.952Z",
+      "updatedAt": "2026-12-06T12:50:02.671Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.49262064428126906,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "846ed03a-cc35-45eb-823b-a83665897e7a",
+      "holeId": "daily-2031-01-29",
+      "route": [
+        "prove",
+        "forward",
+        "back",
+        "cat"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:52:13.303Z",
+      "updatedAt": "2026-12-06T12:52:20.992Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "2f72c52c-3c78-40a1-aa48-a142f6c75828",
+      "holeId": "daily-2031-01-30",
+      "route": [
+        "imagine",
+        "closer",
+        "win",
+        "gold"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:54:21.073Z",
+      "updatedAt": "2026-12-06T12:54:25.903Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.40787281665121555,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "cd716c20-4a81-45fb-b649-bbf607ce2bda",
+      "holeId": "daily-2031-01-31",
+      "route": [
+        "money",
+        "box",
+        "close",
+        "upset"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T12:56:05.293Z",
+      "updatedAt": "2026-12-06T12:56:23.759Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "c189f2a2-fe5d-4d51-a8de-6c0ac5dbd609",
+      "holeId": "daily-2031-02-01",
+      "route": [
+        "stake",
+        "take",
+        "holiday",
+        "weather"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T19:16:32.903Z",
+      "updatedAt": "2026-12-06T19:16:42.036Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "5500cb62-558c-4e15-964b-a50b3a963006",
+      "holeId": "daily-2031-02-02",
+      "route": [
+        "arm",
+        "cut",
+        "down",
+        "noise"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T19:19:05.607Z",
+      "updatedAt": "2026-12-06T19:19:09.927Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "82a4960f-17d4-49f5-b9b0-6e45bd645e60",
+      "holeId": "daily-2031-02-02",
+      "route": [
+        "arm",
+        "cut",
+        "reduce",
+        "noise"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T19:19:26.343Z",
+      "updatedAt": "2026-12-06T19:19:26.358Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "09cbf509-c62b-4121-8de3-b46b8e31234b",
+      "holeId": "daily-2031-02-02",
+      "route": [
+        "arm",
+        "cut",
+        "out",
+        "noise"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T19:20:44.248Z",
+      "updatedAt": "2026-12-06T19:20:47.871Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "ad30a56e-8dc4-4ace-90e1-f0d1e86dda6d",
+      "holeId": "daily-2031-02-03",
+      "route": [
+        "distance",
+        "break",
+        "glass",
+        "frame",
+        "delay"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T20:53:26.122Z",
+      "updatedAt": "2026-12-06T20:54:09.662Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "e829f4d5-d024-4566-bd9e-a2820690b985",
+      "holeId": "daily-2031-02-03",
+      "route": [
+        "distance",
+        "break",
+        "glass",
+        "fill",
+        "delay"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T20:55:31.864Z",
+      "updatedAt": "2026-12-06T20:55:35.152Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "8869aa59-c404-4c9b-8681-181d8ff9c8f2",
+      "holeId": "daily-2031-02-04",
+      "route": [
+        "chair",
+        "take",
+        "build",
+        "brick"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T21:00:05.939Z",
+      "updatedAt": "2026-12-06T21:00:20.068Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "1635d3c6-013a-4533-b27d-16b48071307d",
+      "holeId": "daily-2031-02-05",
+      "route": [
+        "card",
+        "play",
+        "ground",
+        "flour",
+        "mill"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T21:01:17.265Z",
+      "updatedAt": "2026-12-06T21:01:20.293Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "a0b86909-bc2f-45cd-8067-fa47893ba995",
+      "holeId": "daily-2031-02-06",
+      "route": [
+        "wire",
+        "metal",
+        "price",
+        "product",
+        "create"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T21:15:50.212Z",
+      "updatedAt": "2026-12-06T21:16:01.501Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "05d6fd8c-291e-4fc2-af44-cdbe0f8e49d3",
+      "holeId": "daily-2031-02-07",
+      "route": [
+        "sleep",
+        "back",
+        "end",
+        "trial"
+      ],
+      "strokes": 3,
+      "startedAt": "2026-12-06T21:16:22.157Z",
+      "updatedAt": "2026-12-06T21:16:32.714Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "78be1f5c-e6dc-4eb2-8598-963275c77e67",
+      "holeId": "daily-2031-02-08",
+      "route": [
+        "mount",
+        "high",
+        "debt",
+        "level",
+        "change"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T21:27:26.144Z",
+      "updatedAt": "2026-12-06T21:27:37.964Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    },
+    {
+      "journeyId": "bab673b9-8c7b-4f3f-9ad9-b116c230735f",
+      "holeId": "daily-2031-02-09",
+      "route": [
+        "sale",
+        "average",
+        "mean",
+        "impact",
+        "art"
+      ],
+      "strokes": 4,
+      "startedAt": "2026-12-06T21:33:12.438Z",
+      "updatedAt": "2026-12-06T21:33:12.440Z",
+      "savedRules": {
+        "contact_adjustment": {
+          "version": "frequency-phrases-v3",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v1",
+          "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": null,
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4568586709481315,
+          "after": 0
+        }
+      },
+      "replay": "exact"
+    }
+  ]
+}
