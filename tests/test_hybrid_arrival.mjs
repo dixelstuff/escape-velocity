@@ -11,7 +11,7 @@ assert.equal(validHybridRule({version:HYBRID_ARRIVAL_VERSION,threshold:.39,after
 assert.equal(validHybridRule({version:HYBRID_ARRIVAL_VERSION,threshold:.45,after:1}),false);
 const warn=hybridSettings(researchSettings('warn','class','request')),certificate=evaluateHybridArrival(e,warn);
 assert.equal(certificate.allowed,true);assert.equal(certificate.witness,'must');assert.equal(certificate.rule.threshold,certificate.maximum+.01);
-const old=new Game(e,warn.start,warn.target,warn.threshold,warn);assert.equal(old.submit('must').waypoint_finish,true);
+const old=new Game(e,warn.start,warn.target,warn.threshold,{...warn,no_direct_completion:false});assert.equal(old.submit('must').waypoint_finish,true);
 const current=new Game(e,warn.start,warn.target,warn.threshold,{...warn,dogleg_finish_rule:certificate.rule});const entry=current.submit('must');assert.equal(entry.waypoint_reached,true);assert.equal(entry.won,false);assert.equal(entry.dogleg_finish_deferred,true);assert.equal(current.state().attempts,1);assert.deepEqual(restoreGame(e,current.state()).state(),current.state());
 const pen=evaluateHybridArrival(e,hybridSettings(researchSettings('pen','alert','hard')));assert.equal(pen.allowed,false);assert.ok(pen.maximum>=.5);
 // The literal 0.50 boundary is a hard veto, not a rounded threshold bucket.

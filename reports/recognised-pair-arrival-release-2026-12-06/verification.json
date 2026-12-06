@@ -1,0 +1,60 @@
+{
+  "prepared_on": "2026-12-06",
+  "deployed": false,
+  "passed_commands": [
+    "node scripts/build-arrival-pairs.mjs --check",
+    "node tests/test_arrival_pairs.mjs",
+    "node tests/test_arrival_cleverness.mjs",
+    "node scripts/build-hybrid-arrival.mjs --check",
+    "node scripts/check-cleverness-release-assets.mjs",
+    "node tests/test_combined_cleverness.mjs",
+    "node tests/test_contact_pairs_v2.mjs",
+    "node tests/test_contact_pairs_v3.mjs",
+    "node tests/test_waypoint_contact_geometry.mjs",
+    "node tests/test_strong_dogleg_finish.mjs",
+    "node tests/test_waypoint.mjs",
+    "node tests/test_hybrid_arrival.mjs",
+    "node tests/test_hybrid_collection.mjs",
+    "node tests/test_hybrid_migration.mjs",
+    "node tests/test_play_archive.mjs",
+    "node tests/test_durable_results.mjs",
+    "node tests/test_result_map_retry.mjs",
+    "node tests/test_personal_completed_ui.mjs",
+    "node tests/test_finishing_role82.mjs",
+    "node tests/test_cleverness_revisit.mjs",
+    "node tests/test_live_opportunity08.mjs",
+    "node tests/test_one_stroke_bonus.mjs",
+    "node tests/test_interface_repairs.mjs",
+    "node tests/test_semantic_bunker.mjs",
+    "node tests/test_cleverness_storage_upgrade.mjs",
+    "git diff --check"
+  ],
+  "browser": [
+    {
+      "mobile_emulation": false,
+      "result": "Cleverness 89/100",
+      "empty_focus_preserved_labels": true,
+      "reload_result": true,
+      "trophy_reopened": true,
+      "errors": []
+    },
+    {
+      "mobile_emulation": true,
+      "result": "Cleverness 89/100",
+      "empty_focus_preserved_labels": true,
+      "reload_result": true,
+      "trophy_reopened": true,
+      "errors": []
+    }
+  ],
+  "browser_test": "scripts/test-arrival-browser.mjs",
+  "browser_scope": "Fresh temporary Chrome profiles; desktop and iPhone 13 emulation; local preview only. No physical iPhone keyboard test.",
+  "known_unrelated_failure": {
+    "test": "tests/test_finishing_role_input_repair.mjs",
+    "line": 20,
+    "same_failure_without_new_engine_layer": true,
+    "isolated_loader": "historical-reference-loader.mjs"
+  },
+  "real_browser_storage_touched": false,
+  "policy_decisions_remaining": []
+}

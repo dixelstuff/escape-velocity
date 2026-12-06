@@ -1,4 +1,4 @@
-import {ACTIVE_CLEVERNESS_VERSION} from './active-cleverness.mjs?v=combined-cleverness-v1';
+import {ACTIVE_CLEVERNESS_VERSION} from './active-cleverness.mjs?v=pair-arrival-v1';
 import {PERSONAL_BATCH_KEY} from './personal-play-storage.mjs?v=four-styles-v1';
 const MARKER='word-golf.cleverness-storage-version';
 const KEYS=['escape-velocity.flight-log.v1','escape-velocity.flight-log.reset-backup.v1','word-golf.personal-daily.v1','word-golf.personal-daily.reset-backup.v1'];

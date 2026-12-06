@@ -1,5 +1,5 @@
 /** Route-local finishing evidence and bounded component adjustment; no word search. */
-import {Game} from './engine.mjs?v=hybrid-arrival-v2';
+import {Game} from './engine.mjs?v=pair-arrival-v1';
 import {DEFAULT_CONFIG} from './vector-cleverness/cleverness-v6.mjs?v=cubic-results-v1';
 export const CONTINUATION_VERSION='dogleg-continuation-v1';
 const clip=x=>Math.max(0,Math.min(1,x));
@@ -23,7 +23,11 @@ export function doglegContinuationEvidence(e,state,post){
   // that same word explicitly if changing the turn stopped the auto-finish.
   if(!skipped.won&&!failed)for(const auto of state.automatic_shots??[]){
    if(skipped.won)break;
-   const event=skipped.submit(auto.word);events.push({recorded_automatic:true,...event});
+   let event;
+   try{event=skipped.submit(auto.word);}catch(error){
+    if(state.no_direct_completion&&error.message==='Play another word to reach the flag.'){events.push({recorded_automatic:true,word:auto.word,success:false,blocked_by_rule:true});break;}
+    throw error;
+   }events.push({recorded_automatic:true,...event});
    if(!event.success)break;
   }
  }catch(error){return {...base,available:false,reason:'Counterfactual restriction or unavailable evidence',error:error.message};}

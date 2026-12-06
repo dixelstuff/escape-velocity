@@ -1,5 +1,5 @@
 /** Authoritative observed finishing role. No alternative-word search or novelty bonus. */
-import {Game} from './engine.mjs?v=hybrid-arrival-v2';
+import {Game} from './engine.mjs?v=pair-arrival-v1';
 export const FINISHING_ROLE_VERSION='finishing-role-v1';
 export function finishingRoleEvidence(e,state,game,diagnostics){
  const base={version:FINISHING_ROLE_VERSION,available:true,applied:false,route:[...state.route]};
@@ -9,7 +9,7 @@ export function finishingRoleEvidence(e,state,game,diagnostics){
  if(!last.automatic_shot||!game.automatic_shots.some(a=>a.success&&a.won&&game.sameWord(a.word,game.final_target))||game.sameWord(last.word,game.final_target))return neutral('No interior word with recorded automatic closing stroke');
  const bridge=diagnostics.bridges.find(b=>b.position===position&&game.sameWord(b.word,last.word));
  if(bridge?.strategic_functions?.removable_while_completing!==false)return neutral('Nonremovable finishing role not established');
- const {history,...options}=state,prefix=new Game(e,state.start,state.final_target,state.final_threshold,{...options,waypoint_rescue:state.waypoint_rescue??false,second_leg_finish_span:state.second_leg_finish_span??0});
+ const {history,...options}=state,prefix=new Game(e,state.start,state.final_target,state.final_threshold,{...options,no_direct_completion:state.no_direct_completion??false,waypoint_rescue:state.waypoint_rescue??false,second_leg_finish_span:state.second_leg_finish_span??0});
  try{
   for(const h of history.slice(0,-1))if(!prefix.submit(h.word).success)throw Error('Finishing prefix failed');
  }catch(error){return {...base,available:false,reason:error.message};}

@@ -201,9 +201,9 @@ assert.throws(()=>auto.submit('marketing'),/Hole complete/);
 const old=new Game(e,'laps','spin',.27,{mode:'distance',waypoint:{word:'health',threshold:.27},finish_mode:'range',waypoint_auto_finish:false});
 old.submit('swimming');old.submit('fitness');const oldState=old.state();assert.equal(oldState.waypoint_auto_finish,undefined);
 assert.equal(restoreGame(e,oldState).won,false);old.submit('marketing');assert.deepEqual(restoreGame(e,old.state()).state(),old.state());
-// A single clever waypoint entry can earn a genuine two-stroke albatross.
+// Historical rules retain their original two-stroke completion on exact replay.
 const toy={index:new Map(['tee','waypoint','hole','bridge','a','b','c','d','e','f','g'].map((w,i)=>[w,i])),hub:()=>0,cosine(a,b){if(a===b)return 1;if(a==='bridge'||b==='bridge')return .4;if(['waypoint','hole'].includes(a)||['waypoint','hole'].includes(b))return .02;return .5;}};
-const albatross=new Game(toy,'tee','hole',.27,{mode:'distance',waypoint:{word:'waypoint',threshold:.27},finish_mode:'range',challenge:{version:'stroke-play-v1',par:5,attempt:1,id:'albatross'}});
+const albatross=new Game(toy,'tee','hole',.27,{no_direct_completion:false,mode:'distance',waypoint:{word:'waypoint',threshold:.27},finish_mode:'range',challenge:{version:'stroke-play-v1',par:5,attempt:1,id:'albatross'}});
 const ace=albatross.submit('bridge');assert.ok(ace.waypoint_reached&&ace.automatic_shot);assert.equal(albatross.state().attempts,2);assert.equal(ace.golden_holed,undefined);assert.equal(ace.automatic_shot.outcome,'chip','the ball finishes across the final leg from its waypoint lie');
 console.log('Waypoint auto-finish: correct final similarity, chip/putt choice, counted stroke, two-stroke albatross and historical replay passed.');
 
@@ -350,7 +350,7 @@ for(const narrow of [true,false])for(const turn of ['up','down']){
 }
 assert.match(appSource,/labelSceneKey!==currentLabelScene\(\)/,'retry branches do not animate from unrelated old label positions');
 assert.match(appSource,/data-word-label=.*visibility="hidden"/,'measurement-only labels cannot flash on screen');
-assert.match(readFileSync(new URL('../static/attempt-ghosts.mjs',import.meta.url),'utf8'),/waypoint-map.mjs\?v=strong-arrival-v1/,'faded misses use the same versioned mapper as current lies');
+assert.match(readFileSync(new URL('../static/attempt-ghosts.mjs',import.meta.url),'utf8'),/waypoint-map.mjs\?v=pair-arrival-v1/,'faded misses use the same versioned mapper as current lies');
 console.log('Stable lies passed: identical weak/successful intended waypoint positions, legacy event inference, hidden measurements, retry-scene motion guard and unified ghost cache version.');
 
 // The flag is a normal first-leg word, with a separate lie and label from the cup.

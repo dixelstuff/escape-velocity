@@ -1,0 +1,437 @@
+[
+  {
+    "case": "ARR01",
+    "grade": 5,
+    "assisted": true,
+    "waypoint_reached": true
+  },
+  {
+    "case": "ARR02",
+    "grade": 4,
+    "assisted": true,
+    "waypoint_reached": true
+  },
+  {
+    "case": "ARR03",
+    "grade": 5,
+    "assistance": {
+      "version": "graded-recognised-arrival-v1",
+      "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+      "allowance": 0.025,
+      "kind": "finish",
+      "word": "water",
+      "target": "tonic",
+      "grade": 5,
+      "raw": 0.18430341599014355,
+      "boundary": 0.1918264392940295,
+      "gap": 0.007523023303885962
+    },
+    "strokes": 3,
+    "score": 93.5514494180362,
+    "finishing_role": {
+      "version": "finishing-role-v1",
+      "available": true,
+      "applied": true,
+      "route": [
+        "discovery",
+        "method",
+        "water",
+        "tonic"
+      ],
+      "position": 2,
+      "word": "water",
+      "bypass": {
+        "error": "Play another word to reach the flag."
+      },
+      "reason": "Nonremovable observed second-leg finisher has demonstrated role"
+    },
+    "continuation": {
+      "version": "dogleg-continuation-v1",
+      "available": true,
+      "classification": "unchanged",
+      "route": [
+        "discovery",
+        "method",
+        "water",
+        "tonic"
+      ],
+      "position": 1,
+      "actual_strokes": 3,
+      "landing": "method",
+      "next": "water",
+      "reason": "Observed next contact failed; existing role applies",
+      "skipped": {
+        "completed": false,
+        "strokes": 1,
+        "route": [
+          "discovery"
+        ],
+        "landing": null,
+        "events": [
+          {
+            "source_position": 2,
+            "word": "water",
+            "origin": "discovery",
+            "launch": 0.16575213380383502,
+            "destination": 0.037619091573105834,
+            "required": 0.10326849401681938,
+            "trip_fraction": 0.06890411680682819,
+            "boundary": false,
+            "success": false,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": false,
+            "connected": true,
+            "safe": false,
+            "outcome": "water",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "tactic",
+            "leg_baseline": 0.05227660895707231,
+            "leg_threshold": 0.265
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case": "ARR04",
+    "grade": 4,
+    "assisted": true,
+    "waypoint_reached": true
+  },
+  {
+    "case": "ARR05",
+    "grade": null,
+    "assisted": false,
+    "waypoint_reached": false
+  },
+  {
+    "case": "ARR06",
+    "grade": 4,
+    "assistance": {
+      "version": "graded-recognised-arrival-v1",
+      "data": "d49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276",
+      "allowance": 0.025,
+      "kind": "finish",
+      "word": "power",
+      "target": "socket",
+      "grade": 4,
+      "raw": 0.1318799430391664,
+      "boundary": 0.14169945530590866,
+      "gap": 0.00981951226674227
+    },
+    "strokes": 3,
+    "score": 90.22438437078988,
+    "finishing_role": {
+      "version": "finishing-role-v1",
+      "available": true,
+      "applied": true,
+      "route": [
+        "train",
+        "woman",
+        "power",
+        "socket"
+      ],
+      "position": 2,
+      "word": "power",
+      "bypass": {
+        "error": "Play another word to reach the flag."
+      },
+      "reason": "Nonremovable observed second-leg finisher has demonstrated role"
+    },
+    "continuation": {
+      "version": "dogleg-continuation-v1",
+      "available": true,
+      "classification": "unchanged",
+      "route": [
+        "train",
+        "woman",
+        "power",
+        "socket"
+      ],
+      "position": 1,
+      "actual_strokes": 3,
+      "landing": "woman",
+      "next": "power",
+      "reason": "No verified delayed-turn finishing distinction",
+      "skipped": {
+        "completed": false,
+        "strokes": 2,
+        "route": [
+          "train",
+          "power"
+        ],
+        "landing": null,
+        "events": [
+          {
+            "source_position": 2,
+            "word": "power",
+            "origin": "train",
+            "launch": 0.21854863341286546,
+            "destination": 0.19992555378303223,
+            "required": 0.1760045677369548,
+            "trip_fraction": 0.6124082004723505,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.007515583680272742,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "beauty",
+            "leg_baseline": 0.09710571973846527,
+            "leg_threshold": 0.265
+          },
+          {
+            "recorded_automatic": true,
+            "word": "socket",
+            "origin": "power",
+            "launch": 0.1318799430391664,
+            "destination": -0.0804962147049082,
+            "required": 0.215,
+            "trip_fraction": 1,
+            "boundary": false,
+            "success": false,
+            "inside": false,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": false,
+            "connected": false,
+            "safe": false,
+            "outcome": "miss",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "beauty",
+            "leg_baseline": 0.09710571973846527,
+            "leg_threshold": 0.265
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case": "ARR07",
+    "grade": 5,
+    "assisted": true,
+    "waypoint_reached": true
+  },
+  {
+    "case": "ARR08",
+    "grade": 5,
+    "assisted": true,
+    "waypoint_reached": true
+  },
+  {
+    "case": "ARR09",
+    "grade": 5,
+    "assisted": true,
+    "waypoint_reached": true
+  },
+  {
+    "case": "ARR10",
+    "grade": null,
+    "assisted": false,
+    "waypoint_reached": false
+  },
+  {
+    "case": "HOME",
+    "score": 88.58135418500144,
+    "strokes": 4,
+    "access": {
+      "version": "dogleg-access-bonus-v1",
+      "evidence_version": "dogleg-access-evidence-v2",
+      "route": [
+        "perform",
+        "show",
+        "home",
+        "run",
+        "charge"
+      ],
+      "position": 2,
+      "available": true,
+      "eligible": true,
+      "incoming_gain": 0.7687760443953717,
+      "outgoing_gain": 0,
+      "margin_span": 0.05,
+      "reason": "Alternative dogleg landing",
+      "landing": "home",
+      "waypoint": "plate",
+      "prior": "show",
+      "next": "run",
+      "next_automatic": false,
+      "incoming": {
+        "works": false,
+        "margin": 0.038438802219768586,
+        "gain": 0.7687760443953717,
+        "event": {
+          "word": "plate",
+          "origin": "show",
+          "launch": 0.1370351571122228,
+          "destination": 1,
+          "required": 0.1754739593319914,
+          "trip_fraction": 0.5975187853415126,
+          "boundary": true,
+          "success": false,
+          "inside": true,
+          "won": false,
+          "attempt": 2,
+          "hub_surcharge": 0.008771705091009876,
+          "forward": true,
+          "connected": false,
+          "safe": true,
+          "outcome": "miss",
+          "backtrack": false,
+          "stage": 0,
+          "leg_target": "plate",
+          "leg_baseline": 0.050839632113593325,
+          "leg_threshold": 0.265
+        }
+      },
+      "outgoing": {
+        "works": true,
+        "margin": 0,
+        "gain": 0,
+        "event": {
+          "word": "run",
+          "origin": "plate",
+          "launch": 0.24770789300418983,
+          "destination": 0.2799231500912356,
+          "required": 0.22941176470588234,
+          "trip_fraction": 1,
+          "boundary": true,
+          "success": true,
+          "inside": true,
+          "won": true,
+          "attempt": 3,
+          "hub_surcharge": 0.014411764705882353,
+          "forward": true,
+          "connected": true,
+          "safe": true,
+          "outcome": "green",
+          "backtrack": false,
+          "dogleg_finish_followup": true,
+          "stage": 1,
+          "leg_target": "charge",
+          "leg_baseline": 0.14360398146709485,
+          "leg_threshold": 0.27,
+          "finish_reason": "green",
+          "automatic_shot": {
+            "word": "charge",
+            "origin": "run",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 4,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.2799231500912356,
+            "destination": 0.999815005345738
+          }
+        }
+      },
+      "removable": false,
+      "skip_error": null
+    },
+    "continuation": {
+      "version": "dogleg-continuation-v1",
+      "available": true,
+      "classification": "finish_setup",
+      "route": [
+        "perform",
+        "show",
+        "home",
+        "run",
+        "charge"
+      ],
+      "position": 2,
+      "actual_strokes": 4,
+      "landing": "home",
+      "next": "run",
+      "reason": "Landing enables a finishing continuation that the later turn loses",
+      "skipped": {
+        "completed": false,
+        "strokes": 2,
+        "route": [
+          "perform",
+          "show",
+          "run"
+        ],
+        "landing": "run",
+        "events": [
+          {
+            "source_position": 1,
+            "word": "show",
+            "origin": "perform",
+            "launch": 0.3682165720545072,
+            "destination": 0.1370351571122228,
+            "required": 0.14727764543697286,
+            "trip_fraction": 0.4024812146584874,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.003979899677954376,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "plate",
+            "leg_baseline": 0.050839632113593325,
+            "leg_threshold": 0.265
+          },
+          {
+            "source_position": 3,
+            "word": "run",
+            "origin": "show",
+            "launch": 0.3325317603066651,
+            "destination": 0.3244538284634473,
+            "required": 0.1754739593319914,
+            "trip_fraction": 0.5975187853415126,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0.008771705091009876,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "scoring_word": "runs",
+            "destination_word": "runs",
+            "stage": 0,
+            "leg_target": "plate",
+            "leg_baseline": 0.050839632113593325,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true
+          },
+          {
+            "recorded_automatic": true,
+            "word": "charge",
+            "success": false,
+            "blocked_by_rule": true
+          }
+        ]
+      }
+    }
+  }
+]

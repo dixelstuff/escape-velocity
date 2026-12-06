@@ -1,6 +1,6 @@
 /** Application score identity. The native v9 kernel remains available for historical/experimental play. */
 import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=finishing-role82-v1';
-import {PLAYTEST_VERSION,playtestKey} from './cleverness-playtest-data.mjs?v=vocabulary-expansion-v1';
+import {PLAYTEST_VERSION,playtestKey} from './cleverness-playtest-data.mjs?v=pair-arrival-v1';
 import {RELEASE} from './combined-cleverness/release.mjs?v=combined-cleverness-v1';
 export const ACTIVE_CLEVERNESS_VERSION=RELEASE.score_version;
 export function usesCombinedCleverness(state){

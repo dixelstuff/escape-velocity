@@ -1,5 +1,5 @@
-import {invalidateStaleCleverness} from './current-cleverness.mjs?v=combined-cleverness-v1';
-import {scoreVersionFor,matchesClevernessReport} from './active-cleverness.mjs?v=combined-cleverness-v1';
+import {invalidateStaleCleverness} from './current-cleverness.mjs?v=pair-arrival-v1';
+import {scoreVersionFor,matchesClevernessReport} from './active-cleverness.mjs?v=pair-arrival-v1';
 import {mergeHoleFeedback} from './hole-feedback.mjs?v=four-styles-v1';
 const timestamp=o=>String(o?.updatedAt??o?.updated_at??o?.completedAt??o?.startedAt??'');
 const score=b=>Number.isFinite(b?.unrounded)?b.unrounded:Number.isFinite(b?.cleverness)?b.cleverness:Number.isFinite(b?.score)?b.score:-1;

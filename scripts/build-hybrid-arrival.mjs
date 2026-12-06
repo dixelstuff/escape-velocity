@@ -2,15 +2,17 @@
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
 import {loadResearchModel} from './cleverness-research-utils.mjs';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
-import {evaluateHybridArrival,hybridSettings} from '../static/hybrid-arrival-evaluator.mjs';
-import {HYBRID_POLICY_VERSION} from '../static/hybrid-arrival-policy.mjs';
+import {evaluateHybridArrival} from '../static/hybrid-arrival-evaluator.mjs';
+import {PAIR_HYBRID_POLICY_VERSION as HYBRID_POLICY_VERSION,pairHybridSettings as hybridSettings} from '../static/hybrid-arrival-policy.mjs';
+// Retained v1 holes keep their exact thresholds; validate their additive v2 proof.
+if(process.argv.includes('--check')){const {hybridCatalogue}=await import('../static/hybrid-arrival-catalogue.mjs');if(hybridCatalogue.version==='hybrid-arrival-policy-v1'){await import('./verify-arrival-release.mjs');process.exit(0);}}
 const check=process.argv.includes('--check'),dir='reports/hybrid-arrival-release/',read=f=>JSON.parse(fs.readFileSync(dir+f)),sha=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
 fs.mkdirSync(dir,{recursive:true});
 const current=(await import('../static/public-manifest.mjs')).dailyManifest;
 const old=process.argv.includes('--initial')&&fs.existsSync(dir+'previous-public.json')?read('previous-public.json'):current;
 if(!check&&!fs.existsSync(dir+'previous-public.json'))fs.writeFileSync(dir+'previous-public.json',JSON.stringify(old,null,2)+'\n');
 const modelConfig=JSON.parse(fs.readFileSync('static/model/config.json'));
-const files=['static/engine.mjs','static/hybrid-arrival-evaluator.mjs','static/hybrid-arrival-policy.mjs','static/contact-adjustments.mjs','static/contact-pair-table.mjs','static/contact-recognized-pairs.mjs','static/playable-vocabulary.mjs','static/spelling-equivalence.mjs','static/word-families.mjs','static/model/config.json','static/vocabulary-release.mjs',...['vector_fallback','words_file','hub_file'].map(k=>'static/model/'+modelConfig[k])];
+const files=['static/arrival-pairs.mjs','static/arrival-pair-data.mjs','static/engine.mjs','static/hybrid-arrival-evaluator.mjs','static/hybrid-arrival-policy.mjs','static/contact-adjustments.mjs','static/contact-pair-table.mjs','static/contact-recognized-pairs.mjs','static/playable-vocabulary.mjs','static/spelling-equivalence.mjs','static/word-families.mjs','static/model/config.json','static/vocabulary-release.mjs',...['vector_fallback','words_file','hub_file'].map(k=>'static/model/'+modelConfig[k])];
 assert.equal(sha('static/model/'+modelConfig.vector_fallback),modelConfig.vector_sha256,'Vector bytes do not match the declared model');assert.equal(sha('static/model/'+modelConfig.hub_file),modelConfig.hub_sha256);
 if(process.argv.includes('--bind-data')){
  const {hybridCatalogue:c}=await import('../static/hybrid-arrival-catalogue.mjs');for(const[f,hash]of Object.entries(c.bindings))assert.equal(sha(f),hash,'Cannot extend bindings after an existing input changed');

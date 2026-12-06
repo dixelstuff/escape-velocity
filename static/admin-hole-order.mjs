@@ -1,5 +1,5 @@
 /** Keep the current public playtest first without changing permanent archive identity. */
-import {certifiedDefinition} from './hybrid-arrival-collection.mjs?v=december-six-thirty-v1';
+import {certifiedDefinition} from './hybrid-arrival-collection.mjs?v=pair-arrival-v1';
 export function adminHoleOrder(archive,publicCollection){
  const first=new Set(publicCollection.holes.map(h=>h.id));
  if(publicCollection.hybridPolicy){const rest=archive.holes.filter(h=>!first.has(h.id)).map(certifiedDefinition).filter(Boolean);return {...archive,hybridPolicy:publicCollection.hybridPolicy,entryHoleId:publicCollection.entryHoleId,holes:[...publicCollection.holes,...rest]};}

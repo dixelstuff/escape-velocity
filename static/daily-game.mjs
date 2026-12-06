@@ -1,9 +1,9 @@
-import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=hybrid-arrival-v2';
+import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=pair-arrival-v1';
 import {bunkerExperimentId} from './semantic-bunker.mjs?v=hybrid-arrival-v2';
-import {mergeDailyRecords} from './play-record-merge.mjs?v=combined-cleverness-v1';
+import {mergeDailyRecords} from './play-record-merge.mjs?v=pair-arrival-v1';
 import {isRetiredHole} from './hole-retirement.mjs?v=fixed-waypoint-lie-v1';
-import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=combined-cleverness-v1';
-import {scoreVersionFor} from './active-cleverness.mjs?v=combined-cleverness-v1';
+import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=pair-arrival-v1';
+import {scoreVersionFor} from './active-cleverness.mjs?v=pair-arrival-v1';
 /** Personal daily archive. No attempt budgets, submission state or scoring formulas. */
 export const DAILY_KEY='word-golf.personal-daily.v1';
 export const dayUTC=(date=new Date())=>date.toISOString().slice(0,10);

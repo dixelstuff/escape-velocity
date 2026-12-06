@@ -81,7 +81,8 @@ export function waypointPosition(state,word,d,event=null){
  const normalFraction=mapFraction(h.destination,stage===1?finalLegMapBaseline(baseline,threshold):baseline,threshold,.88);
  // The exceptional follow-up still has a visible hit/landing, then the normal
  // separate automatic finish. Recorded semantics and scoring remain untouched.
- const fraction=stage===1&&h.success&&h.dogleg_finish_followup&&h.automatic_shot?Math.max(1/3,normalFraction):normalFraction;
+ const assistedFinish=stage===1&&h.success&&h.pair_arrival?.kind==='finish'&&h.automatic_shot;
+ const fraction=stage===1&&h.success&&h.dogleg_finish_followup&&h.automatic_shot?Math.max(1/3,normalFraction):assistedFinish?Math.min(.96,normalFraction+.035):normalFraction;
  const offset=[-24,26,-36,34,-12,14][Math.floor(appearanceUnit(semanticWord,':word-lie')*6)];
  if(stage===1){
   const point=finalLie(d,start,fraction,offset);
