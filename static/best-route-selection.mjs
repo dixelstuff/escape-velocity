@@ -1,4 +1,4 @@
-import {currentBestCleverness} from './current-cleverness.mjs?v=pair-arrival-v1';
+import {currentBestCleverness} from './current-cleverness.mjs?v=reviewed497-recovery-v2';
 /** Presentation of independent stroke/Cleverness bests without duplicate routes. */
 export function featuredRoutes(hole){
  if(!hole?.bestStrokes)return [];

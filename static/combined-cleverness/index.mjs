@@ -1,10 +1,10 @@
-import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=pair-arrival-v1';
+import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=reviewed497-recovery-v2';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=vocabulary-expansion-v1';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=pair-arrival-v1';
-import {RELEASE} from './release.mjs?v=combined-cleverness-v1';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=reviewed497-recovery-v2';
+import {RELEASE} from './release.mjs?v=reviewed497-recovery-v2';
 import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=combined-cleverness-v1';
-import {SharedEvidenceStore} from './catalogue.mjs?v=combined-cleverness-v1';
-import {scoreCandidate} from './candidate.mjs?v=pair-arrival-v1';
+import {SharedEvidenceStore} from './catalogue.mjs?v=reviewed497-recovery-v2';
+import {scoreCandidate} from './candidate.mjs?v=reviewed497-recovery-v2';
 export {RELEASE};
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */
 export class CombinedClevernessAnalyser{

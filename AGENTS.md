@@ -24,6 +24,8 @@ Current context: 6 December 2026. Prefer the executable live paths below over hi
 - Preserve saved rule versions and activation boundaries when replaying older histories. The explicitly approved hybrid live migration replays standard routes under certified current rules and selectively discards incompatible routes/scores; offline histories retain original mechanics. See the approved migration below.
 - `static/spelling-equivalence.mjs` gives curated UK/US variants a shared semantic representation, including endpoint words, while preserving entered spelling for display and preventing repeat exploits. Existing plural/word-family rescue is deliberately limited to boundary cases; do not replace it with universal stemming or broaden it casually.
 
+- Standard Par 5 distance play uses saved `short-leg-finishing-recovery-v1` (`short_leg_recovery`, with an `after` activation boundary). While still on the actual dogleg landing, before any successful second-leg shot, a contact-qualified word that already qualifies for automatic finishing may recover backwards. Setting C uses `gap = green threshold - actual landing/flag cosine` and allowance `0.01 + 0.065 * clip(1 - max(0, gap)/0.05, 0, 1)`, measured below `min(best progress, green threshold)`. Existing legal shots remain legal; the extra recovery applies only at gap < 0.05. Keep the separate automatic stroke, destinations, contact, arrival thresholds and scoring identity unchanged. Fresh browser games activate at zero; restored histories adopt on the next valid committed submission, never on restore or retry selection. Offline games require the explicit saved rule. Experiments retain their own mechanics.
+
 ## Vocabulary extension compatibility
 
 - Current model: **38,128 words**, including the 1,822-word `play-vocabulary-v2` extension. Preserve the original 36,306 IDs/rows and existing input policy. The separately proposed 50 old-word removals are not deployed.
@@ -32,7 +34,7 @@ Current context: 6 December 2026. Prefer the executable live paths below over hi
 
 ## Live Cleverness
 
-Standard, default-vector dogleg holes now use **`combined-swow-monotone-target-norm-v1`**.
+Standard, default-vector dogleg holes now use **`combined-swow-monotone-target-norm-v2`**.
 `static/active-cleverness.mjs` owns application score/report identities and exact state keys;
 `static/combined-cleverness/release.mjs` binds the fixed model, catalogue and geometry hashes.
 `static/combined-cleverness/index.mjs` first rebuilds native mechanical evidence with the
@@ -42,11 +44,11 @@ features and role-owned reviewed expression support. The 69-feature fixed monoto
 operates within ±10 × the native leg factor of the revised-ingenuity anchor, bounded by
 the unchanged native leg ceiling. Expression coefficients cannot be negative.
 
-The release contains 217 reviewed pairs, 168 with positive norm-backed/inherited weights.
+The current release contains 497 reviewed pairs (496 known grades and one unknown), 263 with positive norm-backed/inherited weights. Accepted user corrections are preserved; unresolved review flags and missing direct norms do not acquire new positive weights.
 Promotion is separate from contact/arrival permission: no hit, distance, threshold,
 finishing or arrival rule changes accompany this release. SWOW publication permission was
 confirmed by the user on 6 December 2026. Sources, build, attribution and checks are in
-`reports/cleverness-release-2026-12-06/README.md` and `static/combined-cleverness/DATA-SOURCES.md`.
+`reports/cleverness-release-2026-12-06/README.md`, `reports/reviewed-pairs-497-release-2026-12-06/` and `static/combined-cleverness/DATA-SOURCES.md`.
 Data loads lazily at completion; geometry warming does not fetch linguistic evidence.
 No runtime LLM, dictionary API or scoring service is used. Missing/corrupt data fails with
 a retryable error; never label a native fallback as a combined score.

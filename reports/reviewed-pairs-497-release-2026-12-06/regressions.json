@@ -1,0 +1,1623 @@
+{
+  "passed": 179,
+  "total": 179,
+  "checks": [
+    {
+      "command": [
+        "node",
+        "scripts/build-arrival-pairs.mjs",
+        "--check"
+      ],
+      "passed": true,
+      "seconds": 0.15,
+      "output": "{\n  reviewed: 217,\n  eligible: 138,\n  id: 'd49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276'\n}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_arrival_pairs.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.81,
+      "output": "Pair arrival passed: 217 audited memberships, boundaries, contact/safety, fixed destination, actual anchoring, span finish, direct guard, replay/adoption/retries, cache keys, display and certification.",
+      "initial_failure": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'combined-swow-monotone-target-norm-v2'\n- 'combined-swow-monotone-target-norm-v1'\n                                       ^\n\n    at file:///private/tmp/word-golf-c-497-release-20261206/tests/test_arrival_pairs.mjs:61:230\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 'combined-swow-monotone-target-norm-v2',\n  expected: 'combined-swow-monotone-target-norm-v1',\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n",
+      "rerun_passed": true
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_arrival_cleverness.mjs"
+      ],
+      "passed": true,
+      "seconds": 2.58,
+      "output": "Arrival Cleverness passed: ten actual historical fixtures, grade exclusions, exact original contact/safety/destination, saved-rule full combined scoring and automatic stroke/role evidence.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_arrival.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.75,
+      "output": "Hybrid arrival passed: exhaustive real-word certification, exact cutoff/margin, deferred arrival, legacy replay, ordinary second-leg finish and scoring-cache separation.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_migration.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.44,
+      "output": "Hybrid migration passed with isolated stores: selective pruning/promotion, valid score retention, visit-time lower-score replacement, stale tabs, idempotence and failed-transaction rollback.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_collection.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.25,
+      "output": "Hybrid collection passed: complete public/admin eligibility, fixed thresholds, preserved IDs/archive, wrong-rule fallback and mandatory design brief.\n"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/build-hybrid-arrival.mjs",
+        "--check"
+      ],
+      "passed": true,
+      "seconds": 1.99,
+      "output": "Retained certification passed: 852 holes, two additive arrivals, unchanged rows/maxima/thresholds; current executable bindings refreshed.",
+      "initial_failure": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    additional_arrivals: 2,\n    additions: [\n      {\n        evidence: {\n...\n      'static/contact-recognized-pairs.mjs': '4f10118fd129b2fd2393b898a62e0b4dbe81cb4ab4584ae6e289bf2b38242c3e',\n+     'static/engine.mjs': '576019953608004fa0ddf7cd371a7bfe7f0c23662461b6011412752317d07b7d',\n-     'static/engine.mjs': '977b6f0eb6f8b06fcee4e9ab40bf74f0b7e8552d0a1068ffb6ba292b5597625f',\n      'static/hybrid-arrival-catalogue.mjs': '9b8bec9da5be8adbe8e39b9b338771527baf1f36d67780f5ef445bd45e67a54a',\n+     'static/hybrid-arrival-evaluator.mjs': '0259f4a8a2f20f47a3efee006d889b413b23eec12e5f3c443af0c98d13edd8ac',\n-     'static/hybrid-arrival-evaluator.mjs': '582156685f7948b7b6200d00563d694bd895d104b4682bdfaf6e9d3f0a970bbf',\n      'static/hybrid-arrival-policy.mjs': '7381a5c54dc439562d6bbc0ea1a77140f7fb11bc665575e13485ce367b0ac308',\n      'static/model/config.json': 'ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628',\n      'static/model/hubs-339ef73280e6ed7d.u8': '339ef73280e6ed7db283db06114ee9072c6cddd7593a91186624ebaa63cc5658',\n      'static/model/vectors-27e03f67822a60c1.f16': '27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1',\n      'static/model/words-1190ab2354a10ee4.json': '1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c',\n\n    at file:///private/tmp/word-golf-c-497-release-20261206/scripts/verify-arrival-release.mjs:32:87\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async file:///private/tmp/word-golf-c-497-release-20261206/scripts/build-hybrid-arrival.mjs:8:174 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: {\n    version: 'retained-pair-arrival-certification-v1',\n    pair_version: 'graded-recognised-arrival-v1',\n    pair_data: 'd49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276',\n    model: '27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1',\n    scope: 'Exhaustive additional arrival enumeration over the frozen original complete-vocabulary certificates. Retained thresholds are never recalculated.',\n    bindings: {\n      'static/engine.mjs': '576019953608004fa0ddf7cd371a7bfe7f0c23662461b6011412752317d07b7d',\n      'static/arrival-pairs.mjs': 'd0964a9a381b3a90faca634676a5359eb2d8caab600577403c11dbd674865ab8',\n      'static/arrival-pair-data.mjs': '66befa8c5e29d43692d47d62ddeb53a4c7c55f9857be0bd9961318859fbfdbe2',\n      'static/hybrid-arrival-policy.mjs': '7381a5c54dc439562d6bbc0ea1a77140f7fb11bc665575e13485ce367b0ac308',\n      'static/hybrid-arrival-evaluator.mjs': '0259f4a8a2f20f47a3efee006d889b413b23eec12e5f3c443af0c98d13edd8ac',\n      'static/hybrid-arrival-catalogue.mjs': '9b8bec9da5be8adbe8e39b9b338771527baf1f36d67780f5ef445bd45e67a54a',\n      'static/public-manifest.mjs': '8340737fe2d052b7baaa5f707699959a69827aa242825b973e0f46050b3717e0',\n      'static/contact-adjustments.mjs': 'cf9499bd31f6b6456d514b3eb66b2bc06b68bc6d1ae0981f3c66254bc1d813e3',\n      'static/contact-pair-table.mjs': '543a1178a8d7d019175ca9bf1363f8cb4a0b18b54aa464a0a6abfb896ebb9cc4',\n      'static/contact-recognized-pairs.mjs': '4f10118fd129b2fd2393b898a62e0b4dbe81cb4ab4584ae6e289bf2b38242c3e',\n      'static/playable-vocabulary.mjs': '21218d98c0dd1f88c756e23e90d4fd9dcb3fa8bbd3cbf085ab25d0f3f3031240',\n      'static/spelling-equivalence.mjs': '50b8c2d58a5834d58a63bbe3916d98cddb21b881f6148e2c841dee24734c4e13',\n      'static/word-families.mjs': 'f31f20065ecd316029cacf02fe7e895836418e1d5736e8f84ec81ab3954ce956',\n      'static/model/config.json': 'ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628',\n      'static/vocabulary-release.mjs': '6bbfc612fd6ec7dbe81769188ce051146ed195f2a9e4aa0f5927f1ada3f07e4e',\n      'static/model/vectors-27e03f67822a60c1.f16': '27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1',\n      'static/model/words-1190ab2354a10ee4.json': '1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c',\n      'static/model/hubs-339ef73280e6ed7d.u8': '339ef73280e6ed7db283db06114ee9072c6cddd7593a91186624ebaa63cc5658'\n    },\n    holes: 852,\n    additional_arrivals: 2,\n    new_authoring_rejections: [],\n    changed_new_authoring_thresholds: [],\n    rows: [\n      {\n        id: 'daily-2029-02-06',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.10086608360325044,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-01-12',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.1300626910815481,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-02-10',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.08543866149193491,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-06-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.41070388956723036,\n        saved_threshold: 0.42070388956723037,\n        new_authoring_threshold: 0.42070388956723037,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-13',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.47129801231858437,\n        saved_threshold: 0.4812980123185844,\n        new_authoring_threshold: 0.4812980123185844,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-12',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-13',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.4074911094412528,\n        saved_threshold: 0.4174911094412528,\n        new_authoring_threshold: 0.4174911094412528,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-03',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3663124927154513,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-08-14',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.19369029615313593,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-15',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.24727032371993118,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-08',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.08496056382591632,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-05-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.08076449011423392,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: -0.013118384813310513,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-06',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2080120961763896,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-14',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.22098536390876689,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-13',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3316640252924117,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-03-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.23553826735724215,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-02-09',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-15',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.22629245875759807,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-01-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.06012207391904667,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-12-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.11869029147783294,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.43766536566727154,\n        saved_threshold: 0.44766536566727155,\n        new_authoring_threshold: 0.44766536566727155,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-09',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.36381785774801756,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-09',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2558789348040591,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2869575006016021,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-14',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.21818614159928984,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-11-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.0949524507359456,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-10-11',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.14594788711110596,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-03-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.30032025639593485,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.466176091471425,\n        saved_threshold: 0.47617609147142503,\n        new_authoring_threshold: 0.47617609147142503,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.18479045462754584,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-10',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3384444408129639,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-05-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2172249356035536,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-02-03',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.09158492333153845,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.32060358480885043,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3782335202504328,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-15',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3590905489436409,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-10',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.03813248149072024,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-02-13',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.1933816619348363,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-08-21',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.11876342266441497,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.21328961170002003,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-12-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-09-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.0633300705549118,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2656213329410093,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-03-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.08135723845407483,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.35388609647850444,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-08-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3138240746966403,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3119795985039673,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-01-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.09841566973045701,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.22868757460310007,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-11',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.27810297994983557,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-22',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3109577771047043,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.08861626827547298,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: -0.03410981991328299,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-11-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.18712076870269811,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2673553628217178,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.49681117853288015,\n        saved_threshold: 0.5068111785328802,\n        new_authoring_threshold: 0.5068111785328802,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-05-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.11881966859073145,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-02-14',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.16868762328977027,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-10-12',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2971718312383018,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-02-05',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.04420736629435851,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-21',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.33390506959585764,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-24',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.4937747035974098,\n        saved_threshold: 0.5037747035974098,\n        new_authoring_threshold: 0.5037747035974098,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.4668431724912807,\n        saved_threshold: 0.4768431724912807,\n        new_authoring_threshold: 0.4768431724912807,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-23',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3334044715265918,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3817269017563376,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-12',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.12151790413167873,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-03-22',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.14454124070471153,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-12-23',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: -0.0649152914811566,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2028-12-24',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.4456014908137149,\n        saved_threshold: 0.4556014908137149,\n        new_authoring_threshold: 0.4556014908137149,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.10435442778316428,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-11-04',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2100677066409844,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-06-21',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.02764639708402683,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-23',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.30042156081981375,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-02-15',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2356411163618759,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: -0.020762609929988685,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-24',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-22',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.4016392870071286,\n        saved_threshold: 0.4116392870071286,\n        new_authoring_threshold: 0.4116392870071286,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-13',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.17338340026253718,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-05-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-11-30',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3518210916281532,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-11-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.11303183082054602,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-03-24',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.22361288969841553,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-24',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.04604979637770157,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-01-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-21',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.14618244777739164,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-08-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.430915423734632,\n        saved_threshold: 0.440915423734632,\n        new_authoring_threshold: 0.440915423734632,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-10-13',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.09351391167001566,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-25',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3891241325645751,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-12-30',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.1311428307155893,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-12-24',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2017353757382807,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-23',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.38985766924815834,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-14',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: -0.02607661604633904,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-25',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3781453274963269,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-21',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-08-22',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.33298174894298427,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-22',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.28955184521373667,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-03-28',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-02-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.13404379682833678,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      ... 752 more items\n    ],\n    additions: [\n      {\n        id: 'daily-2030-07-01',\n        word: 'balance',\n        flag_connection: 0.13259637017017667,\n        evidence: {\n          version: 'graded-recognised-arrival-v1',\n          data: 'd49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276',\n          allowance: 0.025,\n          kind: 'dogleg',\n          word: 'balance',\n          target: 'beam',\n          grade: 5,\n          raw: 0.2573419651744189,\n          boundary: 0.265,\n          gap: 0.007658034825581139\n        }\n      },\n      {\n        id: 'daily-2029-07-25',\n        word: 'web',\n        flag_connection: 0.12349201378813746,\n        evidence: {\n          version: 'graded-recognised-arrival-v1',\n          data: 'd49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276',\n          allowance: 0.025,\n          kind: 'dogleg',\n          word: 'web',\n          target: 'spider',\n          grade: 5,\n          raw: 0.24525540798549628,\n          boundary: 0.265,\n          gap: 0.019744592014503737\n        }\n      }\n    ]\n  },\n  expected: {\n    version: 'retained-pair-arrival-certification-v1',\n    pair_version: 'graded-recognised-arrival-v1',\n    pair_data: 'd49ddced910f8fa727474c6a23211b733f61a9427b5fd7799729fb58f5865276',\n    model: '27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1',\n    scope: 'Exhaustive additional arrival enumeration over the frozen original complete-vocabulary certificates. Retained thresholds are never recalculated.',\n    bindings: {\n      'static/engine.mjs': '977b6f0eb6f8b06fcee4e9ab40bf74f0b7e8552d0a1068ffb6ba292b5597625f',\n      'static/arrival-pairs.mjs': 'd0964a9a381b3a90faca634676a5359eb2d8caab600577403c11dbd674865ab8',\n      'static/arrival-pair-data.mjs': '66befa8c5e29d43692d47d62ddeb53a4c7c55f9857be0bd9961318859fbfdbe2',\n      'static/hybrid-arrival-policy.mjs': '7381a5c54dc439562d6bbc0ea1a77140f7fb11bc665575e13485ce367b0ac308',\n      'static/hybrid-arrival-evaluator.mjs': '582156685f7948b7b6200d00563d694bd895d104b4682bdfaf6e9d3f0a970bbf',\n      'static/hybrid-arrival-catalogue.mjs': '9b8bec9da5be8adbe8e39b9b338771527baf1f36d67780f5ef445bd45e67a54a',\n      'static/public-manifest.mjs': '8340737fe2d052b7baaa5f707699959a69827aa242825b973e0f46050b3717e0',\n      'static/contact-adjustments.mjs': 'cf9499bd31f6b6456d514b3eb66b2bc06b68bc6d1ae0981f3c66254bc1d813e3',\n      'static/contact-pair-table.mjs': '543a1178a8d7d019175ca9bf1363f8cb4a0b18b54aa464a0a6abfb896ebb9cc4',\n      'static/contact-recognized-pairs.mjs': '4f10118fd129b2fd2393b898a62e0b4dbe81cb4ab4584ae6e289bf2b38242c3e',\n      'static/playable-vocabulary.mjs': '21218d98c0dd1f88c756e23e90d4fd9dcb3fa8bbd3cbf085ab25d0f3f3031240',\n      'static/spelling-equivalence.mjs': '50b8c2d58a5834d58a63bbe3916d98cddb21b881f6148e2c841dee24734c4e13',\n      'static/word-families.mjs': 'f31f20065ecd316029cacf02fe7e895836418e1d5736e8f84ec81ab3954ce956',\n      'static/model/config.json': 'ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628',\n      'static/vocabulary-release.mjs': '6bbfc612fd6ec7dbe81769188ce051146ed195f2a9e4aa0f5927f1ada3f07e4e',\n      'static/model/vectors-27e03f67822a60c1.f16': '27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1',\n      'static/model/words-1190ab2354a10ee4.json': '1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c',\n      'static/model/hubs-339ef73280e6ed7d.u8': '339ef73280e6ed7db283db06114ee9072c6cddd7593a91186624ebaa63cc5658'\n    },\n    holes: 852,\n    additional_arrivals: 2,\n    new_authoring_rejections: [],\n    changed_new_authoring_thresholds: [],\n    rows: [\n      {\n        id: 'daily-2029-02-06',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.10086608360325044,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-01-12',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.1300626910815481,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-02-10',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.08543866149193491,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-06-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.41070388956723036,\n        saved_threshold: 0.42070388956723037,\n        new_authoring_threshold: 0.42070388956723037,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-13',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.47129801231858437,\n        saved_threshold: 0.4812980123185844,\n        new_authoring_threshold: 0.4812980123185844,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-12',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-13',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.4074911094412528,\n        saved_threshold: 0.4174911094412528,\n        new_authoring_threshold: 0.4174911094412528,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-03',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3663124927154513,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-08-14',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.19369029615313593,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-15',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.24727032371993118,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-08',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.08496056382591632,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-05-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.08076449011423392,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: -0.013118384813310513,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-06',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2080120961763896,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-14',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.22098536390876689,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-13',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3316640252924117,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-03-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.23553826735724215,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-02-09',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-15',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.22629245875759807,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-01-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.06012207391904667,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-12-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.11869029147783294,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.43766536566727154,\n        saved_threshold: 0.44766536566727155,\n        new_authoring_threshold: 0.44766536566727155,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-09',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.36381785774801756,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-09',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2558789348040591,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2869575006016021,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-14',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.21818614159928984,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-11-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.0949524507359456,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-10-11',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.14594788711110596,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-03-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.30032025639593485,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.466176091471425,\n        saved_threshold: 0.47617609147142503,\n        new_authoring_threshold: 0.47617609147142503,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.18479045462754584,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-10',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3384444408129639,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-05-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2172249356035536,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-02-03',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.09158492333153845,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.32060358480885043,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3782335202504328,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-15',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3590905489436409,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-10',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.03813248149072024,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-02-13',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.1933816619348363,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-08-21',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.11876342266441497,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.21328961170002003,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-12-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-09-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.0633300705549118,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2656213329410093,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-03-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.08135723845407483,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-16',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.35388609647850444,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-08-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3138240746966403,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3119795985039673,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-01-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.09841566973045701,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.22868757460310007,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-11',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.27810297994983557,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-22',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3109577771047043,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.08861626827547298,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: -0.03410981991328299,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-11-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.18712076870269811,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-17',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2673553628217178,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-09-18',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.49681117853288015,\n        saved_threshold: 0.5068111785328802,\n        new_authoring_threshold: 0.5068111785328802,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-05-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.11881966859073145,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-02-14',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.16868762328977027,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-10-12',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2971718312383018,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-02-05',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.04420736629435851,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-21',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.33390506959585764,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-24',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.4937747035974098,\n        saved_threshold: 0.5037747035974098,\n        new_authoring_threshold: 0.5037747035974098,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.4668431724912807,\n        saved_threshold: 0.4768431724912807,\n        new_authoring_threshold: 0.4768431724912807,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-23',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3334044715265918,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.3817269017563376,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-12',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.12151790413167873,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-03-22',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.14454124070471153,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-12-23',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: -0.0649152914811566,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2028-12-24',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.4456014908137149,\n        saved_threshold: 0.4556014908137149,\n        new_authoring_threshold: 0.4556014908137149,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-04-19',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.10435442778316428,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-11-04',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2100677066409844,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2029-06-21',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.02764639708402683,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-12-23',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.30042156081981375,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-02-15',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.2356411163618759,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-11-20',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: -0.020762609929988685,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-10-24',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: null,\n        saved_threshold: 0.4,\n        new_authoring_threshold: 0.4,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-07-22',\n        base_certificate_version: 'hybrid-arrival-policy-v1',\n        additional_arrivals: 0,\n        maximum: 0.4016392870071286,\n        saved_threshold: 0.4116392870071286,\n        new_authoring_threshold: 0.4116392870071286,\n        passes_new_authoring: true,\n        threshold_preserved: true\n      },\n      {\n        id: 'daily-2030-06-13',\n      \nNode.js v26.5.0\n",
+      "rerun_passed": true
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_contact_adjustments.mjs"
+      ],
+      "passed": true,
+      "seconds": 3.33,
+      "output": "Contact adjustments passed: compact sources, exact spelling, new/adopted/mixed/retry histories, no finishing leak, geometry and scoring replay.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_contact_pairs_v2.mjs"
+      ],
+      "passed": true,
+      "seconds": 2.57,
+      "output": "V2 contact pairs passed: all frozen source/frequency values, 101 reviewed gains, role fallback, mixed replay/adoption/retry and scoring.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_contact_pairs_v3.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.57,
+      "output": "V3 contact floor passed: 605 exact memberships, 604 incoming roles, 1208 directional geometry/safety/assessment checks, raw evidence, no carry/finishing leak, exclusions and nested v1/v2/v3 replay/adoption/retries.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_vocabulary_expansion.mjs"
+      ],
+      "passed": true,
+      "seconds": 6.66,
+      "output": "Vocabulary expansion passed: exact 1,822 rows; frozen vectors/hubs/aliases/trial data/packs/profiles; new-word browser play, profile fingerprints, scoring and historical score parity.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_finishing_role82.mjs"
+      ],
+      "passed": true,
+      "seconds": 9.85,
+      "output": "Finishing role / 82 passed: 20 independently frozen full-role raw scores and I/S/E, neutral arrival controls, strict curve/slope/ceiling checks, compact idempotence, stale evidence rejection, occurrence guards and immutable routes.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_revisit.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.14,
+      "output": "Revisit migration passed: initial zero counts/lists/averages, routes and strokes retained, exact current reports add holes individually, partial retained analysis, reload and both stale-tab merge orders, and independent result/highest averages.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_combined_cleverness.mjs"
+      ],
+      "passed": true,
+      "seconds": 3.65,
+      "output": "Combined Cleverness passed: exact production scores, saved mechanical rules, native/combined isolation, lazy failure/retry, monotone expression evidence, lower-score revisit migration, durable results and stale-tab merge protection.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reviewed_catalogue_497.mjs"
+      ],
+      "passed": true,
+      "seconds": 8.47,
+      "output": "497-pair catalogue passed: exact grades/weights and user corrections, unknown/flag holds, 263 norm-backed/inherited positives, unchanged fixed model/geometry, and 14 monotone observed-route replays.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_storage_upgrade.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.13,
+      "output": "Cleverness storage upgrade passed: all current/history/backup bytes preserved, original batch date unchanged, older cached tabs and queued writes isolated, idempotent reload and full transaction rollback.\n"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/check-cleverness-release-assets.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.4,
+      "output": "Combined Cleverness asset gate passed: 1096 losslessly packed assets; 12590698 gzip bytes across both geometry models and the full lazy evidence pack; 497 reviewed / 263 promoted pairs; all vocabulary, model and hash bindings exact.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_live_opportunity08.mjs"
+      ],
+      "passed": true,
+      "seconds": 6.4,
+      "output": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2510\n\u2502 (index) \u2502 0         \u2502 1                                                                             \u2502 2  \u2502 3  \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2524\n\u2502 0       \u2502 'PLAY-A'  \u2502 'feather \u2192 quill \u2192 pen \u2192 fountain \u2192 ocean'                                    \u2502 80 \u2502 87 \u2502\n\u2502 1       \u2502 'PLAY-B'  \u2502 'feather \u2192 quill \u2192 pen \u2192 ink \u2192 squid \u2192 ocean'                                 \u2502 72 \u2502 81 \u2502\n\u2502 2       \u2502 'PLAY-C'  \u2502 'kangaroo \u2192 pouch \u2192 pants \u2192 suit \u2192 court'                                     \u2502 92 \u2502 94 \u2502\n\u2502 3       \u2502 'PLAY-D'  \u2502 'kangaroo \u2192 fur \u2192 seal \u2192 court'                                               \u2502 91 \u2502 95 \u2502\n\u2502 4       \u2502 'CROC-1'  \u2502 'crocodile \u2192 bag \u2192 runway \u2192 space'                                            \u2502 88 \u2502 92 \u2502\n\u2502 5       \u2502 'CROC-2'  \u2502 'crocodile \u2192 handbag \u2192 closet \u2192 space'                                        \u2502 87 \u2502 92 \u2502\n\u2502 6       \u2502 'CROC-3'  \u2502 'crocodile \u2192 leather \u2192 suit \u2192 space'                                          \u2502 81 \u2502 87 \u2502\n\u2502 7       \u2502 'CROC-4'  \u2502 'crocodile \u2192 boots \u2192 suit \u2192 space'                                            \u2502 77 \u2502 83 \u2502\n\u2502 8       \u2502 'CROC-5'  \u2502 'crocodile \u2192 hat \u2192 fashion \u2192 runway \u2192 space'                                  \u2502 75 \u2502 78 \u2502\n\u2502 9       \u2502 'CROC-6'  \u2502 'crocodile \u2192 necklace \u2192 jewelry \u2192 box \u2192 space'                                \u2502 75 \u2502 80 \u2502\n\u2502 10      \u2502 'USER-20' \u2502 'cigar \u2192 imported \u2192 ship \u2192 bow \u2192 necklace'                                    \u2502 82 \u2502 88 \u2502\n\u2502 11      \u2502 'USER-23' \u2502 'cigar \u2192 box \u2192 container \u2192 bag \u2192 necklace'                                    \u2502 79 \u2502 85 \u2502\n\u2502 12      \u2502 'CAL-D'   \u2502 'hamster \u2192 wheel \u2192 power \u2192 electricity'                                       \u2502 96 \u2502 98 \u2502\n\u2502 13      \u2502 'CAL-A'   \u2502 'squid \u2192 ink \u2192 document \u2192 espionage'                                          \u2502 84 \u2502 90 \u2502\n\u2502 14      \u2502 'PLAY-H'  \u2502 'snowflake \u2192 beautiful \u2192 diamond \u2192 quality \u2192 precision \u2192 technique \u2192 surgery' \u2502 44 \u2502 46 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2518\nLive 0.08/bonus2 passed: 15 authoritative routes preserve frozen upstream evidence and preserve the exact old/new leg-factor ratio before the isolated dogleg top-up; v7 S/E calibration, current leg product, bonus once, ceiling, route immutability, version/cache invalidation, idempotent saved-report migration and historical native-report isolation verified.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_one_stroke_bonus.mjs"
+      ],
+      "passed": true,
+      "seconds": 4.15,
+      "output": "One-stroke bonus passed: all leg orders including 1+1 and single actual leg, one award, ceilings, unchanged leg penalties/elegance and exact 0.08 ingenuity, scoped incoming strategy correction, final-only rounding, all eight full route analyses, saved/displayed/copy scores agree; fixed-input coefficient-2 bounds and all eight new live scores.\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 (index) \u2502 0   \u2502 1  \u2502 2  \u2502 3                  \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0       \u2502 'A' \u2502 78 \u2502 91 \u2502 0                  \u2502\n\u2502 1       \u2502 'B' \u2502 65 \u2502 84 \u2502 0                  \u2502\n\u2502 2       \u2502 'C' \u2502 90 \u2502 95 \u2502 0                  \u2502\n\u2502 3       \u2502 'D' \u2502 91 \u2502 96 \u2502 1.6934229873962767 \u2502\n\u2502 4       \u2502 'E' \u2502 75 \u2502 84 \u2502 0                  \u2502\n\u2502 5       \u2502 'F' \u2502 60 \u2502 68 \u2502 0                  \u2502\n\u2502 6       \u2502 'G' \u2502 63 \u2502 81 \u2502 0                  \u2502\n\u2502 7       \u2502 'H' \u2502 32 \u2502 48 \u2502 0                  \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_best_route_selection.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.14,
+      "output": "Best routes passed: strokes first, unrounded Cleverness tie-break, late analysis and migration, no duplicates, optional genuinely higher-scoring longer route.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_interface_repairs.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.46,
+      "output": "Interface repair passed: compact keyboard budget, centred borderless first-paint header, smaller counter, no entry-area results link, 36 deterministic varied terrains, path and greenside clearances.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_play_storage.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.15,
+      "output": "Reset batch isolation passed: legacy migration, stale current/old-release tabs, current-only export source, refresh and failed-commit rollback.\nPersonal export excludes unrelated saved custom definitions without deleting them.\nQuota regression passed: reset avoids doubling the source, normal writes release only recovery/retired data, and current play survives quota/non-quota errors.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_play_archive.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.16,
+      "output": "Archive passed: migration, records beyond local quota, atomic reset/rollback, retained player stats, fresh-only exports, stale tabs, reload and failed-save retry. No real browser data was reset.\nFull-storage recovery passed: export remains memory-backed and reset can replace a failing pending save without persisting another history copy.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_shared_play_storage.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.17,
+      "output": "Durable results passed: one-tab local quota, public/admin stale views, atomic merge, independent bests, old fallback migration, summary recovery and reset isolation.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_bunker.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.33,
+      "output": "Semantic bunker passed: exact/local threshold, unchanged ordinary rules, both-leg failure and legacy compatibility, replay/retry, spelling, dogleg hint, experiment isolation, persistent configurations and existing bunker geometry.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bunker_examples.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.84,
+      "output": "1: spare / dream / tension; sleep bunker at .40; 5 sampled openings retained, 2 caught.\n2: promise / shadow / luck; doubt bunker at .40; 5 sampled openings retained, 4 caught.\n3: charm / split / duty; love bunker at .40; 8 sampled openings retained, 2 caught.\n4: dress / freedom / spark; free bunker at .40; 4 sampled openings retained, 0 caught.\n5: circle / rescue / warm; fire bunker at .40; 5 sampled openings retained, 0 caught.\nFive bunker examples passed: real vocabulary/engine, .40 active similarity, multiple familiar openings, exact catches, deterministic replay, isolated saved IDs, labels in rough and untouched original/public definitions.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bunker_hit_only.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.43,
+      "output": "Bunker hit-only passed: real weak/exact misses stay ordinary, valid trapped shots still catch, old saves replay exactly, current saved lies adopt on next valid input, and retry activation is prefix-safe without changing hole identities.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_completed_ui.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.17,
+      "output": "Completed UI passed: completion recency, unfinished exclusion, two top-three rankings, interactive result filter and empty-safe rendering.\nResult filters clear with All holes or a repeated selection; horizontal rows retain explicit selection state.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_admin_ui_work.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.27,
+      "output": "Admin UI work passed: bounded archive scans, stable picker nodes, navigation and refreshed/custom/reordered definitions.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_warm.mjs"
+      ],
+      "passed": true,
+      "seconds": 2.15,
+      "output": "Semantic warm passed: partial-route caches, no partial score or state changes, shard reuse, identical warm/cold live score.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_reset.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.15,
+      "output": "Personal reset clears exported play and bests, preserves custom holes/selection, restarts at tee, persists and rolls back on storage failure.\nRecovery restores prior personal bests/history and retains play since reset.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_daily.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.33,
+      "output": "Personal daily tests passed: fixed UTC archive, all waypoint Par 5, future-preview access, unlimited strokes/retries, independent raw-score bests, delayed report isolation, persistence, nine distinct rows, uncapped scores and once-per-hole stats.\nPersonal export records actual strokes beyond seven; failed/unfinished attempts receive no default score.\nFull future-schedule access and saved custom-hole bests survive refresh.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_retirement.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.22,
+      "output": "Retirement passed: 29 shared holes and matching custom holes hidden, 1545 remaining IDs/settings intact, renumbering safe, retired selections recover, histories retained, stats/recent/best-three exclude retired holes across reload.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_first_review.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.39,
+      "output": "Word-first review passed: all 265 definitions accounted for, exactly seven authorised removals, all recommendations still playable, 243 playable in the reviewed snapshot and unchanged archived IDs/settings.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_first_20.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.86,
+      "output": "Word-first 20 passed: fixed word-only proposals, multiple natural opening probes, legal completion diagnostics, no prescribed/golden route, original 265 definitions preserved, historical batch preserved with the authorised FAME and SPOIL retirements.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_landscape_30.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.89,
+      "output": "Word landscape 30 passed: every prior definition unchanged, authorised retirements, 30 legal word-first proposals, real dogleg handoffs and final associations replayed independently, historical batch preserved.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_dogleg_choice_30.mjs"
+      ],
+      "passed": true,
+      "seconds": 3.29,
+      "output": "Dogleg-choice 30 passed: 90 unique words (81 new), all 315 previous definitions preserved, 7 requested holes retired including already-retired FAME, 4 approved holes retained, 84777 shared-pool shot probes replayed, 30 legal completions and 316 playable holes.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_simulation_pilot.mjs"
+      ],
+      "passed": true,
+      "seconds": 5.0,
+      "output": "Simulation pilot passed: 5 legal holes, 345 original definitions preserved, 30,000 seeded journeys and 1,800 scored draws internally consistent, every scored route replayed, exact live-score fixtures, policy reproducibility, conditional-sample guard and scorer/model/rules mismatch protection.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_open_landscapes_30.mjs"
+      ],
+      "passed": true,
+      "seconds": 5.04,
+      "output": "Open landscapes passed: 30 completions, 149330 landing-choice probes replayed, all 350 previous definitions and saved progress preserved; #322\u2013#351 available.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_open_landscapes_30_v2.mjs"
+      ],
+      "passed": true,
+      "seconds": 8.42,
+      "output": "Open landscapes passed: 30 completions, 261980 landing-choice probes replayed, all 380 previous definitions and saved progress preserved; #352\u2013#381 available.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_public_fifty.mjs"
+      ],
+      "passed": true,
+      "seconds": 17.32,
+      "output": "Public fifty archive passed: 50 completions, 571291 landing-choice probes replayed, all 410 previous definitions and saved progress preserved; #382\u2013#431 available.\nPublic/admin passed: exactly 50 shared stable definitions, public-only stats/recent finishes, full archive/custom recovery and view-specific numbering.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_public_selection.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.83,
+      "output": "Rebalanced public course passed: 20 played + 30 newer, 50 engine completions, unchanged archive/rules, stable progress through reorder and public withdrawal, scoped stats and safe fallback.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_public_fifty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.51,
+      "output": "Fresh fifty passed: 50 complete engine replays, 2116 independently restored dogleg lies, 15842 sampled onward-shot replays, no old public holes, unchanged archive/rules and retained progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_discovery_public_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.88,
+      "output": "Discovery public twenty passed: 20 completions, 323 independent onward probes, short-route replays, 7/13 editorial mix, exact live input policy, former public fifty retained, unchanged prior 510 definitions, scoped stats and stable saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_novel_public_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.88,
+      "output": "Novel public twenty passed: 20 completions, 330 independent onward probes, short-route replays, 7/13 editorial mix, recorded-era replay and current rejection policy, former public twenty retained, unchanged prior 530 definitions, scoped stats and stable saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_clear_public_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.75,
+      "output": "PASS fresh public twenty; shared stable IDs, admin-first ordering, valid vocabulary/direct legs, public export visible\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_rich_associations_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.79,
+      "output": "Rich associations passed: 30 new triples, 180 legal forward openings from 300 ordinary probes, direct-leg checks, stable archive, new batch first and earlier twenty/progress retained. No complete-route search.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_everyday_contexts_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.79,
+      "output": "Everyday contexts passed: 30 triples, 90 distinct words fresh to current fifty, 179 forward opening probes, current arrival rule, stable archive/progress and consistent public/admin ordering. No route search.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_grounded_exploration_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.8,
+      "output": "Grounded exploration passed: 30 triples, 90 distinct words fresh to current eighty, 199 forward opening probes, current arrival rule, stable archive/progress and consistent public/admin ordering. No route search.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_light_exploration_ten.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.75,
+      "output": "Light exploration ten passed: 40/60 forward probes, public/admin #1\u201310, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_specific_words_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.79,
+      "output": "Specific words twenty passed: 77/120 forward probes, public/admin #1\u201320, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_concept_transitions_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.78,
+      "output": "Concept transitions twenty passed: 76/120 forward probes, public/admin #1\u201320, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_discovery_replacement_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.79,
+      "output": "Discovery replacement twenty passed: 90/120 forward probes, public/admin #1\u201320, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_inviting_discovery_ten.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.77,
+      "output": "Inviting discovery ten passed: 38/60 forward probes, public/admin #1\u201310, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_concepts_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.8,
+      "output": "Fresh concepts twenty passed: 88/120 forward probes, public/admin #1\u201320, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_vivid_discovery_ten.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.79,
+      "output": "Vivid discovery ten passed: 40/60 forward probes, public/admin #1\u201310, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_four_styles_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.79,
+      "output": "Four styles twenty passed: 88/120 forward probes, public/admin #1\u201320, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_everyday_transitions_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.8,
+      "output": "Everyday transitions twenty passed: 80/120 forward probes, public/admin #1\u201320, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_landing_opportunities_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.8,
+      "output": "Landing opportunities twenty passed: 82/120 forward probes, public/admin #1\u201320, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_meaningful_discovery_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.8,
+      "output": "Meaningful discovery twenty passed: 79/120 forward probes, public/admin #1\u201320, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_grounded_discoveries_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.8,
+      "output": "Grounded discoveries thirty passed: 111/180 forward probes, public/admin #1\u201330, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_landing_choice_ten.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.77,
+      "output": "Landing choice ten passed: 34/60 forward probes, public/admin #1\u201310, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_varied_contexts_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.8,
+      "output": "Varied contexts twenty passed: 73/120 forward probes, public/admin #1\u201320, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_public_forty_and_new_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.81,
+      "output": "Public forty and new twenty passed: rated curation, 17 public-only withdrawals, 20 new at #324\u2013343 (71/120 forward probes), stable IDs and retained progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_random_replacement_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.96,
+      "output": "Random replacement passed: reproducible seed/pool/order, 20 unchanged survivors of 65 candidates, welcoming #1\u201340, new #324\u2013343 (84/120 forward probes), archive and progress retained.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_familiar_replacement_nineteen.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.95,
+      "output": "Familiar replacements passed: PEN retained, nineteen replacements #325\u2013343 (77/114 forward probes), reproducible random nomination, mixed featured opening, stable archive and progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reviewed_ten_and_new_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.9,
+      "output": "Promotions and new twenty passed: #1\u201340 unchanged, ten 4/5 promotions #41\u201350, new #344\u2013363 (83/120 forward probes), reproducible nomination, actual-arrival rejection, stable IDs and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_feedback_promotions_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.88,
+      "output": "Feedback curation passed: seven promotions, five public withdrawals, HOTEL holes #1/#37, new #359\u2013378, 82/120 forward probes, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_append_twenty_379.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.88,
+      "output": "Append twenty passed: #1\u2013378 unchanged, new #379\u2013398, 81/120 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_played_regression_twenty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.88,
+      "output": "Curation and twenty passed: retained order unchanged, five withdrawals, new #394\u2013413, 101/120 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_append_ten_414.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.99,
+      "output": "Append ten passed: #1\u2013413 unchanged, new #414\u2013423, 40/60 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_promotions_and_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.13,
+      "output": "Promotions and thirty passed: 15 promotions, three withdrawals, new #421\u2013450, 142/180 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top_seventy_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.0,
+      "output": "Top seventy and thirty passed: 14 promotions, three withdrawals, new #448\u2013477, 129/180 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top_hundred_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.01,
+      "output": "Top hundred and thirty passed: 25 promotions, one withdrawal, new #477\u2013506, 132/180 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top_one_twenty_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.98,
+      "output": "Top 120 and thirty passed: 22 promotions, two withdrawals, new #505\u2013534, 136/180 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_inviting_access_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.97,
+      "output": "Inviting access batch passed: 21 promotions, three withdrawals, new #532\u2013561, 137/180 forward probes; stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_familiar_discovery_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.95,
+      "output": "Familiar discovery batch passed: 14 promotions, five withdrawals, new #557\u2013586, 118/180 forward probes; stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top140_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.98,
+      "output": "Top 140 batch passed: 22 promotions, five withdrawals, new #582\u2013611, 126/180 forward probes; stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top160_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.98,
+      "output": "Top 160 batch passed: 24 promotions, two withdrawals, new #610\u2013639, 142/180 forward probes; stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_broad_access_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.02,
+      "output": "Broad access batch passed: 18 promotions, four withdrawals, new #636\u2013665, 141/180 forward probes; stable archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_partial_broad_review.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.22,
+      "output": "Partial broad review passed: 14 promotions, five withdrawals, eight unplayed retained, unchanged archive and saved progress.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_everyday_pool_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.08,
+      "output": "Everyday pool batch passed: seeded nominations, v3 opening replay, fresh identities, unchanged first 660 and archive prefix; new #661\u2013690.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_watched_bridges_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.13,
+      "output": "Watched bridges batch passed: current brief/seed/probe replay, 25 top-180 promotions, seven public withdrawals, new #684\u2013713, immutable archive prefix and memory-only saved-progress retention.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_onward_discovery_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.12,
+      "output": "Onward discovery batch passed: current brief/seed/probe replay, 22 top-180 promotions, four public withdrawals, new #710\u2013739, immutable archive prefix and memory-only saved-progress retention.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_broad_watch_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.18,
+      "output": "Broad watch batch passed: current brief/seed/probe replay, eight top-180 promotions, four public withdrawals, new #736\u2013765, immutable archive prefix and memory-only saved-progress retention.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_discovery_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.17,
+      "output": "Hybrid discovery batch passed: frozen brief/seed/probes, 33 top-200 promotions, seven withdrawals, new #740\u2013769, exact certificates, immutable archive and memory-only persistence.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_family_discovery_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.25,
+      "output": "Family discovery batch passed: frozen brief/seed/probes, 22 top-210 promotions, two withdrawals, new #768\u2013797, exact certificates, immutable archive and memory-only persistence.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_five_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.16,
+      "output": "December fifth batch passed: frozen brief/seed/probes, 25 top-230 promotions, three withdrawals, new #795\u2013824, exact certificates, immutable archive and memory-only persistence.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_six_thirty.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.15,
+      "output": "December sixth batch passed: frozen brief/seed/probes, 24 top-240 promotions, two withdrawals, new #823\u2013852, exact certificates, immutable archive and memory-only persistence.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_feedback.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.16,
+      "output": "Hole feedback passed: optional validated ratings, edit/unrate, exact hole/route/style identity, reload/export, stale merges, explicit restoration, reset isolation and retained bests.\nFeedback form passed: unrated defaults, stable local edits, escaped notes and hidden active-play controls.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_one_replacement.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.75,
+      "output": "Hole 1 replacement passed: TONGUE/CREDIT/SPILL, 4 ordinary forward openings, other 79 unchanged, old definitions and results preserved, public/admin agree.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_new_best_finish.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.13,
+      "output": "New-best celebration passed: lexicographic strokes/Cleverness, unrounded comparison, async report, route/version guards and quiet return views.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_tap_dogleg.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.83,
+      "output": "Tap dogleg passed: 177 real prefixes match authoritative submissions (44 available, 133 unavailable); probes are read-only, stage/finish/failure guards and one-shot target transition verified.\nCurrent fixed-waypoint hint agrees with authoritative play on all twenty current public safety routes.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_dogleg_strategy_bonus.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.72,
+      "output": "Dogleg strategy passed: bounded/graded quality-scaled bonus, conservative outgoing-credit deduction, ceilings/legs/one-stroke bonus preserved, idempotence, exact real incoming/outgoing controls, literal neutrality and durable-best rescoring without synthetic play.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_dogleg_continuation.mjs"
+      ],
+      "passed": true,
+      "seconds": 17.46,
+      "output": "Dogleg continuation passed: 62/65/78, exact shortcut vs lost finish, full recorded auto stroke, scoped strategy/elegance, saturation, literal/missing evidence, compact idempotence and historical v6 fallback.\nPadding controls passed: 32 deterministic strict insertions preserve the original route and do not gain an unearned advantage.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_incoming_dogleg_credit.mjs"
+      ],
+      "passed": true,
+      "seconds": 42.97,
+      "output": "Incoming dogleg credit passed: 107 frozen routes, 18 changed scores, 17 one-shot exemptions, 32 unchanged insertion controls, graded access, bonus overlap, ceilings, exact examples, full/compact idempotence and v7 evidence fallback.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_playable_vocabulary.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.42,
+      "output": "Playable vocabulary passed: exact twenty-word block, normalized inputs and endpoints, no shot/state changes, real browser client, unchanged vectors and historical replay.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_spelling_equivalence.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.72,
+      "output": "Spelling equivalence passed: 726 curated forms, 678 supported aliases; exact outcomes and hubs, entered spelling retained, all endpoints, no extra finishing stroke, no same-leg alias reuse, cross-leg reuse retained, old saves intact, plural/family distinctions untouched.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_spelling_cleverness.mjs"
+      ],
+      "passed": true,
+      "seconds": 16.14,
+      "output": "Spelling Cleverness passed: exact COLOR/COLOUR equality at 88 including unrounded score, I/S/E and canonical evidence; original 86/89 archived baselines retained before the isolated strategic bonus, cache identities separated and entered spelling retained in reports.\nAll 23 existing calibration scores are unchanged under shared spelling semantics.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_future_daily_proposals.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.73,
+      "output": "Future proposals passed: original 106 definitions unchanged; 29 unique all-Par-5 holes appended with valid vocabulary and nontrivial legs; unsupported JELLYBEAN excluded.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_daily_30.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.75,
+      "output": "Fresh schedule passed: 30 all-Par-5 holes, 90 unused distinct endpoints, original 135 unchanged, consecutive dates, direct-leg rejection and complete engine-verified routes.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_daily_50.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.76,
+      "output": "Fresh schedule passed: 50 all-Par-5 holes, 150 unused distinct endpoints, original 165 unchanged, consecutive dates, direct-leg rejection and complete engine-verified routes.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_discovery_daily_50.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.75,
+      "output": "Discovery batch passed: 50 all-Par-5 holes, 45 verified setup approaches, 50 complete current-rule routes, inaccessible direct legs, original 215 unchanged, historical batch preserved, 43 still playable in batch, later batches may append without changing this audit.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_daily_panel.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.12,
+      "output": "Personal cleverness panel passed: current scorer only, persisted/session reuse, stale response isolation, separate report persistence, safe text and no comparison-score UI.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_band_free.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.16,
+      "output": "Band-free passed: zero-to100 mapping, exact per-leg schedule/product, efficiency and component monotonicity, no golf-band input, sensible single-leg handling, 23 preserved upstream calibrations, both real FEATHER routes, UI/copy/persistence breakdown.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_relaxed_leg_factors.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.29,
+      "output": "Relaxed legs passed: exact schedule/tail, unchanged 1\u20132-stroke legs, monotonicity across 4,860 fixed-quality splits, bonus/ceiling/product preserved, 38 comparisons, HAMMOCK skippability, and idempotent current-v3 saved-score migration.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_vector_cleverness.mjs"
+      ],
+      "passed": true,
+      "seconds": 10.89,
+      "output": "Standalone vector scoring passed: 23 vector-only calibration routes, real Par3, exact unchanged harmonic operator, deterministic bounds, no state mutation, no dictionary/server scoring dependencies; 10169 ms.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_progressive.mjs"
+      ],
+      "passed": true,
+      "seconds": 3.03,
+      "output": "Progressive loading passed: small startup, exact reconstruction, concurrent foreground rows, slow-background independence, range fallback, corruption rejection, persistent cache, and waypoint scoring parity.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_progressive_recovery.mjs"
+      ],
+      "passed": true,
+      "seconds": 4.12,
+      "output": "Progressive recovery passed: cached HTTP failures, fresh reload, exact raw fallback, offline reuse, bounded total failure, HTTP/file diagnostics, retry after partial loading, corrupted cache eviction and unchanged vector identity.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_browser.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.81,
+      "output": "Browser scoring passed: 179 real-vector Python parity journeys, independent rule cases, and cosine checks.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_round_summary.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.19,
+      "output": "Round summary passed: five counted shots, successful route, miss/water breakdown, copied result, tee/lie/finished/busy label actions.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_log.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.24,
+      "output": "Flight log passed: all submissions, score parity, reload/resume, archived journeys, sharing, storage failure and corrupt-data recovery.\nReset passed: new-only exports, persistent recovery, preservation of new rounds, failure rollback, and unreadable-original recovery.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_map.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.51,
+      "output": "Map scale passed: semantic order, departure boundary and arrival zone centred on the cup and actual green boundary at phone and desktop widths.\nCrowded label placement passed at phone and desktop widths: no missing words, overlapping labels, or covered balls.\nCurved map passed: radial distance invariance, fixed anchors, bounded close lies, concentric indicator geometry and short fade with no interior fill.\nMiss labels passed: upper/lower clustered misses spread outwards regardless of attempt order.\nMARS regression passed: nearby CAMERA / INSPIRE labels stay local at high and low pin/tee positions, during play and after completion.\nStable labels passed: mobile/desktop redraws, active-ball changes, retries/ghosts, isolated collision avoidance and changed word anchors.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course_appearance.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.61,
+      "output": "Appearance passed: stable varied pins within requested ranges, organic green membership, rotated distance geometry, bounded words and immutable layouts.\nTerrain passed: stable tee/bunker/shore variation, one or two bunkers, lake beyond bottom edge and safe word lies.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_shot_motion.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.13,
+      "output": "Shot motion passed: ground-only putting, diminishing chip bounces, straight ground travel, exact endpoints, cup sink, attached shadow and immutable inputs.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_typing_layout.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.13,
+      "output": "Typing layout passed: no focus enlargement, uniform aspect ratio and bounded keyboard-space sizing across phone widths and crowded map heights.\nMobile anchor rollback passed: header navigation only, no page-top coordinator, no new keyboard transition state machine and unchanged desktop navigation.\nChrome keyboard baseline passed: layout/visual height mismatch, no premature entry, Done with retained focus and browser toolbar changes.\nCourse-card navigation passed: one smooth scroll with input locked until completion.\nCourse-card transition passed: fade out, replace hole, fade in, then enable input.\nTiny keyboard shortfalls preserve exact map width by tolerating at most 6px of bottom-padding shortfall; small screens retain uniform scaling and repeated fits do not oscillate.\nIntegrated mobile fit passed: exact resting width, input gap remains fixed through a two-pixel shortage, repeated visual-viewport callbacks stay stable, and the existing keyboard guard remains active.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_label_motion.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": "Label motion passed: synchronous first pose, backwards/forwards fill, clean completion/cancellation, unsupported fallback, and no animation for unchanged boxes.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_taps.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.1,
+      "output": "Word taps passed: generous label/dot targets, nearest-core overlap selection and scale-independent finger sizing.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_chip_range.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.78,
+      "output": "Chip range passed: actual shot boundaries across levels/breadths, stable guide, fixed/historical rules, immutable scoring and real POPCORN chip-in.\nReal second-shot feedback passed: short landing revealed, automatic finish and backward miss excluded.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_startup.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": "Startup passed: older rules start a fresh easier journey while logs remain archived; current rules resume unchanged.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_new_discoveries.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.7,
+      "output": "20 new discoveries passed: unique endpoints, legal legs, verified human-selected routes, seed loading, and no-op empty input.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course.mjs"
+      ],
+      "passed": true,
+      "seconds": 5.26,
+      "output": "New course passed: counted automatic finish, direct chip-ins, connected backtracking, reset water boundary, failed-word exclusion, persistence, half-precision scoring, expanded words, custom assessments.\nLoader passed: gzip integrity, persistent model reuse, invalid-hole state preservation, and exact legacy model on demand.\nOpening bridges passed: exhaustive real-engine comparison, exact listed strengths, custom settings, fixed mode, and direct hole-in-one rows.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_auto_finish.mjs"
+      ],
+      "passed": true,
+      "seconds": 2.5,
+      "output": "Range finish passed: real hub-adjusted legality, counted automatic chips/putts, misses and water excluded, saved-mode replay, log/skill/shortcut support and MARS camera finish.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_short_second_leg_finish.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.54,
+      "output": "Short second-leg finish passed: FIRE/PARK, unchanged CREAM/LETTUCE, ordinary contact, entry checks, long legs, guide, current/legacy restores, saved metadata and standalone scoring replay.\nBrowser retries passed: old lies adopt the relaxation on the next played shot, assumed prefixes remain intact, backtracking selections and tee retries preserve versioned restores.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_short_leg_recovery.mjs"
+      ],
+      "passed": true,
+      "seconds": 2.84,
+      "output": "Short-leg recovery C passed: ramp/contact/finish boundaries, initial-lie scope, 33/45 observed rejections, exact historical/active restores, suffix adoption, free retry selection, unchanged evidence and distinct cache keys.\nCombined Cleverness rebuilt the newly legal route with its saved recovery boundary and unchanged scorer identity.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_plural_rescue.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.61,
+      "output": "Plural rescue passed: S/ES, reverse suffix, hit/finish boundaries, unchanged successes, water, real DRUM, and saved replay.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_families.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.93,
+      "output": "Word families and rare vocabulary passed: bounded rescue, safe substitutions, saved-rule compatibility, unchanged old model data, lazy loading and real ABSEIL/BACTERIA.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_waypoint.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.33,
+      "output": "Waypoint trial: mandatory zone, target/baseline switch, no free shot, saved replay, full resets, 12 attempts, advisory par, stable mobile/desktop anchors, and three real routes passed.\nWaypoint browser client: final-leg chip boundary and finish check use restored leg state.\nWaypoint refinement: counted prefix retries, invalid retries, both dogleg directions, smaller green, front-only chip guide, and player routes passed.\nWaypoint retries: browser API and first-/third-shot prefixes preserve targets, count and replay.\nGreenside bunker recess passed in both orientations and viewports.\nAll twelve remaining waypoint tests have a successful route through the mandatory zone and reproducible saves.\nDistinct dogleg geometry, two-segment centre trace, and masked rough paths passed.\nFREESTYLE regression passed: high opening cosine reaches and displays inside the waypoint.\nCart path clearance passed for both doglegs, viewport widths and terrain phases.\nUnified green/sand collar and non-touching surfaces passed at both widths and directions.\nLAPS / HEALTH / SPIN: forward chip landing, matching flight preview, reused words and unused waypoint word passed.\nWaypoint auto-finish: correct final similarity, chip/putt choice, counted stroke, two-stroke albatross and historical replay passed.\nRepeated cross-leg words keep distinct anchors, label identities and retry prefixes on both viewports.\nSponge regression passed: fixed destination membership, honest weak-hit ghosts, stable named dogleg, and no obstacle teleport on hidden backward shots.\nStable lies passed: identical weak/successful intended waypoint positions, legacy event inference, hidden measurements, retry-scene motion guard and unified ghost cache version.\nFirst-leg flag passed: ordinary legal setup, mandatory dogleg, distinct first/second-leg lies, fixed flag landmark, reuse and saved replay.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_waypoint_contact_geometry.mjs"
+      ],
+      "passed": true,
+      "seconds": 2.39,
+      "output": "Waypoint contact geometry passed: exact TALENT miss/arrival coordinates, fixed first-leg destination for plural/family rescue, full-distance contact and hub checks, no backward rescue, old-save replay, prefix-safe live adoption/retry, cache separation and unchanged second-leg PHOTO finish.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_strong_dogleg_finish.mjs"
+      ],
+      "passed": true,
+      "seconds": 2.09,
+      "output": "Strong dogleg finish passed: 0.32 boundary, SAME stops, explicit flag blocked without stroke, SIMILAR backwards finishing exception, ordinary/weak/backward safeguards, stable one-third-or-farther landing, separate auto stroke, legacy/prefix/retry/cache compatibility and live vector scoring.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_waypoint_assessment.mjs"
+      ],
+      "passed": true,
+      "seconds": 3.58,
+      "output": "Waypoint assessment passed: direct-leg rejection, atomic creation, bounded exact routes, par 4/5, and worker fallback (2453 ms).\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_headwind.mjs"
+      ],
+      "passed": true,
+      "seconds": 2.42,
+      "output": "Headwind passed: fixed normalised projection, source isolation, symmetric geometry, separate variants, exact replay, exhaustive bridge legality, skill, shortcuts and scorecard persistence.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_model.mjs"
+      ],
+      "passed": true,
+      "seconds": 6.37,
+      "output": "Word models passed: lazy loading, current integrity, 59 ABTT bridges, excluded vague words, scoring, chip range, skill, shortcuts, headwind composition and scorecard replay.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_local_scaling.mjs"
+      ],
+      "passed": true,
+      "seconds": 7.87,
+      "output": "LS15: frozen formula/counts on ten holes, exhaustive engine parity, shared vectors, lazy data, replay, skill, shortcuts and logs passed.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_daily_discoveries.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.69,
+      "output": "18 daily discoveries passed: six of each par, current-model routes, direct-leg rejection and source/bank/schedule agreement.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course_dialog.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": "Course dialogs passed: neutral heading focus, no automatic button focus, shared background lock, stacked modal handover and exact scroll restoration.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_tour_course.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.72,
+      "output": "Daily Tours passed: five fresh daily holes, unlimited engine/retry attempts, exact 24/25 and 49/50 boundaries, no-cost previews, course totals, immutable snapshots, defaults, UTC rollover, stale tabs, practice exclusion, ranking and real-model eagle scoring.\nTour schedule passed: non-repeating practice-safe layouts and immutable daily assignments on future append.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_competitive_course.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.15,
+      "output": "Competitive/Social passed: 25/26 boundary, no-cost previews, sticky day category, unlimited Social improvements, final-score snapshots, independent mode storage, UTC rollover, submission lock, official-only leaderboard and hypothetical tie ranking.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_analysis.mjs"
+      ],
+      "passed": true,
+      "seconds": 2.9,
+      "output": "Semantic analysis passed: strict local ranks, continuous symmetric split, ties/empty/weak signals, endpoint roles, repeated word positions, cached deterministic 100-NN, exact dogleg alternatives, escaped UI and immutable game state.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_journey.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.5,
+      "output": "Semantic journey passed: exact signed setup gain, short/long return loops, synonym controls, objective-aware dogleg protection, zero-progress suppression, ROBOT/CHAOTIC/SPIRAL, deterministic real-route diagnostics and unchanged game state.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness.mjs"
+      ],
+      "passed": true,
+      "seconds": 3.57,
+      "output": "Cleverness v2 passed: all 13 supplied routes, first-word pivots, necessary setups, exact margins, multiple-removal proof, bounded multiword compression, recalculated dogleg baselines, lexical evidence/false-positive controls, complete vs tiny candidate pools, immutable/cached state and no stroke-count creativity factor.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_panel.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.22,
+      "output": "Cleverness panel passed: cache identity, lexical version identity, escaped findings, stale/hidden reports, specific error details, immutable in-flight snapshots, retryable errors and no game/viewport mutations.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_worker.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.27,
+      "output": "Cleverness worker passed: real worker protocol, shared v1 neighbourhoods, async module loading, daily allowance identity, deterministic independent evaluation and unchanged game state.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_association.mjs"
+      ],
+      "passed": true,
+      "seconds": 6.26,
+      "output": "Association V3: 13 exact routes, full-vocabulary midranks, threshold sensitivity, verified sources, lexical discounts, bounded real-engine substitutions, changed dogleg baselines, deterministic caching and immutable gameplay.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_association_panel.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.24,
+      "output": "Association panel: lazy request, escaped output, stale responses, source snapshots, hidden/cached reports and retryable errors.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_association_worker.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.31,
+      "output": "Association worker: real lazy module protocol, structured-clone-safe proofs, V2 reuse, exact route identity and unchanged saved state.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v4.mjs"
+      ],
+      "passed": true,
+      "seconds": 8.05,
+      "output": "V4 passed: every profile/geometry/label checksum, 13 routes, real setup and dogleg proofs, endpoint exclusion, full-vocabulary-only WordNet, no targeted import path, model/profile guards, bounded lazy loads, retry and verified raw fallback.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v4_panel.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.25,
+      "output": "V4 panel passed: lazy request, source-neutral explanations, caches, stale/hidden reports, safe text and retryable errors.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v4_worker.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.54,
+      "output": "V4 worker passed: lazy async profile loading, metadata identity, structured-clone-safe report, V2 reuse and no game mutation.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v5.mjs"
+      ],
+      "passed": true,
+      "seconds": 9.55,
+      "output": "V5: 19 exact routes, V4 reuse, deterministic evidence, no mutation, source isolation, nested alternative controls and weak/one-sided/same-context failures passed.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v5_panel.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.26,
+      "output": "V5 panel passed: lazy request, source-neutral explanations, caches, stale/hidden reports, safe text and retryable errors.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v5_worker.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.58,
+      "output": "V5 worker passed: lazy async profile loading, metadata identity, structured-clone-safe report, V2 reuse and no game mutation.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_solution_landscape.mjs"
+      ],
+      "passed": true,
+      "seconds": 7.6,
+      "output": "Landscape: exhaustive small oracle, all 4,952 real accepted routes replayed independently, automatic-finish stopping, deterministic cells, bounds and out-of-scope player controls passed.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_panel.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.19,
+      "output": "Semantic panel passed: stale completion suppression, hidden-card safety, report caching, retryable offline failures and route/model identity checks.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_rolling_course.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.25,
+      "output": "Rolling nine passed: stable rotation, UTC bonuses, refresh/clock protection, daily snapshots, defaults, practice eligibility, storage isolation and engine allowance preservation.\nRolling locks passed: stale-tab submission protection and final live-attempt continuation.\nRolling UI guards passed: competitive exhaustion pauses instead of entering practice; retired practice stays available.\nBalanced schedule passed: all 131 dates stay par 35\u201336, no adjacent par 3, exact daily rotation, immutable IDs/pars, append-only curation and preserved historical submissions.\nLocked review passed: recorded route restoration, unplayed default review, practice CTA and immutable submitted scores.\nThree daily arrivals passed: six-day new release, exact three-in/three-out, daily par 35\u201336, old queue order, saved submissions/routes and once-daily bonuses.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_actions.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.19,
+      "output": "Result actions passed: exhausted-course retry from an old best, tee restart without keyboard, immutable score, correct footer and isolated page-top navigation.\nCompletion scrolling passed: mobile win goes to page top; ordinary shots and desktop submissions do not.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_map_retry.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": "Results map retry passed: tap uses Try Again; scroll, cancelled touch and busy state do not restart; normal word selection stays intact.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_review.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.12,
+      "output": "Trophy results review passed: saved best on map, current lie/input/retry preview/notices/attempt count preserved, no modal and ordinary results still retry.\nLie return feedback passed: explicit navigation restores the lie but dismisses the previous dogleg announcement.\nNavigation results passed: completed holes show saved results, untouched tee replays show results, and active reattempts resume their existing lie.\nSaved route reference passed: empty export log and tee replay show tappable best lies without replacing a new route or selected retry.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cubic_stretch.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.2,
+      "output": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 (index) \u2502 raw \u2502 stretched \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0       \u2502 40  \u2502 30.204    \u2502\n\u2502 1       \u2502 50  \u2502 39.796    \u2502\n\u2502 2       \u2502 60  \u2502 52.653    \u2502\n\u2502 3       \u2502 70  \u2502 70        \u2502\n\u2502 4       \u2502 80  \u2502 84.444    \u2502\n\u2502 5       \u2502 90  \u2502 92.222    \u2502\n\u2502 6       \u2502 95  \u2502 95.694    \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\nCubic stretch passed: fixed endpoints/pivot, central slope 2, strict ranking, transformed ceiling, unchanged raw factors/bonus, 38 v4 controls, final-only rounding and idempotence.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_durable_results.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.16,
+      "output": "Durable results passed: export reset/reload preserves best route state, new batch stays clean, legacy reconstruction checks exact route/strokes, and stored score/average migration is idempotent.\nResults presentation passed: fresh-attempt score stays distinct from best route, return review omits fresh details, and retained routes stay out of cleared exports.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_completed_map_frame.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.13,
+      "output": "Completed map passed: fixed 200/320px frames, balanced padding, route fit and undistorted viewBox across 32 layouts; trophy visibility, touch sequencing, safe route text and one heading per card.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_map_camera.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": "Quick results camera passed: matched 260ms composited transforms, aligned SVG/scenery throughout, no per-frame SVG writes, single transition, cleanup, cancellation and reduced-motion/fallback support.\nZoomed-out scenery coverage passed: padded horizontal and vertical bounds, unchanged scale/alignment and normal-view restoration.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_how_to_play.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.67,
+      "output": "How to play passed: production-engine hit/miss examples, target connection controlled, labelled diagrams, current rules and removed retry bubble.\nThree production-engine PEN examples and four-step help content passed; no decorative ball or interactive retry controls.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_overlay_presentation.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.12,
+      "output": "Overlay presentation passed: bounded scene lift, readable top clearance, backdrop/input isolation, card/frame isolation, and preserved page-top navigation.\nBackdrop dismissal passed: no pointer or click bubbles through to a previous lie.\nGuidance help passed: consumed pointer focus, one open per tap, keyboard access and no in-flight interruption.\nResult context and card sizing passed: latest-result moment, compact return review, no unnecessary expansion and bounded tall cards.\nResult review title passed: centred hole/par title on return, fresh latest-stroke heading preserved.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bag_play.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.2,
+      "output": "Entry reminders passed: mobile phases, independent desktop context, preserved feedback, one-time practice introduction and reload persistence.\nBag cards passed: recorded best-route selection, practice isolation, and no-op Return to tee at the tee.\nSession retry hint passed: first selection only, with reload persistence.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_stroke_play.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.29,
+      "output": "Stroke play passed: per-par limits, final-shot feedback, immediate misses, curated eagles (31 route fixtures), exact replay, reversible prefix retries, unchanged green width and smooth flight-to-roll motion.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_success_mode.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.2,
+      "output": "Success mode: par/birdie, automatic stroke budget, early failure, replay, attempts, complete scorecard history and legacy rounds passed.\nImmediate-retry rules: first miss, water penalty, unknown/current-word exceptions and deterministic versioned replay passed.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course_round.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.16,
+      "output": "Course scoring passed: mixed pars, 10/15/20 limits, eagles, capped failed attempts, saved best, earlier-attempt tie break, early next hole, reload, ranking metadata and preserved historical scores.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_practice_scorecard.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": "Practice scorecard passed: best per hole, unique retries, capped misses, final targets, recent-five limit and course separation.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_attempt_ghosts.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.16,
+      "output": "Previous labels passed: latest attempt only, visible words retained, hidden misses excluded, no path/marker data, shared projection and optional packing.\nDogleg retry passed: first-leg selections restore the zone with or without keyboard focus; an actual played target returns its original lie, with separate leg identities.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_play_feedback.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": "Feedback passed: forward/near/backward classification, raw relative threshold, exact copy and uncharged input errors.\nShort-shot reveal criteria and approved per-hole blocklist copy passed.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hubs.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.63,
+      "output": "Hub rules passed: quantized model integrity, historical replay, weak hub bridges filtered, four opening greens retained, bridge/skill parity, modest distance scaling, and chip-in independence from move/miss counts.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hub_warning.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": "Endpoint warnings passed: independent fields, normalization, broad/very broad labels, unknown/blank clearing, and advisory copy.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_skill.mjs"
+      ],
+      "passed": true,
+      "seconds": 3.88,
+      "output": "Real vectors: EVOLVE route 804; EVOLVED green 1000.\nSkill passed: near-miss severity, useful/harmful backtracks, loop resistance, automatic-finish exclusion, immutability, persistence/export, real-vector route comparison, exhaustive onward-option parity and legal alternatives.\nSkill v2 calibration passed: 5-shot SCOLD route 396; controlled 20-shot retry 84; 30-shot retry 55; no floor and no gameplay changes.\nPath skill isolation passed: earlier misses/penalties and retry number do not affect the final successful path.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_skill_connections.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.21,
+      "output": "Skill connection tests passed: strong 1000, balanced 857, unbalanced 769, marginal 615; useful weak-contact small setup 1000 equals strong-contact setup 1000.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_specificity.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.2,
+      "output": "Specificity passed: same two-shot count, vague green 909, precise approach/chip 1000; free setups, directional breadth, missed/hole-word exemptions, immutable gameplay and retained feedback.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_route_review.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.7,
+      "output": "Route review passed: independent omissions, whole-route replay, water/revisit history, duplicate occurrences, misses preserved, automatic finishes, hub rules, stale results and real vectors.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bridge_feedback.mjs"
+      ],
+      "passed": true,
+      "seconds": 1.13,
+      "output": "Bridge feedback passed: exact settings/model and margins, duplicate flags, notes, undo, preview persistence, played-green comparison, spoiler chronology, reset/recovery merge, cutoff separation, and storage failure.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_skill_feedback.mjs"
+      ],
+      "passed": true,
+      "seconds": 0.14,
+      "output": "Skill feedback passed: saved ratings/notes, changing and clearing, assessment snapshots, model/version isolation, JSON/copy exports, reset/recovery, and storage failure.\n"
+    }
+  ]
+}

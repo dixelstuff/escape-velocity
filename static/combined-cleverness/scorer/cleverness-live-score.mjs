@@ -1,8 +1,8 @@
-import {applyDoglegContinuation,CONTINUATION_VERSION} from './dogleg-continuation.mjs?v=pair-arrival-v1';
-import {applyDoglegStrategyBonus} from './dogleg-strategy-bonus.mjs?v=pair-arrival-v1';
+import {applyDoglegContinuation,CONTINUATION_VERSION} from './dogleg-continuation.mjs?v=reviewed497-recovery-v2';
+import {applyDoglegStrategyBonus} from './dogleg-strategy-bonus.mjs?v=reviewed497-recovery-v2';
 import {stretchBandFree} from '../../score-stretch.mjs?v=combined-cleverness-v1';
-import {FINISHING_ROLE_VERSION} from '../../finishing-role.mjs?v=pair-arrival-v1';
-import {applyIncomingDoglegCredit} from './incoming-dogleg-credit.mjs?v=pair-arrival-v1';
+import {FINISHING_ROLE_VERSION} from '../../finishing-role.mjs?v=reviewed497-recovery-v2';
+import {applyIncomingDoglegCredit} from './incoming-dogleg-credit.mjs?v=reviewed497-recovery-v2';
 /** Apply live-only opportunity/bonus settings; preserve historical comparison diagnostics. */
 import {bandFreeScore} from './vector-cleverness/band-free.mjs?v=combined-cleverness-v1';
 import {OPPORTUNITY_RATE,BAND_FREE_VERSION,INCOMING_BAND_FREE_VERSION,CONTINUATION_BAND_FREE_VERSION,PREVIOUS_BAND_FREE_VERSION,LEGACY_BAND_FREE_VERSION} from '../../cleverness-score-config.mjs?v=combined-cleverness-v1';
