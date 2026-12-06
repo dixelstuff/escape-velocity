@@ -1,0 +1,14 @@
+[
+  {
+    "mutation": "surrogate",
+    "expectedFailure": true,
+    "exit": 1,
+    "assertion": " [ERR_ASSERTION]: MONEY\u2013BOX must be rejected from the actual Game event"
+  },
+  {
+    "mutation": "omit-followup",
+    "expectedFailure": true,
+    "exit": 1,
+    "assertion": " [ERR_ASSERTION]: ROOF\u2013TILES\u2013PATTERN must fail the bounded check"
+  }
+]
