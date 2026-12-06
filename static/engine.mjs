@@ -1,5 +1,6 @@
 import {arrivalSettings,newArrivalRule,arrivalEvidence} from './arrival-pairs.mjs?v=pair-arrival-v1';
 import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,shortLegRecoveryEvidence} from './short-leg-recovery.mjs?v=reviewed497-recovery-v2';
+import {flagContactCurveSettings,newFlagContactCurve,flagContactCurveEligible,flagContactReduction} from './flag-contact-curve.mjs?v=gentle-flag-contact-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from './vocabulary-release.mjs?v=vocabulary-expansion-v1';
 import {bunkerSettings,bunkerCatch,bunkerActive} from './semantic-bunker.mjs?v=hybrid-arrival-v2';
 import {checkLiveVocabulary,isBlockedPlayWord} from './playable-vocabulary.mjs?v=blocked-connectors-v1';
@@ -12,7 +13,7 @@ import { chipRange } from './chip-range.mjs?v=cubic-results-v1';
 import { endpointHubs } from './hub-warning.mjs?v=golf-v189';
 import {withWordModel} from './word-model.mjs?v=golf-v189';
 import {localScalingModel} from './local-scaling.mjs?v=golf-v189';
-import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=pair-arrival-v1';
+import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=gentle-flag-contact-v1';
 import {successSettings,parUnreachable,challengeFailure} from './success-mode.mjs?v=personal-daily-v1';
 import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=contact-floor18-v1';
 /** GloVe cosine scoring, independent of the map and animations. */
@@ -111,6 +112,8 @@ export class Game {
     }
     this.pair_arrival=arrivalSettings(options.pair_arrival);
     this.short_leg_recovery=shortLegRecoverySettings(options.short_leg_recovery);
+    this.flag_contact_curve=flagContactCurveSettings(options.flag_contact_curve);
+    if(this.flag_contact_curve&&!flagContactCurveEligible({...this,challenge:options.challenge}))throw Error('Flag contact curve requires standard Par 5 dogleg rules.');
     if(this.short_leg_recovery&&!shortLegRecoveryEligible({...this,challenge:options.challenge}))throw Error('Short-leg recovery requires standard Par 5 dogleg rules.');
     if(this.pair_arrival&&!standardContactEligible(this))throw Error('Pair arrival requires standard dogleg rules.');
     this.no_direct_completion=options.no_direct_completion??(standardContactEligible(this)&&(options.challenge?.par??5)===5&&!Array.isArray(options.history));
@@ -144,10 +147,16 @@ export class Game {
     }
     return launch;
   }
+  /** Submitted shots alone receive the saved curve; finishing stays ordinary. */
+  submittedRequirement(origin,word,current=this.e.cosine(origin,this.target),destination=this.e.cosine(word,this.target)){
+    const launch=this.requirement(origin,word,current,destination);
+    const reduction=flagContactReduction(this,launch,current,destination);
+    return reduction?{...launch,required:launch.required-reduction}:launch;
+  }
   /** Direct submitted-contact estimate for bounded assessment filters; exact
    * legality (including rescue and fixed destination) still uses pluralShot. */
   contactRequirement(origin,word,current=undefined,destination=undefined){
-    const launch=this.requirement(origin,word,current,destination);
+    const launch=this.submittedRequirement(origin,word,current,destination);
     const version=activeContactVersion(this.contact_adjustment,this.history.length);
     if(!version)return launch;
     const terms=contactAdjustmentTerms(this.e,origin,word,this.target,7,version,this);
@@ -225,7 +234,7 @@ export class Game {
   }
   shotResult(word,displayWord=word) {
     const launch=this.e.cosine(this.current,word),{destination,destination_word}=this.waypointDestination(word);
-    const ordinary=this.requirement(this.current,word,undefined,destination);
+    const ordinary=this.submittedRequirement(this.current,word,undefined,destination);
     // Only submitted contact changes. Finishing calls to requirement() stay ordinary.
     const terms=this._contactAdjustment;
     const {trip_fraction,hub_surcharge}=ordinary,contact=submittedContact(launch,ordinary.required,terms),{required}=contact;
@@ -339,7 +348,7 @@ export class Game {
     if(this.spelling_equivalence&&this.history.some(h=>h.success&&h.stage===this.stage&&h.word!==word&&this.sameWord(h.word,word)))throw Error('That spelling is the same word already played on this leg. Try another word.');
     const result=this.pluralShot(word);
     const hitRequired=this.bunker_hit_only_after!=null&&this.history.length>=this.bunker_hit_only_after;
-    const caught=this.waypoint&&bunkerActive(this.semantic_bunker,this.stage)&&(!hitRequired||result.success)?bunkerCatch(this.semantic_bunker,word,this.bunkerModel):null;
+    const caught=bunkerActive(this.semantic_bunker,this.stage)&&(!hitRequired||result.success)?bunkerCatch(this.semantic_bunker,word,this.bunkerModel):null;
     if(caught)Object.assign(result,{success:false,won:false,outcome:'miss',bunker:caught});
     const {success,destination,inside,backtrack}=result;
     if(success&&result.won&&(this.deferredDoglegFollowup()||result.short_leg_finish_recovery))result.dogleg_finish_followup=true;
@@ -379,6 +388,7 @@ export class Game {
       ...(this.spelling_equivalence?{spelling_equivalence:this.spelling_equivalence}:{}),
       ...(this.pair_arrival?{pair_arrival:arrivalSettings(this.pair_arrival)}:{}),
       ...(this.short_leg_recovery?{short_leg_recovery:shortLegRecoverySettings(this.short_leg_recovery)}:{}),
+      ...(this.flag_contact_curve?{flag_contact_curve:flagContactCurveSettings(this.flag_contact_curve)}:{}),
       ...(this.no_direct_completion?{no_direct_completion:true,no_direct_completion_version:'no-direct-completion-v1',no_direct_completion_after:this.no_direct_completion_after}:{}),
       ...(this.contact_adjustment?{contact_adjustment:contactAdjustmentSettings(this.contact_adjustment)}:{}),
       ...(this.abandoned?{abandoned:true}:{}),
@@ -491,7 +501,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     if(!loader)return;
     if((value?.state??value)?.headwind){await loader.whenComplete();return;}
     const needed=[];
-    function visit(v,key='word'){if(typeof v==='string'){if(['word','start','current','target','final_target','origin','scoring_word','contact_word','destination_word','route'].includes(key))needed.push(...variants(v));}else if(Array.isArray(v))v.forEach(item=>visit(item,key));else if(v&&typeof v==='object')for(const [k,item] of Object.entries(v))visit(item,k);}
+    function visit(v,key='word'){if(typeof v==='string'){if(['word','start','current','target','final_target','origin','scoring_word','contact_word','destination_word','route','words'].includes(key))needed.push(...variants(v));}else if(Array.isArray(v))v.forEach(item=>visit(item,key));else if(v&&typeof v==='object')for(const [k,item] of Object.entries(v))visit(item,k);}
     visit(value);await loader.ensureWords(needed);
   }
   function probe(saved){return Object.assign(Object.create(Game.prototype),saved,{bunkerModel:saved.spelling_equivalence?spellingResolver(embeddings).model:embeddings,e:withHeadwind(withWordModel(embeddings,saved.word_model),saved.headwind),modern:['golf-distance-v2','golf-fixed-v2','golf-distance-v3','golf-fixed-v3'].includes(saved.rules)});}
@@ -542,17 +552,17 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     await loader?.whenComplete();
     const model=await ensureModel((body.state??body).word_model);
     if(typeof Worker==='undefined'){
-      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=reviewed497-recovery-v2')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
-      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=reviewed497-recovery-v2')).assessWaypointHole(model,body);
-      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=reviewed497-recovery-v2')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=reviewed497-recovery-v2')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=reviewed497-recovery-v2')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=reviewed497-recovery-v2')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
-      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=reviewed497-recovery-v2')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=reviewed497-recovery-v2')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=reviewed497-recovery-v2')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
-      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=reviewed497-recovery-v2')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=reviewed497-recovery-v2')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
-      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=reviewed497-recovery-v2')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
-      if(operation==='skill')return new (await import('./skill.mjs?v=reviewed497-recovery-v2')).SkillAnalyser(model).analyse(body.state);
-      return (await import('./assessment.mjs?v=reviewed497-recovery-v2')).assessHole(model,body);
+      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=gentle-flag-contact-v1')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
+      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=gentle-flag-contact-v1')).assessWaypointHole(model,body);
+      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=gentle-flag-contact-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=gentle-flag-contact-v1')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=gentle-flag-contact-v1')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=gentle-flag-contact-v1')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
+      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=gentle-flag-contact-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=gentle-flag-contact-v1')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=gentle-flag-contact-v1')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
+      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=gentle-flag-contact-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=gentle-flag-contact-v1')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
+      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=gentle-flag-contact-v1')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
+      if(operation==='skill')return new (await import('./skill.mjs?v=gentle-flag-contact-v1')).SkillAnalyser(model).analyse(body.state);
+      return (await import('./assessment.mjs?v=gentle-flag-contact-v1')).assessHole(model,body);
     }
     if(!worker){
-      worker=new Worker(new URL('./assessment-worker.mjs?v=reviewed497-recovery-v2',import.meta.url),{type:'module'});
+      worker=new Worker(new URL('./assessment-worker.mjs?v=gentle-flag-contact-v1',import.meta.url),{type:'module'});
       worker.onmessage=({data})=>{const p=pending.get(data.id);if(!p)return;pending.delete(data.id);data.error?p.reject(Error(data.error)):p.resolve(data.result);};
       worker.onerror=()=>{for(const p of pending.values())p.reject(Error('Hole assessment could not load. You can still choose a hole.'));pending.clear();worker.terminate();worker=null;workerModels.clear();};
 
@@ -566,7 +576,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     if(path==='display'){const saved=body.state;game=null;return {state:structuredClone(saved)};}
     if(path==='breadth')return endpointHubs(embeddings,body);
     await ensureModel((body.state??body).word_model);
-    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=reviewed497-recovery-v2')).reviewRoute(embeddings,body.state);}
+    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=gentle-flag-contact-v1')).reviewRoute(embeddings,body.state);}
     if(path==='hybrid-eligibility'||path==='hybrid-legacy-eligibility')return assess(body,path);
     if(path==='assess'||path==='assess-waypoint'||path==='skill'||path==='semantic-analysis'||path==='cleverness-analysis'||path==='association-analysis'||path==='cleverness-v4'||path==='cleverness-v5'||path==='cleverness-vector'||path==='cleverness-warm')return assess(body,path);
     if(!['assess','skill'].includes(path))await prepare(path==='submit'?{...game?.state(),word:body.word}:body);
@@ -590,6 +600,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       const settings={...body,...(body.waypoint?{dogleg_finish_rule:body.dogleg_finish_rule??{version:DOGLEG_FINISH_RULE,after:0}}:{})};
       if(standardContactEligible({...settings,rules:settings.rules??'golf-distance-v3'})){settings.contact_adjustment=newContactRule(0);settings.pair_arrival=newArrivalRule(0);settings.no_direct_completion=true;settings.no_direct_completion_after=0;}
       if(shortLegRecoveryEligible({...settings,rules:settings.rules??'golf-distance-v3'}))settings.short_leg_recovery=newShortLegRecovery(0);
+      if(flagContactCurveEligible({...settings,rules:settings.rules??'golf-distance-v3'}))settings.flag_contact_curve=newFlagContactCurve(0);
       const candidate=new Game(embeddings,body.start,body.target,body.threshold,settings);
       if(body.validate_direct){
         const check=new Game(embeddings,body.start,body.target,body.threshold,body);
@@ -625,12 +636,14 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       const adoptArrival=standardContactEligible(game)&&(!game.pair_arrival||game.history.length<game.pair_arrival.after);
       const adoptDirect=standardContactEligible(game)&&(game.challenge?.par??5)===5&&(!game.no_direct_completion||game.history.length<game.no_direct_completion_after);
       const adoptRecovery=shortLegRecoveryEligible(game)&&(!game.short_leg_recovery||game.history.length<game.short_leg_recovery.after);
-      const adopt=adoptRecovery||adoptArrival||adoptDirect||adoptContact||game.waypoint&&(!game.dogleg_finish_rule||game.stage===0&&!game.waypoint_rescue||game.semantic_bunker&&game.bunker_hit_only_after==null);
+      const adoptCurve=flagContactCurveEligible(game)&&(!game.flag_contact_curve||game.history.length<game.flag_contact_curve.after);
+      const adopt=adoptCurve||adoptRecovery||adoptArrival||adoptDirect||adoptContact||game.waypoint&&(!game.dogleg_finish_rule||game.stage===0&&!game.waypoint_rescue||game.semantic_bunker&&game.bunker_hit_only_after==null);
       const candidate=adopt?Object.assign(Object.create(Game.prototype),game,{...(game.semantic_bunker&&game.bunker_hit_only_after==null?{bunker_hit_only_after:game.history.length}:{}),history:game.history.slice(),route:game.route.slice(),automatic_shots:game.automatic_shots.slice(),dogleg_finish_rule:game.dogleg_finish_rule??{version:DOGLEG_FINISH_RULE,after:game.history.length},...(game.stage===0&&!game.waypoint_rescue?{waypoint_rescue:{version:WAYPOINT_RESCUE_GEOMETRY,after:game.history.length}}:{})}):game;
       if(adoptArrival)candidate.pair_arrival=newArrivalRule(game.history.length);
       if(adoptDirect){candidate.no_direct_completion=true;candidate.no_direct_completion_after=game.history.length;}
       if(adoptContact)candidate.contact_adjustment=newContactRule(game.history.length,game.contact_adjustment);
       if(adoptRecovery)candidate.short_leg_recovery=newShortLegRecovery(game.history.length);
+      if(adoptCurve)candidate.flag_contact_curve=newFlagContactCurve(game.history.length);
       const event=candidate.submit(body.word);game=candidate;return {event,state:game.state()};
     }
     throw Error('Unknown game operation.');

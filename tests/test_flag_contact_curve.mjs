@@ -1,0 +1,50 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {Game,restoreGame,createBrowserClient} from '../static/engine.mjs';
+import {flagContactCurveEligible,flagContactCurveSettings,newFlagContactCurve} from '../static/flag-contact-curve.mjs';
+import {loadResearchModel,researchSettings} from '../scripts/cleverness-research-utils.mjs';
+import {semanticRouteKey} from '../static/semantic-analysis.mjs';
+import {playtestHoleKey} from '../static/cleverness-playtest-data.mjs';
+import {activeClevernessKey,scoreVersionFor,matchesClevernessReport} from '../static/active-cleverness.mjs';
+import {CombinedClevernessAnalyser} from '../static/combined-cleverness/index.mjs';
+const rule=newFlagContactCurve(0),close=(a,b)=>assert.ok(Math.abs(a-b)<1e-12,`${a} != ${b}`);
+assert.throws(()=>newFlagContactCurve(-1));assert.throws(()=>flagContactCurveSettings({version:'other',after:0}));assert.throws(()=>newFlagContactCurve(.5));
+const model={index:new Map(['tee','dogleg','landing','finish','short','back','flag'].map((w,i)=>[w,i])),hub:()=>0,cosine(a,b){if(a===b)return 1;return ({'landing|tee':.8,'dogleg|landing':.3,'flag|landing':.05,'finish|landing':.211,'finish|flag':.4,'landing|short':.6,'flag|short':.15,'back|landing':.6,'back|flag':.04})[[a,b].sort().join('|')]??.05;}};
+const settings={...researchSettings('tee','dogleg','flag'),plural_rescue:false,family_rescue:false,dogleg_finish_rule:{version:'hybrid-arrival-v2',threshold:.4,after:0}};
+const game=(extra={})=>new Game(model,'tee','flag',.27,{...settings,...extra});
+const old=game(),live=game({flag_contact_curve:rule});
+assert.equal(old.state().flag_contact_curve,undefined,'Offline games do not silently adopt');
+assert.deepEqual(old.submit('landing'),live.submit('landing'),'First leg is exactly unchanged');
+for(const f of [0,.25,.5,.65,.75,1]){
+ const c=.05,d=c+f*.22,l=live.requirement('landing','finish',c,d),s=live.submittedRequirement('landing','finish',c,d);
+ close(l.required-s.required,.12*Math.max(0,f-.65)*.125);
+}
+close(live.submittedRequirement('landing','finish').required,.20975);
+close(live.contactRequirement('landing','finish').required,.20975,'Assessment uses the submitted curve');
+assert.deepEqual(live.finishRequirement('finish'),old.finishRequirement('finish'),'Automatic finishing stays ordinary');
+assert.deepEqual(live.shotResult('short'),old.shotResult('short'),'Small setup cost unchanged');
+assert.deepEqual(live.shotResult('back'),old.shotResult('back'),'Backward shots unchanged');
+assert.equal(old.submit('finish').success,false);const event=live.submit('finish');assert.equal(event.won,true);assert.equal(live.automatic_shots.length,1);assert.equal(live.state().attempts,3);assert.deepEqual(restoreGame(model,live.state()).state(),live.state());
+const deferred=game({flag_contact_curve:newFlagContactCurve(2)});deferred.submit('landing');assert.equal(deferred.submit('finish').success,false);assert.deepEqual(restoreGame(model,deferred.state()).state(),deferred.state());const active=game({flag_contact_curve:newFlagContactCurve(1)});active.submit('landing');assert.equal(active.submit('finish').won,true,'Activation applies only at saved boundary');
+const state=live.state(),without={...state};delete without.flag_contact_curve;
+assert.notEqual(semanticRouteKey(state),semanticRouteKey(without));assert.notEqual(playtestHoleKey(state),playtestHoleKey(without));assert.notEqual(activeClevernessKey(state,'model'),activeClevernessKey(without,'model'));assert.equal(scoreVersionFor(state),scoreVersionFor(without));
+for(const extra of [{headwind:{}},{bunker_experiment:true},{word_model:'alternate'},{challenge:{version:'stroke-play-v1',par:3}},{mode:'fixed'},{waypoint:null}])assert.equal(flagContactCurveEligible({...settings,rules:'golf-distance-v3',...extra}),false);
+const hubbed=game({flag_contact_curve:rule});hubbed.submit('landing');hubbed.e={...hubbed.e,hub:()=>1};const ordinary=hubbed.requirement('landing','finish'),submitted=hubbed.submittedRequirement('landing','finish');assert.equal(submitted.hub_surcharge,ordinary.hub_surcharge);close(ordinary.required-submitted.required,.00525);
+// A real missed finish, from the reviewed source export, with exact old prefix.
+const {e,config}=loadResearchModel(),fixture=JSON.parse(fs.readFileSync('tests/fixtures/gentle-flag-contact.json')),saved=fixture.state,s=saved,at=saved.history.length;
+globalThis.caches=undefined;globalThis.fetch=async url=>new Response(fs.readFileSync(new URL(url)));
+const client=await createBrowserClient({progressive:false});
+assert.equal((await client.request('restore',{state:saved})).state.flag_contact_curve,undefined);
+await assert.rejects(()=>client.request('submit',{word:'not_a_word_123'}));assert.equal(client.restoreRetry(saved).state.flag_contact_curve,undefined);
+await assert.rejects(()=>client.request('submit',{word:'yes'}),/Word not allowed/);assert.equal(client.restoreRetry(saved).state.flag_contact_curve,undefined);
+assert.equal(client.retryNow(saved,at,saved.challenge.attempt+1).state.flag_contact_curve,undefined,'Retry preview does not adopt');
+client.restoreRetry(saved);const adopted=await client.request('submit',{word:'lost'});assert.equal(adopted.event.won,true);assert.deepEqual(adopted.state.flag_contact_curve,newFlagContactCurve(at));
+assert.deepEqual(adopted.state.history.slice(0,at),saved.history,'Old prefix preserved');assert.deepEqual(restoreGame(e,adopted.state).state(),adopted.state);
+const retry=client.retryNow(adopted.state,at,adopted.state.challenge.attempt+1).state;assert.deepEqual(retry.flag_contact_curve,newFlagContactCurve(at));
+const earlier=client.retryNow(adopted.state,0,adopted.state.challenge.attempt+2).state;assert.deepEqual(earlier.flag_contact_curve,newFlagContactCurve(at));await assert.rejects(()=>client.request('submit',{word:s.start}));assert.deepEqual(client.restoreRetry(earlier).state.flag_contact_curve,newFlagContactCurve(at));
+const recommitted=await client.request('submit',{word:s.history[0].word});assert.equal(recommitted.event.success,true);assert.deepEqual(recommitted.state.flag_contact_curve,rule,'Committing an earlier retry suffix adopts at its own boundary');
+const fresh=await client.request('new',{...s,target:s.final_target,threshold:s.final_threshold});assert.deepEqual(fresh.state.flag_contact_curve,rule);
+// Saved rules survive native evidence reconstruction and the unchanged scorer.
+const scorer=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher:async url=>new Response(fs.readFileSync(new URL(url)))}),report=await scorer.analyse(adopted.state);
+assert.ok(matchesClevernessReport(adopted.state,report));assert.equal(report.band_free.version,scoreVersionFor(saved));assert.deepEqual(report.reproducibility.input.state.flag_contact_curve,newFlagContactCurve(at));
+console.log('Gentle flag contact passed: curve, scope, unchanged arrival/rescue/automatic finishing, historical replay, suffix adoption, retry/invalid-input safety, cache identities and combined scoring.');

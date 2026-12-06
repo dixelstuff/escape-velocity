@@ -1,0 +1,120 @@
+{
+  "description": "Reviewed BEACH/LOST/PHONE prefix; no browser storage or private exports required.",
+  "state": {
+    "start": "trick",
+    "current": "beach",
+    "target": "phone",
+    "threshold": 0.27,
+    "mode": "distance",
+    "rules": "golf-distance-v3",
+    "launch_min": 0.095,
+    "launch_max": 0.215,
+    "baseline": 0.16727473706396268,
+    "progress": 0.16727473706396268,
+    "attempts": 2,
+    "route": [
+      "trick",
+      "surfer",
+      "beach"
+    ],
+    "history": [
+      {
+        "word": "surfer",
+        "origin": "trick",
+        "launch": 0.16521802788111017,
+        "destination": 0.10656085258870007,
+        "required": 0.12414363076249167,
+        "trip_fraction": 0.3906413674652083,
+        "boundary": true,
+        "success": true,
+        "inside": false,
+        "won": false,
+        "attempt": 1,
+        "hub_surcharge": 0,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "landed",
+        "backtrack": false,
+        "assumed": true,
+        "stage": 0,
+        "leg_target": "shore",
+        "leg_baseline": 0.004990312843801803,
+        "leg_threshold": 0.265
+      },
+      {
+        "word": "beach",
+        "origin": "surfer",
+        "launch": 0.2748259280779166,
+        "destination": 0.47107255254559277,
+        "required": 0.168123035904175,
+        "trip_fraction": 0.6093586325347917,
+        "boundary": true,
+        "success": true,
+        "inside": true,
+        "won": false,
+        "attempt": 2,
+        "hub_surcharge": 0,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "waypoint",
+        "backtrack": false,
+        "stage": 0,
+        "leg_target": "shore",
+        "leg_baseline": 0.004990312843801803,
+        "leg_threshold": 0.265,
+        "waypoint_reached": true
+      }
+    ],
+    "won": false,
+    "spelling_equivalence": "uk-us-v1",
+    "contact_adjustment": {
+      "version": "frequency-phrases-v3",
+      "after": 0
+    },
+    "resumed_from": {
+      "attempt": 3,
+      "through": 1
+    },
+    "waypoint": {
+      "word": "shore",
+      "threshold": 0.265,
+      "turn": "up"
+    },
+    "final_target": "phone",
+    "final_threshold": 0.27,
+    "stage": 1,
+    "leg_start": "beach",
+    "waypoint_rescue": {
+      "version": "fixed-destination-v1",
+      "after": 0
+    },
+    "dogleg_finish_rule": {
+      "version": "hybrid-arrival-v2",
+      "threshold": 0.4,
+      "after": 0
+    },
+    "second_leg_finish_span": 0.12,
+    "second_leg_finish_after": 0,
+    "waypoint_auto_finish": true,
+    "plural_rescue": true,
+    "family_rescue": true,
+    "continuous_play": true,
+    "plural_tolerance": 0.025,
+    "allow_backtracking": false,
+    "finish_mode": "range",
+    "challenge": {
+      "version": "stroke-play-v1",
+      "par": 5,
+      "attempt": 4,
+      "id": "gentle-flag-contact-fixture",
+      "unlimited": true
+    },
+    "challenge_failed": false,
+    "automatic_shots": [],
+    "best_progress": 0.16727473706396268,
+    "backward_allowance": 0.01
+  },
+  "word": "lost"
+}

@@ -1,3 +1,4 @@
+import {newFlagContactCurve} from './flag-contact-curve.mjs?v=gentle-flag-contact-v1';
 import {newArrivalRule,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=pair-arrival-v1';
 /** Fixed per-hole arrival finishing. Historical strong-arrival-v1 stays intact. */
 export const HYBRID_ARRIVAL_VERSION='hybrid-arrival-v2';
@@ -11,9 +12,10 @@ export const hybridRule=maximum=>({version:HYBRID_ARRIVAL_VERSION,threshold:hybr
 export const isHybridRule=rule=>rule?.version===HYBRID_ARRIVAL_VERSION;
 export function validHybridRule(rule){return isHybridRule(rule)&&Number.isFinite(rule.threshold)&&rule.threshold>=HYBRID_BASELINE&&rule.threshold<HYBRID_REJECT+HYBRID_MARGIN&&rule.after===0;}
 export const hybridTriple=s=>[s.start,s.waypoint?.word,s.final_target??s.target].join('|');
+// Flag-side contact does not affect the first-leg arrivals certified here.
 export const hybridSettingsKey=s=>JSON.stringify([hybridTriple(s),s.final_threshold??s.threshold,s.waypoint?.threshold??.265,s.launch_min??.095,s.launch_max??.215,s.plural_rescue??true,s.family_rescue??true,s.plural_tolerance??.025,...(s.pair_arrival?[{pair_arrival:s.pair_arrival}]:[]),...(s.no_direct_completion?[{no_direct_completion:true,version:s.no_direct_completion_version??'no-direct-completion-v1',after:s.no_direct_completion_after??0}]:[])]);
 export function validHybridCertificate(c,s){return !!c?.allowed&&(c.version===HYBRID_POLICY_VERSION||c.version===PAIR_HYBRID_POLICY_VERSION&&c.arrival_version===ARRIVAL_VERSION&&c.arrival_data===ARRIVAL_DATA_ID)&&c.triple===hybridTriple(s)&&c.settingsKey===hybridSettingsKey(s)&&(c.maximum===null||Number.isFinite(c.maximum)&&c.maximum+1e-7<HYBRID_REJECT)&&c.threshold===hybridThreshold(c.maximum)&&validHybridRule(c.rule)&&c.rule.threshold===c.threshold;}
 export function hybridSettings(settings){return {...settings,rules:'golf-distance-v3',mode:'distance',finish_mode:'range',waypoint_auto_finish:true,allow_backtracking:false,continuous_play:true,contact_adjustment:{version:'frequency-phrases-v3',after:0},spelling_equivalence:'uk-us-v1',waypoint_rescue:{version:'fixed-destination-v1',after:0},dogleg_finish_rule:{version:'strong-arrival-v1',after:0},second_leg_finish_span:.12,second_leg_finish_after:0};}
 
 /** Author new holes with current arrival permission; never retrofit saved thresholds. */
-export const pairHybridSettings=settings=>({...hybridSettings(settings),pair_arrival:newArrivalRule(0),no_direct_completion:true,no_direct_completion_version:'no-direct-completion-v1',no_direct_completion_after:0});
+export const pairHybridSettings=settings=>({...hybridSettings(settings),flag_contact_curve:newFlagContactCurve(0),pair_arrival:newArrivalRule(0),no_direct_completion:true,no_direct_completion_version:'no-direct-completion-v1',no_direct_completion_after:0});
