@@ -7,7 +7,7 @@ import {DailyGame,DAILY_KEY} from '../static/daily-game.mjs';
 import {FlightLog,LOG_KEY} from '../static/flight-log.mjs';
 import {PersonalPlayStorage} from '../static/personal-play-storage.mjs';
 import {PlayArchiveStorage} from '../static/play-archive.mjs';
-import {BAND_FREE_VERSION} from '../static/cleverness-score-config.mjs';
+import {ACTIVE_CLEVERNESS_VERSION as BAND_FREE_VERSION} from '../static/active-cleverness.mjs';
 import {mergeDailyRecords} from '../static/play-record-merge.mjs';
 const {e}=loadResearchModel(),id='ring-test',s={...hybridSettings(researchSettings('ring','select','game')),challenge:{id,version:'stroke-play-v1',par:5,attempt:1,unlimited:true}};
 const play=words=>{const g=new Game(e,s.start,s.target,s.threshold,s);for(const word of words)g.submit(word);assert.equal(g.won,true);return g.state();};

@@ -1,9 +1,9 @@
-import {invalidateStaleCleverness} from './current-cleverness.mjs?v=hybrid-arrival-v2';
-import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=finishing-role82-v1';
+import {invalidateStaleCleverness} from './current-cleverness.mjs?v=combined-cleverness-v1';
+import {scoreVersionFor,matchesClevernessReport} from './active-cleverness.mjs?v=combined-cleverness-v1';
 import {mergeHoleFeedback} from './hole-feedback.mjs?v=four-styles-v1';
 const timestamp=o=>String(o?.updatedAt??o?.updated_at??o?.completedAt??o?.startedAt??'');
 const score=b=>Number.isFinite(b?.unrounded)?b.unrounded:Number.isFinite(b?.cleverness)?b.cleverness:Number.isFinite(b?.score)?b.score:-1;
-const current=b=>(b?.scoreVersion??b?.version)===BAND_FREE_VERSION;
+const current=b=>(b?.scoreVersion??b?.version)===scoreVersionFor(b?.state);
 function quality(a,b){
  if(!a)return b;if(!b)return a;
  if(!!a.clevernessNeedsRefresh!==!!b.clevernessNeedsRefresh)return a.clevernessNeedsRefresh?b:a;
@@ -37,8 +37,8 @@ export function mergeFlightRecords(stored,incoming){
   const oldWins=timestamp(old)>timestamp(local)||timestamp(old)===timestamp(local)&&(old.entries?.length??0)>(local.entries?.length??0);
   const winner=oldWins?old:local,other=oldWins?local:old,merged={...other,...winner};
   // A delayed report is additive evidence, but only for this exact route/state key.
-  const reports=[winner.cleverness_playtest,other.cleverness_playtest].filter(r=>r&&JSON.stringify(r.route)===JSON.stringify(merged.state?.route));
-  if(reports.length)merged.cleverness_playtest=reports.find(r=>r.band_free?.version===BAND_FREE_VERSION)??reports[0];else delete merged.cleverness_playtest;
+  const reports=[winner.cleverness_playtest,other.cleverness_playtest].filter(r=>r&&JSON.stringify(r.route)===JSON.stringify(merged.state?.route)&&(!r.combined||matchesClevernessReport(merged.state,r)));
+  if(reports.length)merged.cleverness_playtest=reports.find(r=>r.band_free?.version===scoreVersionFor(merged.state))??reports[0];else delete merged.cleverness_playtest;
   Object.assign(local,merged);rows.set(local.id,local);
  }
  return {...stored,...incoming,journeys:[...rows.values()],...((stored.holeFeedback||incoming.holeFeedback)?{holeFeedback:mergeHoleFeedback(stored.holeFeedback,incoming.holeFeedback)}:{})};

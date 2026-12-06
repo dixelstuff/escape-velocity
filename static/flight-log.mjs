@@ -1,5 +1,6 @@
+import {activeClevernessKey,reportVersionFor,scoreVersionFor} from './active-cleverness.mjs?v=combined-cleverness-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_MODEL_SHA} from './vocabulary-release.mjs?v=vocabulary-expansion-v1';
-import {mergeFlightRecords} from './play-record-merge.mjs?v=hybrid-arrival-v2';
+import {mergeFlightRecords} from './play-record-merge.mjs?v=combined-cleverness-v1';
 import {mergeHoleFeedback} from './hole-feedback.mjs?v=four-styles-v1';
 import {playtestKey,compactPlaytestReport,PLAYTEST_VERSION} from './cleverness-playtest-data.mjs?v=vocabulary-expansion-v1';
 import {STROKE_PLAY,maximumStrokes,attemptLimit,challengeAttemptLimit} from './stroke-play.mjs?v=personal-daily-v1';
@@ -152,9 +153,14 @@ export class FlightLog {
   unflagBridge(key){this.data.bridgeFeedback=this.data.bridgeFeedback.filter(r=>r.key!==key);this.save();}
   noteBridge(key,note){const r=this.data.bridgeFeedback.find(r=>r.key===key);if(r){r.note=String(note).trim().slice(0,500);r.updated_at=this.now();this.save();}}
   recordClevernessPlaytest(report) {
-    if(report?.version!==PLAYTEST_VERSION||!Number.isFinite(report.score)||!Number.isFinite(report.baseline_score))return false;
-    const journey=this.data.journeys.find(j=>j.state?.won&&(playtestKey(j.state,j.model_sha)===report.key||j.model_sha===VOCABULARY_REFERENCE.base_vector_sha256&&report.model_sha===EXPANDED_MODEL_SHA&&playtestKey(j.state,EXPANDED_MODEL_SHA)===report.key));
+    if(!Number.isFinite(report?.score)||!Number.isFinite(report.baseline_score))return false;
+    const matches=(j,sha)=>activeClevernessKey(j.state,sha)===report.key&&report.version===reportVersionFor(j.state)&&report.band_free?.version===scoreVersionFor(j.state);
+    // Historical native reports may still be archived with their actual identity.
+    // They cannot replace a current combined report or enter current result totals.
+    const historical=(j,sha)=>report.version===PLAYTEST_VERSION&&playtestKey(j.state,sha)===report.key;
+    const journey=this.data.journeys.find(j=>j.state?.won&&(matches(j,j.model_sha)||historical(j,j.model_sha)||j.model_sha===VOCABULARY_REFERENCE.base_vector_sha256&&report.model_sha===EXPANDED_MODEL_SHA&&(matches(j,EXPANDED_MODEL_SHA)||historical(j,EXPANDED_MODEL_SHA))));
     if(!journey||JSON.stringify(journey.state.route)!==JSON.stringify(report.route))return false;
+    if(journey.cleverness_playtest?.band_free?.version===scoreVersionFor(journey.state)&&!matches(journey,report.model_sha))return false;
     if(journey.model_sha===VOCABULARY_REFERENCE.base_vector_sha256&&report.model_sha===EXPANDED_MODEL_SHA)journey.model_sha=EXPANDED_MODEL_SHA;
     journey.cleverness_playtest=structuredClone(compactPlaytestReport(report));this.save();return true;
   }

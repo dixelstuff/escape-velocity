@@ -1,6 +1,6 @@
 # Word Golf — development reference
 
-Current context: 2 December 2026. Prefer the executable live paths below over historical reports or old mode names. Update this reference when a deliberate product decision changes; it is not a development diary.
+Current context: 6 December 2026. Prefer the executable live paths below over historical reports or old mode names. Update this reference when a deliberate product decision changes; it is not a development diary.
 
 ## Product and architecture
 
@@ -32,7 +32,41 @@ Current context: 2 December 2026. Prefer the executable live paths below over hi
 
 ## Live Cleverness
 
-The final live identity is **`band-free-harmonic-v9-finishing-role82`**, defined in `static/cleverness-score-config.mjs`. The underlying relaxed-leg operator retains its v4 name. Entry points are `static/vector-cleverness/index.mjs`, `band-free.mjs`, `static/score-stretch.mjs` and the dogleg evidence modules.
+Standard, default-vector dogleg holes now use **`combined-swow-monotone-target-norm-v1`**.
+`static/active-cleverness.mjs` owns application score/report identities and exact state keys;
+`static/combined-cleverness/release.mjs` binds the fixed model, catalogue and geometry hashes.
+`static/combined-cleverness/index.mjs` first rebuilds native mechanical evidence with the
+saved rules, then applies the recommended cumulative scorer. It includes revised ingenuity
+(sqrt endpoint gap and complete compatible moment/stage selection), full SWOW association
+features and role-owned reviewed expression support. The 69-feature fixed monotone head
+operates within ±10 × the native leg factor of the revised-ingenuity anchor, bounded by
+the unchanged native leg ceiling. Expression coefficients cannot be negative.
+
+The release contains 217 reviewed pairs, 168 with positive norm-backed/inherited weights.
+Promotion is separate from contact/arrival permission: no hit, distance, threshold,
+finishing or arrival rule changes accompany this release. SWOW publication permission was
+confirmed by the user on 6 December 2026. Sources, build, attribution and checks are in
+`reports/cleverness-release-2026-12-06/README.md` and `static/combined-cleverness/DATA-SOURCES.md`.
+Data loads lazily at completion; geometry warming does not fetch linguistic evidence.
+No runtime LLM, dictionary API or scoring service is used. Missing/corrupt data fails with
+a retryable error; never label a native fallback as a combined score.
+
+The native v9 identity and formula below remain frozen for mechanical anchors, historical
+research and unsupported experimental play (straight/Par 3, alternate vectors, headwind,
+bunkers and non-distance rules). Application consumers must use `scoreVersionFor(state)`;
+do not replace the native `BAND_FREE_VERSION` constant with the combined identity.
+Old combined-incompatible scores are invalidated with the existing visit-time recalculation;
+retain stroke achievements, routes and exact saved state. Future graded-pair additions
+require a reviewed, versioned rebuild, a new application score identity/cache tokens and
+replay/monotonicity checks. No further meaning tagging or broad model search is implied.
+`static/cleverness-storage-upgrade.mjs` fences off old cached scoring tabs once per
+release: move the four history/result/backup records byte for byte into a new
+internal namespace, preserving journey IDs and original dates. This is not a
+history clear. Use the existing atomic transaction and stale-batch guards; an
+origin lock serialises simultaneous startup upgrades. The proposed pair arrival
+bonus remains a separate mechanics release.
+
+The frozen native identity is **`band-free-harmonic-v9-finishing-role82`**, defined in `static/cleverness-score-config.mjs`. The underlying relaxed-leg operator retains its v4 name. Entry points are `static/vector-cleverness/index.mjs`, `band-free.mjs`, `static/score-stretch.mjs` and the dogleg evidence modules.
 
 - Entirely vector-based. Preserve semantic ingenuity **I**, strategic effectiveness **S**, route elegance **E**, legal skippability and strongest meaningful sequence selection. A useful setup or outstanding pivot can matter without every word being exceptional. No morphology penalty, golf-result bands or player-percentile interpretation.
 - Opportunity factor: `1 / (1 + 0.08 * max(0, N - 1))`, using the existing opportunity count. Foundation: `H = 2IS/(I+S)` with the implementation's zero guard; `Q = clip(0.5 + 1.3*(H-0.5) + 0.4*(E-0.5), 0, 1)`.

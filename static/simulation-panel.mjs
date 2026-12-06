@@ -1,4 +1,4 @@
-import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=finishing-role82-v1';
+import {scoreVersionFor} from './active-cleverness.mjs?v=combined-cleverness-v1';
 import {SIMULATION_DATA_VERSION,simulationSettingsKey,compareSimulatedRoute,simulationForState} from './simulation-comparison.mjs?v=hybrid-arrival-v2';
 export const SIMULATION_HOLE_IDS=['daily-2027-09-30','daily-2027-10-01','daily-2027-10-02','daily-2027-10-03','daily-2027-10-04'];
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),percent=x=>x===null?'—':Math.round(x)+'%';
@@ -20,7 +20,7 @@ export function mountSimulationPanel(node,{load=async()=>{const r=await fetch(ne
   if(!Number.isFinite(score)){node.innerHTML=`<details class="simulation-comparison" ${keepOpen?'open':''}><summary>Compare with simulations</summary><p>Cleverness is calculating…</p></details>`;return;}
   node.innerHTML=`<details class="simulation-comparison" ${keepOpen?'open':''}><summary>Compare with simulations</summary><p>Loading simulation comparisons…</p></details>`;
   pending??=Promise.resolve().then(load).catch(error=>{pending=null;throw error;});pending.then(data=>{
-   if(ticket!==token)return;const hole=simulationForState(data,{id,state,scorerVersion:BAND_FREE_VERSION,modelSha});
+   if(ticket!==token)return;const hole=simulationForState(data,{id,state,scorerVersion:scoreVersionFor(state),modelSha});
    if(!hole){node.innerHTML='<details class="simulation-comparison"><summary>Compare with simulations</summary><p>This route uses different rules or scoring from the simulation pilot.</p></details>';return;}
    const route={strokes:state.attempts,score},view=simulationDetails(hole,route),wasOpen=node.querySelector('details')?.open;
    node.innerHTML=`<details class="simulation-comparison" ${wasOpen?'open':''}><summary>Compare with simulations <small>PILOT</small></summary><div class="simulation-scroll"><p class="simulation-caption">Computer-generated routes, not player rankings. Each style chooses words differently; percentages describe these samples.</p>${view.table}<label class="simulation-select">View distribution <select aria-label="Simulation sampling style">${hole.styles.map(s=>`<option value="${escape(s.policy)}">${escape(s.name)}</option>`).join('')}</select></label><div class="simulation-charts">${view.chart}</div><p class="simulation-caption">Legal-route sampling from a limited association pool, capped at 12 chosen words. The pool can miss short or clever routes. Miss rates and repeated player exploration are not modelled.</p></div></details>`;

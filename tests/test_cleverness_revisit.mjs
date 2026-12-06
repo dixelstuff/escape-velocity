@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {DailyGame,DAILY_KEY} from '../static/daily-game.mjs';
 import {mergeDailyRecords} from '../static/play-record-merge.mjs';
 import {completedHoles} from '../static/daily-ui.mjs';
-import {BAND_FREE_VERSION} from '../static/cleverness-score-config.mjs';
+import {ACTIVE_CLEVERNESS_VERSION as BAND_FREE_VERSION} from '../static/active-cleverness.mjs';
 const definitions=['a','b'].map((id,i)=>({id,date:`2026-11-${20+i}`,settings:{start:'tee',waypoint:{word:'bend'},target:'flag'}}));
 const state=(id,word='finish',strokes=3)=>({start:'tee',waypoint:{word:'bend'},final_target:'flag',route:['tee',word,'flag'],won:true,attempts:strokes,history:[{word,success:true}],challenge:{id,unlimited:true,attempt:2}});
 const oldBest=(id,word='finish',strokes=3)=>({state:state(id,word,strokes),route:state(id,word,strokes).route,journeyId:id+'-'+word,strokes,cleverness:99,scoreVersion:'band-free-harmonic-v8-incoming-dogleg',version:'band-free-harmonic-v8-incoming-dogleg',score:99,unrounded:99});

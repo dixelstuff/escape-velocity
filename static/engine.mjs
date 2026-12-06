@@ -513,7 +513,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       return (await import('./assessment.mjs?v=hybrid-arrival-v2')).assessHole(model,body);
     }
     if(!worker){
-      worker=new Worker(new URL('./assessment-worker.mjs?v=hybrid-arrival-v2',import.meta.url),{type:'module'});
+      worker=new Worker(new URL('./assessment-worker.mjs?v=combined-cleverness-v1',import.meta.url),{type:'module'});
       worker.onmessage=({data})=>{const p=pending.get(data.id);if(!p)return;pending.delete(data.id);data.error?p.reject(Error(data.error)):p.resolve(data.result);};
       worker.onerror=()=>{for(const p of pending.values())p.reject(Error('Hole assessment could not load. You can still choose a hole.'));pending.clear();worker.terminate();worker=null;workerModels.clear();};
 

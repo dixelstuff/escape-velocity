@@ -1,4 +1,4 @@
-import {BAND_FREE_VERSION} from '../static/cleverness-score-config.mjs';
+import {ACTIVE_CLEVERNESS_VERSION as BAND_FREE_VERSION} from '../static/active-cleverness.mjs';
 import assert from 'node:assert/strict';
 import {DailyGame,DAILY_KEY} from '../static/daily-game.mjs';
 import {dailyManifest} from '../static/daily-manifest.mjs';

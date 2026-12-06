@@ -1,3 +1,4 @@
+import {scoreVersionFor} from '../static/active-cleverness.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {bandFreeScore} from '../static/vector-cleverness/band-free.mjs';
@@ -51,7 +52,7 @@ assert.equal(g.won,true);const skippable=doglegAccessEvidence(fake,g.state(),pos
 const a=find('breeze'),b=structuredClone(a);b.route=[...a.route.slice(0,-1),'other',a.route.at(-1)];b.attempts=a.attempts+1;
 const id=a.challenge.id,def={id,date:'2026-11-03',settings:{start:a.start,waypoint:a.waypoint,target:a.final_target}},mem=new Map(),storage={getItem:k=>mem.get(k)??null,setItem:(k,v)=>mem.set(k,v)};
 const daily=new DailyGame(storage,{holes:[def]},{today:()=>def.date});daily.visit(def.date);const h=daily.current();h.lastPlayedAt='unchanged';h.journeyId='active';h.bestStrokes={state:a,strokes:a.attempts,route:a.route,journeyId:'low',cleverness:75,scoreVersion:LEGACY_BAND_FREE_VERSION};h.bestCleverness={state:b,strokes:b.attempts,route:b.route,journeyId:'clever',score:90,unrounded:90,version:LEGACY_BAND_FREE_VERSION};
-const report=(s,n)=>({route:s.route,band_free:{version:BAND_FREE_VERSION,score:Math.round(n),unrounded_score:n}});
+const report=(s,n)=>({route:s.route,band_free:{version:scoreVersionFor(s),score:Math.round(n),unrounded_score:n}});
 assert.equal(daily.recordRetainedReport(a,report(a,80)),true);assert.equal(h.bestCleverness.journeyId,'clever','Do not discard the old best before it can be rescored');assert.equal(h.pendingCleverness.journeyId,'low');
 assert.equal(daily.recordRetainedReport(b,report(b,92)),true);assert.equal(h.bestCleverness.journeyId,'clever');assert.equal(h.bestCleverness.score,92);assert.equal(h.pendingCleverness,undefined);assert.equal(h.bestStrokes.cleverness,80);assert.equal(h.lastPlayedAt,'unchanged');assert.equal(h.journeyId,'active');
 assert.equal(new DailyGame(storage,{holes:[def]},{today:()=>def.date}).current().bestCleverness.score,92);

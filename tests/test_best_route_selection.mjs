@@ -1,4 +1,4 @@
-import assert from 'node:assert/strict';import {featuredRoutes} from '../static/best-route-selection.mjs';import {DailyGame} from '../static/daily-game.mjs';import {BAND_FREE_VERSION} from '../static/cleverness-score-config.mjs';
+import assert from 'node:assert/strict';import {featuredRoutes} from '../static/best-route-selection.mjs';import {DailyGame} from '../static/daily-game.mjs';import {ACTIVE_CLEVERNESS_VERSION as BAND_FREE_VERSION} from '../static/active-cleverness.mjs';
 const primary={journeyId:'a',strokes:3,route:['tee','a','flag'],cleverness:80.2};
 assert.equal(featuredRoutes({bestStrokes:primary,bestCleverness:{...primary,score:80,unrounded:80.2}}).length,1);
 const longer={journeyId:'b',strokes:4,route:['tee','b','c','flag'],score:90,unrounded:90};

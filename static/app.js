@@ -1,4 +1,5 @@
-import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=hybrid-arrival-v2';
+import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=combined-cleverness-v1';
+import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=combined-cleverness-v1';
 import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=december-six-thirty-v1';
 import {HYBRID_POLICY_VERSION,hybridSettings} from './hybrid-arrival-policy.mjs?v=hybrid-arrival-v2';
 import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=hybrid-arrival-v2';
@@ -7,22 +8,22 @@ import {mountBunkerPrototype} from './bunker-prototype.mjs?v=hybrid-arrival-v2';
 import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=hybrid-arrival-v2';
 import {SPELLING_EQUIVALENCE,stateSpelling} from './spelling-equivalence.mjs?v=vocabulary-expansion-v1';
 import {createResultMapCamera} from './result-map-camera.mjs?v=quick-result-camera-v1';
-import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=hybrid-arrival-v2';
+import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=combined-cleverness-v1';
 import {simulationSettingsKey} from './simulation-comparison.mjs?v=hybrid-arrival-v2';
-import {bestRouteCard} from './best-route-card.mjs?v=hybrid-arrival-v2';
-import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=finishing-role82-v1';
+import {bestRouteCard} from './best-route-card.mjs?v=combined-cleverness-v1';
+import {scoreVersionFor,activeClevernessKey as playtestKey} from './active-cleverness.mjs?v=combined-cleverness-v1';
 import {bestResultState,recoverBestState} from './daily-results.mjs?v=cubic-results-v1';
 import {howToPlay} from './how-to-play.mjs?v=help-scores-trophy-v1';
 import {animateLabelBody} from './label-motion.mjs?v=stable-frame-v1';
-import {openPlayArchive} from './play-archive.mjs?v=hybrid-arrival-v2';
-import {featuredRoutes} from './best-route-selection.mjs?v=hybrid-arrival-v2';
+import {openPlayArchive} from './play-archive.mjs?v=combined-cleverness-v1';
+import {featuredRoutes} from './best-route-selection.mjs?v=combined-cleverness-v1';
 import {PersonalPlayStorage,PERSONAL_BATCH_KEY,personalPlayExport} from './personal-play-storage.mjs?v=four-styles-v1';
-import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=hybrid-arrival-v2';
-import {DailyGame,golfResult} from './daily-game.mjs?v=hybrid-arrival-v2';
-import {isNewBestFinish} from './new-best-finish.mjs?v=finishing-role82-v1';
-import {mountDailyUI} from './daily-ui.mjs?v=hybrid-arrival-v2';
-import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=vocabulary-expansion-v1';
-import {completedPlaytests,playtestKey} from './cleverness-playtest-data.mjs?v=vocabulary-expansion-v1';
+import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=combined-cleverness-v1';
+import {DailyGame,golfResult} from './daily-game.mjs?v=combined-cleverness-v1';
+import {isNewBestFinish} from './new-best-finish.mjs?v=combined-cleverness-v1';
+import {mountDailyUI} from './daily-ui.mjs?v=combined-cleverness-v1';
+import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=combined-cleverness-v1';
+import {completedPlaytests} from './cleverness-playtest-data.mjs?v=vocabulary-expansion-v1';
 import {openCourseDialog} from './course-dialog.mjs?v=golf-v189';
 import {completedCourseLift,completedCardOverlap,completedMapHeight,completedMapView,holePanelHeight,resultContext} from './result-presentation.mjs?v=centred-results-v1';
 import {SCORING_CLOSED,PRACTICE_MODE,scoringReminder,currentStrokeText} from './scoring-status.mjs?v=golf-v189';
@@ -40,10 +41,10 @@ import {courseSurrounds,courseTrees,par3PathArt,courseBunkers,courseLake,courseA
 import { pinPlacement, greenPath, greenContains, courseStyle, lakeGeometry } from './course-appearance.mjs?v=quick-result-camera-v1';
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=golf-v189';
 import { hubWarningText } from './hub-warning.mjs?v=golf-v189';
-import { createBrowserClient } from './engine.mjs?v=hybrid-arrival-v2';
+import { createBrowserClient } from './engine.mjs?v=combined-cleverness-v1';
 import { mapLayout, par3CentreTrace, projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=golf-v189';
 import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=hybrid-arrival-v2';
-import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=hybrid-arrival-v2';
+import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=combined-cleverness-v1';
 import {mountHoleFeedback} from './hole-feedback-ui.mjs?v=four-styles-v1';
 import { bridgeKey, openingGreenShots } from './bridge-feedback.mjs?v=golf-v189';
 import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=semantic-bunker-v1';
@@ -99,6 +100,7 @@ $('show-chip-range').checked=showChipRange;
 $('chip-range-note').hidden=!showChipRange||!!state?.waypoint&&state.stage===0;
 $('show-chip-range').addEventListener('change',()=>{showChipRange=$('show-chip-range').checked;$('chip-range-note').hidden=!showChipRange||!!state?.waypoint&&state.stage===0;if(state)map();});
 const personalStorage=simpleDaily&&storage?new PersonalPlayStorage(await openPlayArchive(storage)):storage;
+if(simpleDaily)await upgradeClevernessStorage(personalStorage);
 const flightLog=new FlightLog(personalStorage);
 if(simpleDaily&&personalStorage?.root?.backend){
  personalStorage.root.onError=error=>{flightLog.saveError=error.name+': '+error.message;flightLog.warning='Play data could not be saved. Export it before leaving.';dailyUI?.render();};
@@ -298,7 +300,7 @@ function renderDailyResult(){
  $('result-best-route').innerHTML=routes.map(({label,best},i)=>(i?'<br><small>'+esc(label)+'</small><br>':'')+esc(best.route.map(w=>w.toUpperCase()).join(' → '))).join('');
  const current=flightLog.active?.cleverness_playtest;
  $('arrival-detail').hidden=!justHoled;
- $('arrival-detail').textContent=justHoled?(current?.band_free?.version===BAND_FREE_VERSION?'Cleverness '+current.band_free.score+'/100':'Cleverness calculating…'):'';
+ $('arrival-detail').textContent=justHoled?(current?.band_free?.version===scoreVersionFor(state)?'Cleverness '+current.band_free.score+'/100':'Cleverness calculating…'):'';
 }
 function renderSimulationResult(){
  if(!simpleDaily||!state)return;
@@ -306,8 +308,8 @@ function renderSimulationResult(){
  if(!holeResult()||!SIMULATION_HOLE_IDS.includes(id)){simulationPanel.show({id,state,visible:false});return;}
  const best=daily.current();
  const source=state?.won?state:dailyBestState(),same=b=>b?.state?.won&&b.strokes===source?.attempts&&JSON.stringify(b.route)===JSON.stringify(source?.route)&&simulationSettingsKey(b.state)===simulationSettingsKey(source);
- const report=flightLog.data.journeys.find(j=>same({state:j.state,strokes:j.state?.attempts,route:j.state?.route})&&j.cleverness_playtest?.band_free?.version===BAND_FREE_VERSION)?.cleverness_playtest;
- const stored=[best?.bestStrokes,best?.bestCleverness].find(b=>same(b)&&(b.scoreVersion??b.version)===BAND_FREE_VERSION),value=report?.band_free?.unrounded_score??stored?.cleverness??stored?.unrounded;
+ const report=flightLog.data.journeys.find(j=>same({state:j.state,strokes:j.state?.attempts,route:j.state?.route})&&j.cleverness_playtest?.band_free?.version===scoreVersionFor(j.state))?.cleverness_playtest;
+ const stored=[best?.bestStrokes,best?.bestCleverness].find(b=>same(b)&&(b.scoreVersion??b.version)===scoreVersionFor(b.state)),value=report?.band_free?.unrounded_score??stored?.cleverness??stored?.unrounded;
  simulationPanel.show({id,state:source,score:Number.isFinite(value)?Math.round(value):null,modelSha:source?modelHash(source):null,visible:holeResult()});
 }
 async function openDaily(day){
@@ -348,7 +350,7 @@ function adjacentDaily(offset){const all=daily.available(),selectedId=daily.sele
 function navigateDaily(day){return resultControlNavigation(()=>openDaily(day));}
 
 let selectedLogId=flightLog.data.activeId;
-const legacyPlaytestMount=simpleDaily?null:(await import('./cleverness-playtest-panel.mjs?v=vocabulary-expansion-v1')).mountPlaytestPanel;
+const legacyPlaytestMount=simpleDaily?null:(await import('./cleverness-playtest-panel.mjs?v=combined-cleverness-v1')).mountPlaytestPanel;
 const playtestPanel=(simpleDaily?mountDailyCleverness:legacyPlaytestMount)($('cleverness-playtest'),{request:saved=>api('cleverness-vector',{state:saved}),modelHash,getSavedReport:key=>flightLog.data.journeys.find(j=>j.cleverness_playtest?.key===key)?.cleverness_playtest,onReport:(saved,report)=>{flightLog.recordClevernessPlaytest(report);if(simpleDaily){const journey=flightLog.data.journeys.find(j=>j.state.won&&j.cleverness_playtest?.key===report.key);if(!daily.recordRetainedReport(saved,report,journey)&&journey)daily.recordReport(journey);renderDailyBests();}}});
 const oldPanels=[];
 if(!simpleDaily){
@@ -990,7 +992,7 @@ function refreshRetainedCleverness(){
   if(retainedClevernessTasks.has(key))continue;
   retainedClevernessTasks.add(key);if(retainedClevernessTasks.size>48)retainedClevernessTasks.delete(retainedClevernessTasks.values().next().value);
   void api('cleverness-vector',{state:saved}).then(report=>{
-   if(report.key!==key||report.band_free?.version!==BAND_FREE_VERSION)return;
+   if(report.key!==key||report.band_free?.version!==scoreVersionFor(saved))return;
    flightLog.recordClevernessPlaytest(report);
    const journey=flightLog.data.journeys.find(j=>j.state.won&&j.cleverness_playtest?.key===key);
    daily.recordRetainedReport(saved,report,journey);renderDailyBests();

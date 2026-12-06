@@ -1,3 +1,4 @@
+import {usesCombinedCleverness} from './active-cleverness.mjs?v=combined-cleverness-v1';
 import {assessWaypointHole} from './waypoint-assessment.mjs?v=hybrid-arrival-v2';
 import { Embeddings } from './engine.mjs?v=hybrid-arrival-v2';
 import { assessHole } from './assessment.mjs?v=hybrid-arrival-v2';
@@ -11,7 +12,14 @@ self.onmessage=async({data})=>{
   let phase='Initialising analysis';
   try{const profile=(data.body.state??data.body).word_model??'';
   if(data.operation==='hybrid-eligibility'){const {evaluateHybridArrival}=await import('./hybrid-arrival-evaluator.mjs?v=hybrid-arrival-v2');self.postMessage({id:data.id,result:evaluateHybridArrival(models.get(profile),data.body)});return;}
-  if(['cleverness-vector','cleverness-warm'].includes(data.operation)){if(!vectorAnalysers.has(profile))vectorAnalysers.set(profile,import('./vector-cleverness/index.mjs?v=hybrid-arrival-v2').then(({VectorClevernessAnalyser})=>new VectorClevernessAnalyser(models.get(profile),{modelSha:modelShas.get(profile)})).catch(error=>{vectorAnalysers.delete(profile);throw error;}));const analyser=await vectorAnalysers.get(profile),result=await (data.operation==='cleverness-warm'?analyser.warm(data.body.state):analyser.analyse(data.body.state));self.postMessage({id:data.id,result});return;}
+  if(['cleverness-vector','cleverness-warm'].includes(data.operation)){
+   const combined=usesCombinedCleverness(data.body.state),cacheKey=JSON.stringify([profile,combined]);
+   if(!vectorAnalysers.has(cacheKey))vectorAnalysers.set(cacheKey,(combined?
+    import('./combined-cleverness/index.mjs?v=combined-cleverness-v1').then(m=>m.CombinedClevernessAnalyser):
+    import('./vector-cleverness/index.mjs?v=hybrid-arrival-v2').then(m=>m.VectorClevernessAnalyser)
+   ).then(Analyser=>new Analyser(models.get(profile),{modelSha:modelShas.get(profile)})).catch(error=>{vectorAnalysers.delete(cacheKey);throw error;}));
+   const analyser=await vectorAnalysers.get(cacheKey),result=await(data.operation==='cleverness-warm'?analyser.warm(data.body.state):analyser.analyse(data.body.state));self.postMessage({id:data.id,result});return;
+  }
   if(['semantic-analysis','cleverness-analysis','association-analysis','cleverness-v4','cleverness-v5'].includes(data.operation)){
    const state=data.body.state,key=JSON.stringify([profile,semanticRouteKey(state)]);
    phase='Calculating neighbourhood evidence';

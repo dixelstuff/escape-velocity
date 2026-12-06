@@ -1,0 +1,15 @@
+/** Public release gate: complete asset integrity and frozen model bindings; no private research files needed. */
+import fs from 'node:fs';import zlib from 'node:zlib';import crypto from 'node:crypto';import assert from 'node:assert/strict';
+import {RELEASE} from '../static/combined-cleverness/release.mjs';
+const base='static/combined-cleverness/',sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
+function bound(binding){const bytes=fs.readFileSync(base+binding.file);assert.equal(sha(bytes),binding.sha256,binding.file);return JSON.parse(bytes);}
+const m=bound(RELEASE.catalogue),model=bound(RELEASE.model),config=JSON.parse(fs.readFileSync('static/model/config.json')),words=JSON.parse(fs.readFileSync('static/model/'+config.words_file));
+assert.equal(m.model_sha256,config.vector_sha256);assert.equal(m.words_sha256,sha(Buffer.from(JSON.stringify(words))));assert.equal(m.vocabulary,words.length);assert.equal(m.version,'shared-word-evidence-v1');assert.equal(m.research_only,false);assert.equal(m.publication_basis.kind,'user-confirmed-permission');assert.equal(m.gameplay_asset,undefined,'Do not ship a duplicate frequency/contact view');assert.equal(model.feature_names.length,69);assert.equal(model.score_parameterisation,'interval-midpoint-v1');
+for(const name of model.monotone_features)assert.ok(model.coefficients[model.feature_names.indexOf(name)]>=0);
+let assets=0,compressed=0;function check(a,folder=''){
+ const raw=fs.readFileSync(base+folder+a.file),gz=fs.readFileSync(base+folder+a.gzip);assert.equal(raw.length,a.bytes);assert.equal(gz.length,a.gzip_bytes);assert.equal(sha(raw),a.sha256,a.file);if(a.gzip_sha256)assert.equal(sha(gz),a.gzip_sha256);assert.deepEqual(zlib.gunzipSync(gz),raw);assets++;compressed+=gz.length;
+}
+for(const a of [m.common_tuple_asset,m.promotion_asset,...m.assets])check(a,'data/');
+const promotion=fs.readFileSync(base+'data/'+m.promotion_asset.file),n=promotion.readUInt32LE(4);assert.equal(n,RELEASE.reviewed_pairs);let positive=0;for(let i=0;i<n;i++){const at=8+13*i;assert.ok(promotion[at+4]>=1&&promotion[at+4]<=5);const w=promotion.readDoubleLE(at+5);assert.ok(w>=0&&w<=1);positive+=w>0;}assert.equal(positive,RELEASE.positive_pairs);
+for(const binding of Object.values(RELEASE.geometry)){const geometry=bound(binding);assert.equal(geometry.model_sha,binding.model_sha);assert.equal(geometry.word_order_sha256,sha(Buffer.from(words.slice(0,geometry.vocabulary).join('\0'))));for(const a of geometry.files)check(a,'geometry/');}
+console.log(`Combined Cleverness asset gate passed: ${assets} losslessly packed assets; ${compressed} gzip bytes across both geometry models and the full lazy evidence pack; ${n} reviewed / ${positive} promoted pairs; all vocabulary, model and hash bindings exact.`);

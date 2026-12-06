@@ -1,9 +1,9 @@
 import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=hybrid-arrival-v2';
 import {bunkerExperimentId} from './semantic-bunker.mjs?v=hybrid-arrival-v2';
-import {mergeDailyRecords} from './play-record-merge.mjs?v=hybrid-arrival-v2';
+import {mergeDailyRecords} from './play-record-merge.mjs?v=combined-cleverness-v1';
 import {isRetiredHole} from './hole-retirement.mjs?v=fixed-waypoint-lie-v1';
-import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=hybrid-arrival-v2';
-import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=finishing-role82-v1';
+import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=combined-cleverness-v1';
+import {scoreVersionFor} from './active-cleverness.mjs?v=combined-cleverness-v1';
 /** Personal daily archive. No attempt budgets, submission state or scoring formulas. */
 export const DAILY_KEY='word-golf.personal-daily.v1';
 export const dayUTC=(date=new Date())=>date.toISOString().slice(0,10);
@@ -44,9 +44,9 @@ export class DailyGame{
  record(journey,{persist=true}={}){const s=journey?.state,def=this.available().find(h=>h.id===s?.challenge?.id);if(!def||!s.challenge.unlimited||!s.waypoint)return;
   const h=this.data.holes[def.id]??={id:def.id,date:def.date,tee:s.start,waypoint:s.waypoint.word,flag:s.final_target??s.target};h.journeyId=journey.id;
   if(h.updatedAt!==journey.updatedAt){h.updatedAt=journey.updatedAt;h.lastPlayedAt=journey.updatedAt;}
-  if(s.won){h.completedAt=journey.updatedAt;const candidate={state:structuredClone(s),journeyId:journey.id,strokes:s.attempts,route:[...s.route],attempt:s.challenge.attempt,completedAt:journey.updatedAt,...(journey.cleverness_playtest?.band_free?.version===BAND_FREE_VERSION&&Number.isFinite(journey.cleverness_playtest.band_free.unrounded_score)?{cleverness:journey.cleverness_playtest.band_free.unrounded_score,scoreVersion:BAND_FREE_VERSION}:{})};if(!h.bestStrokes||candidate.strokes<h.bestStrokes.strokes||candidate.strokes===h.bestStrokes.strokes&&(candidate.cleverness??-1)>(h.bestStrokes.cleverness??-1))h.bestStrokes=candidate;
+  if(s.won){const scoreVersion=scoreVersionFor(s);h.completedAt=journey.updatedAt;const candidate={state:structuredClone(s),journeyId:journey.id,strokes:s.attempts,route:[...s.route],attempt:s.challenge.attempt,completedAt:journey.updatedAt,...(journey.cleverness_playtest?.band_free?.version===scoreVersion&&Number.isFinite(journey.cleverness_playtest.band_free.unrounded_score)?{cleverness:journey.cleverness_playtest.band_free.unrounded_score,scoreVersion:scoreVersion}:{})};if(!h.bestStrokes||candidate.strokes<h.bestStrokes.strokes||candidate.strokes===h.bestStrokes.strokes&&(candidate.cleverness??-1)>(h.bestStrokes.cleverness??-1))h.bestStrokes=candidate;
    const report=journey.cleverness_playtest,score=report?.band_free;
-   if(score?.version===BAND_FREE_VERSION&&Number.isFinite(score.unrounded_score)&&(!h.bestCleverness||h.bestCleverness.version!==BAND_FREE_VERSION||score.unrounded_score>h.bestCleverness.unrounded))h.bestCleverness={...candidate,score:score.score,unrounded:score.unrounded_score,version:score.version};
+   if(score?.version===scoreVersion&&Number.isFinite(score.unrounded_score)&&(!h.bestCleverness||h.bestCleverness.version!==scoreVersion||score.unrounded_score>h.bestCleverness.unrounded))h.bestCleverness={...candidate,score:score.score,unrounded:score.unrounded_score,version:score.version};
   }if(persist)this.save();
  }
  /** Rebuild missing achievements from the current export batch, without changing the live lie. */
@@ -63,12 +63,12 @@ export class DailyGame{
  recordReport(journey){const selected=this.data.selected,h=this.data.holes[journey?.state?.challenge?.id],latest=h?.journeyId,at=h?.lastPlayedAt,updated=h?.updatedAt,completedAt=h?.completedAt;this.record(journey);if(h){h.journeyId=latest;h.lastPlayedAt=at;h.updatedAt=updated;h.completedAt=completedAt;}this.data.selected=selected;this.save();}
  /** Refresh durable bests without inventing play/export records or changing recency. */
  recordRetainedReport(state,report,journey=null){
-  const h=this.data.holes[state?.challenge?.id],score=report?.band_free;
-  if(!h||!state?.won||score?.version!==BAND_FREE_VERSION||!Number.isFinite(score.unrounded_score)||JSON.stringify(report.route)!==JSON.stringify(state.route))return false;
+  const h=this.data.holes[state?.challenge?.id],score=report?.band_free,scoreVersion=scoreVersionFor(state);
+  if(!h||!state?.won||score?.version!==scoreVersion||!Number.isFinite(score.unrounded_score)||JSON.stringify(report.route)!==JSON.stringify(state.route))return false;
   const matches=b=>b&&b.strokes===state.attempts&&JSON.stringify(b.route)===JSON.stringify(state.route);
   const known=[h.bestStrokes,h.bestCleverness,h.pendingCleverness].find(matches);
   if(!known&&!journey)return false;
-  const candidate={...(known??{}),state:structuredClone(state),journeyId:known?.journeyId??journey.id,strokes:state.attempts,route:[...state.route],attempt:state.challenge.attempt,completedAt:known?.completedAt??journey?.updatedAt,cleverness:score.unrounded_score,scoreVersion:BAND_FREE_VERSION,score:score.score,unrounded:score.unrounded_score,version:BAND_FREE_VERSION};
+  const candidate={...(known??{}),state:structuredClone(state),journeyId:known?.journeyId??journey.id,strokes:state.attempts,route:[...state.route],attempt:state.challenge.attempt,completedAt:known?.completedAt??journey?.updatedAt,cleverness:score.unrounded_score,scoreVersion:scoreVersion,score:score.score,unrounded:score.unrounded_score,version:scoreVersion};
   delete candidate.clevernessNeedsRefresh;
   if(matches(h.bestStrokes)||state.attempts===h.bestStrokes?.strokes&&score.unrounded_score>(h.bestStrokes.cleverness??-1))h.bestStrokes={...candidate};
   // Keep the previous best route until it too has a current score. A delayed
@@ -76,7 +76,7 @@ export class DailyGame{
   if(h.bestCleverness&&needsClevernessRefresh(h.bestCleverness)&&!matches(h.bestCleverness)){
    if(!h.pendingCleverness||!currentScore(h.pendingCleverness)||candidate.unrounded>h.pendingCleverness.unrounded)h.pendingCleverness=candidate;
   }else{
-   const candidates=[candidate,h.bestCleverness,h.pendingCleverness,h.bestStrokes?.scoreVersion===BAND_FREE_VERSION?{...h.bestStrokes,score:Math.round(h.bestStrokes.cleverness),unrounded:h.bestStrokes.cleverness,version:BAND_FREE_VERSION}:null].filter(b=>b?.version===BAND_FREE_VERSION&&!b.clevernessNeedsRefresh);
+   const candidates=[candidate,h.bestCleverness,h.pendingCleverness,h.bestStrokes?.scoreVersion===scoreVersion?{...h.bestStrokes,score:Math.round(h.bestStrokes.cleverness),unrounded:h.bestStrokes.cleverness,version:scoreVersion}:null].filter(b=>b?.version===scoreVersion&&!b.clevernessNeedsRefresh);
    h.bestCleverness=candidates.sort((a,b)=>b.unrounded-a.unrounded)[0];delete h.pendingCleverness;
   }
   this.save();return true;
@@ -90,14 +90,14 @@ export class DailyGame{
   this.keepBestStates(journeys);
   let changed=false;
   for(const h of Object.values(this.data.holes)){
-   const quality=j=>j.cleverness_playtest?.band_free?.version===BAND_FREE_VERSION&&Number.isFinite(j.cleverness_playtest.band_free.unrounded_score)?j.cleverness_playtest.band_free.unrounded_score:-1;
+   const quality=j=>j.cleverness_playtest?.band_free?.version===scoreVersionFor(j.state)&&Number.isFinite(j.cleverness_playtest.band_free.unrounded_score)?j.cleverness_playtest.band_free.unrounded_score:-1;
    const strokeRoutes=journeys.filter(j=>j.state?.won&&j.state.challenge?.id===h.id).sort((a,b)=>a.state.attempts-b.state.attempts||quality(b)-quality(a)||String(a.updatedAt).localeCompare(String(b.updatedAt)));
    const stroke=strokeRoutes[0];
-   if(stroke&&(!h.bestStrokes||stroke.state.attempts<h.bestStrokes.strokes||stroke.state.attempts===h.bestStrokes.strokes&&quality(stroke)>=(h.bestStrokes.cleverness??-1))){const best={state:structuredClone(stroke.state),journeyId:stroke.id,strokes:stroke.state.attempts,route:[...stroke.state.route],attempt:stroke.state.challenge.attempt,completedAt:stroke.updatedAt,...(quality(stroke)>=0?{cleverness:quality(stroke),scoreVersion:BAND_FREE_VERSION}:{})};if(JSON.stringify(h.bestStrokes)!==JSON.stringify(best)){h.bestStrokes=best;changed=true;}}
-   const candidates=journeys.filter(j=>j.state?.won&&j.state.challenge?.id===h.id&&j.cleverness_playtest?.band_free?.version===BAND_FREE_VERSION&&Number.isFinite(j.cleverness_playtest.band_free.unrounded_score));
+   if(stroke&&(!h.bestStrokes||stroke.state.attempts<h.bestStrokes.strokes||stroke.state.attempts===h.bestStrokes.strokes&&quality(stroke)>=(h.bestStrokes.cleverness??-1))){const best={state:structuredClone(stroke.state),journeyId:stroke.id,strokes:stroke.state.attempts,route:[...stroke.state.route],attempt:stroke.state.challenge.attempt,completedAt:stroke.updatedAt,...(quality(stroke)>=0?{cleverness:quality(stroke),scoreVersion:scoreVersionFor(stroke.state)}:{})};if(JSON.stringify(h.bestStrokes)!==JSON.stringify(best)){h.bestStrokes=best;changed=true;}}
+   const candidates=journeys.filter(j=>j.state?.won&&j.state.challenge?.id===h.id&&j.cleverness_playtest?.band_free?.version===scoreVersionFor(j.state)&&Number.isFinite(j.cleverness_playtest.band_free.unrounded_score));
    candidates.sort((a,b)=>b.cleverness_playtest.band_free.unrounded_score-a.cleverness_playtest.band_free.unrounded_score);
    const j=candidates[0],score=j?.cleverness_playtest.band_free,best=j?{state:structuredClone(j.state),journeyId:j.id,strokes:j.state.attempts,route:[...j.state.route],attempt:j.state.challenge.attempt,score:score.score,unrounded:score.unrounded_score,version:score.version}:null;
-   if(best&&(!h.bestCleverness||h.bestCleverness.version!==BAND_FREE_VERSION||best.unrounded>=h.bestCleverness.unrounded)&&JSON.stringify(h.bestCleverness)!==JSON.stringify(best)){h.bestCleverness=best;changed=true;}
+   if(best&&(!h.bestCleverness||!currentScore(h.bestCleverness)||best.unrounded>=h.bestCleverness.unrounded)&&JSON.stringify(h.bestCleverness)!==JSON.stringify(best)){h.bestCleverness=best;changed=true;}
   }if(changed)this.save();
  }
  current(){return this.data.holes[this.selected()?.id];}

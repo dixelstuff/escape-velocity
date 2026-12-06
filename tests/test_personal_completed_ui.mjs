@@ -1,4 +1,4 @@
-import {BAND_FREE_VERSION} from '../static/cleverness-score-config.mjs';
+import {ACTIVE_CLEVERNESS_VERSION as BAND_FREE_VERSION} from '../static/active-cleverness.mjs';
 import assert from 'node:assert/strict';
 import {completedHoles,topHoles,resultGroup,mountDailyUI} from '../static/daily-ui.mjs';
 const holes={};for(let i=0;i<12;i++)holes[i]={id:String(i),date:'2026-10-'+String(i+10).padStart(2,'0'),tee:'tee',flag:'flag',completedAt:String(i).padStart(2,'0'),lastPlayedAt:String(30-i),bestStrokes:{scoreVersion:BAND_FREE_VERSION,cleverness:60+i,strokes:3+i%4,route:['tee','flag']},bestCleverness:{version:BAND_FREE_VERSION,unrounded:60+i,score:60+i,route:['tee','flag']}};

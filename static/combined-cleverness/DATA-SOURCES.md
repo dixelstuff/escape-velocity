@@ -1,0 +1,33 @@
+# Combined Cleverness data
+
+This release uses the existing GloVe model and frozen original/expanded vocabulary
+bindings. It does not contain another copy of the word vectors or word frequencies.
+Contact policies and their synchronous index remain unchanged in `CONTACT-SOURCES.md`.
+
+Association evidence comes from Small World of Words English (SWOW-EN):
+De Deyne, S., Navarro, D. J., Perfors, A., Brysbaert, M., & Storms, G. (2019).
+The “Small World of Words” English word association norms for over 12,000 cue words.
+Behavior Research Methods, 51, 987–1006.
+https://doi.org/10.3758/s13428-018-1115-7
+Project and source terms: https://smallworldofwords.org/en/project/research
+https://github.com/SimonDeDeyne/SWOWEN-2018
+The project owner confirmed permission for Word Golf publication of processed
+association data on 6 December 2026. This confirmation is the publication basis;
+it does not change the original source terms or claim independently inspected correspondence.
+
+Human multiword-expression familiarity comes from Muraki et al. (2023),
+https://doi.org/10.3758/s13428-022-01912-6 and https://osf.io/ksypa/ .
+The research provenance, respondent counts, missingness and source-expression IDs
+remain in the offline research records. The runtime stores sufficient recognition
+statistics, not the source participant responses.
+
+Dictionary-pair support derives from the existing frozen WordNet / Open English
+Wordnet / Wiktionary contact union; see ../CONTACT-SOURCES.md. Its presence is a
+model input and does not grant any new contact or arrival permission.
+
+The sparse reviewed promotion view contains 217 grades (168 positive weights).
+New grades require direct human norm support with at least eight respondents;
+explicit inherited reviewed weights remain frozen exceptions. Missing familiarity
+does not imply either zero human recognition or full promotion. The compiler
+preserves raw recognition, association, contact and promotion as separate fields.
+No arrival permission is assigned by this scorer release.
