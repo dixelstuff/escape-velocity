@@ -1,3 +1,4 @@
+import {mountWordEntry} from './word-entry.mjs?v=ios-word-editor-v1';
 import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=hybrid-arrival-v2';
 import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=december-six-thirty-v1';
 import {HYBRID_POLICY_VERSION,hybridSettings} from './hybrid-arrival-policy.mjs?v=hybrid-arrival-v2';
@@ -50,6 +51,7 @@ import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisp
 import {attemptNotice,usefulForwardMiss,entryNotice,shortSecondShot} from './play-feedback.mjs?v=semantic-bunker-v1';
 import {nearestWordTarget} from './word-taps.mjs?v=golf-v189';
 const $=id=>document.getElementById(id);
+mountWordEntry($('word'));
 const rollingParams=new URLSearchParams(location.search),adminMode=rollingParams.get('admin')==='1',simpleDaily=!adminMode||!rollingParams.has('lab'),competitiveMode=!simpleDaily&&rollingParams.get('mode')==='competitive',tourMode=!simpleDaily&&(competitiveMode||rollingParams.get('mode')==='tour'),rollingMode=!simpleDaily&&(tourMode||rollingParams.get('mode')==='rolling');
 const publicCollection=certifiedCollection((await import('./public-manifest.mjs?v=december-six-thirty-v1')).dailyManifest);
 const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=december-six-thirty-v1')).adminHoleOrder((await import('./daily-manifest.mjs?v=december-six-thirty-v1')).dailyManifest,publicCollection):publicCollection;
@@ -364,7 +366,7 @@ async function api(path,body){
  if(rollingMode&&body?.state?.challenge?.rolling){const saved=body.state,h=rounds.store.bank[saved.challenge.id];if(h)body={...body,state:{...saved,challenge:{...saved.challenge,attempt_limit:h.allowance}}};}
  return client.request(path,body);
 }
-function lock(value){if(!value&&rollingMode&&rollingUI&&!checkRollingDay())return;busy=value;syncDoglegLabel();for(const e of document.querySelectorAll('button,input,select'))if(!['copy-log','download-log','log-journey'].includes(e.id)&&!e.closest('#cleverness-playtest'))e.disabled=value&&!(changingRetry&&e.id==='word');$('word').readOnly=false;if(!value){courseInputLocks();if(state){renderBag();renderNotice();if(simpleDaily)prepareRouteAnalysis(state);}}}
+function lock(value){if(!value&&rollingMode&&rollingUI&&!checkRollingDay())return;busy=value;syncDoglegLabel();for(const e of document.querySelectorAll('button,input,select,#word'))if(!['copy-log','download-log','log-journey'].includes(e.id)&&!e.closest('#cleverness-playtest'))e.disabled=value&&!(changingRetry&&e.id==='word');$('word').readOnly=false;if(!value){courseInputLocks();if(state){renderBag();renderNotice();if(simpleDaily)prepareRouteAnalysis(state);}}}
 const narrow=()=>matchMedia('(max-width:650px)').matches;
 const desktopInteraction=()=>matchMedia('(hover: hover) and (pointer: fine)').matches;
 let appearanceKey,appearanceLayout,backdropLayout;
