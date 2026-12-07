@@ -1,0 +1,24 @@
+{
+  "version": "mixed-short-pair-user-adjudications-v1",
+  "recorded_on": "2026-12-07",
+  "source": "Explicit user decision in this Codex chat",
+  "user_statements": [
+    "Dirty war and electric storm don't reach 4-5 for me (they are below). dirty warfare probably would and electrical storm probably would but not these forms.",
+    "No, mate, assign them 2 or something. They all need grades."
+  ],
+  "scope": "Exact research grade 2 for the two supplied pairs. Preserve raw responses and live data; alternative forms receive no grade or permission from this decision.",
+  "decisions": [
+    {
+      "pair_key": "dirty|war",
+      "grade": 2,
+      "previous_llm_grade": 4,
+      "reason": "User assigns 2 to the exact supplied pair; the alternative wording does not justify a higher grade."
+    },
+    {
+      "pair_key": "electric|storm",
+      "grade": 2,
+      "previous_llm_grade": 4,
+      "reason": "User assigns 2 to the exact supplied pair; the alternative wording does not justify a higher grade."
+    }
+  ]
+}

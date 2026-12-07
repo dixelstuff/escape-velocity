@@ -1,0 +1,38 @@
+{
+  "scope": "Interpretation inspection only; no returned or accepted grades altered.",
+  "inspected_new_interpretations": 60,
+  "inspected_control_interpretations": 20,
+  "notes": [
+    {
+      "pairs": ["desk|school"],
+      "finding": "Reference 3, proposed 4. The answer treats school desk as a familiar purpose-built object. Inspect the routine purpose/category versus distinctive lexical-unit boundary; the automatic false-high label is relative to the reference, not proof of an invalid reading."
+    },
+    {
+      "pairs": ["stone|throw"],
+      "finding": "Reference 3, proposed 5 for 'a stone's throw'. This repeats a convincing idiom absent from the older physical-action interpretation. Preserve reference 3 but treat the reference as potentially incomplete rather than automatically rejecting the new reading."
+    },
+    {
+      "pairs": ["leak|news"],
+      "finding": "Reference 4, proposed 3 for the verb phrase 'leak news'. Recheck the noun reading 'news leak' when resolving this threshold disagreement; no grade is changed here."
+    },
+    {
+      "pairs": ["time|waste", "rope|skip", "jacket|rain"],
+      "finding": "All move from reference 4 to proposed 5 with convincing familiar readings. They retain the high class but change the promotion factor from 0.5 to 1 before evidence/role/headroom. Distinguish those calibration differences from strong-connection misses; no final score deltas are claimed."
+    },
+    {
+      "pairs": ["dirty|war", "electric|storm"],
+      "finding": "These are the two flagged new high-grade proposals. DIRTY–WAR relies on a named historical reading and carries name_dependent. ELECTRIC–STORM is medium confidence. Keep their existing holds and do not assign new active weights."
+    },
+    {
+      "pairs": ["age|silver"],
+      "finding": "The returned control grade matches 4, but its reading is specifically a named comics era with specialist caveat. A grade match does not independently establish ordinary general-player familiarity; preserve the interpretation and existing reference."
+    },
+    {
+      "pairs": ["color|food", "alert|green"],
+      "finding": "Both remain below 4, so neither is a false-high promotion under the requested primary metric. They still differ from user grade 1 and remain diagnostic; accepted live user grades stay unchanged."
+    },
+    {
+      "finding": "All 60 new interpretations and 20 controls were inspected. No definite new exact-word substitution comparable to the prior SPEAK–TONGUE plural error was identified. Original caveats/confidence and unknowns remain preserved; inspection is not automatic release approval."
+    }
+  ]
+}

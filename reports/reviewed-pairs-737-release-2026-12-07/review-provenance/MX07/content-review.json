@@ -1,0 +1,30 @@
+{
+  "scope": "Editorial shortlist/inspection only; original grades and accepted references unchanged.",
+  "inspected_new_interpretations": 60,
+  "inspected_controls": 20,
+  "reviews": [
+    {
+      "pair_key": "down|swear",
+      "flag": "editorial_familiarity_review",
+      "grade_changed": false,
+      "note": "Proposed 4 for informal British swear down. Exact form is retained, but the general-game familiarity threshold merits a quick editorial decision. Regional usage is not rejected by default."
+    },
+    {
+      "pair_key": "high|table",
+      "flag": "editorial_familiarity_review",
+      "grade_changed": false,
+      "note": "Proposed 4 for traditional British collegiate dining high table. Determine whether the exact specialist/regional pairing warrants strong general-game promotion. Mere existence is not the criterion."
+    }
+  ],
+  "editorial_shortlist": [
+    {"pair_key":"down|swear","kind":"new","proposed_grade":4,"issue":"Informal British emphatic phrase; general familiarity."},
+    {"pair_key":"high|table","kind":"new","proposed_grade":4,"issue":"Traditional collegiate dining term; specialist familiarity."},
+    {"pair_key":"dark|night","kind":"existing_reference","accepted_reference_grade":2,"proposed_grade":4,"issue":"Ordinary darkness/night property upgraded through 'the dark of night'; candidate to confirm and lock at the existing 2."}
+  ],
+  "notes": [
+    {"pairs":["chip|off"],"finding":"Reference 3, proposed 4 for a literal phrasal-verb reading. Preserve as a 3/4 threshold diagnostic rather than an automatic promotion."},
+    {"pairs":["gate|water","car|hire","cross|town","milk|mother","record|tape"],"finding":"Five 4-to-5 changes retain the high class but alter the base promotion factor. WATER–GATE is explicitly name-dependent; existing references stay unchanged."},
+    {"pairs":["loan|soft"],"finding":"Proposed 4 for the specialist term soft loan. A concrete financial-product definition and direct norms are retained; no automatic downgrade solely for specialist vocabulary."},
+    {"finding":"All new and control interpretations were inspected. No definite new word-form repair like SPEAK–TONGUE or HIGH–HAT was identified. The four editorially locked pairs are absent from this batch and preserved at 2 in the research catalogue. No grade amendments have been made."}
+  ]
+}

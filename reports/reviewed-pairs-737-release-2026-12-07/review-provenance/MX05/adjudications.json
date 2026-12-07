@@ -1,0 +1,24 @@
+{
+  "version": "mixed-short-pair-user-adjudications-v1",
+  "recorded_on": "2026-12-07",
+  "source": "Explicit user decisions and correction in this Codex chat",
+  "user_statements": [
+    "HIGH HAT is good for 4-5 but pool stick to me is bad. It is pool cue. Should not be 4 or 5.",
+    "Actually it is hi hat and not high hat then it shouldn't be 4 either."
+  ],
+  "scope": "Grade 2 for both exact supplied pairs, using the established request to give definite lower grades. The later HIGH\u2013HAT correction supersedes the initial tentative acceptance. No grades assigned to HI\u2013HAT or POOL\u2013CUE; no live data or spelling/mechanics change.",
+  "decisions": [
+    {
+      "pair_key": "hat|high",
+      "grade": 2,
+      "previous_llm_grade": 4,
+      "reason": "User corrected the initial acceptance: the intended term is hi-hat; HIGH\u2013HAT does not merit grade 4/5 under this exact-word rubric."
+    },
+    {
+      "pair_key": "pool|stick",
+      "grade": 2,
+      "previous_llm_grade": 4,
+      "reason": "User rejects high promotion for POOL\u2013STICK; the intended familiar wording is pool cue."
+    }
+  ]
+}

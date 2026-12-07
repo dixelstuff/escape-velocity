@@ -1,0 +1,250 @@
+{
+  "routes": 13,
+  "all_additions_monotone": true,
+  "accepted_demotion_separately_tested": true,
+  "model_geometry_native_and_nonpromotion_streams_unchanged": true,
+  "all_737_grades_weights_verified": true,
+  "unmodified_live_weights": 496,
+  "new_positive_pairs": 86,
+  "source_sha256": "84612b6f5652c6af6d04007c57e851652934994429bafb389810064dbbfd7224",
+  "rows": [
+    {
+      "route": [
+        "correct",
+        "throw",
+        "stone",
+        "pick",
+        "send",
+        "letter"
+      ],
+      "new_pairs": [],
+      "includes_demoted_pair": true,
+      "before": 81.13150278135389,
+      "after": 81.13150278135389,
+      "delta": 0,
+      "native": 70.91279228791386,
+      "ceiling": 95.09720163891808,
+      "strokes": 5
+    },
+    {
+      "route": [
+        "hat",
+        "stand",
+        "down",
+        "ice"
+      ],
+      "new_pairs": [
+        "down|ice",
+        "down|stand",
+        "hat|stand"
+      ],
+      "includes_demoted_pair": false,
+      "before": 88.47089170408638,
+      "after": 88.48020635754403,
+      "delta": 0.00931465345765048,
+      "native": 69.95980862286757,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "sense",
+        "road",
+        "home",
+        "loan"
+      ],
+      "new_pairs": [
+        "home|loan",
+        "road|sense"
+      ],
+      "includes_demoted_pair": false,
+      "before": 93.57621872949292,
+      "after": 96.39076367329756,
+      "delta": 2.814544943804634,
+      "native": 85.80127274487549,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "sun",
+        "full",
+        "force",
+        "mass"
+      ],
+      "new_pairs": [
+        "force|full"
+      ],
+      "includes_demoted_pair": false,
+      "before": 88.27127236563192,
+      "after": 88.27127236563192,
+      "delta": 0,
+      "native": 87.7199810055133,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "story",
+        "end",
+        "tight",
+        "string"
+      ],
+      "new_pairs": [
+        "end|tight"
+      ],
+      "includes_demoted_pair": false,
+      "before": 91.97233906302792,
+      "after": 91.97233906302792,
+      "delta": 0,
+      "native": 95.88928620756428,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "story",
+        "end",
+        "along",
+        "string"
+      ],
+      "new_pairs": [
+        "along|string"
+      ],
+      "includes_demoted_pair": false,
+      "before": 92.33200811272317,
+      "after": 92.33200811272317,
+      "delta": 0,
+      "native": 79.595900789075,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "sleep",
+        "back",
+        "end",
+        "trial"
+      ],
+      "new_pairs": [
+        "back|end"
+      ],
+      "includes_demoted_pair": false,
+      "before": 82.9222820951302,
+      "after": 82.9222820951302,
+      "delta": 0,
+      "native": 90.12456862717666,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "sense",
+        "turn",
+        "over",
+        "loan"
+      ],
+      "new_pairs": [
+        "over|turn"
+      ],
+      "includes_demoted_pair": false,
+      "before": 87.2161239456744,
+      "after": 87.2161239456744,
+      "delta": 0,
+      "native": 82.49108737629727,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "money",
+        "box",
+        "close",
+        "upset"
+      ],
+      "new_pairs": [
+        "box|money"
+      ],
+      "includes_demoted_pair": false,
+      "before": 74.3946707294325,
+      "after": 74.3946707294325,
+      "delta": 0,
+      "native": 66.6968142861941,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "let",
+        "grow",
+        "out",
+        "forward"
+      ],
+      "new_pairs": [
+        "grow|out"
+      ],
+      "includes_demoted_pair": false,
+      "before": 82.67179608262573,
+      "after": 87.26552556057496,
+      "delta": 4.593729477949225,
+      "native": 78.93230610954369,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "arm",
+        "cut",
+        "out",
+        "noise"
+      ],
+      "new_pairs": [
+        "cut|out"
+      ],
+      "includes_demoted_pair": false,
+      "before": 89.38261852083355,
+      "after": 89.38261852083355,
+      "delta": 0,
+      "native": 72.69670622388215,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "arm",
+        "cut",
+        "down",
+        "noise"
+      ],
+      "new_pairs": [
+        "cut|down"
+      ],
+      "includes_demoted_pair": false,
+      "before": 87.47811062754805,
+      "after": 87.47811062754805,
+      "delta": 0,
+      "native": 73.08741081229195,
+      "ceiling": 100,
+      "strokes": 3
+    },
+    {
+      "route": [
+        "card",
+        "play",
+        "ground",
+        "flour",
+        "mill"
+      ],
+      "new_pairs": [
+        "flour|mill"
+      ],
+      "includes_demoted_pair": false,
+      "before": 98.51242286611037,
+      "after": 98.51242286611037,
+      "delta": 0,
+      "native": 92.77602571293197,
+      "ceiling": 100,
+      "strokes": 4
+    }
+  ]
+}

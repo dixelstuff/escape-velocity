@@ -1,4 +1,4 @@
-import {currentBestCleverness} from './current-cleverness.mjs?v=gentle-flag-contact-v1';
+import {currentBestCleverness} from './current-cleverness.mjs?v=reviewed737-v3';
 /** Presentation of independent stroke/Cleverness bests without duplicate routes. */
 export function featuredRoutes(hole){
  if(!hole?.bestStrokes)return [];

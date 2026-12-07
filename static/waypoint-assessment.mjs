@@ -1,4 +1,4 @@
-import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=gentle-flag-contact-v1';
+import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=reviewed737-v3';
 export const WAYPOINT_PAR_VERSION='waypoint-par-v1';
 const caches=new WeakMap();
 function similarityRow(e,word){

@@ -1,6 +1,6 @@
-import {hasCurrentCleverness,currentBestCleverness} from './current-cleverness.mjs?v=gentle-flag-contact-v1';
+import {hasCurrentCleverness,currentBestCleverness} from './current-cleverness.mjs?v=reviewed737-v3';
 import {isRetiredHole} from './hole-retirement.mjs?v=fixed-waypoint-lie-v1';
-import {golfResult} from './daily-game.mjs?v=gentle-flag-contact-v1';
+import {golfResult} from './daily-game.mjs?v=reviewed737-v3';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const dateLabel=day=>day?.startsWith('custom-')?'Your hole':new Intl.DateTimeFormat('en',{day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(day+'T00:00:00Z'));
 export function holeNumber(game,hole){const i=game.available().findIndex(h=>h.id===hole?.id);return i<0?'#—':'#'+(i+1);}

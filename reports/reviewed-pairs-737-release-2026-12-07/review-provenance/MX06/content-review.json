@@ -1,0 +1,45 @@
+{
+  "scope": "Editorial shortlist and inspection; no model grades or accepted references changed.",
+  "inspected_new_interpretations": 60,
+  "inspected_controls": 20,
+  "reviews": [
+    {
+      "pair_key": "back|forward",
+      "flag": "maximum_grade_for_ordinary_opposition_review",
+      "grade_changed": false,
+      "note": "The proposed 5 relies on the ordinary opposed browser controls Back and Forward. The rubric does not automatically give obvious opposites maximum promotion. Hold for an editorial specificity decision; direct recognition support is absent, so no active weight follows."
+    }
+  ],
+  "editorial_shortlist": [
+    {
+      "pair_key": "back|forward",
+      "kind": "new",
+      "proposed_grade": 5,
+      "question": "Does an ordinary opposite pair, justified by browser buttons, deserve maximum promotion?"
+    },
+    {
+      "pair_key": "stone|throw",
+      "kind": "existing_reference",
+      "accepted_reference_grade": 3,
+      "proposed_grade": 5,
+      "question": "Should the existing grade 3 be revised for the repeatedly recognised exact idiom 'a stone's throw'? Earlier grade 3 considered only physically throwing a stone; no amendment has been made."
+    }
+  ],
+  "notes": [
+    {
+      "pairs": ["hat|high", "pool|stick"],
+      "finding": "Both controls return 4 again. Preserve the user's explicit grade 2s; no repeat decision is requested."
+    },
+    {
+      "pairs": ["desk|school", "garden|path"],
+      "finding": "Both controls return 4 against accepted 3. These remain specificity/exact-expression boundary diagnostics. GARDEN–PATH uses the figurative 'down the garden path' reading; preserve the reference rather than automatically transferring the idiom's fuller context."
+    },
+    {
+      "pairs": ["jacket|rain", "rope|skip", "time|waste", "fuse|wire"],
+      "finding": "Four references move 4 to 5. Keep separate from missing the high class and from user-approved grades; the base promotion factor doubles before support/roles/headroom."
+    },
+    {
+      "finding": "All 60 new interpretations and 20 tests were inspected. No new high proposal has a model confidence/name/unstated-word hold; BACK–FORWARD receives the explicit editorial hold above. Medium-confidence lower readings and all caveats remain preserved. No definite additional exact-word substitution was identified."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "version": "pair-grading-editorial-locks-v1",
+  "applies_to": "Future batches after this decision. Existing frozen batches and diagnostic results retain their historical controls and references.",
+  "reopen_policy": "Only explicit user instruction can reopen a locked grade or control exclusion.",
+  "control_purpose": "Test fresh grading calibration, especially false/missed 4\u20135 and 4-versus-5, and discover unresolved cases for editorial promotion/demotion and locking. Rotate unresolved references; do not repeatedly re-query settled locked cases.",
+  "pairs": {
+    "back|forward": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "stone|throw": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "hat|high": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "pool|stick": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "dark|night": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-07-2026-12-07/adjudications.json",
+      "source_sha256": "b3cc8b9c1fb506774685e4513566ee2aa17427a6a61f010c1d05907e919791a0"
+    },
+    "high|table": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-07-2026-12-07/adjudications.json",
+      "source_sha256": "b3cc8b9c1fb506774685e4513566ee2aa17427a6a61f010c1d05907e919791a0"
+    },
+    "down|swear": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-07-2026-12-07/adjudications.json",
+      "source_sha256": "b3cc8b9c1fb506774685e4513566ee2aa17427a6a61f010c1d05907e919791a0"
+    }
+  }
+}

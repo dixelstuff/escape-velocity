@@ -38,6 +38,7 @@ jobs:
           node tests/test_cleverness_revisit.mjs
           node tests/test_combined_cleverness.mjs
           node tests/test_reviewed_catalogue_497.mjs
+          node tests/test_reviewed_catalogue_737.mjs
           node tests/test_cleverness_storage_upgrade.mjs
           node scripts/check-cleverness-release-assets.mjs
           node tests/test_live_opportunity08.mjs

@@ -1,0 +1,42 @@
+{
+  "version": "mixed-short-pair-user-adjudications-v1",
+  "recorded_on": "2026-12-07",
+  "source": "Explicit user decision in this Codex chat",
+  "user_statement": "CHIP OFF can be 3 and DARK NIGHT HIGH TABLE SWEAR DOWN and DARK night can all be locked at 2 and removed from future controls.",
+  "scope": "Confirm CHIP\u2013OFF at 3; lock the three unique named grade-2 pairs and exclude them from future controls/new grading. Preserve raw answers, frozen controls, prior locks and live data.",
+  "decisions": [
+    {
+      "pair_key": "chip|off",
+      "grade": 3,
+      "scope": "existing",
+      "previous_reference_grade": 3,
+      "last_returned_grade": 4,
+      "lock_grade": false
+    },
+    {
+      "pair_key": "dark|night",
+      "grade": 2,
+      "scope": "existing",
+      "previous_reference_grade": 2,
+      "last_returned_grade": 4,
+      "lock_grade": true,
+      "exclude_from_controls": true
+    },
+    {
+      "pair_key": "high|table",
+      "grade": 2,
+      "scope": "new",
+      "previous_llm_grade": 4,
+      "lock_grade": true,
+      "exclude_from_controls": true
+    },
+    {
+      "pair_key": "down|swear",
+      "grade": 2,
+      "scope": "new",
+      "previous_llm_grade": 4,
+      "lock_grade": true,
+      "exclude_from_controls": true
+    }
+  ]
+}

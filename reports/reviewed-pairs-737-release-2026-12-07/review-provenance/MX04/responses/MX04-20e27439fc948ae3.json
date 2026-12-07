@@ -1,0 +1,863 @@
+{
+  "pack_id": "word-golf-mixed-short-pairs-v4-2026-12-07",
+  "batch_id": "MX04",
+  "reviewer_model": "GPT-6",
+  "assessments": [
+    {
+      "id": "MX04-001",
+      "interpretation": "A clothes press is a piece of furniture traditionally used to store folded clothing.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "specific_compound",
+      "familiar_expression": "clothes press",
+      "caveats": [
+        "dated"
+      ]
+    },
+    {
+      "id": "MX04-002",
+      "interpretation": "A waste of time is an activity judged to have taken time without achieving anything worthwhile.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "a waste of time",
+      "caveats": []
+    },
+    {
+      "id": "MX04-003",
+      "interpretation": "A hand is a unit of length still used for the height of horses, a narrow application of distance measurement.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "MX04-004",
+      "interpretation": "A bay view is a view overlooking a bay, a straightforward description of what can be seen.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-005",
+      "interpretation": "A hat stand is a piece of furniture designed to hold hats.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "hat stand",
+      "caveats": []
+    },
+    {
+      "id": "MX04-006",
+      "interpretation": "A school desk is a familiar type of pupil’s desk, often designed for rows of classroom seating.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "school desk",
+      "caveats": []
+    },
+    {
+      "id": "MX04-007",
+      "interpretation": "The price of metal is its market cost, a relationship shared with other commodities.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-008",
+      "interpretation": "A lap dance is a particular performance in which a dancer dances on or close to a seated customer’s lap.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "lap dance",
+      "caveats": []
+    },
+    {
+      "id": "MX04-009",
+      "interpretation": "Bed is the customary setting for sleep and hence a familiar place to dream.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX04-010",
+      "interpretation": "A breadboard is a board made for cutting or serving bread.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "breadboard",
+      "caveats": []
+    },
+    {
+      "id": "MX04-011",
+      "interpretation": "A green alert can indicate a low alert level in a colour-coded system, with the meaning depending on the system.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "MX04-012",
+      "interpretation": "Debt level describes how much debt someone has, a routine way to quantify a liability.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-013",
+      "interpretation": "To leak news is to disclose it before its intended release, a conventional association in reporting.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX04-014",
+      "interpretation": "A vessel at sea is a craft in its customary operating environment.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-015",
+      "interpretation": "A test paper is the document containing the questions for a written test.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "test paper",
+      "caveats": []
+    },
+    {
+      "id": "MX04-016",
+      "interpretation": "Darkness is customary at bedtime, though it has little specific connection with the bed itself.",
+      "connection_strength": 3,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-017",
+      "interpretation": "A tight end is a particular offensive position in American football.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "tight end",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX04-018",
+      "interpretation": "Paper money often bears an official’s signature, one of several identifying features of a banknote.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX04-019",
+      "interpretation": "Backache is the familiar name for pain in the back.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "backache",
+      "caveats": []
+    },
+    {
+      "id": "MX04-020",
+      "interpretation": "Floating is fundamental to how a ship stays on the water and carries its load.",
+      "connection_strength": 5,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX04-021",
+      "interpretation": "Food color is an edible colouring agent, a label used for dyes sold for baking and decorating.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "specific_compound",
+      "familiar_expression": "food color",
+      "caveats": []
+    },
+    {
+      "id": "MX04-022",
+      "interpretation": "The garden path is familiar figuratively as the course someone is led along when being misled.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "garden path",
+      "caveats": [
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "MX04-023",
+      "interpretation": "Metal is a typical material for wire, and metal wire specifies that material.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-024",
+      "interpretation": "A car tent is a camping shelter designed to attach to a car, with several possible configurations.",
+      "connection_strength": 3,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "specific_compound",
+      "familiar_expression": "car tent",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "MX04-025",
+      "interpretation": "A test bed is a setup where a design or technology can be tried under controlled conditions.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "test bed",
+      "caveats": []
+    },
+    {
+      "id": "MX04-026",
+      "interpretation": "A home loan is a recognised lending product used to finance the purchase of a home.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "home loan",
+      "caveats": []
+    },
+    {
+      "id": "MX04-027",
+      "interpretation": "In full force means at full strength or with everyone present.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "in full force",
+      "caveats": []
+    },
+    {
+      "id": "MX04-028",
+      "interpretation": "Someone on their high horse acts as though they are morally superior.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "on one's high horse",
+      "caveats": []
+    },
+    {
+      "id": "MX04-029",
+      "interpretation": "A line dance is a choreographed dance performed in rows using the same sequence of steps.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "line dance",
+      "caveats": []
+    },
+    {
+      "id": "MX04-030",
+      "interpretation": "To skip rope is to jump repeatedly over a swinging rope, the conventional name for the activity.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "skip rope",
+      "caveats": []
+    },
+    {
+      "id": "MX04-031",
+      "interpretation": "One could test a suit for fit or performance, as one could test many garments.",
+      "connection_strength": 2,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-032",
+      "interpretation": "The Dirty War is the historical name for Argentina’s campaign of state repression and disappearances.",
+      "connection_strength": 4,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "Dirty War",
+      "caveats": [
+        "name_dependent"
+      ]
+    },
+    {
+      "id": "MX04-033",
+      "interpretation": "A finish post marks the end of a race, although other terms for the marker are more common.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": "finish post",
+      "caveats": []
+    },
+    {
+      "id": "MX04-034",
+      "interpretation": "A bank vault is the reinforced secure chamber where a bank keeps cash and other valuables.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "bank vault",
+      "caveats": []
+    },
+    {
+      "id": "MX04-035",
+      "interpretation": "Road sense is practical awareness of traffic and how to behave safely on the road.",
+      "connection_strength": 4,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "road sense",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX04-036",
+      "interpretation": "A head rush is a brief dizzy or lightheaded sensation, often felt on standing up suddenly.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "head rush",
+      "caveats": []
+    },
+    {
+      "id": "MX04-037",
+      "interpretation": "A money tree is an imagined source of inexhaustible funds.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "money tree",
+      "caveats": []
+    },
+    {
+      "id": "MX04-038",
+      "interpretation": "To cut a price or budget is to reduce it, a direct synonym in the quantitative sense.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "synonym_or_antonym",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX04-039",
+      "interpretation": "An empty vessel can figuratively describe a person with little of substance to say.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": "empty vessel",
+      "caveats": []
+    },
+    {
+      "id": "MX04-040",
+      "interpretation": "A cotton shirt is a shirt identified by its fabric, one of many possible materials.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-041",
+      "interpretation": "A slip road is a short road for entering or leaving a major road.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "slip road",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX04-042",
+      "interpretation": "Roads are the usual surface for car travel, an immediate association shared with other vehicles.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-043",
+      "interpretation": "A rain jacket is a type of outerwear designed to keep the wearer dry.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "rain jacket",
+      "caveats": []
+    },
+    {
+      "id": "MX04-044",
+      "interpretation": "The house mouse is the common species of mouse closely associated with human dwellings.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "house mouse",
+      "caveats": []
+    },
+    {
+      "id": "MX04-045",
+      "interpretation": "To string someone along is to keep them interested by giving them false hope.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "string along",
+      "caveats": []
+    },
+    {
+      "id": "MX04-046",
+      "interpretation": "A stone’s throw is a very short distance.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "a stone’s throw",
+      "caveats": []
+    },
+    {
+      "id": "MX04-047",
+      "interpretation": "The Silver Age is a named era in comic-book history.",
+      "connection_strength": 4,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "Silver Age",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "MX04-048",
+      "interpretation": "To stand down is to withdraw from a position or duty.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "stand down",
+      "caveats": []
+    },
+    {
+      "id": "MX04-049",
+      "interpretation": "A stick is commonly a small piece of wood broken or cut from a tree.",
+      "connection_strength": 5,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX04-050",
+      "interpretation": "A service dog is trained to perform tasks for a person with a disability.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "service dog",
+      "caveats": []
+    },
+    {
+      "id": "MX04-051",
+      "interpretation": "Fuse wire is designed to melt and break an electrical circuit when excessive current flows.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "fuse wire",
+      "caveats": []
+    },
+    {
+      "id": "MX04-052",
+      "interpretation": "To fix one’s hair is to arrange or tidy it, a familiar grooming collocation.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "fix one's hair",
+      "caveats": []
+    },
+    {
+      "id": "MX04-053",
+      "interpretation": "Hair dye can grow out as new hair replaces the treated length, a familiar phrasal use.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "grow out",
+      "caveats": []
+    },
+    {
+      "id": "MX04-054",
+      "interpretation": "Cake is commonly served as a treat, a category it shares with many other foods.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-055",
+      "interpretation": "Sea mist is mist forming over or drifting in from the sea, a familiar coastal weather phenomenon.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "sea mist",
+      "caveats": []
+    },
+    {
+      "id": "MX04-056",
+      "interpretation": "A shoe stand holds or displays shoes, a recognisable use with no single characteristic design.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": "shoe stand",
+      "caveats": []
+    },
+    {
+      "id": "MX04-057",
+      "interpretation": "Cut and stick names a familiar sequence in children’s craft activities.",
+      "connection_strength": 3,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": "cut and stick",
+      "caveats": []
+    },
+    {
+      "id": "MX04-058",
+      "interpretation": "Cannot reliably assess.",
+      "connection_strength": null,
+      "promotion_grade": null,
+      "confidence": "low",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX04-059",
+      "interpretation": "A water glass is the drinking glass designated for water at a table setting.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "water glass",
+      "caveats": []
+    },
+    {
+      "id": "MX04-060",
+      "interpretation": "To ice down an injury is to cool it by applying ice.",
+      "connection_strength": 4,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "ice down",
+      "caveats": []
+    },
+    {
+      "id": "MX04-061",
+      "interpretation": "Roof tiles are purpose-made overlapping pieces used as a roof covering.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "roof tiles",
+      "caveats": []
+    },
+    {
+      "id": "MX04-062",
+      "interpretation": "One can ache over a loss in the sense of feeling emotional pain, though the wording relies on context.",
+      "connection_strength": 2,
+      "promotion_grade": 1,
+      "confidence": "medium",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-063",
+      "interpretation": "To finish a job is to complete the work, an everyday application of finish.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-064",
+      "interpretation": "A yard is a standard measure of length equal to three feet.",
+      "connection_strength": 5,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX04-065",
+      "interpretation": "Spring wire is resilient wire manufactured for making springs.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "spring wire",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "MX04-066",
+      "interpretation": "To carjack is to take a car from its occupant by force or threat.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "carjack",
+      "caveats": []
+    },
+    {
+      "id": "MX04-067",
+      "interpretation": "The opposite wall is the wall across from a given position, a description that depends on the viewpoint.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-068",
+      "interpretation": "To close a box is an ordinary action performed on many kinds of container.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-069",
+      "interpretation": "A ringleader is the person directing a group, especially in mischief or wrongdoing.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "ringleader",
+      "caveats": []
+    },
+    {
+      "id": "MX04-070",
+      "interpretation": "A hand glass is a small handheld mirror, a somewhat old-fashioned term.",
+      "connection_strength": 3,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "specific_compound",
+      "familiar_expression": "hand glass",
+      "caveats": [
+        "dated"
+      ]
+    },
+    {
+      "id": "MX04-071",
+      "interpretation": "To finish a task is to complete it, a close match in this ordinary verb sense.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "synonym_or_antonym",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX04-072",
+      "interpretation": "In everyday arithmetic, the average is the mean obtained by dividing a sum by the number of values.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "synonym_or_antonym",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX04-073",
+      "interpretation": "An early meeting is one scheduled early in the day or relative to another time.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-074",
+      "interpretation": "A capital letter is the uppercase form of an alphabetic character.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "capital letter",
+      "caveats": []
+    },
+    {
+      "id": "MX04-075",
+      "interpretation": "For a feeling to wash over someone is for it to sweep through them suddenly.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "wash over",
+      "caveats": []
+    },
+    {
+      "id": "MX04-076",
+      "interpretation": "To supply a business is to provide it with goods or services, as with many other recipients.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX04-077",
+      "interpretation": "A money box is a small container made for saving coins, often with a slot in the top.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "money box",
+      "caveats": []
+    },
+    {
+      "id": "MX04-078",
+      "interpretation": "A flour mill is a facility where grain is ground into flour.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "flour mill",
+      "caveats": []
+    },
+    {
+      "id": "MX04-079",
+      "interpretation": "To marry someone off is to arrange a marriage for them.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "marry off",
+      "caveats": []
+    },
+    {
+      "id": "MX04-080",
+      "interpretation": "An electric storm is a thunderstorm with lightning, a recognised weather term.",
+      "connection_strength": 4,
+      "promotion_grade": 4,
+      "confidence": "medium",
+      "relation_type": "specific_compound",
+      "familiar_expression": "electric storm",
+      "caveats": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Quick editorial shortlist and output inspection; grades unchanged.",
+  "inspected_new_interpretations": 60,
+  "inspected_controls": 20,
+  "editorial_shortlist": [
+    {
+      "pair_key": "hat|high",
+      "proposed_grade": 4,
+      "reason": "Medium-confidence interpretation relies on high-hat as an alternative to the more usual hi-hat cymbal spelling. Exact-form familiarity needs an editorial decision.",
+      "weight_assigned": false
+    },
+    {
+      "pair_key": "pool|stick",
+      "proposed_grade": 4,
+      "reason": "Medium-confidence regional US term for a pool cue. Decide whether this exact wording warrants grade 4 recognition for the general game.",
+      "weight_assigned": false
+    }
+  ],
+  "notes": [
+    {
+      "pairs": ["dirty|war", "electric|storm"],
+      "finding": "Controls again return 4, but the user's accepted grade 2s stand. No repeat adjudication or overwrite is needed."
+    },
+    {
+      "pairs": ["chair|patio"],
+      "finding": "Control returns 4 against reference 2 using a routine outdoor-purpose furniture category. Preserve grade 2; retain as a concrete false-high boundary case."
+    },
+    {
+      "pairs": ["cross|town", "gate|water", "record|tape"],
+      "finding": "Controls retain high classification but move 4 to 5. WATER–GATE carries a name-dependent political-scandal interpretation. Do not substitute these repeat answers for existing grade-4 references."
+    },
+    {
+      "pairs": ["force|mass", "evidence|witness"],
+      "finding": "These are unflagged proposed grade-4 links based on physics/legal association. They have no direct recognition support in the frozen lookup, so no new active weight follows. Lower editorial priority than the two norm-backed, medium-confidence high holds."
+    },
+    {
+      "finding": "All 60 new interpretations and 20 tests were inspected. No definite additional exact-word substitution beyond the HIGH–HAT spelling concern was identified. Broad/weak, medium-confidence and specialist caveats are preserved rather than automatically regraded."
+    }
+  ]
+}
