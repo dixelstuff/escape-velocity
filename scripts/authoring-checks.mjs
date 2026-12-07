@@ -9,8 +9,9 @@ import {pairHybridSettings} from '../static/hybrid-arrival-policy.mjs';
 import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
 import {requirePlayableWord} from '../static/playable-vocabulary.mjs';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
-export const AUTHORING_VERSION='full-game-authoring-v2-independent-legs';
+export const AUTHORING_VERSION='full-game-authoring-v3-colour-patterns';
 export const WATCH_WORDS=Object.freeze(['light','money','love','long','short','high','low','big','large','small','good','bad','happy','sad']);
+export const BASIC_COLOURS=Object.freeze(['red','blue','green','yellow','black','white','brown','grey']);
 const archiveTriples=dailyManifest.holes.map(h=>[h.settings.start,h.settings.waypoint.word,h.settings.target].map(spellingIdentity).join('|'));
 const root=new URL('../',import.meta.url);
 const sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
@@ -38,11 +39,13 @@ export function fullGameLegAccess(e,s){
  return {allowed:!invalid.length,legs,message:invalid.map(l=>`${l.target.toUpperCase()} can be played directly from ${l.start.toUpperCase()}.`).join(' ')};
 }
 /** One tee submission per spelling identity; one literal-dogleg follow-up per
- * distinct actual arrival. No other continuation or route search is permitted. */
-export function boundedOpeningChecks(e,s,ideas){
+ * distinct actual arrival, plus the fixed other-colour follow-ups for basic
+ * colour arrivals. No other continuation or route search is permitted. The
+ * colourChecks:false option preserves historical fixture scope only. */
+export function boundedOpeningChecks(e,s,ideas,{colourChecks=true}={}){
  if(!Array.isArray(ideas)||ideas.length!==6||new Set(ideas.map(spellingIdentity)).size!==6)throw Error('Supply the six distinct, independently nominated tee ideas.');
  const probes=new Map(),followups=new Map();
- for(const word of [...ideas,...WATCH_WORDS]){
+ for(const word of [...ideas,...WATCH_WORDS,...(colourChecks?BASIC_COLOURS:[])]){
   const identity=spellingIdentity(word);if(probes.has(identity))continue;
   const g=authoringGame(e,s),shot=submit(g,word);probes.set(identity,{word,...shot});
   if(!shot.event?.waypoint_reached)continue;
@@ -50,18 +53,29 @@ export function boundedOpeningChecks(e,s,ideas){
   const followup=g.won?{error:'Already complete',won:true,strokes:g.state().attempts}:submit(g,s.waypoint.word);
   followups.set(landing,{word,landing:g.current,arrival:shot,...followup});
  }
+ const colourShots=colourChecks?BASIC_COLOURS.map(w=>probes.get(spellingIdentity(w))):[],colourFollowups=[];
+ for(const arrival of colourShots){
+  if(!arrival.event?.waypoint_reached)continue;
+  for(const word of BASIC_COLOURS){
+   if(spellingIdentity(word)===spellingIdentity(arrival.word))continue;
+   const reused=spellingIdentity(word)===spellingIdentity(s.waypoint.word)?followups.get(spellingIdentity(arrival.word)):null;
+   let result;if(reused)result=reused;else{const g=authoringGame(e,s);submit(g,arrival.word);result=submit(g,word);}
+   colourFollowups.push({...result,arrivalWord:arrival.word,word});
+  }
+ }
  const shots=ideas.map(w=>probes.get(spellingIdentity(w))),watchShots=WATCH_WORDS.map(w=>probes.get(spellingIdentity(w)));
  const forwardHits=shots.filter(s=>s.event?.success&&s.event.destination>s.event.leg_baseline).length;
  const reasons=[];
  if(forwardHits<3)reasons.push('Fewer than three legal forward opening moves');
  if([...probes.values()].some(s=>s.won))reasons.push('Direct probe completion');
  if([...followups.values()].some(s=>s.event?.success&&s.won))reasons.push('Literal dogleg follow-up completes the hole');
- return {allowed:!reasons.length,reasons,forwardHits,shots,watchShots,followups:[...followups.values()]};
+ if(colourFollowups.some(s=>s.event?.success&&s.won))reasons.push('Basic-colour follow-up completes the hole');
+ return {allowed:!reasons.length,reasons,forwardHits,shots,watchShots,followups:[...followups.values()],colours:{enabled:colourChecks,shots:colourShots,followups:colourFollowups,successfulWords:colourShots.filter(s=>s.event?.success).map(s=>s.word),arrivalWords:colourShots.filter(s=>s.event?.waypoint_reached).map(s=>s.word),interchangeabilityRequiresEditorialJudgment:true}};
 }
 /** Bind receipts to all executable browser dependencies and local checker code,
  * model bytes, full settings, fixed probes, duplicates and the current brief.
  * Conservative invalidation is intentional. Old unbound caches never qualify. */
-export function authoringBinding(settings,ideas,{existingTriples=archiveTriples,designFile=new URL('../LEVEL_DESIGN.md',import.meta.url)}={}){
+export function authoringBinding(settings,ideas,{existingTriples=archiveTriples,colourChecks=true,designFile=new URL('../LEVEL_DESIGN.md',import.meta.url)}={}){
  const files=[];
  function walk(dir){for(const entry of fs.readdirSync(new URL(dir,root),{withFileTypes:true})){const p=dir+'/'+entry.name;if(entry.isDirectory())walk(p);else if(p.endsWith('.mjs'))files.push(p);}}
  walk('static');
@@ -70,7 +84,7 @@ export function authoringBinding(settings,ideas,{existingTriples=archiveTriples,
  files.push('static/model/config.json',...['vector_fallback','words_file','hub_file'].map(k=>'static/model/'+config[k]));
  const bindings=Object.fromEntries(files.sort().map(p=>[p,sha(fs.readFileSync(new URL(p,root)))]));
  if(bindings['static/model/'+config.vector_fallback]!==config.vector_sha256||bindings['static/model/'+config.hub_file]!==config.hub_sha256)throw Error('Model bytes do not match declared hashes');
- return {version:AUTHORING_VERSION,bindings,designSha256:sha(fs.readFileSync(designFile)),settings,ideas,existingTriples:[...existingTriples].sort()};
+ return {version:AUTHORING_VERSION,colourChecks,bindings,designSha256:sha(fs.readFileSync(designFile)),settings,ideas,existingTriples:[...existingTriples].sort()};
 }
 export const receiptIsCurrent=(receipt,binding)=>!!receipt?.binding&&receipt.version===AUTHORING_VERSION&&canonical(receipt.binding)===canonical(binding)&&receipt.bindingHash===sha(canonical(binding))&&receipt.resultHash===sha(canonical(receipt.result));
 export function checkAuthoringHole(e,settings,ideas,options={}){
@@ -90,7 +104,7 @@ export function checkAuthoringHole(e,settings,ideas,options={}){
   if(result.certificate.allowed){
    const certified={...s,dogleg_finish_rule:result.certificate.rule};
    result.settings=certified;
-   result.opening=boundedOpeningChecks(e,certified,ideas);
+   result.opening=boundedOpeningChecks(e,certified,ideas,{colourChecks:options.colourChecks??true});
    result.reasons.push(...result.opening.reasons);
   }
   result.allowed=result.reasons.length===0;

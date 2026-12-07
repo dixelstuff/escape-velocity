@@ -1,4 +1,4 @@
-import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=december-seven-thirty-v1';
+import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=december-eight-thirty-v1';
 import {HYBRID_POLICY_VERSION,PAIR_HYBRID_POLICY_VERSION,hybridSettings,validHybridCertificate,validHybridRule} from './hybrid-arrival-policy.mjs?v=gentle-flag-contact-v1';
 export {hybridCatalogue};
 export function certifiedDefinition(h){
