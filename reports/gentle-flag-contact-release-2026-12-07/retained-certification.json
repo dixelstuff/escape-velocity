@@ -10,8 +10,8 @@
     "static/arrival-pair-data.mjs": "66befa8c5e29d43692d47d62ddeb53a4c7c55f9857be0bd9961318859fbfdbe2",
     "static/hybrid-arrival-policy.mjs": "c264d72e5d9b720c63e2710285adc9205261bb18560e929d1ee2c1296c697616",
     "static/hybrid-arrival-evaluator.mjs": "0de8b05c72b41f3aa6874bbc05785a545ae99b60d5b7f4e465b495c498f9055b",
-    "static/hybrid-arrival-catalogue.mjs": "61c6920dd35d810360b225e1a58464684f265e1098c482f39dfdc4f94fa43558",
-    "static/public-manifest.mjs": "dc6bb39ff66635532fa0d45e947d94c9486c29d25519260311fc810ab9c57075",
+    "static/hybrid-arrival-catalogue.mjs": "03f623e7e1651e1e7de2c7d26c106a1f47058ea49221dafdaa9c4fd37e90ee91",
+    "static/public-manifest.mjs": "d9900e434182373fc0e135ef23abed0a2cb56b25d3a0fbc363b786bf96f1519a",
     "static/contact-adjustments.mjs": "cf9499bd31f6b6456d514b3eb66b2bc06b68bc6d1ae0981f3c66254bc1d813e3",
     "static/contact-pair-table.mjs": "543a1178a8d7d019175ca9bf1363f8cb4a0b18b54aa464a0a6abfb896ebb9cc4",
     "static/contact-recognized-pairs.mjs": "4f10118fd129b2fd2393b898a62e0b4dbe81cb4ab4584ae6e289bf2b38242c3e",
@@ -25,7 +25,7 @@
     "static/model/hubs-339ef73280e6ed7d.u8": "339ef73280e6ed7db283db06114ee9072c6cddd7593a91186624ebaa63cc5658",
     "static/flag-contact-curve.mjs": "d2b9b119ae73f7dd6b6cf8a01929456b690ee2c4bb23fa450d29e6be39a61b7c"
   },
-  "holes": 901,
+  "holes": 928,
   "additional_arrivals": 2,
   "new_authoring_rejections": [],
   "changed_new_authoring_thresholds": [],
@@ -67,6 +67,16 @@
       "maximum": 0.41070388956723036,
       "saved_threshold": 0.42070388956723037,
       "new_authoring_threshold": 0.42070388956723037,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-03-12",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.23203250086589833,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
       "threshold_preserved": true
     },
@@ -145,6 +155,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": 0.24727032371993118,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-03-13",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.361151605449777,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -231,6 +251,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-03-14",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.2688094501481828,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2030-03-17",
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
@@ -311,6 +341,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-03-15",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.42515271423985723,
+      "saved_threshold": 0.43515271423985724,
+      "new_authoring_threshold": 0.43515271423985724,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2030-06-09",
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
@@ -385,6 +425,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": 0.30032025639593485,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-03-16",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": null,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -471,6 +521,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-03-18",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3360318131983604,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2031-02-14",
       "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
       "additional_arrivals": 0,
@@ -545,6 +605,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": null,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-03-19",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.22367275964461442,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -631,6 +701,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-03-20",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.4691715953958919,
+      "saved_threshold": 0.47917159539589194,
+      "new_authoring_threshold": 0.47917159539589194,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2030-07-20",
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
@@ -705,6 +785,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": 0.18712076870269811,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-03-21",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.33468925721172127,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -791,6 +881,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-03-22",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.1513668200259417,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2030-04-24",
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
@@ -865,6 +965,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": -0.0649152914811566,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-03-23",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3383696892324224,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -951,6 +1061,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-03-26",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.40694179914771667,
+      "saved_threshold": 0.4169417991477167,
+      "new_authoring_threshold": 0.4169417991477167,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2030-11-20",
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
@@ -1025,6 +1145,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": 0.11303183082054602,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-03-27",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.32560325936947265,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -1111,6 +1241,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-03-28",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3670913075620774,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2030-10-25",
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
@@ -1185,6 +1325,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": null,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-03-29",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.34951897712608115,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -1271,6 +1421,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-03-30",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3568279402825283,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2031-02-25",
       "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
       "additional_arrivals": 0,
@@ -1351,6 +1511,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-03-31",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.24657286275487422,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2029-12-25",
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
@@ -1425,6 +1595,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": 0.35454327513070893,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-01",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.31744766245356004,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -1511,6 +1691,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-04-02",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.24527225388010265,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2030-10-28",
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
@@ -1587,6 +1777,16 @@
       "maximum": 0.3903158330322185,
       "saved_threshold": 0.4003158330322185,
       "new_authoring_threshold": 0.4003158330322185,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-03",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3122985880499982,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
       "threshold_preserved": true
     },
@@ -1671,6 +1871,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-04-04",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.23539779751808965,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2031-03-02",
       "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
       "additional_arrivals": 0,
@@ -1745,6 +1955,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": 0.26856129277484797,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-05",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.28675599693815457,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -1831,6 +2051,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-04-06",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.43346008588650875,
+      "saved_threshold": 0.44346008588650876,
+      "new_authoring_threshold": 0.44346008588650876,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2030-09-24",
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
@@ -1905,6 +2135,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": 0.26766900329630516,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-08",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": null,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -1991,6 +2231,16 @@
       "threshold_preserved": true
     },
     {
+      "id": "daily-2031-04-09",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.15810173903992109,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
       "id": "daily-2029-12-27",
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
@@ -2065,6 +2315,16 @@
       "base_certificate_version": "hybrid-arrival-policy-v1",
       "additional_arrivals": 0,
       "maximum": 0.23221463883874094,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-10",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3141504351333424,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
@@ -8741,136 +9001,6 @@
       "threshold_preserved": true
     },
     {
-      "id": "daily-2031-03-12",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.23203250086589833,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-13",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.361151605449777,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-14",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.2688094501481828,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-15",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.42515271423985723,
-      "saved_threshold": 0.43515271423985724,
-      "new_authoring_threshold": 0.43515271423985724,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-16",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": null,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-17",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.3953726486188316,
-      "saved_threshold": 0.4053726486188316,
-      "new_authoring_threshold": 0.4053726486188316,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-18",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.3360318131983604,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-19",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.22367275964461442,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-20",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.4691715953958919,
-      "saved_threshold": 0.47917159539589194,
-      "new_authoring_threshold": 0.47917159539589194,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-21",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.33468925721172127,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-22",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.1513668200259417,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-23",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.3383696892324224,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-24",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.2973023897175153,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
       "id": "daily-2031-03-25",
       "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
       "additional_arrivals": 0,
@@ -8881,137 +9011,7 @@
       "threshold_preserved": true
     },
     {
-      "id": "daily-2031-03-26",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.40694179914771667,
-      "saved_threshold": 0.4169417991477167,
-      "new_authoring_threshold": 0.4169417991477167,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-27",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.32560325936947265,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-28",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.3670913075620774,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-29",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.34951897712608115,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-30",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.3568279402825283,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-03-31",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.24657286275487422,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-04-01",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.31744766245356004,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-04-02",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.24527225388010265,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-04-03",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.3122985880499982,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-04-04",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.23539779751808965,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-04-05",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.28675599693815457,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-04-06",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.43346008588650875,
-      "saved_threshold": 0.44346008588650876,
-      "new_authoring_threshold": 0.44346008588650876,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-04-07",
-      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
-      "additional_arrivals": 0,
-      "maximum": 0.24581015598050726,
-      "saved_threshold": 0.4,
-      "new_authoring_threshold": 0.4,
-      "passes_new_authoring": true,
-      "threshold_preserved": true
-    },
-    {
-      "id": "daily-2031-04-08",
+      "id": "daily-2031-04-11",
       "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
       "additional_arrivals": 0,
       "maximum": null,
@@ -9021,20 +9021,290 @@
       "threshold_preserved": true
     },
     {
-      "id": "daily-2031-04-09",
+      "id": "daily-2031-04-12",
       "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
       "additional_arrivals": 0,
-      "maximum": 0.15810173903992109,
+      "maximum": 0.4108885156447286,
+      "saved_threshold": 0.4208885156447286,
+      "new_authoring_threshold": 0.4208885156447286,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-13",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3009949588631571,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,
       "threshold_preserved": true
     },
     {
-      "id": "daily-2031-04-10",
+      "id": "daily-2031-04-14",
       "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
       "additional_arrivals": 0,
-      "maximum": 0.3141504351333424,
+      "maximum": 0.1973652959241008,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-15",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": null,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-16",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.33054335320048267,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-17",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.29484375547781383,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-18",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.21094752877797873,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-19",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.4847909395048191,
+      "saved_threshold": 0.4947909395048191,
+      "new_authoring_threshold": 0.4947909395048191,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-20",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3904236033176858,
+      "saved_threshold": 0.4004236033176858,
+      "new_authoring_threshold": 0.4004236033176858,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-21",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.1616975378628922,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-22",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3010557242132563,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-23",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.35186068215080013,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-24",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3346245605389413,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-25",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.4045494440188122,
+      "saved_threshold": 0.4145494440188122,
+      "new_authoring_threshold": 0.4145494440188122,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-26",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.41899268681379453,
+      "saved_threshold": 0.42899268681379454,
+      "new_authoring_threshold": 0.42899268681379454,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-27",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.41109706011684466,
+      "saved_threshold": 0.42109706011684467,
+      "new_authoring_threshold": 0.42109706011684467,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-28",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.2695130404392785,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-29",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3816727357657328,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-04-30",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.29454412386985496,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-05-01",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3821613720710957,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-05-02",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.33234331459607347,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-05-03",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.2782942799731245,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-05-04",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.22583345521888987,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-05-05",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.24111599738262157,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-05-06",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.2203752932975931,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-05-07",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3269066268694587,
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-05-08",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.4927762779279874,
+      "saved_threshold": 0.5027762779279874,
+      "new_authoring_threshold": 0.5027762779279874,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-05-09",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.40102337086500484,
+      "saved_threshold": 0.41102337086500484,
+      "new_authoring_threshold": 0.41102337086500484,
+      "passes_new_authoring": true,
+      "threshold_preserved": true
+    },
+    {
+      "id": "daily-2031-05-10",
+      "base_certificate_version": "hybrid-arrival-policy-v2-pairs",
+      "additional_arrivals": 0,
+      "maximum": 0.3685019377771823,
       "saved_threshold": 0.4,
       "new_authoring_threshold": 0.4,
       "passes_new_authoring": true,

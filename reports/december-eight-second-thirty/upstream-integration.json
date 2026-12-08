@@ -1,0 +1,37 @@
+{
+  "initialGenerationBase": "3e749ae07a17c4b159b1a63edb4b1e5aec6ed32d",
+  "publishingBase": "36dba290b603d9e3958836a8d4fbf6491901c580",
+  "preservedRelease": "combined-swow-monotone-target-norm-v4; 846 reviewed / 635 positive pairs",
+  "normalisedSourceProof": [
+    {
+      "file": "static/engine.mjs",
+      "change": "Approved upstream cache query tokens only; exact normalised source equality",
+      "beforeSha256": "d0c33a6081f9f74dcd3f4bead20132f7424ea6edf5382b1328a71ba2df1b13dd",
+      "afterSha256": "984d1cf6dc1ba3d9928ae52e29ed6e5c21dec0008e19f7124aeb237f7537a34c"
+    },
+    {
+      "file": "static/hybrid-arrival-evaluator.mjs",
+      "change": "Approved upstream cache query tokens only; exact normalised source equality",
+      "beforeSha256": "fab1f39dddb3fde657c0c9d4042870356945600c8a007edbb23b7be245e76247",
+      "afterSha256": "0de8b05c72b41f3aa6874bbc05785a545ae99b60d5b7f4e465b495c498f9055b"
+    }
+  ],
+  "exactUnchangedMechanicalDataAndBrief": [
+    "LEVEL_DESIGN.md",
+    "static/contact-adjustments.mjs",
+    "static/contact-pair-table.mjs",
+    "static/contact-recognized-pairs.mjs",
+    "static/arrival-pair-data.mjs",
+    "static/hybrid-arrival-policy.mjs",
+    "static/flag-contact-curve.mjs",
+    "static/short-leg-recovery.mjs",
+    "static/spelling-equivalence.mjs",
+    "static/word-families.mjs",
+    "static/playable-vocabulary.mjs",
+    "static/model/config.json"
+  ],
+  "candidateOrderSlotsAndEditorialDecisionsUnchanged": true,
+  "requiresFreshAuthoringReceiptsAndFullMergedChecks": true,
+  "allThirtyAuthoringResultsUnchangedAfterMerge": true,
+  "fullMergedChecksPassed": 189
+}
