@@ -1,0 +1,825 @@
+{
+  "pack_id": "word-golf-played-pair-continuation-v1-2026-12-06",
+  "batch_id": "PG07",
+  "reviewer_model": "GPT-6.2",
+  "assessments": [
+    {
+      "id": "PG07-001",
+      "a_to_b": {
+        "interpretation": "Light can symbolize hope or spiritual belief.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Belief may be metaphorically associated with enlightenment or light.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A broad spiritual metaphor rather than a specific conventional pair.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG07-002",
+      "a_to_b": {
+        "interpretation": "Hit out means to strike or criticize forcefully.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "hit out"
+      },
+      "b_to_a": {
+        "interpretation": "Outhit means to hit better or more often than an opponent.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "outhit"
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Hit out is an established phrasal verb.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG07-003",
+      "a_to_b": {
+        "interpretation": "A satisfying life can make someone happy.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A happy life is a broadly desirable kind of life.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Natural but interchangeable description of a positive life.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG07-004",
+      "a_to_b": {
+        "interpretation": "Winter is conventionally associated with cold weather.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Cold weather commonly evokes winter.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Strong seasonal association, though cold is not specific to winter.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-005",
+      "a_to_b": {
+        "interpretation": "Green light denotes a traffic signal or permission to proceed.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "green light"
+      },
+      "b_to_a": {
+        "interpretation": "Light green is a pale shade of green.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "light green"
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Green light has specific literal and figurative conventional meanings.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG07-006",
+      "a_to_b": {
+        "interpretation": "Sharp turn denotes an abrupt change in direction.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "sharp turn"
+      },
+      "b_to_a": {
+        "interpretation": "A turn may be sharp rather than gradual.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "A conventional directional collocation with a recognizable meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-007",
+      "a_to_b": {
+        "interpretation": "A coin can be a single unit of currency.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Single coin describes one coin rather than several.",
+        "connection_strength": 4,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Single merely specifies quantity.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG07-008",
+      "a_to_b": {
+        "interpretation": "An estuary is the tidal lower part of a river or its mouth.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A river may terminate in an estuary.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "A direct, distinctive geographical relationship.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-009",
+      "a_to_b": {
+        "interpretation": "A decision is something one makes.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Make a decision is the conventional expression for deciding.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "Make a decision is a strong conventional verb-object collocation.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-010",
+      "a_to_b": {
+        "interpretation": "A message can be judged perfect.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Perfect message describes a message ideally suited to its purpose.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Perfect is an interchangeable evaluative adjective.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG07-011",
+      "a_to_b": {
+        "interpretation": "A drill may be very small.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Tiny drill describes a small drilling tool.",
+        "connection_strength": 4,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "A simple size description.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG07-012",
+      "a_to_b": {
+        "interpretation": "Clothes become dirty through wear.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Dirty clothes are clothes needing washing.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "dirty clothes"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "A familiar laundry association, but still an ordinary description.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-013",
+      "a_to_b": {
+        "interpretation": "Pond fish are fish kept in or naturally inhabiting ponds.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "pond fish"
+      },
+      "b_to_a": {
+        "interpretation": "Fish pond denotes a pond intended for keeping fish.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "fish pond"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Fish pond names a recognizable type of pond.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-014",
+      "a_to_b": {
+        "interpretation": "Volcanic flows often consist of lava.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Lava flow is an established geological term for flowing or deposited lava.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "lava flow"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Lava flow identifies a specific familiar volcanic phenomenon.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-015",
+      "a_to_b": {
+        "interpretation": "An assistant provides help.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "An assistant's defining function is to help.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Direct functional association without an especially distinctive lexical unit.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-016",
+      "a_to_b": {
+        "interpretation": "Musical pipes may produce sound through woodwind mechanisms.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Some woodwind instruments are pipes or contain pipe-like tubes.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Recognizable instrument relationship, but pipes cover several unrelated instrument families.",
+      "caveats": [
+        "specialist",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG07-017",
+      "a_to_b": {
+        "interpretation": "The palm is the inner surface of the hand.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Palm in its anatomical sense is a specific part of the hand.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "either",
+      "reason": "Direct and specific anatomical part-whole relationship.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG07-018",
+      "a_to_b": {
+        "interpretation": "A game can be exciting or currently popular, hence hot.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Hot game can describe a popular game or a heated contest.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "No particular familiar pairing beyond broad descriptions.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG07-019",
+      "a_to_b": {
+        "interpretation": "A mirror can be used to take a reflected self-photograph.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A photo may be taken using a mirror to capture a reflection.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "A recognizable photography practice, less fixed than mirror selfie.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-020",
+      "a_to_b": {
+        "interpretation": "Clock tower is a tower incorporating a prominent clock.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "clock tower"
+      },
+      "b_to_a": {
+        "interpretation": "A tower can house a large public clock.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Clock tower names an established architectural structure.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-021",
+      "a_to_b": {
+        "interpretation": "Wool is a traditional material for knitting.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Knitting commonly uses wool yarn.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "A specific and familiar craft-material association.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-022",
+      "a_to_b": {
+        "interpretation": "Piston engine names an engine using reciprocating pistons.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "piston engine"
+      },
+      "b_to_a": {
+        "interpretation": "A piston is a characteristic component of many engines.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Piston engine identifies a particular engine type.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-023",
+      "a_to_b": {
+        "interpretation": "A flame is visible evidence of burning.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Burning flame describes a flame produced through combustion.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "Direct combustion relationship; the adjective-noun reading is largely redundant.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-024",
+      "a_to_b": {
+        "interpretation": "Swallowing something foul-smelling could link the senses indirectly.",
+        "connection_strength": 1,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A stink has no natural specific association with swallowing or swallows.",
+        "connection_strength": 1,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "No convincing conventional connection between these words.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-025",
+      "a_to_b": {
+        "interpretation": "Display window is a shop window exhibiting merchandise.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "display window"
+      },
+      "b_to_a": {
+        "interpretation": "Window display is an arrangement of goods in a shop window.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "window display"
+      },
+      "promotion_grade": 5,
+      "best_direction": "either",
+      "reason": "Both orders form distinct, established retail terms.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-026",
+      "a_to_b": {
+        "interpretation": "A turnstile may operate automatically.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Automatic turnstile describes a mechanically or electronically controlled turnstile.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Clear equipment description, but automatic applies to many devices.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG07-027",
+      "a_to_b": {
+        "interpretation": "Life may be associated with material or emotional comfort.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Comfort is a desirable condition in life.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A broad wellbeing association without a distinctive pairing.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG07-028",
+      "a_to_b": {
+        "interpretation": "Businesses may serve a local community.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Local business means an enterprise operating in a particular community.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "local business"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "A familiar economic category, though the modifier is broadly applicable.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-029",
+      "a_to_b": {
+        "interpretation": "Water can be still rather than moving.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Still water commonly denotes non-carbonated drinking water or unmoving water.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "still water"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Still water names a familiar beverage category and conventional physical condition.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG07-030",
+      "a_to_b": {
+        "interpretation": "Baggage check denotes checking luggage or a luggage-check facility or receipt.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "baggage check"
+      },
+      "b_to_a": {
+        "interpretation": "Check baggage is a conventional action in air travel.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "check baggage"
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "Both orders evoke specific established luggage-handling practices.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG07-031",
+      "a_to_b": {
+        "interpretation": "Glass window describes a window glazed with glass.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Glass is the characteristic transparent material in most windows.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "Immediate material-object association but the compound is largely descriptive.",
+      "caveats": []
+    },
+    {
+      "id": "PG07-032",
+      "a_to_b": {
+        "interpretation": "A color may be bright and vivid.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Bright color describes a vivid or luminous color.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Natural but broad visual property.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG07-033",
+      "a_to_b": {
+        "interpretation": "Right leg identifies the leg on the right side.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A leg can be identified as right rather than left.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A straightforward laterality descriptor shared with many body parts.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG07-034",
+      "a_to_b": {
+        "interpretation": "Driving a car is a prototypical use of the verb drive.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Driving is the characteristic activity associated with a car.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "A strong conventional action-object relationship, though not exclusive to cars.",
+      "caveats": []
+    }
+  ]
+}

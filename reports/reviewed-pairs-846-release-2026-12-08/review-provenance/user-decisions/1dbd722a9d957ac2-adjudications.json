@@ -1,0 +1,44 @@
+{
+  "version": "mixed-short-pair-user-adjudications-v1",
+  "recorded_on": "2026-12-07",
+  "source": "Explicit user decision in this Codex chat",
+  "user_statement": "Both back and forrwad and stones throw I don;t think need any support. Place them at 2 and never place in as controls again. Same with high hat and pool stick. Never use these as controls. We are using the controls many to test the new jugments are working and may be to find new things to demote or promote and lock.",
+  "scope": "Accepted grade 2 and permanent future control exclusions for the four named pairs. Preserve historical inputs/raw answers and live app data. Reopen only on explicit user instruction.",
+  "decisions": [
+    {
+      "pair_key": "back|forward",
+      "grade": 2,
+      "scope": "new",
+      "previous_llm_grade": 5,
+      "lock_grade": true,
+      "exclude_from_controls": true
+    },
+    {
+      "pair_key": "stone|throw",
+      "grade": 2,
+      "scope": "existing",
+      "previous_reference_grade": 3,
+      "last_returned_grade": 5,
+      "lock_grade": true,
+      "exclude_from_controls": true
+    },
+    {
+      "pair_key": "hat|high",
+      "grade": 2,
+      "scope": "existing",
+      "previous_reference_grade": 2,
+      "last_returned_grade": 4,
+      "lock_grade": true,
+      "exclude_from_controls": true
+    },
+    {
+      "pair_key": "pool|stick",
+      "grade": 2,
+      "scope": "existing",
+      "previous_reference_grade": 2,
+      "last_returned_grade": 4,
+      "lock_grade": true,
+      "exclude_from_controls": true
+    }
+  ]
+}

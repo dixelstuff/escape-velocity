@@ -1,0 +1,830 @@
+{
+  "pack_id": "word-golf-played-pair-expansion-v1-2026-12-06",
+  "batch_id": "PG03",
+  "reviewer_model": "GPT-6.2",
+  "assessments": [
+    {
+      "id": "PG03-001",
+      "a_to_b": {
+        "interpretation": "Lose out means miss an opportunity or suffer a disadvantage.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "lose out"
+      },
+      "b_to_a": {
+        "interpretation": "Out can indicate elimination, which may result from losing.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Lose out is a familiar phrasal verb with a distinct meaning.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG03-002",
+      "a_to_b": {
+        "interpretation": "Night is characteristically dark.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A dark night is an ordinary description of nighttime conditions.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Darkness is closely associated with night but describes many other things.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG03-003",
+      "a_to_b": {
+        "interpretation": "A garden path is a conventional feature of gardens.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "garden path"
+      },
+      "b_to_a": {
+        "interpretation": "A garden is one common setting for a path.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "The physical pairing is conventional; its idiomatic use requires additional words.",
+      "caveats": [
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "PG03-004",
+      "a_to_b": {
+        "interpretation": "Hunting for information or evidence overlaps with investigating.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "synonym_or_antonym",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Investigations often involve hunting for clues or evidence.",
+        "connection_strength": 3,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "The verbs share a meaningful search sense but are not fully interchangeable.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG03-005",
+      "a_to_b": {
+        "interpretation": "A roll call checks attendance by calling names from a list.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "roll call"
+      },
+      "b_to_a": {
+        "interpretation": "Calling names aloud is a familiar way to check a roll.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Roll call is a distinct established procedure with a lexicalized name.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG03-006",
+      "a_to_b": {
+        "interpretation": "A cell used for confinement strongly suggests a prison.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A prison cell is a designated enclosure for prisoners.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "prison cell"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Prison cell is a familiar specific institutional space rather than simply any room.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG03-007",
+      "a_to_b": {
+        "interpretation": "A hook is a common fitting for hanging a coat.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A coat hook is a familiar fitting specifically intended for hanging clothing.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "coat hook"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Coat hook names a recognizable household fitting with a conventional purpose.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-008",
+      "a_to_b": {
+        "interpretation": "Ice can form on the surface of the sea.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Sea ice is frozen seawater floating on the ocean surface.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "sea ice"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Sea ice names a specific naturally occurring category of ice.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-009",
+      "a_to_b": {
+        "interpretation": "Take medication conventionally means administer or consume medicine as directed.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "take medication"
+      },
+      "b_to_a": {
+        "interpretation": "Medication is routinely taken by a patient.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "The verb-object collocation is clear and conventional but not a distinctive lexical unit.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-010",
+      "a_to_b": {
+        "interpretation": "A noticeboard is a designated surface for posting announcements.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "noticeboard"
+      },
+      "b_to_a": {
+        "interpretation": "Notices are conventionally posted on certain boards.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Noticeboard names a familiar specific object.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-011",
+      "a_to_b": {
+        "interpretation": "A box can be sent through the post as a parcel.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A postbox is a receptacle for outgoing mail.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "postbox"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Postbox is a specific everyday object, particularly in British usage.",
+      "caveats": [
+        "regional",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG03-012",
+      "a_to_b": {
+        "interpretation": "An article is a conventional form of content published by the press.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A press article is a published piece of journalism.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "press article"
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "The publication relationship is conventional, though the phrase describes a broad kind of content.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-013",
+      "a_to_b": {
+        "interpretation": "An eyepatch is a covering worn over one eye.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "eyepatch"
+      },
+      "b_to_a": {
+        "interpretation": "A patch can cover or protect an eye.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Eyepatch names a particularly recognizable object.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-014",
+      "a_to_b": {
+        "interpretation": "Light can be confined or bound in specialized physical contexts.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Binding or confinement may apply to light in specialized contexts.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "There is no clear familiar two-word pairing; specialized confinement of light is only a contextual link.",
+      "caveats": [
+        "specialist",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG03-015",
+      "a_to_b": {
+        "interpretation": "Out can suggest a result produced through grinding or effort.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Grind out means produce or achieve something through sustained effort.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "grind out"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Grind out is an established phrasal verb conveying arduous production or achievement.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-016",
+      "a_to_b": {
+        "interpretation": "A romantic crush often involves attraction and desire.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Romantic desire for someone may manifest as a crush.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "The romantic senses share a conventional relationship but desire is much broader.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG03-017",
+      "a_to_b": {
+        "interpretation": "A family may occupy or gather in a room.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A family room is a designated informal communal living space.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "family room"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Family room names a conventional domestic room type.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG03-018",
+      "a_to_b": {
+        "interpretation": "A hole may appear black because its interior is unlit.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A black hole is an astronomical region from which light cannot escape.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "black hole"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Black hole names a distinctive and familiar astronomical entity.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-019",
+      "a_to_b": {
+        "interpretation": "A room can be dark when its illumination is low.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A darkroom is a light-controlled room traditionally used to process photographs.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "darkroom"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Darkroom names a specific photographic facility, unlike a merely unlit room.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-020",
+      "a_to_b": {
+        "interpretation": "Present data means communicate or display information for an audience.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "present data"
+      },
+      "b_to_a": {
+        "interpretation": "Data can be presented in many formats.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "Presenting data is a standard activity but an ordinary verb-object combination.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-021",
+      "a_to_b": {
+        "interpretation": "A display window is a shop window used to exhibit merchandise.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "display window"
+      },
+      "b_to_a": {
+        "interpretation": "A window display is an arrangement of merchandise exhibited in a shop window.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "window display"
+      },
+      "promotion_grade": 5,
+      "best_direction": "either",
+      "reason": "Both orders denote distinct familiar retail concepts: the window and its arranged display.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-022",
+      "a_to_b": {
+        "interpretation": "A jawbone is a bone forming the jaw.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "jawbone"
+      },
+      "b_to_a": {
+        "interpretation": "The jaw is one of the anatomical locations where bones occur.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Jawbone is an established anatomical noun for a specific part of the body.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-023",
+      "a_to_b": {
+        "interpretation": "An item may be displayed for sale in a shop window.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A shop window often displays merchandise items.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "The link depends on a retail setting and applies to almost any displayed object.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG03-024",
+      "a_to_b": {
+        "interpretation": "A stage door is the performers' and staff entrance to a theatre backstage area.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "stage door"
+      },
+      "b_to_a": {
+        "interpretation": "A door may provide access to the stage or backstage area.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Stage door names a familiar specific feature of theatres.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-025",
+      "a_to_b": {
+        "interpretation": "Pride can be great in magnitude, or a pride of lions can be large.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Big can describe the size of a pride of lions or intensity of pride.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Big is an interchangeable size or intensity modifier rather than a distinctive pairing.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG03-026",
+      "a_to_b": {
+        "interpretation": "Searching data means looking through information for relevant records or patterns.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A data search looks for information in a dataset or information system.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "data search"
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "The relationship is clear but broadly applicable to information retrieval.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG03-027",
+      "a_to_b": {
+        "interpretation": "Plain may describe documents without elaborate formatting or ornamentation.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Documents can have a plain appearance or style.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Plain documents is an interchangeable description, not an established document category.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG03-028",
+      "a_to_b": {
+        "interpretation": "A rope burn is a friction injury caused by rope rubbing against skin.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "rope burn"
+      },
+      "b_to_a": {
+        "interpretation": "A friction burn can be caused by a moving rope.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Rope burn names a recognizable injury with a specific mechanism.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-029",
+      "a_to_b": {
+        "interpretation": "A flatshare is an arrangement in which occupants share a flat.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "flatshare"
+      },
+      "b_to_a": {
+        "interpretation": "People can share a flat with other residents.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Flatshare is a lexicalized housing arrangement, especially in British English.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG03-030",
+      "a_to_b": {
+        "interpretation": "A knife can be used to spread or portion butter.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A butter knife is a utensil designed for cutting or spreading butter.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "butter knife"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Butter knife names a specific familiar utensil.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-031",
+      "a_to_b": {
+        "interpretation": "Statistics are commonly summarized or visualized using charts.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A chart is a conventional way to convey statistical information.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "The visualization relationship is conventional but charts serve many kinds of data and purposes.",
+      "caveats": []
+    },
+    {
+      "id": "PG03-032",
+      "a_to_b": {
+        "interpretation": "Bed can mean the bottom of a body of water, including the sea.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "The seabed is the ground beneath the sea.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "seabed"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Seabed is an established geographic noun for a particular physical feature.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG03-033",
+      "a_to_b": {
+        "interpretation": "A window commonly contains transparent glass.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Window glass is glass conventionally used for glazing windows.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "window glass"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "The material relationship is immediate but broadly descriptive rather than an especially distinctive named object.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG03-034",
+      "a_to_b": {
+        "interpretation": "A data track can be a storage track containing digital data, as on optical media.",
+        "connection_strength": 3,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "data track"
+      },
+      "b_to_a": {
+        "interpretation": "Tracking data means monitoring or recording information over time.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "The storage term offers moderate specialist specificity; the reverse is a broad activity.",
+      "caveats": [
+        "specialist",
+        "ambiguous_sense"
+      ]
+    }
+  ]
+}

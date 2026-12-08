@@ -1,0 +1,820 @@
+{
+  "pack_id": "word-golf-played-pair-expansion-v1-2026-12-06",
+  "batch_id": "PG04",
+  "reviewer_model": "GPT-6.2",
+  "assessments": [
+    {
+      "id": "PG04-001",
+      "a_to_b": {
+        "interpretation": "Moving around without a fixed direction suggests wandering.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Wander around means to move about without a particular destination.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "wander around"
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Natural conventional wording, but the particle adds little distinctive meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-002",
+      "a_to_b": {
+        "interpretation": "Data can be examined when investigating a question.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Investigate data to discover patterns or anomalies.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Data is a common object of investigation, but investigation has many interchangeable objects.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG04-003",
+      "a_to_b": {
+        "interpretation": "Stopping and turning are successive possible movements.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A turn may require stopping first, especially in traffic.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "The actions can coincide without forming a distinctive conventional pair.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG04-004",
+      "a_to_b": {
+        "interpretation": "A dark night is a night with little illumination.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Night is conventionally associated with darkness.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Immediate natural association, but darkness is a broad property of night.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG04-005",
+      "a_to_b": {
+        "interpretation": "Throwing a stone is a familiar physical action.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A stone is a familiar object to throw.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "A conventional action-object pairing, but not a distinctive lexical unit.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-006",
+      "a_to_b": {
+        "interpretation": "A tent may be pitched beside a car during camping.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A car tent can be a shelter designed to attach to or accommodate a vehicle.",
+        "connection_strength": 3,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "specific_compound",
+        "familiar_expression": "car tent"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "Vehicle camping shelters provide modest specificity, though the terminology is variable.",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "PG04-007",
+      "a_to_b": {
+        "interpretation": "Fail out means to leave an educational programme because of inadequate academic performance.",
+        "connection_strength": 4,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "fail out"
+      },
+      "b_to_a": {
+        "interpretation": "Being out of a programme can result from failing.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "An established phrasal verb specifically denotes academic dismissal.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG04-008",
+      "a_to_b": {
+        "interpretation": "A note is a short message that can be sent.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Sending a note is an ordinary form of communication.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A natural communication pairing, but notes are only one of many things sent.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG04-009",
+      "a_to_b": {
+        "interpretation": "To down a drink is to consume it quickly or completely.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Drink down means to swallow a liquid, often completely.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "drink down"
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "The verb down has a specific, familiar drinking sense; the reverse is less distinctive.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-010",
+      "a_to_b": {
+        "interpretation": "A hotel room is accommodation rented within a hotel.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "hotel room"
+      },
+      "b_to_a": {
+        "interpretation": "A room can be guest accommodation in a hotel.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "A conventional accommodation category, but largely a location-based description.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-011",
+      "a_to_b": {
+        "interpretation": "A note may be written on adhesive-backed paper.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A sticky note is a small adhesive-backed memo sheet.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "sticky note"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "A familiar named stationery object, not merely a note with an incidental property.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-012",
+      "a_to_b": {
+        "interpretation": "Garden waste is discarded vegetation and other material from gardening.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "garden waste"
+      },
+      "b_to_a": {
+        "interpretation": "Waste can comprise gardening cuttings and similar organic material.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "Established waste-management category with specific conventional contents.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-013",
+      "a_to_b": {
+        "interpretation": "An urgent or pressing question can be described as burning.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A burning question is an especially pressing or compelling question.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "burning question"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Familiar figurative expression with a specific meaning beyond literal description.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-014",
+      "a_to_b": {
+        "interpretation": "Nearby objects may be easier to see.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Seeing nearby objects is a routine visual activity.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Proximity and vision relate contextually but lack a distinctive association.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG04-015",
+      "a_to_b": {
+        "interpretation": "A garden is a place where plants grow.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Growing plants may suggest gardening.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A direct but broad activity-location relationship.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG04-016",
+      "a_to_b": {
+        "interpretation": "A ring may be red in colour.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Red can describe a ring-shaped marking.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Colour and shape are interchangeable descriptive features without a distinctive referent.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG04-017",
+      "a_to_b": {
+        "interpretation": "A darkroom is a light-controlled room for photographic processing.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "darkroom"
+      },
+      "b_to_a": {
+        "interpretation": "A room kept dark may serve photographic processing.",
+        "connection_strength": 4,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "The established closed compound names a specific photographic facility.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-018",
+      "a_to_b": {
+        "interpretation": "Paper may be discarded or kept in scraps.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Scrap paper is leftover or used paper suitable for rough work.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "scrap paper"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Established term for paper retained or reused for informal purposes.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-019",
+      "a_to_b": {
+        "interpretation": "Data is the material from which statistics are calculated.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Statistics summarise or describe data.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "A direct conventional conceptual relationship, not a fixed expression.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-020",
+      "a_to_b": {
+        "interpretation": "Being fed using a spoon suggests spoon-feeding.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Spoon-fed means fed by spoon or supplied information without independent effort.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "spoon-fed"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Specific familiar compound with literal and established figurative senses.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-021",
+      "a_to_b": {
+        "interpretation": "A station can provide vehicle fuel and services.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A service station is a facility supplying fuel and related vehicle services.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "service station"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Established named facility with a meaning more specific than a station providing arbitrary services.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-022",
+      "a_to_b": {
+        "interpretation": "A house can be located in the local neighbourhood.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Local can describe a nearby house.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "A generic location description; the pub sense would require further context.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG04-023",
+      "a_to_b": {
+        "interpretation": "Tape-record means to record sound or information onto tape.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "tape-record"
+      },
+      "b_to_a": {
+        "interpretation": "To record audio on tape is a conventional recording method.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "An established verb names a specific recording method, albeit less prevalent today.",
+      "caveats": [
+        "dated"
+      ]
+    },
+    {
+      "id": "PG04-024",
+      "a_to_b": {
+        "interpretation": "Desks are characteristic classroom furniture.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A school desk is a desk intended for classroom pupils.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "school desk"
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Conventional furniture category, but its meaning remains largely purpose-based.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-025",
+      "a_to_b": {
+        "interpretation": "A cover charge is an admission fee at an entertainment venue or similar establishment.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "cover charge"
+      },
+      "b_to_a": {
+        "interpretation": "An admission charge may be a cover charge.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "An established fee category with a specific venue-related meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-026",
+      "a_to_b": {
+        "interpretation": "A pot plant is a plant grown in a container.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "pot plant"
+      },
+      "b_to_a": {
+        "interpretation": "A plant pot is a container designed for growing plants.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "plant pot"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Both orders have established meanings; plant pot names a recognisable dedicated object.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG04-027",
+      "a_to_b": {
+        "interpretation": "A written check may be used to give someone money as a gift.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A gift check can be a check or voucher presented as a gift.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "specific_compound",
+        "familiar_expression": "gift check"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "Recognisable monetary gift wording, but not a particularly distinctive unit across English varieties.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG04-028",
+      "a_to_b": {
+        "interpretation": "A door latch is a fastening mechanism that holds a door closed.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "door latch"
+      },
+      "b_to_a": {
+        "interpretation": "A latch commonly secures a door.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "A specific familiar hardware pairing, though compositionally transparent.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-029",
+      "a_to_b": {
+        "interpretation": "Inherited wealth can be described as old money.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Old money denotes established, usually inherited family wealth.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "old money"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Established expression for longstanding wealth rather than literally aged currency.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-030",
+      "a_to_b": {
+        "interpretation": "Pressing involves touching something with applied force.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Pressing is a stronger or more deliberate form of touching.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Clear action relationship, but the words are not interchangeable and form no distinctive lexical unit.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-031",
+      "a_to_b": {
+        "interpretation": "A balance beam is a narrow elevated apparatus used in gymnastics.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "balance beam"
+      },
+      "b_to_a": {
+        "interpretation": "A narrow gymnastics beam is used for balancing.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "A familiar named apparatus, not just a beam with an incidental property.",
+      "caveats": []
+    },
+    {
+      "id": "PG04-032",
+      "a_to_b": {
+        "interpretation": "Forecasting can address how quantities may grow.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Expected growth can be a subject of forecasting.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "b_to_a",
+      "reason": "Growth is one of many forecastable trends; the usual growth forecast wording changes the supplied forms.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG04-033",
+      "a_to_b": {
+        "interpretation": "Beer may be a light variety with reduced calories or alcohol.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Light beer is an established category of beer with reduced calories or alcohol.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "light beer"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "A specific market and product category, rather than simply a pale-coloured beer.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG04-034",
+      "a_to_b": {
+        "interpretation": "A case can be a dispute or proceeding falling within the law.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Case law is law derived from judicial decisions and precedents.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "case law"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Established legal term with a precise meaning beyond the broad law-and-case association.",
+      "caveats": []
+    }
+  ]
+}

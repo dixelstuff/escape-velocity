@@ -1,0 +1,191 @@
+{
+  "recorded_on": "2026-12-08",
+  "source": "Explicit user decisions in this Codex chat",
+  "user_statement": "I don't think any of those 19 fo review should be 4 or 5, except perhaps night sky. All can be demoted and locked at 2. For the audit, Dress clothes, send down, can be locked at 2. Milf glass cna be 3. Others are okay.",
+  "baseline_path": "reports/mixed-short-pair-review-27-2026-12-08/catalogue-update.json",
+  "baseline_sha256": "bc20c583bbd52b6928c1eb2f27f2d3dc593e2be1ef476a902445c873126fa4b4",
+  "version": "mx27-random-audit-user-adjudications-v1",
+  "scope": "DRESS\u2013CLOTHES and SEND\u2013DOWN locked at 2; MILK\u2013GLASS (user typo Milf glass) set to 3; other seventeen sampled grades confirmed. No permanent lock inferred for the latter eighteen. Preserve random seed/frame/sample and all separate eligibility evidence.",
+  "decisions": [
+    {
+      "pair_key": "atomic|power",
+      "grade": 4,
+      "previous_llm_grade": 4,
+      "source_batch": "MX27",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "game|table",
+      "grade": 4,
+      "previous_llm_grade": 4,
+      "source_batch": "MX26",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "clothes|dress",
+      "grade": 2,
+      "previous_llm_grade": 4,
+      "source_batch": "MX26",
+      "outcome": "demoted",
+      "resolves_flags": [],
+      "lock_grade": true
+    },
+    {
+      "pair_key": "money|waste",
+      "grade": 4,
+      "previous_llm_grade": 4,
+      "source_batch": "MX27",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "down|send",
+      "grade": 2,
+      "previous_llm_grade": 4,
+      "source_batch": "MX26",
+      "outcome": "demoted",
+      "resolves_flags": [],
+      "lock_grade": true
+    },
+    {
+      "pair_key": "lock|window",
+      "grade": 4,
+      "previous_llm_grade": 4,
+      "source_batch": "MX27",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "orbit|plane",
+      "grade": 4,
+      "previous_llm_grade": 4,
+      "source_batch": "MX26",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "door|key",
+      "grade": 4,
+      "previous_llm_grade": 4,
+      "source_batch": "MX26",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "race|ski",
+      "grade": 4,
+      "previous_llm_grade": 4,
+      "source_batch": "MX24",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "customer|loyalty",
+      "grade": 4,
+      "previous_llm_grade": 4,
+      "source_batch": "MX25",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "bed|feather",
+      "grade": 5,
+      "previous_llm_grade": 5,
+      "source_batch": "MX26",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "high|road",
+      "grade": 5,
+      "previous_llm_grade": 5,
+      "source_batch": "MX27",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "price|reserve",
+      "grade": 5,
+      "previous_llm_grade": 5,
+      "source_batch": "MX25",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "balance|trade",
+      "grade": 5,
+      "previous_llm_grade": 5,
+      "source_batch": "MX26",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "glass|milk",
+      "grade": 3,
+      "previous_llm_grade": 5,
+      "source_batch": "MX26",
+      "outcome": "demoted",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "banana|peel",
+      "grade": 5,
+      "previous_llm_grade": 5,
+      "source_batch": "MX26",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "handed|open",
+      "grade": 5,
+      "previous_llm_grade": 5,
+      "source_batch": "MX25",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "pit|snake",
+      "grade": 5,
+      "previous_llm_grade": 5,
+      "source_batch": "MX27",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "seat|toilet",
+      "grade": 5,
+      "previous_llm_grade": 5,
+      "source_batch": "MX25",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    },
+    {
+      "pair_key": "deep|skin",
+      "grade": 5,
+      "previous_llm_grade": 5,
+      "source_batch": "MX25",
+      "outcome": "confirmed",
+      "resolves_flags": [],
+      "lock_grade": false
+    }
+  ]
+}

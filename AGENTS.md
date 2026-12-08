@@ -36,7 +36,7 @@ Current context: 6 December 2026. Prefer the executable live paths below over hi
 
 ## Live Cleverness
 
-Standard, default-vector dogleg holes now use **`combined-swow-monotone-target-norm-v3`**.
+Standard, default-vector dogleg holes now use **`combined-swow-monotone-target-norm-v4`**.
 `static/active-cleverness.mjs` owns application score/report identities and exact state keys;
 `static/combined-cleverness/release.mjs` binds the fixed model, catalogue and geometry hashes.
 `static/combined-cleverness/index.mjs` first rebuilds native mechanical evidence with the
@@ -46,11 +46,11 @@ features and role-owned reviewed expression support. The 69-feature fixed monoto
 operates within ±10 × the native leg factor of the revised-ingenuity anchor, bounded by
 the unchanged native leg ceiling. Expression coefficients cannot be negative.
 
-The current release contains 737 reviewed pairs (735 known grades and two unknown), 349 with positive norm-backed/inherited weights. Accepted user corrections are preserved; unresolved review flags and missing direct norms do not acquire new positive weights.
+The current release contains 846 reviewed pairs (all known grades), 635 with positive norm-backed/inherited weights. The approved source filter retains 666 exact dataset pairs and 180 explicitly allowed outside-dataset grade-4/5 exceptions. It removes 299 former live entries, including seven positive weights, and adds 408 reviewed entries. Accepted user corrections are preserved; unresolved review flags and missing direct norms do not acquire new positive weights.
 Promotion is separate from contact/arrival permission: no hit, distance, threshold,
 finishing or arrival rule changes accompany this release. SWOW publication permission was
 confirmed by the user on 6 December 2026. Sources, build, attribution and checks are in
-`reports/cleverness-release-2026-12-06/README.md`, `reports/reviewed-pairs-497-release-2026-12-06/`, `reports/reviewed-pairs-737-release-2026-12-07/` and `static/combined-cleverness/DATA-SOURCES.md`.
+`reports/cleverness-release-2026-12-06/README.md`, `reports/reviewed-pairs-497-release-2026-12-06/`, `reports/reviewed-pairs-737-release-2026-12-07/`, `reports/reviewed-pairs-846-release-2026-12-08/` and `static/combined-cleverness/DATA-SOURCES.md`.
 Data loads lazily at completion; geometry warming does not fetch linguistic evidence.
 No runtime LLM, dictionary API or scoring service is used. Missing/corrupt data fails with
 a retryable error; never label a native fallback as a combined score.

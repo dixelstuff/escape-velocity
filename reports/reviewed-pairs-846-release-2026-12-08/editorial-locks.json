@@ -1,0 +1,456 @@
+{
+  "version": "pair-grading-editorial-locks-v1",
+  "applies_to": "Future batches after this decision. Existing frozen batches and diagnostic results retain their historical controls and references.",
+  "reopen_policy": "Only explicit user instruction can reopen a locked grade or control exclusion.",
+  "control_purpose": "Test fresh grading calibration, especially false/missed 4\u20135 and 4-versus-5, and discover unresolved cases for editorial promotion/demotion and locking. Rotate unresolved references; do not repeatedly re-query settled locked cases.",
+  "pairs": {
+    "back|forward": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "stone|throw": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "hat|high": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "pool|stick": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "dark|night": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-07-2026-12-07/adjudications.json",
+      "source_sha256": "b3cc8b9c1fb506774685e4513566ee2aa17427a6a61f010c1d05907e919791a0"
+    },
+    "high|table": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-07-2026-12-07/adjudications.json",
+      "source_sha256": "b3cc8b9c1fb506774685e4513566ee2aa17427a6a61f010c1d05907e919791a0"
+    },
+    "down|swear": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-07-2026-12-07/adjudications.json",
+      "source_sha256": "b3cc8b9c1fb506774685e4513566ee2aa17427a6a61f010c1d05907e919791a0"
+    },
+    "axe|wood": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-08-2026-12-08/adjudications.json",
+      "source_sha256": "129c04308a0235a560d3109f9d9a665295411a418290869b838b16cd2ea6bddf"
+    },
+    "couple|divorce": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-08-2026-12-08/adjudications.json",
+      "source_sha256": "129c04308a0235a560d3109f9d9a665295411a418290869b838b16cd2ea6bddf"
+    },
+    "film|movie": {
+      "grade": 1,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-09-2026-12-08/adjudications.json",
+      "source_sha256": "6eaab6cf3f8e6e3ca30f407c5aa9d708ab3e96e964d672e4deeda9b82a04ec04"
+    },
+    "price|value": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-09-2026-12-08/adjudications.json",
+      "source_sha256": "6eaab6cf3f8e6e3ca30f407c5aa9d708ab3e96e964d672e4deeda9b82a04ec04"
+    },
+    "decide|rule": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-09-2026-12-08/adjudications.json",
+      "source_sha256": "6eaab6cf3f8e6e3ca30f407c5aa9d708ab3e96e964d672e4deeda9b82a04ec04"
+    },
+    "speak|speech": {
+      "grade": 1,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-09-2026-12-08/adjudications.json",
+      "source_sha256": "6eaab6cf3f8e6e3ca30f407c5aa9d708ab3e96e964d672e4deeda9b82a04ec04"
+    },
+    "left|right": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "blind|vision": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "gossip|rumor": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "ask|question": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "death|funeral": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "relax|unwind": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "rain|rainfall": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "elephant|nose": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "cuff|wrist": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "branch|tree": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "collaboration|teamwork": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "crossroads|intersection": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "gate|turnstile": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "business|commerce": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "hush|quiet": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "crossroads|road": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "mend|repair": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "bread|toaster": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "bottle|cork": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "music|sound": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "over|slip": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "dirt|farmer": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "actor|cast": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "foot|leg": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "horse|pony": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "hand|knuckle": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "big|issue": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "star|telescope": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "cat|dog": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "beer|hop": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "patience|wait": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "daily|day": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "headline|newspaper": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "flicker|light": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "night|sky": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "bloom|flowers": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "cook|recipe": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "oath|truth": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "letter|stamp": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "smell|whiff": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "car|fast": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "clothes|dress": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/high-grade-random-spot-audit-mx27-2026-12-08/adjudications.json",
+      "source_sha256": "d7f21b67700033f67af702db80b0994a102423833ffbb78bd0df43508c829031"
+    },
+    "down|send": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/high-grade-random-spot-audit-mx27-2026-12-08/adjudications.json",
+      "source_sha256": "d7f21b67700033f67af702db80b0994a102423833ffbb78bd0df43508c829031"
+    }
+  }
+}

@@ -1,5 +1,5 @@
-import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=reviewed737-v3';
-import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=reviewed737-v3';
+import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=reviewed846-v4';
+import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=reviewed846-v4';
 import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=december-eight-thirty-v1';
 import {HYBRID_POLICY_VERSION,hybridSettings,pairHybridSettings} from './hybrid-arrival-policy.mjs?v=gentle-flag-contact-v1';
 import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=gentle-flag-contact-v1';
@@ -8,21 +8,21 @@ import {mountBunkerPrototype} from './bunker-prototype.mjs?v=hybrid-arrival-v2';
 import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=pair-arrival-v1';
 import {SPELLING_EQUIVALENCE,stateSpelling} from './spelling-equivalence.mjs?v=vocabulary-expansion-v1';
 import {createResultMapCamera} from './result-map-camera.mjs?v=quick-result-camera-v1';
-import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=reviewed737-v3';
+import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=reviewed846-v4';
 import {simulationSettingsKey} from './simulation-comparison.mjs?v=hybrid-arrival-v2';
-import {bestRouteCard} from './best-route-card.mjs?v=reviewed737-v3';
-import {scoreVersionFor,activeClevernessKey as playtestKey} from './active-cleverness.mjs?v=reviewed737-v3';
+import {bestRouteCard} from './best-route-card.mjs?v=reviewed846-v4';
+import {scoreVersionFor,activeClevernessKey as playtestKey} from './active-cleverness.mjs?v=reviewed846-v4';
 import {bestResultState,recoverBestState} from './daily-results.mjs?v=cubic-results-v1';
 import {howToPlay} from './how-to-play.mjs?v=help-scores-trophy-v1';
 import {animateLabelBody} from './label-motion.mjs?v=stable-frame-v1';
-import {openPlayArchive} from './play-archive.mjs?v=reviewed737-v3';
-import {featuredRoutes} from './best-route-selection.mjs?v=reviewed737-v3';
+import {openPlayArchive} from './play-archive.mjs?v=reviewed846-v4';
+import {featuredRoutes} from './best-route-selection.mjs?v=reviewed846-v4';
 import {PersonalPlayStorage,PERSONAL_BATCH_KEY,personalPlayExport} from './personal-play-storage.mjs?v=four-styles-v1';
-import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=reviewed737-v3';
-import {DailyGame,golfResult} from './daily-game.mjs?v=reviewed737-v3';
-import {isNewBestFinish} from './new-best-finish.mjs?v=reviewed737-v3';
-import {mountDailyUI} from './daily-ui.mjs?v=reviewed737-v3';
-import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=reviewed737-v3';
+import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=reviewed846-v4';
+import {DailyGame,golfResult} from './daily-game.mjs?v=reviewed846-v4';
+import {isNewBestFinish} from './new-best-finish.mjs?v=reviewed846-v4';
+import {mountDailyUI} from './daily-ui.mjs?v=reviewed846-v4';
+import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=reviewed846-v4';
 import {completedPlaytests} from './cleverness-playtest-data.mjs?v=gentle-flag-contact-v1';
 import {openCourseDialog} from './course-dialog.mjs?v=golf-v189';
 import {completedCourseLift,completedCardOverlap,completedMapHeight,completedMapView,holePanelHeight,resultContext} from './result-presentation.mjs?v=centred-results-v1';
@@ -41,10 +41,10 @@ import {courseSurrounds,courseTrees,par3PathArt,courseBunkers,courseLake,courseA
 import { pinPlacement, greenPath, greenContains, courseStyle, lakeGeometry } from './course-appearance.mjs?v=quick-result-camera-v1';
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=golf-v189';
 import { hubWarningText } from './hub-warning.mjs?v=golf-v189';
-import { createBrowserClient } from './engine.mjs?v=reviewed737-v3';
+import { createBrowserClient } from './engine.mjs?v=reviewed846-v4';
 import { mapLayout, par3CentreTrace, projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=golf-v189';
 import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=hybrid-arrival-v2';
-import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=reviewed737-v3';
+import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=reviewed846-v4';
 import {mountHoleFeedback} from './hole-feedback-ui.mjs?v=four-styles-v1';
 import { bridgeKey, openingGreenShots } from './bridge-feedback.mjs?v=golf-v189';
 import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=pair-arrival-v1';
@@ -350,7 +350,7 @@ function adjacentDaily(offset){const all=daily.available(),selectedId=daily.sele
 function navigateDaily(day){return resultControlNavigation(()=>openDaily(day));}
 
 let selectedLogId=flightLog.data.activeId;
-const legacyPlaytestMount=simpleDaily?null:(await import('./cleverness-playtest-panel.mjs?v=reviewed737-v3')).mountPlaytestPanel;
+const legacyPlaytestMount=simpleDaily?null:(await import('./cleverness-playtest-panel.mjs?v=reviewed846-v4')).mountPlaytestPanel;
 const playtestPanel=(simpleDaily?mountDailyCleverness:legacyPlaytestMount)($('cleverness-playtest'),{request:saved=>api('cleverness-vector',{state:saved}),modelHash,getSavedReport:key=>flightLog.data.journeys.find(j=>j.cleverness_playtest?.key===key)?.cleverness_playtest,onReport:(saved,report)=>{flightLog.recordClevernessPlaytest(report);if(simpleDaily){const journey=flightLog.data.journeys.find(j=>j.state.won&&j.cleverness_playtest?.key===report.key);if(!daily.recordRetainedReport(saved,report,journey)&&journey)daily.recordReport(journey);renderDailyBests();}}});
 const oldPanels=[];
 if(!simpleDaily){

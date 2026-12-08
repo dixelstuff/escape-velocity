@@ -1,0 +1,875 @@
+{
+  "pack_id": "word-golf-mixed-short-pairs-v5-2026-12-07",
+  "batch_id": "MX05",
+  "reviewer_model": "GPT-6 (Codex)",
+  "assessments": [
+    {
+      "id": "MX05-001",
+      "interpretation": "A test pattern is a standard image used to check a television picture or adjust a display.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "test pattern",
+      "caveats": []
+    },
+    {
+      "id": "MX05-002",
+      "interpretation": "Lipstick is the cosmetic applied to colour the lips.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "lipstick",
+      "caveats": []
+    },
+    {
+      "id": "MX05-003",
+      "interpretation": "Car hire is the usual British and Australian term for the service of renting a car.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "car hire",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX05-004",
+      "interpretation": "At a given acceleration, force is directly proportional to mass under Newton’s second law.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX05-005",
+      "interpretation": "Calling someone the late author identifies the author as deceased, a description equally applicable to people in other roles.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-006",
+      "interpretation": "A crosstown route runs from one side of a town or city to the other.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "crosstown",
+      "caveats": []
+    },
+    {
+      "id": "MX05-007",
+      "interpretation": "“Break glass” is a recognisable emergency instruction on alarm points and equipment cabinets.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "break glass",
+      "caveats": []
+    },
+    {
+      "id": "MX05-008",
+      "interpretation": "Old growth is an established term for mature forest that has developed over a long period with little disturbance.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "old growth",
+      "caveats": []
+    },
+    {
+      "id": "MX05-009",
+      "interpretation": "A hit can land on one part of something, but the part has no particular connection to a hit.",
+      "connection_strength": 2,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-010",
+      "interpretation": "Along suggests movement or extension, and an end can be its limit. The link is loose.",
+      "connection_strength": 2,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-011",
+      "interpretation": "Solid is the defining physical state of ice and a property shared by many substances.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-012",
+      "interpretation": "Someone can sense a turn in events, but a turn is just one of many changes someone might sense.",
+      "connection_strength": 2,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-013",
+      "interpretation": "To take a stake in a business is to acquire an ownership interest in it.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "take a stake",
+      "caveats": []
+    },
+    {
+      "id": "MX05-014",
+      "interpretation": "A major chord, in its basic triad form, has a root, major third and perfect fifth.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "major chord",
+      "caveats": []
+    },
+    {
+      "id": "MX05-015",
+      "interpretation": "To back a festival is to support it, just as one might support any organised event.",
+      "connection_strength": 3,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-016",
+      "interpretation": "High-hat is an alternative spelling for the paired cymbals operated with a pedal, more commonly written “hi-hat”.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "medium",
+      "relation_type": "specific_compound",
+      "familiar_expression": "high-hat",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "MX05-017",
+      "interpretation": "In car terminology, cat-back describes the section of the exhaust system downstream of the catalytic converter.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "cat-back",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "MX05-018",
+      "interpretation": "If the noise is down, the surroundings are quieter than before. Down can describe a decrease in many things.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-019",
+      "interpretation": "A sleepover is an occasion when someone stays overnight at a friend’s home.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "sleepover",
+      "caveats": []
+    },
+    {
+      "id": "MX05-020",
+      "interpretation": "In North American sports, home and road distinguish games played at a team’s own venue from those played elsewhere.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": "home and road",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX05-021",
+      "interpretation": "A water jacket is a casing through which water circulates to control the temperature of the part it surrounds.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "water jacket",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "MX05-022",
+      "interpretation": "A plant pot is the familiar container made for growing a plant.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "plant pot",
+      "caveats": []
+    },
+    {
+      "id": "MX05-023",
+      "interpretation": "A long meeting lasts a considerable time. Long describes duration across countless activities.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-024",
+      "interpretation": "High debt describes a large amount owed. High serves as an ordinary indication of amount.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-025",
+      "interpretation": "A crime figure is a prominent person in the criminal world, especially organised crime.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": "crime figure",
+      "caveats": []
+    },
+    {
+      "id": "MX05-026",
+      "interpretation": "A rain dance is a ceremonial dance performed to bring rain.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "rain dance",
+      "caveats": []
+    },
+    {
+      "id": "MX05-027",
+      "interpretation": "A delay leaves time to fill. The direct object of fill is more naturally the time than the delay itself.",
+      "connection_strength": 2,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-028",
+      "interpretation": "A jumpsuit is a one-piece garment combining a top and trousers.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "jumpsuit",
+      "caveats": []
+    },
+    {
+      "id": "MX05-029",
+      "interpretation": "A bank building houses a bank, just as other buildings house other institutions.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-030",
+      "interpretation": "The Dirty War is the established English name for Argentina’s campaign of state repression under military rule.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "Dirty War",
+      "caveats": [
+        "name_dependent"
+      ]
+    },
+    {
+      "id": "MX05-031",
+      "interpretation": "In North American transit usage, a car barn is a depot where streetcars are housed.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "medium",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "car barn",
+      "caveats": [
+        "regional",
+        "specialist"
+      ]
+    },
+    {
+      "id": "MX05-032",
+      "interpretation": "A schoolbag is a bag used by a pupil to carry books and other school supplies.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "schoolbag",
+      "caveats": []
+    },
+    {
+      "id": "MX05-033",
+      "interpretation": "A crack rock is an individual solid lump of crack cocaine.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "crack rock",
+      "caveats": []
+    },
+    {
+      "id": "MX05-034",
+      "interpretation": "A schoolyard is the outdoor area at a school where children gather or play.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "schoolyard",
+      "caveats": []
+    },
+    {
+      "id": "MX05-035",
+      "interpretation": "A swordfish is the large marine fish named for its long, flattened bill.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "swordfish",
+      "caveats": []
+    },
+    {
+      "id": "MX05-036",
+      "interpretation": "Songbird names a recognised group of perching birds that includes many familiar singers.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "songbird",
+      "caveats": []
+    },
+    {
+      "id": "MX05-037",
+      "interpretation": "Dark energy is the cosmological term for what is thought to drive the accelerating expansion of the universe.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "dark energy",
+      "caveats": []
+    },
+    {
+      "id": "MX05-038",
+      "interpretation": "A witness gives evidence, and the witness’s testimony is itself a form of evidence.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX05-039",
+      "interpretation": "Data can show a pattern when a regularity becomes apparent. Show has its ordinary, widely applicable sense.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-040",
+      "interpretation": "Mother’s milk is an established expression for something as sustaining or essential as the milk a mother gives her infant.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "mother’s milk",
+      "caveats": []
+    },
+    {
+      "id": "MX05-041",
+      "interpretation": "To fill a glass is a routine way to prepare a drink. Many other containers can also be filled.",
+      "connection_strength": 5,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "fill a glass",
+      "caveats": []
+    },
+    {
+      "id": "MX05-042",
+      "interpretation": "To mount high is to rise to a considerable height. The combination is understandable but unusual in ordinary speech.",
+      "connection_strength": 2,
+      "promotion_grade": 1,
+      "confidence": "medium",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-043",
+      "interpretation": "In older US prison terminology, the death house is the part of a prison used to hold condemned prisoners before execution.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "death house",
+      "caveats": [
+        "regional",
+        "dated"
+      ]
+    },
+    {
+      "id": "MX05-044",
+      "interpretation": "An empty wall has nothing displayed on it. Empty describes many other surfaces and spaces.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-045",
+      "interpretation": "To take the chair is to assume the role of presiding over a meeting.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "take the chair",
+      "caveats": []
+    },
+    {
+      "id": "MX05-046",
+      "interpretation": "The back of a boat is its rear portion, an ordinary spatial description.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-047",
+      "interpretation": "Watergate is the name of the US political scandal associated with the break-in at the Washington complex of that name.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "Watergate",
+      "caveats": [
+        "name_dependent"
+      ]
+    },
+    {
+      "id": "MX05-048",
+      "interpretation": "A turnover is a pastry made by folding dough over a filling.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "turnover",
+      "caveats": []
+    },
+    {
+      "id": "MX05-049",
+      "interpretation": "A motor pool is a fleet of vehicles available for shared use by an organisation.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "motor pool",
+      "caveats": []
+    },
+    {
+      "id": "MX05-050",
+      "interpretation": "A change in level is a rise or fall in height or amount, a description applicable to many measurements.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-051",
+      "interpretation": "To stand solid is to remain firm or unwavering. Solid contributes its ordinary sense of stability.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "medium",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-052",
+      "interpretation": "A festival float is a decorated platform or vehicle displayed in a festival procession.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "festival float",
+      "caveats": []
+    },
+    {
+      "id": "MX05-053",
+      "interpretation": "A patio chair is a recognised type of outdoor seating designed for use on a patio.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "patio chair",
+      "caveats": []
+    },
+    {
+      "id": "MX05-054",
+      "interpretation": "A floor mat is a separate covering placed underfoot, often to protect the floor or provide grip.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "floor mat",
+      "caveats": []
+    },
+    {
+      "id": "MX05-055",
+      "interpretation": "Pool stick is a familiar informal US term for the cue used to strike balls in pool.",
+      "connection_strength": 4,
+      "promotion_grade": 4,
+      "confidence": "medium",
+      "relation_type": "specific_compound",
+      "familiar_expression": "pool stick",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX05-056",
+      "interpretation": "A cassette player is a device designed to play audio cassettes.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "cassette player",
+      "caveats": []
+    },
+    {
+      "id": "MX05-057",
+      "interpretation": "A penlight is a small, pen-shaped portable light.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "penlight",
+      "caveats": []
+    },
+    {
+      "id": "MX05-058",
+      "interpretation": "In its physical sense, massive means having a large mass, giving the words a direct relationship in both form and meaning.",
+      "connection_strength": 5,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX05-059",
+      "interpretation": "Business can mean the work or commercial activity someone is engaged in. The meanings overlap broadly.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-060",
+      "interpretation": "To achieve a dream is to fulfil a cherished ambition, a familiar use of dream as the object of achieve.",
+      "connection_strength": 5,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "achieve a dream",
+      "caveats": []
+    },
+    {
+      "id": "MX05-061",
+      "interpretation": "To tape-record is to capture sound or images on magnetic tape.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "tape-record",
+      "caveats": []
+    },
+    {
+      "id": "MX05-062",
+      "interpretation": "In British and Australian courtrooms, the witness box is the designated place from which a witness gives evidence.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "witness box",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX05-063",
+      "interpretation": "A close upset is a narrow victory by the underdog. The margin and the unexpected outcome are independent descriptions.",
+      "connection_strength": 3,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-064",
+      "interpretation": "To chip off is to break away in a small piece, as paint can do.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "chip off",
+      "caveats": []
+    },
+    {
+      "id": "MX05-065",
+      "interpretation": "A hat style is a particular design of hat. Style applies just as readily to other clothing and accessories.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-066",
+      "interpretation": "Cocktail-style describes a social event arranged for standing and mingling over drinks and small portions of food.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": "cocktail-style",
+      "caveats": []
+    },
+    {
+      "id": "MX05-067",
+      "interpretation": "A sticky note is a small note with an adhesive strip that lets it be attached and repositioned.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "sticky note",
+      "caveats": []
+    },
+    {
+      "id": "MX05-068",
+      "interpretation": "Sunday is the familiar name of a day of the week, formed from the exact two words.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "Sunday",
+      "caveats": []
+    },
+    {
+      "id": "MX05-069",
+      "interpretation": "A playpen is an enclosure that gives a baby or young child a contained space to play.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "playpen",
+      "caveats": []
+    },
+    {
+      "id": "MX05-070",
+      "interpretation": "A paper trail is a sequence of documents through which actions or transactions can be traced.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "paper trail",
+      "caveats": []
+    },
+    {
+      "id": "MX05-071",
+      "interpretation": "In construction, blockwork is masonry made by laying building blocks in courses.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "blockwork",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "MX05-072",
+      "interpretation": "To float your boat is to please or appeal to you, a familiar idiom using both words exactly.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "float your boat",
+      "caveats": []
+    },
+    {
+      "id": "MX05-073",
+      "interpretation": "A playground is a designated place for children to play, often with installed equipment.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "playground",
+      "caveats": []
+    },
+    {
+      "id": "MX05-074",
+      "interpretation": "A salesman is a man whose job is selling goods or services.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "salesman",
+      "caveats": []
+    },
+    {
+      "id": "MX05-075",
+      "interpretation": "A frame holds a pane of glass in place, a familiar functional pairing in glazing and picture framing.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX05-076",
+      "interpretation": "A safety hat is protective headgear worn at work, a recognisable description though “hard hat” is the usual name.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": "safety hat",
+      "caveats": []
+    },
+    {
+      "id": "MX05-077",
+      "interpretation": "A treat can contain fat, but treats vary widely and fat occurs in many ordinary foods.",
+      "connection_strength": 3,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX05-078",
+      "interpretation": "An electric storm is a thunderstorm marked by lightning, a recognised term alongside the more common “electrical storm”.",
+      "connection_strength": 4,
+      "promotion_grade": 4,
+      "confidence": "medium",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "electric storm",
+      "caveats": []
+    },
+    {
+      "id": "MX05-079",
+      "interpretation": "Low vision is the established term for significant sight impairment that persists despite standard correction.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "low vision",
+      "caveats": []
+    },
+    {
+      "id": "MX05-080",
+      "interpretation": "Build and take are common action verbs with no distinctive shared meaning or familiar two-word expression.",
+      "connection_strength": 1,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": []
+    }
+  ]
+}

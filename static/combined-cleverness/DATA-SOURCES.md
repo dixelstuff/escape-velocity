@@ -25,8 +25,11 @@ Dictionary-pair support derives from the existing frozen WordNet / Open English
 Wordnet / Wiktionary contact union; see ../CONTACT-SOURCES.md. Its presence is a
 model input and does not grant any new contact or arrival permission.
 
-The sparse reviewed promotion view contains 737 reviewed entries (735 known grades, two unknown, and 349 positive weights). Accepted user corrections supersede the earlier grades; unresolved review flags remain held.
-New grades require direct human norm support with at least eight respondents;
+The sparse reviewed promotion view contains 846 reviewed entries (all known grades and 635 positive weights). Accepted user corrections supersede the earlier grades; unresolved review flags remain held.
+The approved dataset filter retains 666 source-dataset entries and 180 explicit
+outside-dataset grade-4/5 exceptions, with all user adjudications applied. The 299
+excluded former entries no longer have promotion grades or weights in this view.
+New positive weights require direct human norm support with at least eight respondents;
 explicit inherited reviewed weights remain frozen exceptions. Missing familiarity
 does not imply either zero human recognition or full promotion. The compiler
 preserves raw recognition, association, contact and promotion as separate fields.

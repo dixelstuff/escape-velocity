@@ -1,0 +1,824 @@
+{
+  "pack_id": "word-golf-played-pair-expansion-v1-2026-12-06",
+  "batch_id": "PG01",
+  "reviewer_model": "GPT-6.2",
+  "assessments": [
+    {
+      "id": "PG01-001",
+      "a_to_b": {
+        "interpretation": "A shirt or coat collar sits around the neck.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A neck is the body part encircled by a collar.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "A characteristic body-part relationship, but not a particularly distinctive lexical unit.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-002",
+      "a_to_b": {
+        "interpretation": "Finding a document is one of many possible search tasks.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A document may need to be found or retrieved.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "A generic action and one interchangeable object.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG01-003",
+      "a_to_b": {
+        "interpretation": "Sleep does not naturally specify size or magnitude.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "The big sleep is a literary euphemism for death.",
+        "connection_strength": 4,
+        "promotion_grade": 4,
+        "confidence": "medium",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "big sleep"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "The reverse has a distinctive established euphemistic meaning, although familiarity varies.",
+      "caveats": [
+        "dated"
+      ]
+    },
+    {
+      "id": "PG01-004",
+      "a_to_b": {
+        "interpretation": "A moving object with speed may need to stop.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Stopping entails reducing speed to zero.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A coherent movement relationship, but neither term uniquely evokes the other.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG01-005",
+      "a_to_b": {
+        "interpretation": "Paper has a grain direction determined by fibre orientation.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "paper grain"
+      },
+      "b_to_a": {
+        "interpretation": "Grain direction is a material characteristic found in paper.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "A genuine printing and paper-making term, but relatively specialist.",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "PG01-006",
+      "a_to_b": {
+        "interpretation": "A collar is a normal component of a suit jacket.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A suit jacket typically has a collar.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A clear garment-component relationship shared by many other garments.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG01-007",
+      "a_to_b": {
+        "interpretation": "Off can describe removal, but does not particularly evoke chip.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "To chip off is to detach small pieces by chipping.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "chip off"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "An ordinary phrasal verb with a natural but not especially distinctive meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-008",
+      "a_to_b": {
+        "interpretation": "A conga line is the single-file formation used for a conga dance.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "conga line"
+      },
+      "b_to_a": {
+        "interpretation": "A line of dancers can be a conga formation.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "A distinctive, familiar named dance formation.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-009",
+      "a_to_b": {
+        "interpretation": "A tie-break is a procedure for resolving equal scores.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "tie-break"
+      },
+      "b_to_a": {
+        "interpretation": "To break a tie is to resolve equal scores or votes.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "break a tie"
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "A conventional named scoring procedure, especially familiar from tennis.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-010",
+      "a_to_b": {
+        "interpretation": "Plants can be grown in a garden.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Gardens are places where plants are grown.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "An obvious activity-location association, but broad and interchangeable.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG01-011",
+      "a_to_b": {
+        "interpretation": "Some words are considered dirty or obscene.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A dirty word is an obscene or taboo word.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "dirty word"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "A conventional expression with a recognisable figurative sense of dirty.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-012",
+      "a_to_b": {
+        "interpretation": "An article often presents a news story.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A news article is a written report of current events.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "news article"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "A conventional, recognisable journalistic unit, though compositionally transparent.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-013",
+      "a_to_b": {
+        "interpretation": "A flowchart represents a process or decisions diagrammatically.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "flowchart"
+      },
+      "b_to_a": {
+        "interpretation": "A chart can depict the flow of a process.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "A specific established diagram type rather than any chart about movement.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-014",
+      "a_to_b": {
+        "interpretation": "A car barn is a depot or shed for streetcars or railway cars.",
+        "connection_strength": 3,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "car barn"
+      },
+      "b_to_a": {
+        "interpretation": "A barn may be used to store cars.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "A real transport term, but unfamiliar in everyday usage and somewhat historical.",
+      "caveats": [
+        "specialist",
+        "dated",
+        "regional"
+      ]
+    },
+    {
+      "id": "PG01-015",
+      "a_to_b": {
+        "interpretation": "A tennis ball is the standard ball used to play tennis.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "tennis ball"
+      },
+      "b_to_a": {
+        "interpretation": "A ball is essential equipment in tennis.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "A familiar, specific sporting object with a conventional name.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-016",
+      "a_to_b": {
+        "interpretation": "Data is widely used by businesses.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Businesses collect and use data.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "An important but extremely broad business resource relationship.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG01-017",
+      "a_to_b": {
+        "interpretation": "Weather is a regular subject of news coverage.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "News commonly includes weather reports.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A normal coverage category, not a distinctive expression.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG01-018",
+      "a_to_b": {
+        "interpretation": "A gift voucher is a prepaid voucher given as a present.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "gift voucher"
+      },
+      "b_to_a": {
+        "interpretation": "A voucher is a conventional way to give a recipient purchasing credit.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "An established and specific gift format, familiar particularly in British and Australian usage.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG01-019",
+      "a_to_b": {
+        "interpretation": "A board can carry the components of an electronic circuit.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A circuit board supports and interconnects electronic components.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "circuit board"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "A familiar named physical object with a specific function.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-020",
+      "a_to_b": {
+        "interpretation": "A strong point is a particular strength or merit.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "strong point"
+      },
+      "b_to_a": {
+        "interpretation": "A point in someone's favour may be considered a strength.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "An established expression with a specific evaluative meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-021",
+      "a_to_b": {
+        "interpretation": "A chair may evoke the electric chair as a distinctive historical object.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "An electric chair is a specific apparatus historically used for execution.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "electric chair"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "A highly recognisable named object rather than an ordinary powered chair.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-022",
+      "a_to_b": {
+        "interpretation": "A shirt may be worn for work.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A work shirt is a practical shirt designed or worn for work.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "work shirt"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "A conventional clothing category, but broad and transparently descriptive.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-023",
+      "a_to_b": {
+        "interpretation": "A smart desk may incorporate electronic or automated features.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A desk can be described as smart through technology or appearance.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "a_to_b",
+      "reason": "A flexible marketing description without a single well-defined meaning.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG01-024",
+      "a_to_b": {
+        "interpretation": "A bank normally occupies a building.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A building can house a bank or many other institutions.",
+        "connection_strength": 4,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "a_to_b",
+      "reason": "Clear but generic institution-location relationship, matching the low-promotion anchor.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG01-025",
+      "a_to_b": {
+        "interpretation": "Wire is the conducting element in some traditional electrical fuses.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Fuse wire is wire designed to melt under excessive electrical current.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "fuse wire"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "A specific electrical component, although somewhat domain-limited.",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "PG01-026",
+      "a_to_b": {
+        "interpretation": "Form may refer to the physical shape of the land.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A landform is a naturally occurring terrain feature.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "landform"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "An established and specific geographic category with familiar examples.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-027",
+      "a_to_b": {
+        "interpretation": "Best clothes are one's finest clothes, typically for special occasions.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Clothes can be ranked according to quality or suitability.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "A familiar conventional wording, but largely a transparent adjective and noun.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-028",
+      "a_to_b": {
+        "interpretation": "A traybake is a cake or meal prepared in a single baking tray.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "traybake"
+      },
+      "b_to_a": {
+        "interpretation": "Baking commonly involves a tray to hold the food.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "A recognisable named baking format or dish, particularly in British and Australian usage.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG01-029",
+      "a_to_b": {
+        "interpretation": "Investigating data involves examining it for evidence or patterns.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Data can be investigated in many contexts.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "a_to_b",
+      "reason": "A generic analytical verb and common object without distinctive specificity.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG01-030",
+      "a_to_b": {
+        "interpretation": "A suit is a recognised kind of clothing.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A suit is a matching set of clothes.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "A clear category-member relationship, but not a special two-word unit.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-031",
+      "a_to_b": {
+        "interpretation": "A spring bed uses springs for its mattress or supporting structure.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A bed spring is a spring that supports a bed or mattress.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "bed spring"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "A specific and familiar furniture component, strongest in reverse.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-032",
+      "a_to_b": {
+        "interpretation": "An ice cube is a small piece of frozen water, usually for cooling drinks.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "ice cube"
+      },
+      "b_to_a": {
+        "interpretation": "A cube of frozen water is a familiar form of ice.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "A familiar named object with a specific conventional use.",
+      "caveats": []
+    },
+    {
+      "id": "PG01-033",
+      "a_to_b": {
+        "interpretation": "A forward roll is a basic gymnastic tumbling movement.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "forward roll"
+      },
+      "b_to_a": {
+        "interpretation": "To roll forward is to advance a balance or position into a subsequent accounting period.",
+        "connection_strength": 4,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "roll forward"
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "The gymnastics term is a defined and recognisable movement.",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "PG01-034",
+      "a_to_b": {
+        "interpretation": "A police station is a facility where police officers operate.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "police station"
+      },
+      "b_to_a": {
+        "interpretation": "A station can be a local police facility.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "An established institution name with a specific conventional function.",
+      "caveats": []
+    }
+  ]
+}

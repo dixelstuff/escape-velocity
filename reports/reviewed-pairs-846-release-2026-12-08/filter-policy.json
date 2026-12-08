@@ -1,0 +1,21 @@
+{
+  "version": "reviewed-dataset-filter-v1",
+  "source": "Explicit user instruction in this chat",
+  "user_statement": "I want to remove all pairs from that have been graded that are not in the source pair data set. If there are any 4/5 grade pairs that aren't in the data set then I am happy to keep those for now please as exceptions.",
+  "baseline_path": "reports/dot-pair-grading-mx23-27-2026-12-08/catalogue-update.json",
+  "baseline_sha256": "1380def2c7c67da90ec9142f7707b29fb5f96949916f4b4527c470399dad9ccb",
+  "dataset_path": "reports/mwe-human-recognition-2026-12-02/private/pair-candidates.json",
+  "dataset_sha256": "14e2c2ada5cdf744fc9243c1dda26cc5bfecb28b3c13a83f3c6a27ffe453c34f",
+  "dataset_tier": "exact_two_token",
+  "canonical_source_pair_count": 37306,
+  "membership_identity": "Unordered pair identity; case-fold and existing curated UK/US spelling equivalence only. No morphology/plural rescue or longer-expression projection.",
+  "grade_precedence": [
+    "adjudicated_grade",
+    "grade",
+    "frozen_promotion.grade"
+  ],
+  "keep_rule": "Source dataset member OR current effective grade in {4,5}.",
+  "unknown_outside_dataset": "Remove from active view; preserve original null grade in archive.",
+  "preserve_all_original_rows_and_locks": true,
+  "scope": "Research catalogue only; separate reviewed release needed to change live scorer."
+}

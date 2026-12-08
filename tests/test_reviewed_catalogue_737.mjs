@@ -2,13 +2,14 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
+import {SharedEvidenceStore} from '../static/combined-cleverness/catalogue.mjs';
 import {scoreCandidate} from '../static/combined-cleverness/candidate.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 const R='reports/reviewed-pairs-737-release-2026-12-07',read=p=>JSON.parse(fs.readFileSync(p));
 const catalogue=read(R+'/catalogue.json'),source=read(R+'/source-reviewed-catalogue.json'),baseline=read('reports/reviewed-pairs-497-release-2026-12-06/catalogue.json'),locks=read(R+'/editorial-locks.json').pairs;
-const {e,config}=loadResearchModel(),analyser=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher:async url=>new Response(fs.readFileSync(new URL(url)))}),{model,store,expressions}=await analyser.resources();
-assert.equal(RELEASE.score_version,'combined-swow-monotone-target-norm-v3');
-assert.equal(RELEASE.reviewed_pairs,737);assert.equal(RELEASE.positive_pairs,349);
+const {e,config}=loadResearchModel(),analyser=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher:async url=>new Response(fs.readFileSync(new URL(url)))}),{model,store}=await analyser.resources(),historical=read(R+'/build.json').release,expressions=await new SharedEvidenceStore(new URL('../static/combined-cleverness/'+historical.catalogue.file,import.meta.url),{fetcher:async url=>new Response(fs.readFileSync(new URL(url))),manifestSha:historical.catalogue.sha256}).init(e.words).then(s=>s.promotions());
+assert.equal(historical.score_version,'combined-swow-monotone-target-norm-v3');
+assert.equal(historical.reviewed_pairs,737);assert.equal(historical.positive_pairs,349);
 assert.equal(Object.keys(expressions).length,737);
 const gw={1:0,2:.125,3:.25,4:.5,5:1};let newPositive=0,unchanged=0;
 for(const [k,r]of Object.entries(catalogue.rows)){

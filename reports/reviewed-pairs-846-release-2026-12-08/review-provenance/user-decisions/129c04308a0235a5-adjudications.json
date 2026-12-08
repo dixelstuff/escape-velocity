@@ -1,0 +1,30 @@
+{
+  "version": "mixed-short-pair-user-adjudications-v1",
+  "recorded_on": "2026-12-08",
+  "source": "Explicit user decision in this Codex chat",
+  "user_statement": "I think set both of them at grade 2 and don't use as controls again. Can I have another 60/20 batch please.",
+  "decisions": [
+    {
+      "pair_key": "axe|wood",
+      "grade": 2,
+      "scope": "new",
+      "previous_llm_grade": 4,
+      "lock_grade": true,
+      "exclude_from_controls": true,
+      "resolves_flags": [
+        "editorial_specificity_review"
+      ]
+    },
+    {
+      "pair_key": "couple|divorce",
+      "grade": 2,
+      "scope": "new",
+      "previous_llm_grade": 4,
+      "lock_grade": true,
+      "exclude_from_controls": true,
+      "resolves_flags": [
+        "editorial_specificity_review"
+      ]
+    }
+  ]
+}

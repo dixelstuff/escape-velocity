@@ -1,0 +1,56 @@
+{
+  "version": "mixed-short-pair-user-adjudications-v1",
+  "recorded_on": "2026-12-08",
+  "source": "Explicit user decisions in this Codex chat",
+  "user_statements": [
+    "FILM\u2013MOVIE: 1; PRICE\u2013VALUE: 2; DECIDE\u2013RULE: 2; SPEAK\u2013SPEECH: 0. Set these and never use as controls again.",
+    "If 0 is not a thing, then make it 1."
+  ],
+  "scope": "Use the established 1\u20135 rubric: SPEAK\u2013SPEECH is 1 under the explicit follow-up. Lock all four accepted grades and exclude future controls/repeats/new grading. Preserve raw answers and live data.",
+  "decisions": [
+    {
+      "pair_key": "film|movie",
+      "grade": 1,
+      "scope": "new",
+      "previous_llm_grade": 5,
+      "lock_grade": true,
+      "exclude_from_controls": true,
+      "resolves_flags": [
+        "editorial_specificity_review"
+      ]
+    },
+    {
+      "pair_key": "price|value",
+      "grade": 2,
+      "scope": "new",
+      "previous_llm_grade": 4,
+      "lock_grade": true,
+      "exclude_from_controls": true,
+      "resolves_flags": [
+        "editorial_specificity_review"
+      ]
+    },
+    {
+      "pair_key": "decide|rule",
+      "grade": 2,
+      "scope": "new",
+      "previous_llm_grade": 4,
+      "lock_grade": true,
+      "exclude_from_controls": true,
+      "resolves_flags": [
+        "editorial_specificity_review"
+      ]
+    },
+    {
+      "pair_key": "speak|speech",
+      "grade": 1,
+      "scope": "new",
+      "previous_llm_grade": 4,
+      "lock_grade": true,
+      "exclude_from_controls": true,
+      "resolves_flags": [
+        "editorial_specificity_review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "pack_id": "word-golf-played-pair-continuation-v1-2026-12-06",
+  "batch_id": "PG05",
+  "reviewer_model": "GPT-6.2",
+  "assessments": [
+    {
+      "id": "PG05-001",
+      "a_to_b": {
+        "interpretation": "A band may play rock music.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Rock band denotes a familiar type of musical group.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "rock band"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Rock band is a firmly established musical category.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-002",
+      "a_to_b": {
+        "interpretation": "Pantsuit names a matching jacket-and-trousers outfit.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "pantsuit"
+      },
+      "b_to_a": {
+        "interpretation": "Suit pants are trousers belonging to a suit.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "suit pants"
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Pantsuit identifies a specific garment ensemble; suit pants is also conventional.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG05-003",
+      "a_to_b": {
+        "interpretation": "A drill bores holes into material.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "To bore a hole is to drill it.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "synonym_or_antonym",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "The tool and its characteristic action are directly related.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-004",
+      "a_to_b": {
+        "interpretation": "Cats may lie on or scratch a rug.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A cat may rest on a rug.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Many household surfaces serve the same purpose.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-005",
+      "a_to_b": {
+        "interpretation": "A floor forms the lower supporting surface of a space.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A base is the bottom or supporting part, sometimes a floor.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Their shared bottom-surface meaning is clear but broadly applicable.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG05-006",
+      "a_to_b": {
+        "interpretation": "An ending is the concluding portion of a movie.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Movie ending denotes a film's conclusion.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "Film endings are a conventional topic, but endings belong to countless narratives.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-007",
+      "a_to_b": {
+        "interpretation": "A dream may depict an imagined event.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "An event may subsequently feature in a dream.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Neither direction identifies a distinctive relationship.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-008",
+      "a_to_b": {
+        "interpretation": "A goal may motivate a move toward achieving it.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A move may advance a goal.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "The means-to-end link is very general.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-009",
+      "a_to_b": {
+        "interpretation": "A bank may occupy a building.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A building may house a bank.",
+        "connection_strength": 4,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "a_to_b",
+      "reason": "Banks occupy buildings, as do many other institutions.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-010",
+      "a_to_b": {
+        "interpretation": "Think out means to consider or plan something thoroughly.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "think out"
+      },
+      "b_to_a": {
+        "interpretation": "Outthink means to surpass someone in thinking or strategy.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "outthink"
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "Think out and outthink are distinct established lexical units.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-011",
+      "a_to_b": {
+        "interpretation": "A spoon can scoop material.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A scoop is a spoonlike implement for lifting portions.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "Closely related implements and functions make this more specific than generic utensil use.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-012",
+      "a_to_b": {
+        "interpretation": "A colony may be recently established.",
+        "connection_strength": 4,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A new colony is a newly established settlement or population.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "b_to_a",
+      "reason": "New is an interchangeable descriptor, not a distinct colony type.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-013",
+      "a_to_b": {
+        "interpretation": "A bear may bite when threatened.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A bite may be inflicted by a bear.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "a_to_b",
+      "reason": "Bite is natural for bears but equally applicable to many animals.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-014",
+      "a_to_b": {
+        "interpretation": "Slow movement may be gentle or soft.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Soft music or movement may also be slow.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Gentleness and speed describe different, independently variable qualities.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-015",
+      "a_to_b": {
+        "interpretation": "Sewing machine is the familiar device for stitching fabric.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "sewing machine"
+      },
+      "b_to_a": {
+        "interpretation": "A machine used to stitch fabric evokes sewing.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "The expression identifies a particular, familiar machine.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-016",
+      "a_to_b": {
+        "interpretation": "A sharp suit is a stylish, smart-looking suit.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "sharp suit"
+      },
+      "b_to_a": {
+        "interpretation": "A stylish suit may make someone look sharp.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "The sartorial sense is conventional, although the adjective remains interchangeable.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-017",
+      "a_to_b": {
+        "interpretation": "A suit is a form of dress or attire.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Dress suit denotes formal evening attire.",
+        "connection_strength": 4,
+        "promotion_grade": 4,
+        "confidence": "medium",
+        "relation_type": "specific_compound",
+        "familiar_expression": "dress suit"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "The reverse order has a specific formalwear meaning.",
+      "caveats": [
+        "dated",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG05-018",
+      "a_to_b": {
+        "interpretation": "To feed a cow is to provide it with food.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Cow feed is feed intended for cattle.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "cow feed"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "Cow feed is a routine agricultural category, not an especially distinctive compound.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-019",
+      "a_to_b": {
+        "interpretation": "A lawyer may win a legal case.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A legal win may be secured by a lawyer.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Winning cases is recognisable but winning is not specific to lawyers.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-020",
+      "a_to_b": {
+        "interpretation": "A printer is a common computer peripheral.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A computer commonly connects to a printer.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "computer printer"
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "The devices have a familiar functional relationship, though modern printers need not be computer-specific.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-021",
+      "a_to_b": {
+        "interpretation": "An idea may attract keen interest.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Someone may be keen on an idea.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "b_to_a",
+      "reason": "Keenness expresses enthusiasm toward many possible objects.",
+      "caveats": [
+        "generic",
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "PG05-022",
+      "a_to_b": {
+        "interpretation": "An open attitude can be receptive and welcoming.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Welcoming people tend to be open and receptive.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "The personality senses overlap conventionally but are not identical.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-023",
+      "a_to_b": {
+        "interpretation": "A shirt can be worn for work.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Work shirt denotes a shirt designed or worn for work.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "work shirt"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "The reverse forms an ordinary garment category rather than a uniquely defined object.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-024",
+      "a_to_b": {
+        "interpretation": "An end is the final part or stage.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "synonym_or_antonym",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Final means last or marking the end.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "synonym_or_antonym",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Immediate semantic overlap, but no distinctive lexical pairing.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-025",
+      "a_to_b": {
+        "interpretation": "A goal net catches balls entering a goal.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "goal net"
+      },
+      "b_to_a": {
+        "interpretation": "The net is a characteristic component of a football or hockey goal.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "A goal net is a recognisable piece of sports equipment.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-026",
+      "a_to_b": {
+        "interpretation": "Breaking an object may disrupt its shape.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A shape may be lost when something breaks.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "The connection depends on an unspecified object or context.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-027",
+      "a_to_b": {
+        "interpretation": "Field evokes distance in the technical expression far field.",
+        "connection_strength": 3,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Far field denotes a region sufficiently distant from a source.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "far field"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Far field is established in physics and engineering, but domain-limited.",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "PG05-028",
+      "a_to_b": {
+        "interpretation": "A take may be a provocative opinion described as hot.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Hot take is a hastily offered or provocative opinion.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "hot take"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Hot take is a familiar expression with a specific figurative meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-029",
+      "a_to_b": {
+        "interpretation": "A restaurant may specialise in sushi.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Sushi restaurant denotes a restaurant specialising in sushi.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "sushi restaurant"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "The pairing identifies a familiar cuisine-specific restaurant category.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-030",
+      "a_to_b": {
+        "interpretation": "A house contains one or more floors.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A floor forms a surface or storey in a house.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "This is a common part-whole relation shared by many buildings.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG05-031",
+      "a_to_b": {
+        "interpretation": "Cord may mean corduroy, a fabric used for pants.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Pants may be made of corduroy, informally called cords or cord.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "The fabric association is recognisable, but cord pants is less established than corduroy pants.",
+      "caveats": [
+        "regional",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG05-032",
+      "a_to_b": {
+        "interpretation": "A truck may have a front storage trunk or carry a trunk.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A trunk is vehicle storage, generally associated with cars rather than trucks.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "b_to_a",
+      "reason": "Vehicle association and similar spelling do not establish a distinctive pairing.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG05-033",
+      "a_to_b": {
+        "interpretation": "Folk music denotes a familiar traditional or folk-derived musical genre.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "folk music"
+      },
+      "b_to_a": {
+        "interpretation": "Music in the folk genre is a familiar category.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Folk music is an established, specific genre.",
+      "caveats": []
+    },
+    {
+      "id": "PG05-034",
+      "a_to_b": {
+        "interpretation": "Blunt may describe a decision communicated without tact.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A decision may be communicated bluntly.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Bluntness more directly describes communication than the decision itself.",
+      "caveats": [
+        "generic"
+      ]
+    }
+  ]
+}

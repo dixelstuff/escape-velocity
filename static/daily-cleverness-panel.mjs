@@ -1,4 +1,4 @@
-import {scoreVersionFor,reportVersionFor,activeClevernessKey as playtestKey} from './active-cleverness.mjs?v=reviewed737-v3';
+import {scoreVersionFor,reportVersionFor,activeClevernessKey as playtestKey} from './active-cleverness.mjs?v=reviewed846-v4';
 export function mountDailyCleverness(node,{request,modelHash,onReport,getSavedReport}){
  let active=null;const pending=new Map(),cache=new Map();
  function draw(r){node.hidden=true;node.innerHTML=`<p class="daily-cleverness-score">Cleverness <strong>${r.band_free.score}<span>/100</span></strong></p>`;}

@@ -1,0 +1,887 @@
+{
+  "pack_id": "word-golf-mixed-short-pairs-v7-2026-12-07",
+  "batch_id": "MX07",
+  "reviewer_model": "GPT-6",
+  "assessments": [
+    {
+      "id": "MX07-001",
+      "interpretation": "An exercise ball is a large inflatable ball used for balance and strength exercises.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "exercise ball",
+      "caveats": []
+    },
+    {
+      "id": "MX07-002",
+      "interpretation": "Long would more naturally describe what an author writes than the author.",
+      "connection_strength": 1,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "MX07-003",
+      "interpretation": "A sticky note is a small piece of paper with adhesive along one edge for leaving reminders.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "sticky note",
+      "caveats": []
+    },
+    {
+      "id": "MX07-004",
+      "interpretation": "A memory bank is a store of information that can be drawn on later.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "memory bank",
+      "caveats": []
+    },
+    {
+      "id": "MX07-005",
+      "interpretation": "A crack rock is an individual solid piece of crack cocaine.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "crack rock",
+      "caveats": []
+    },
+    {
+      "id": "MX07-006",
+      "interpretation": "A record jacket is the outer cover that holds a vinyl record.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "record jacket",
+      "caveats": []
+    },
+    {
+      "id": "MX07-007",
+      "interpretation": "Tiles can be arranged in a pattern, as can many repeated shapes.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-008",
+      "interpretation": "Forward and out can both give directions, but they describe different movements.",
+      "connection_strength": 2,
+      "promotion_grade": 1,
+      "confidence": "medium",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-009",
+      "interpretation": "A plant pot is a container made for growing a plant.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "plant pot",
+      "caveats": []
+    },
+    {
+      "id": "MX07-010",
+      "interpretation": "A cut on the arm is an ordinary injury described by its location.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-011",
+      "interpretation": "A floor mat is a removable covering that protects part of a floor or provides grip.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "floor mat",
+      "caveats": []
+    },
+    {
+      "id": "MX07-012",
+      "interpretation": "Watergate is the name of the US political scandal associated with President Nixon.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "Watergate",
+      "caveats": [
+        "name_dependent"
+      ]
+    },
+    {
+      "id": "MX07-013",
+      "interpretation": "A distance can be broken into sections, but break and distance alone scarcely suggest that operation.",
+      "connection_strength": 1,
+      "promotion_grade": 1,
+      "confidence": "medium",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "MX07-014",
+      "interpretation": "Empty has a familiar opposite, but opposite alone leaves that contrast unspecified.",
+      "connection_strength": 1,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "MX07-015",
+      "interpretation": "To swear off something is to resolve to give it up.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "swear off",
+      "caveats": []
+    },
+    {
+      "id": "MX07-016",
+      "interpretation": "To sleep on your back is one of the standard sleeping positions.",
+      "connection_strength": 5,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX07-017",
+      "interpretation": "To chip off is to break loose in a small piece, as paint can.",
+      "connection_strength": 4,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "chip off",
+      "caveats": []
+    },
+    {
+      "id": "MX07-018",
+      "interpretation": "A sports coat is a tailored jacket worn without matching trousers.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "sports coat",
+      "caveats": []
+    },
+    {
+      "id": "MX07-019",
+      "interpretation": "A cassette player is a device that plays recorded sound from a cassette.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "cassette player",
+      "caveats": []
+    },
+    {
+      "id": "MX07-020",
+      "interpretation": "A hire car is the familiar British and Australian term for a car rented for temporary use.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "hire car",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX07-021",
+      "interpretation": "To cut sugar is a familiar dietary instruction to reduce how much sugar one consumes.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX07-022",
+      "interpretation": "Ground describes how flour is produced from grain.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-023",
+      "interpretation": "The finish and the ending can both mean the final part of an event or performance.",
+      "connection_strength": 5,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "synonym_or_antonym",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX07-024",
+      "interpretation": "The dark of night is a familiar way to refer to the darkness that comes with nightfall.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "the dark of night",
+      "caveats": []
+    },
+    {
+      "id": "MX07-025",
+      "interpretation": "A weatherman is a man who presents weather forecasts.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "weatherman",
+      "caveats": []
+    },
+    {
+      "id": "MX07-026",
+      "interpretation": "Being late for a meeting is familiar, but late applies equally to many scheduled events.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-027",
+      "interpretation": "A capital ship is one of a navy’s principal warships, such as a battleship.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "capital ship",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "MX07-028",
+      "interpretation": "The impact of art means the effect art has, a description equally available for many subjects.",
+      "connection_strength": 3,
+      "promotion_grade": 1,
+      "confidence": "medium",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-029",
+      "interpretation": "Dirty writing can mean sexually explicit writing, using dirty in its ordinary figurative sense.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "medium",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-030",
+      "interpretation": "A crime figure is a prominent person in the criminal world, a familiar description in news reporting.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": "crime figure",
+      "caveats": []
+    },
+    {
+      "id": "MX07-031",
+      "interpretation": "Over alone suggests no particular feature of a loan or action involving one.",
+      "connection_strength": 1,
+      "promotion_grade": 1,
+      "confidence": "medium",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX07-032",
+      "interpretation": "To chat away is to keep talking freely and at length.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "chat away",
+      "caveats": []
+    },
+    {
+      "id": "MX07-033",
+      "interpretation": "Imagine leaves unspecified what someone pictures as closer.",
+      "connection_strength": 1,
+      "promotion_grade": 1,
+      "confidence": "medium",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "MX07-034",
+      "interpretation": "A bank building houses a bank, just as other buildings house other institutions.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-035",
+      "interpretation": "A pushbike is a pedal bicycle in familiar British and Australian usage.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "pushbike",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX07-036",
+      "interpretation": "Closer to a win describes progress towards victory, much as closer can describe progress towards any goal.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "medium",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-037",
+      "interpretation": "Crosstown describes travel from one side of a town or city to the other.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "crosstown",
+      "caveats": []
+    },
+    {
+      "id": "MX07-038",
+      "interpretation": "A food company is a business described by the sector it operates in.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-039",
+      "interpretation": "To cut the cake is a recognised ceremonial act at a wedding or birthday celebration.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "cut the cake",
+      "caveats": []
+    },
+    {
+      "id": "MX07-040",
+      "interpretation": "Mother’s milk names the nourishment an infant receives from its mother and conventionally evokes a basic source of sustenance.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "mother’s milk",
+      "caveats": []
+    },
+    {
+      "id": "MX07-041",
+      "interpretation": "War paint is paint worn on the face or body in preparation for battle.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "war paint",
+      "caveats": []
+    },
+    {
+      "id": "MX07-042",
+      "interpretation": "In computing, the back end is the part of a system that handles processing behind the user interface.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "back end",
+      "caveats": []
+    },
+    {
+      "id": "MX07-043",
+      "interpretation": "A tight string is a string held under tension.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-044",
+      "interpretation": "A car loan is a familiar lending product used to finance a vehicle purchase.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "car loan",
+      "caveats": []
+    },
+    {
+      "id": "MX07-045",
+      "interpretation": "To create a product is to bring it into existence, an action applicable to many things.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-046",
+      "interpretation": "A fire sale is a hurried sell-off at sharply reduced prices.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "fire sale",
+      "caveats": []
+    },
+    {
+      "id": "MX07-047",
+      "interpretation": "To cut the fat is to remove unnecessary spending or other excess.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "cut the fat",
+      "caveats": []
+    },
+    {
+      "id": "MX07-048",
+      "interpretation": "In informal British usage, to swear down is to insist emphatically that something is true.",
+      "connection_strength": 4,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "swear down",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX07-049",
+      "interpretation": "A car barn is a North American term for a building where streetcars are kept.",
+      "connection_strength": 3,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "car barn",
+      "caveats": [
+        "regional",
+        "specialist",
+        "dated"
+      ]
+    },
+    {
+      "id": "MX07-050",
+      "interpretation": "A patio chair is a familiar type of outdoor seating, defined chiefly by where it is used.",
+      "connection_strength": 5,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "patio chair",
+      "caveats": []
+    },
+    {
+      "id": "MX07-051",
+      "interpretation": "A dirty woman can simply mean a woman covered in dirt, an ordinary description applicable to anyone.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-052",
+      "interpretation": "To finish a task can be to achieve a goal when completion itself is the aim.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-053",
+      "interpretation": "A safety gate is a barrier often fitted across a doorway or stairs to keep young children safe.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "safety gate",
+      "caveats": []
+    },
+    {
+      "id": "MX07-054",
+      "interpretation": "A clipboard is a rigid board with a clip that holds papers in place.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "clipboard",
+      "caveats": []
+    },
+    {
+      "id": "MX07-055",
+      "interpretation": "A hot date is a romantic engagement someone considers especially exciting.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "hot date",
+      "caveats": []
+    },
+    {
+      "id": "MX07-056",
+      "interpretation": "Ice commonly chills and dilutes a cocktail during mixing or serving.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX07-057",
+      "interpretation": "To fill an order is to complete it by supplying what was requested.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "synonym_or_antonym",
+      "familiar_expression": null,
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "MX07-058",
+      "interpretation": "A big sale is an ordinary description of a sale’s scale.",
+      "connection_strength": 4,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-059",
+      "interpretation": "End of story is a familiar formula for declaring a matter settled and closing off discussion.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "end of story",
+      "caveats": []
+    },
+    {
+      "id": "MX07-060",
+      "interpretation": "Massive describes size, while full describes how completely available space is occupied.",
+      "connection_strength": 2,
+      "promotion_grade": 1,
+      "confidence": "high",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": []
+    },
+    {
+      "id": "MX07-061",
+      "interpretation": "To let something grow is to allow its growth to continue, an ordinary use of let.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-062",
+      "interpretation": "The short end suggests the disadvantageous share, most recognisably in the longer idiom about a stick.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "conventional_association",
+      "familiar_expression": "the short end",
+      "caveats": [
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "MX07-063",
+      "interpretation": "Eyewash is a liquid used to rinse the eyes.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "eyewash",
+      "caveats": []
+    },
+    {
+      "id": "MX07-064",
+      "interpretation": "To tape-record is to capture sound or video on magnetic tape.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "tape-record",
+      "caveats": []
+    },
+    {
+      "id": "MX07-065",
+      "interpretation": "A weigh station is a roadside facility where trucks are weighed.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "weigh station",
+      "caveats": []
+    },
+    {
+      "id": "MX07-066",
+      "interpretation": "To exchange money commonly means to convert it from one currency into another.",
+      "connection_strength": 5,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "exchange money",
+      "caveats": []
+    },
+    {
+      "id": "MX07-067",
+      "interpretation": "At traditional British colleges, the high table is where fellows and their guests dine.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "fixed_expression",
+      "familiar_expression": "high table",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX07-068",
+      "interpretation": "A drink is a liquid intended for drinking.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-069",
+      "interpretation": "In older US prison usage, a death house is a building where condemned prisoners await execution.",
+      "connection_strength": 3,
+      "promotion_grade": 3,
+      "confidence": "medium",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "death house",
+      "caveats": [
+        "regional",
+        "dated",
+        "specialist"
+      ]
+    },
+    {
+      "id": "MX07-070",
+      "interpretation": "To love a holiday expresses enjoyment of it, as love can express enjoyment of countless activities.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-071",
+      "interpretation": "Hit can suggest reaching a finish, though that sense is more natural when a finish line is specified.",
+      "connection_strength": 2,
+      "promotion_grade": 1,
+      "confidence": "medium",
+      "relation_type": "weak_or_unclear",
+      "familiar_expression": null,
+      "caveats": [
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "MX07-072",
+      "interpretation": "A stress ball is a small squeezable object used to relieve tension.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "stress ball",
+      "caveats": []
+    },
+    {
+      "id": "MX07-073",
+      "interpretation": "A major chord is a familiar musical chord whose basic triad contains a root, major third and perfect fifth.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "major chord",
+      "caveats": []
+    },
+    {
+      "id": "MX07-074",
+      "interpretation": "A product’s price is what it costs to buy, a property shared by goods offered for sale.",
+      "connection_strength": 5,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "property_location_or_category",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-075",
+      "interpretation": "Dear girl is a familiar, somewhat old-fashioned form of affectionate address.",
+      "connection_strength": 4,
+      "promotion_grade": 3,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "dear girl",
+      "caveats": [
+        "dated"
+      ]
+    },
+    {
+      "id": "MX07-076",
+      "interpretation": "An early author is one who wrote near the beginning of a period or literary tradition.",
+      "connection_strength": 3,
+      "promotion_grade": 2,
+      "confidence": "high",
+      "relation_type": "generic_description",
+      "familiar_expression": null,
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "MX07-077",
+      "interpretation": "Take a holiday is a conventional British and Australian way to say one is going on vacation.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "conventional_association",
+      "familiar_expression": "take a holiday",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "MX07-078",
+      "interpretation": "A songbird is a bird of a group known for producing birdsong.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "specific_compound",
+      "familiar_expression": "songbird",
+      "caveats": []
+    },
+    {
+      "id": "MX07-079",
+      "interpretation": "Full sun is a standard gardening label indicating that a plant needs several hours of direct sunlight each day.",
+      "connection_strength": 5,
+      "promotion_grade": 5,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "full sun",
+      "caveats": []
+    },
+    {
+      "id": "MX07-080",
+      "interpretation": "A soft loan offers unusually favourable borrowing terms, such as a low interest rate.",
+      "connection_strength": 5,
+      "promotion_grade": 4,
+      "confidence": "high",
+      "relation_type": "technical_or_named_expression",
+      "familiar_expression": "soft loan",
+      "caveats": [
+        "specialist"
+      ]
+    }
+  ]
+}

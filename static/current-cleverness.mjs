@@ -1,4 +1,4 @@
-import {scoreVersionFor} from './active-cleverness.mjs?v=reviewed737-v3';
+import {scoreVersionFor} from './active-cleverness.mjs?v=reviewed846-v4';
 export const currentScore=b=>(b?.scoreVersion??b?.version)===scoreVersionFor(b?.state);
 export const needsClevernessRefresh=b=>!!b?.clevernessNeedsRefresh||!currentScore(b);
 export const hasCurrentCleverness=h=>currentScore(h?.bestStrokes)&&Number.isFinite(h.bestStrokes.cleverness);

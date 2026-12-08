@@ -1,0 +1,809 @@
+{
+  "pack_id": "word-golf-played-pair-expansion-v1-2026-12-06",
+  "batch_id": "PG02",
+  "reviewer_model": "GPT-6.2",
+  "assessments": [
+    {
+      "id": "PG02-001",
+      "a_to_b": {
+        "interpretation": "To master chess is to become proficient at the game.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A chess master is a highly skilled chess player, including holders of formal titles.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "chess master"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Chess master identifies a recognised level of chess expertise beyond generic mastery.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-002",
+      "a_to_b": {
+        "interpretation": "A ball may evoke rugby, one of several ball sports.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A rugby ball is the distinctive oval ball used in rugby.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "rugby ball"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Rugby ball names a familiar piece of sporting equipment with a distinctive shape.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-003",
+      "a_to_b": {
+        "interpretation": "Milk evokes the nourishment provided by a nursing mother.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A nursing mother produces milk to feed her infant.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Maternal milk is a direct and biologically specific association, although the exact pair is not a fixed expression.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-004",
+      "a_to_b": {
+        "interpretation": "Land can be green because of vegetation.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Greenland is the familiar geographical name formed from these words.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "Greenland"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "The geographical name is established, though much of its distinctiveness depends on proper-name recognition.",
+      "caveats": [
+        "name_dependent",
+        "generic"
+      ]
+    },
+    {
+      "id": "PG02-005",
+      "a_to_b": {
+        "interpretation": "An end may be formally declared.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Someone can declare the end of an event or process.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Declaring an ending is conventional but applies across many interchangeable contexts.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG02-006",
+      "a_to_b": {
+        "interpretation": "Finding something may be the result of a hunt.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A hunt is undertaken to find a person, animal or object.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "The search and its intended outcome are directly related, but the pairing is not unusually specific.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-007",
+      "a_to_b": {
+        "interpretation": "To house-train an animal is to teach it appropriate toileting habits.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "house-train"
+      },
+      "b_to_a": {
+        "interpretation": "Training a pet can involve teaching acceptable behaviour inside a house.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "House-train is an established verb with a specific meaning beyond general training.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-008",
+      "a_to_b": {
+        "interpretation": "A circle can describe the shape of a dress or its skirt.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A dress circle is a particular elevated seating section in a theatre.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "dress circle"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Dress circle is a familiar theatrical seating term with a distinct meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-009",
+      "a_to_b": {
+        "interpretation": "A chart may illustrate information presented in an article.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "An article may include a chart to display data.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Charts and articles frequently coexist, but neither specifically implies the other.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG02-010",
+      "a_to_b": {
+        "interpretation": "Lose touch means cease maintaining contact or familiarity.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "lose touch"
+      },
+      "b_to_a": {
+        "interpretation": "Touch can refer to ongoing contact, which may be lost.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Lose touch is a familiar fixed expression with a conventional figurative meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-011",
+      "a_to_b": {
+        "interpretation": "A jacket can protect its wearer from rain.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A rain jacket is outerwear designed to repel rain.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "rain jacket"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Rain jacket identifies a recognised garment category with a specific protective purpose.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-012",
+      "a_to_b": {
+        "interpretation": "Food is what a person abstains from during a fast.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Fast food is a familiar category of quickly prepared and served food.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "fast food"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Fast food denotes an established food and restaurant category beyond a mere speed description.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG02-013",
+      "a_to_b": {
+        "interpretation": "Investigating can involve hunting for evidence or a suspect.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A hunt for evidence or a suspect may be part of an investigation.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Both involve seeking information or targets, but the overlap depends on context.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-014",
+      "a_to_b": {
+        "interpretation": "Work, especially mental work, involves using the brain.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Brainwork means intellectual or mentally demanding work.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "brainwork"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "Brainwork is an established compound, though its meaning is fairly transparent and broadly descriptive.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-015",
+      "a_to_b": {
+        "interpretation": "Wild turkey names a familiar North American bird in its undomesticated form.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "wild turkey"
+      },
+      "b_to_a": {
+        "interpretation": "A turkey may be wild rather than domesticated.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Wild turkey identifies a recognised animal species, not merely an arbitrary wild animal.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-016",
+      "a_to_b": {
+        "interpretation": "Wet paper is paper that has absorbed water.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Paper readily becomes wet when exposed to water.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Wetness is an ordinary condition of paper, not a distinctive lexical pairing.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG02-017",
+      "a_to_b": {
+        "interpretation": "A planet may appear red, most notably Mars.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Red Planet is the familiar nickname for Mars.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "Red Planet"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Red Planet conventionally identifies Mars, rather than simply describing any reddish planet.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-018",
+      "a_to_b": {
+        "interpretation": "A stain is a mark that makes something appear dirty.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A dirty surface or garment may have stains.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "A stain is a familiar specific manifestation of dirtiness, but the relationship is not a distinctive expression.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-019",
+      "a_to_b": {
+        "interpretation": "Cycles are common in biological development across a lifetime.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Life cycle describes the developmental stages of an organism or other system.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "life cycle"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Life cycle is an established concept naming a specific sequence of developmental stages.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-020",
+      "a_to_b": {
+        "interpretation": "A mat is commonly placed on a floor.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A floor mat is a recognised covering used to protect or cushion flooring.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "floor mat"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Floor mat names a familiar functional object, beyond the generic location of a mat.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-021",
+      "a_to_b": {
+        "interpretation": "Charts commonly display statistical data.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Statistics are commonly presented in charts.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Statistical data and charts have a standard representational relationship, but it is not particularly exclusive.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-022",
+      "a_to_b": {
+        "interpretation": "An anchor chain connects a ship or boat to its anchor.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "anchor chain"
+      },
+      "b_to_a": {
+        "interpretation": "A chain may secure an anchor to a vessel.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Anchor chain names a particular recognised component of marine anchoring equipment.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-023",
+      "a_to_b": {
+        "interpretation": "A token gift is a small symbolic gift expressing appreciation or goodwill.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "token gift"
+      },
+      "b_to_a": {
+        "interpretation": "A gift token is a voucher redeemable for goods or services.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "gift token"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Gift token has a specific voucher meaning, especially in British usage; token gift is more descriptive.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG02-024",
+      "a_to_b": {
+        "interpretation": "A crime figure can be a person prominent in criminal activity.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A numerical figure may represent the incidence of crime.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "The pairing supports criminal-person and crime-statistics readings, neither unusually distinctive in this exact form.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG02-025",
+      "a_to_b": {
+        "interpretation": "A house frame is the structural skeleton of a house.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "house frame"
+      },
+      "b_to_a": {
+        "interpretation": "A frame can form the supporting structure of a house.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "The structural association is clear, but house frame is largely a transparent construction description.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-026",
+      "a_to_b": {
+        "interpretation": "A chart may depict flow through a process.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A flowchart is a diagram showing steps or decisions in a process.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "flowchart"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Flowchart names a distinctive and widely recognised diagram type.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-027",
+      "a_to_b": {
+        "interpretation": "Mist may form over the sea or drift inland from it.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Sea mist is mist occurring over or originating from the sea.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "sea mist"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Sea mist is an established weather collocation with a recognisable coastal association.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-028",
+      "a_to_b": {
+        "interpretation": "Big sleep is a euphemism for death, familiar partly through the novel and film title.",
+        "connection_strength": 4,
+        "promotion_grade": 4,
+        "confidence": "medium",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "big sleep"
+      },
+      "b_to_a": {
+        "interpretation": "Sleep may figuratively suggest death or a particularly long sleep.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "The death euphemism is distinctive, although familiarity partly depends on literary or cinematic usage.",
+      "caveats": [
+        "dated",
+        "name_dependent"
+      ]
+    },
+    {
+      "id": "PG02-029",
+      "a_to_b": {
+        "interpretation": "To hunt for something is to search for it.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "synonym_or_antonym",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "To search for something can be described as hunting for it.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "synonym_or_antonym",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "The verbs are direct conventional near-synonyms, though not a distinctive compound or idiom.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-030",
+      "a_to_b": {
+        "interpretation": "Fried food may be cooked by immersion in hot oil.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Deep-fried describes food cooked by immersion in hot oil.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "deep-fried"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Deep-fried names a familiar and specific cooking method.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-031",
+      "a_to_b": {
+        "interpretation": "A glass can be used to serve a shot of spirits.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A shot glass is a small glass designed to hold a shot of spirits.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "shot glass"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Shot glass names a particular familiar object.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-032",
+      "a_to_b": {
+        "interpretation": "A neck can be the narrow upper part of a bottle.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Bottleneck is the narrow part of a bottle and figuratively a constraint on throughput.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "bottleneck"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Bottleneck is an established compound with both concrete and conventional figurative senses.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-033",
+      "a_to_b": {
+        "interpretation": "A control may operate a device from a distance.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Remote control denotes control from a distance and the familiar device used for it.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "remote control"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Remote control is an established term for both an operating method and a specific device.",
+      "caveats": []
+    },
+    {
+      "id": "PG02-034",
+      "a_to_b": {
+        "interpretation": "Dirt can be loosened or turned with a garden fork.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A garden fork is used to dig or loosen dirt.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "The tool-material association is real but broad; dirt fork is not a familiar general-purpose term.",
+      "caveats": [
+        "generic"
+      ]
+    }
+  ]
+}

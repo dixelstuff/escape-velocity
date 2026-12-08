@@ -1,0 +1,823 @@
+{
+  "pack_id": "word-golf-played-pair-continuation-v1-2026-12-06",
+  "batch_id": "PG06",
+  "reviewer_model": "GPT-6.2",
+  "assessments": [
+    {
+      "id": "PG06-001",
+      "a_to_b": {
+        "interpretation": "Rock music names an established musical genre.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "rock music"
+      },
+      "b_to_a": {
+        "interpretation": "Music readily evokes rock as a major genre.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "A major named genre, not simply music having a generic property.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-002",
+      "a_to_b": {
+        "interpretation": "Hot could describe a popular or exciting game.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A game can be hotly contested or currently popular.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "The adjective is interchangeable and does not identify a stable type of game.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-003",
+      "a_to_b": {
+        "interpretation": "Outthink means to surpass someone through superior thinking.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "outthink"
+      },
+      "b_to_a": {
+        "interpretation": "Thinking can be used to outwit or outthink someone.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "The exact words form an established verb with a specific competitive meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-004",
+      "a_to_b": {
+        "interpretation": "Gay may describe a restaurant oriented toward gay patrons.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A restaurant may cater to gay customers among many other groups.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "a_to_b",
+      "reason": "The pairing describes a possible clientele rather than a distinctive lexical unit.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-005",
+      "a_to_b": {
+        "interpretation": "Hay is a conventional form of livestock feed.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Animal feed commonly includes hay.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "A clear agricultural use association, but not uniquely identifying either word.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-006",
+      "a_to_b": {
+        "interpretation": "Tackle a task is a familiar way to describe undertaking work.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A task is something one can tackle.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Natural conventional verb-object pairing, but tackle applies to many challenges.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-007",
+      "a_to_b": {
+        "interpretation": "A burning flame is a literal, somewhat redundant description.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Burning is inherent in the ordinary concept of a flame.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Strong semantic relation but essentially a generic description.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-008",
+      "a_to_b": {
+        "interpretation": "A character may be the focus of a narrative.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A story's focus may be a particular character.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A plausible narrative relation without a particularly fixed pairing.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-009",
+      "a_to_b": {
+        "interpretation": "Tossing salt can evoke the superstition involving spilled salt.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Salt evokes the superstition of tossing it over one's shoulder.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "A recognisable ritual, but its distinctive interpretation needs omitted context.",
+      "caveats": [
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "PG06-010",
+      "a_to_b": {
+        "interpretation": "Warm welcome is a conventional expression for friendly reception.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "warm welcome"
+      },
+      "b_to_a": {
+        "interpretation": "A friendly welcome is often described as warm.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "A well-established collocation with a conventional social meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-011",
+      "a_to_b": {
+        "interpretation": "Night games are sporting contests held after dark.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "night games"
+      },
+      "b_to_a": {
+        "interpretation": "Games can be played at night.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "a_to_b",
+      "reason": "Recognisable sporting usage, though the time description is largely transparent.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-012",
+      "a_to_b": {
+        "interpretation": "A day can be full of activities.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A full day conventionally means an entire day or a busy day.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "full day"
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "Natural time expression, but not a distinctive lexical unit.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-013",
+      "a_to_b": {
+        "interpretation": "Stories frequently concern romantic love.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Love story names an established romantic narrative type.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "love story"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "The reverse order forms a familiar specific narrative category.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-014",
+      "a_to_b": {
+        "interpretation": "A mate can be a male friend in colloquial usage.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Man and mate are familiar forms of informal address or references to a friend.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "A conventional social association, particularly in Australian and British usage, but not a fixed pairing.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG06-015",
+      "a_to_b": {
+        "interpretation": "A pane is most readily understood as a sheet of window glass.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Window pane names the individual sheet of glass in a window.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "window pane"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Specific, familiar object and a close part-whole association.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-016",
+      "a_to_b": {
+        "interpretation": "Sea fish is a recognised category of fish living in seawater.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "sea fish"
+      },
+      "b_to_a": {
+        "interpretation": "Fish commonly evoke the sea as a habitat.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "Sea fish names a conventional habitat-based category, though the meaning remains transparent.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-017",
+      "a_to_b": {
+        "interpretation": "A circle may suggest a round skirt, but the association is indirect.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Dress circle names a specific section of theatre seating.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "dress circle"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "The established theatrical term strongly warrants recognition in the reverse order.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-018",
+      "a_to_b": {
+        "interpretation": "Beginner contrasts with advanced skill levels.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "synonym_or_antonym",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Advanced contrasts with beginner-level proficiency.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "synonym_or_antonym",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "Conventional opposing proficiency categories, rather than a distinctive expression.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-019",
+      "a_to_b": {
+        "interpretation": "A folder may sit on a desk.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A desk commonly holds folders or other office materials.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Ordinary office location association, with many interchangeable objects.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-020",
+      "a_to_b": {
+        "interpretation": "Pavement is normally hard.",
+        "connection_strength": 5,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Hard can describe a pavement surface.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "The quality is real but commonplace across many materials.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-021",
+      "a_to_b": {
+        "interpretation": "A firm proposal is one made with definite commitment.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": "firm proposal"
+      },
+      "b_to_a": {
+        "interpretation": "A proposal may be firm rather than tentative.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A natural descriptive collocation, not a specific named concept.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-022",
+      "a_to_b": {
+        "interpretation": "Ink is the material used by many printers for printing.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Printer ink is the familiar consumable used by ink-based printers.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "printer ink"
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "A specific functional pairing with a familiar purpose-based product name.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-023",
+      "a_to_b": {
+        "interpretation": "A suit can be made of velvet.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Velvet suit describes a suit made from velvet fabric.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": "velvet suit"
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "The material is interchangeable and does not create a distinct lexical meaning.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-024",
+      "a_to_b": {
+        "interpretation": "A field may be covered for protection or by vegetation.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Cover can mean defending or occupying a field or area.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Possible literal or sporting readings are context-dependent, not a distinctive pairing.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG06-025",
+      "a_to_b": {
+        "interpretation": "An expert may have an academic degree relevant to the expertise.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A degree may help someone develop expertise.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Degrees and expertise are related but neither uniquely implies the other.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-026",
+      "a_to_b": {
+        "interpretation": "A pier can be a departure point for a sea voyage.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A voyage may begin or end at a pier.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A plausible maritime location link, not a particularly specific conventional pair.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-027",
+      "a_to_b": {
+        "interpretation": "A role may be the lead in a production.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Lead role conventionally denotes the principal acting part.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "lead role"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "A well-established theatrical and cinematic collocation with a specific meaning.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-028",
+      "a_to_b": {
+        "interpretation": "Ash can be dark depending on its composition.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Dark ash may describe ash colour or a shade of ash wood.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "generic_description",
+        "familiar_expression": "dark ash"
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Colour is variable and the phrase has no clear distinctive ordinary meaning.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG06-029",
+      "a_to_b": {
+        "interpretation": "Exhaust fumes names gases emitted by an engine or exhaust system.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "exhaust fumes"
+      },
+      "b_to_a": {
+        "interpretation": "Fumes commonly evoke vehicle exhaust as a characteristic source.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "An established specific emission category, not simply a generic description of fumes.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-030",
+      "a_to_b": {
+        "interpretation": "Strongroom is an established term for a fortified storage room or vault.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "strongroom"
+      },
+      "b_to_a": {
+        "interpretation": "A room may evoke a strongroom when secure storage is meant.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "The closed compound has a specific familiar meaning distinct from an ordinary strong room.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-031",
+      "a_to_b": {
+        "interpretation": "A bulb is strongly associated with producing light.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Light bulb names the familiar replaceable electric light source.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "light bulb"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "Light bulb names a specific everyday object; the reverse association is also immediate.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-032",
+      "a_to_b": {
+        "interpretation": "Glass may evoke the small vessel used for a shot of spirits.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Shot glass names the small glass used to serve a measure of spirits.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "shot glass"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "The reverse order forms an established and specific object name.",
+      "caveats": []
+    },
+    {
+      "id": "PG06-033",
+      "a_to_b": {
+        "interpretation": "Leaves and sticks are common parts or debris of trees.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Sticks often occur alongside leaves on trees or the ground.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A familiar natural co-occurrence without a particularly distinctive relationship.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG06-034",
+      "a_to_b": {
+        "interpretation": "A base is often the bottom support near a floor.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A floor is a bottom surface or base of a space.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "medium",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "The relation is broad and spatial, with overlapping meanings but no fixed lexical unit.",
+      "caveats": [
+        "generic"
+      ]
+    }
+  ]
+}

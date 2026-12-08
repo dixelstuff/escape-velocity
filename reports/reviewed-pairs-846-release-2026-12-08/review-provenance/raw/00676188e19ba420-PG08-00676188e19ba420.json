@@ -1,0 +1,836 @@
+{
+  "pack_id": "word-golf-played-pair-continuation-v1-2026-12-06",
+  "batch_id": "PG08",
+  "reviewer_model": "GPT-6.2",
+  "assessments": [
+    {
+      "id": "PG08-001",
+      "a_to_b": {
+        "interpretation": "Cleaning a computer physically or removing unwanted files.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A computer may need cleaning.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "An ordinary maintenance action or description applicable to many objects.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG08-002",
+      "a_to_b": {
+        "interpretation": "The palm is the inner surface of the hand.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "The palm is a readily recognised anatomical region of the hand.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "A direct and specific anatomical part–whole relationship, rather than a mere shared category.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-003",
+      "a_to_b": {
+        "interpretation": "The bottom can be the lower end of an object.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "synonym_or_antonym",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "The bottom can denote the lower extremity or endpoint.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "synonym_or_antonym",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "A conventional overlap in spatial meaning, but only in particular orientations.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG08-004",
+      "a_to_b": {
+        "interpretation": "A piston is a characteristic moving component of many engines.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A piston engine is a recognised type of reciprocating engine.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "piston engine"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "The reverse direction names an established engine category, besides the direct component relationship.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-005",
+      "a_to_b": {
+        "interpretation": "Checking information can involve asking someone.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Asking someone can be a way to check a fact.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Both concern verification in some contexts, but their relationship is broad.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG08-006",
+      "a_to_b": {
+        "interpretation": "A written note is something one can send.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Sending a note is a conventional way to communicate briefly.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "b_to_a",
+      "reason": "A natural communication action, though many other things can be sent.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-007",
+      "a_to_b": {
+        "interpretation": "Snakebite is the characteristic injury caused by a snake biting.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "snakebite"
+      },
+      "b_to_a": {
+        "interpretation": "A bite may be inflicted by a snake.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "A familiar lexicalised injury term with a distinctive cause.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-008",
+      "a_to_b": {
+        "interpretation": "Chest and legs are body regions, also distinguished in exercise routines.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Legs and chest are different anatomical regions.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Shared anatomy or exercise context gives little additional specificity.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG08-009",
+      "a_to_b": {
+        "interpretation": "A road train is a truck hauling multiple trailers.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "road train"
+      },
+      "b_to_a": {
+        "interpretation": "Trains can intersect roads at crossings.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Road train is a specific established heavy-vehicle category, particularly familiar in Australia.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG08-010",
+      "a_to_b": {
+        "interpretation": "Money may be collected in a communal pot or savings container.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A pot of money denotes a pooled sum of money.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "pot of money"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "The reverse uses a conventional financial metaphor, more specific than a mere container.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG08-011",
+      "a_to_b": {
+        "interpretation": "A bird may be alert to its surroundings.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Birds may remain alert or warn others of danger.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Vigilance is an ordinary animal behaviour, not a distinctive pairing.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG08-012",
+      "a_to_b": {
+        "interpretation": "Soul music is an established musical genre.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "soul music"
+      },
+      "b_to_a": {
+        "interpretation": "Music can belong to the soul genre or evoke the soul.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "The forward direction names a familiar, particular musical genre.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-013",
+      "a_to_b": {
+        "interpretation": "A plow is a characteristic agricultural implement.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Plows are used to prepare soil for farming.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "A direct, characteristic association between an agricultural activity and its traditional implement.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-014",
+      "a_to_b": {
+        "interpretation": "A train track is the railway infrastructure along which trains travel.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "train track"
+      },
+      "b_to_a": {
+        "interpretation": "Railway tracks conventionally carry trains.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "Train track is an established, familiar term for a specific type of track.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-015",
+      "a_to_b": {
+        "interpretation": "Something may make a person sleep.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Sleep may make certain activities easier, but no particular link is apparent.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Causation through an unspecified object does not create a distinctive pairing.",
+      "caveats": [
+        "generic",
+        "requires_unstated_word"
+      ]
+    },
+    {
+      "id": "PG08-016",
+      "a_to_b": {
+        "interpretation": "Eat dirt is an established taunt or expression of humiliation.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "fixed_expression",
+        "familiar_expression": "eat dirt"
+      },
+      "b_to_a": {
+        "interpretation": "Dirt may be eaten literally or accidentally.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "An established idiom gives the forward direction distinctive recognition.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-017",
+      "a_to_b": {
+        "interpretation": "A diary may contain lists of appointments or tasks.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A list may be recorded in a diary.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "Ordinary organisational content, without a distinctive lexical pairing.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG08-018",
+      "a_to_b": {
+        "interpretation": "Being out is a standard status in cricket and other sports.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A batter being out is a central, conventional outcome in cricket.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "Cricket has a specific sporting sense of out, although that sense is shared with other sports.",
+      "caveats": [
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG08-019",
+      "a_to_b": {
+        "interpretation": "A musical sound has qualities associated with music.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A sound may sound musical or be melodious.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A transparent qualitative description, not a uniquely established phrase.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG08-020",
+      "a_to_b": {
+        "interpretation": "A message may express sincere or affectionate feelings.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A heart symbol can convey an affectionate message.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A familiar emotional or symbolic association, but many messages and symbols fit it.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG08-021",
+      "a_to_b": {
+        "interpretation": "A relationship may be described as complete or fulfilling.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Someone might feel complete through a relationship.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "The connection depends on broad, subjective descriptions rather than a conventional link.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG08-022",
+      "a_to_b": {
+        "interpretation": "Stitches may assist wound healing by holding tissue together.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Surgical stitches support the healing of a wound.",
+        "connection_strength": 5,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "A conventional treatment–recovery association, indirect because the wound is what heals.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-023",
+      "a_to_b": {
+        "interpretation": "Something can cause a block or obstruction.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A block may prevent a cause from producing its effect.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "An unspecified causal or preventive relationship applies to innumerable situations.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG08-024",
+      "a_to_b": {
+        "interpretation": "Far field denotes a region sufficiently distant from a source in wave physics.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "far field"
+      },
+      "b_to_a": {
+        "interpretation": "A field may be far away.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "A well-established technical term, with limited everyday familiarity.",
+      "caveats": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "PG08-025",
+      "a_to_b": {
+        "interpretation": "A poor cast may be an underperforming group of actors.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A cast can be judged poor in quality.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "An interchangeable adjective–noun evaluation, not a distinctive pairing.",
+      "caveats": [
+        "generic",
+        "ambiguous_sense"
+      ]
+    },
+    {
+      "id": "PG08-026",
+      "a_to_b": {
+        "interpretation": "Someone may be keen on an idea.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "An idea may attract enthusiasm or keen interest.",
+        "connection_strength": 3,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 2,
+      "best_direction": "either",
+      "reason": "A natural expression of interest, but applicable to nearly any proposal.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG08-027",
+      "a_to_b": {
+        "interpretation": "A change can make conditions cooler.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A cool change is a familiar Australian weather transition bringing cooler conditions.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "cool change"
+      },
+      "promotion_grade": 5,
+      "best_direction": "b_to_a",
+      "reason": "The reverse names a conventional Australian meteorological event.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG08-028",
+      "a_to_b": {
+        "interpretation": "A request may be made to a prison or concern imprisonment.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "medium",
+        "relation_type": "weak_or_unclear",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Prisoners or prison officials may make requests.",
+        "connection_strength": 2,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "The prison setting does not establish a distinctive relationship to requests.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG08-029",
+      "a_to_b": {
+        "interpretation": "A hotel room is a standard unit of guest accommodation.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "hotel room"
+      },
+      "b_to_a": {
+        "interpretation": "A room may be rented as hotel accommodation.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 4,
+      "best_direction": "a_to_b",
+      "reason": "A conventional accommodation category rather than simply any room located in a building.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-030",
+      "a_to_b": {
+        "interpretation": "A dog kennel is a familiar shelter specifically intended for dogs.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "dog kennel"
+      },
+      "b_to_a": {
+        "interpretation": "A kennel is conventionally associated with housing dogs.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 5,
+      "best_direction": "a_to_b",
+      "reason": "The forward names a particularly familiar dog-specific shelter or facility.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-031",
+      "a_to_b": {
+        "interpretation": "An engine is a characteristic major component of a conventional car.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A car engine supplies mechanical power to a conventional car.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "car engine"
+      },
+      "promotion_grade": 4,
+      "best_direction": "either",
+      "reason": "A direct conventional component relationship and a familiar compound, though engines have many other applications.",
+      "caveats": []
+    },
+    {
+      "id": "PG08-032",
+      "a_to_b": {
+        "interpretation": "Honey can be inexpensive.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "Honey may be sold cheaply.",
+        "connection_strength": 3,
+        "promotion_grade": 1,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null
+      },
+      "promotion_grade": 1,
+      "best_direction": "either",
+      "reason": "Price is an interchangeable property, not a distinctive association.",
+      "caveats": [
+        "generic"
+      ]
+    },
+    {
+      "id": "PG08-033",
+      "a_to_b": {
+        "interpretation": "A holiday gift is a present given for a holiday celebration.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": "holiday gift"
+      },
+      "b_to_a": {
+        "interpretation": "Gifts are customarily exchanged on certain holidays.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "high",
+        "relation_type": "conventional_association",
+        "familiar_expression": null
+      },
+      "promotion_grade": 3,
+      "best_direction": "either",
+      "reason": "A conventional gift-giving occasion, especially in North American usage, but not a particularly fixed unit.",
+      "caveats": [
+        "regional"
+      ]
+    },
+    {
+      "id": "PG08-034",
+      "a_to_b": {
+        "interpretation": "A photo can have colour or be monochrome.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "property_location_or_category",
+        "familiar_expression": null
+      },
+      "b_to_a": {
+        "interpretation": "A color photo is a photograph reproducing colours rather than monochrome shades.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "color photo"
+      },
+      "promotion_grade": 4,
+      "best_direction": "b_to_a",
+      "reason": "The reverse names a conventional photographic category contrasting with black-and-white photos.",
+      "caveats": []
+    }
+  ]
+}

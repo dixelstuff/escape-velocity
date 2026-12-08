@@ -1,0 +1,20 @@
+{
+  "version": "exact-form-user-adjudication-v1",
+  "recorded_on": "2026-12-08",
+  "source": "Explicit user decision in this Codex chat",
+  "user_statement": "Mother milk is a 2. Mothers milk would be higher.",
+  "baseline_path": "reports/mixed-short-pair-review-20-2026-12-08/catalogue-update.json",
+  "baseline_sha256": "d3926185c0b14a212dc078d0601c163b7208b3e85bfdaf529d8a742dc712f3b3",
+  "decisions": [
+    {
+      "pair_key": "milk|mother",
+      "grade": 2,
+      "previous_research_grade": 4,
+      "mx20_control_returned_grade": 5,
+      "source_batch": "MX20",
+      "reason": "Exact MOTHER\u2013MILK is ordinary relatedness. The user distinguishes the possessive expression mother\u2019s milk, which would merit a higher grade; no separate possessive-form grade is assigned.",
+      "resolves_flags": [],
+      "lock_grade": false
+    }
+  ]
+}

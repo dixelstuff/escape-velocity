@@ -1,0 +1,29 @@
+{
+  "scope": "Editorial inspection only; raw grades unchanged. Four proposed high grades held for a quick specificity decision.",
+  "reviews": [
+    {
+      "pair_key": "film|movie",
+      "flag": "editorial_specificity_review",
+      "grade_changed": false,
+      "note": "Returned 5 is justified solely by two ordinary synonyms for a cinematic work. The rubric does not automatically give obvious synonyms maximum promotion."
+    },
+    {
+      "pair_key": "price|value",
+      "flag": "editorial_specificity_review",
+      "grade_changed": false,
+      "note": "Returned 4 describes the ordinary cost-versus-worth relationship. A strong semantic association alone may not justify strong promotional specificity."
+    },
+    {
+      "pair_key": "decide|rule",
+      "flag": "editorial_specificity_review",
+      "grade_changed": false,
+      "note": "Returned 4 uses the ordinary sense of rule as making an official decision. Inspect whether this is a conventional broad action link rather than a distinctive expression."
+    },
+    {
+      "pair_key": "speak|speech",
+      "flag": "editorial_specificity_review",
+      "grade_changed": false,
+      "note": "Returned 4 is justified by speaking being the defining act of giving a speech. Inspect whether an ordinary word-family/definitional relation merits high promotion."
+    }
+  ]
+}
