@@ -1,21 +1,21 @@
-import {arrivalSettings,newArrivalRule,arrivalEvidence} from './arrival-pairs.mjs?v=pair-arrival-v1';
-import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,shortLegRecoveryEvidence} from './short-leg-recovery.mjs?v=reviewed497-recovery-v2';
-import {flagContactCurveSettings,newFlagContactCurve,flagContactCurveEligible,flagContactReduction} from './flag-contact-curve.mjs?v=gentle-flag-contact-v1';
-import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from './vocabulary-release.mjs?v=vocabulary-expansion-v1';
-import {bunkerSettings,bunkerCatch,bunkerActive} from './semantic-bunker.mjs?v=hybrid-arrival-v2';
-import {checkLiveVocabulary,isBlockedPlayWord} from './playable-vocabulary.mjs?v=blocked-connectors-v1';
-import {SPELLING_EQUIVALENCE,spellingResolver} from './spelling-equivalence.mjs?v=vocabulary-expansion-v1';
-import {familyVariants} from './word-families.mjs?v=golf-v189';
-import {STROKE_PLAY,maximumStrokes,retryPrefix} from './stroke-play.mjs?v=personal-daily-v1';
-import {progressiveModel} from './progressive-model.mjs?v=golf-v189';
-import {withHeadwind,headwindSettings} from './headwind.mjs?v=golf-v189';
-import { chipRange } from './chip-range.mjs?v=cubic-results-v1';
-import { endpointHubs } from './hub-warning.mjs?v=golf-v189';
-import {withWordModel} from './word-model.mjs?v=golf-v189';
-import {localScalingModel} from './local-scaling.mjs?v=golf-v189';
-import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=gentle-flag-contact-v1';
-import {successSettings,parUnreachable,challengeFailure} from './success-mode.mjs?v=personal-daily-v1';
-import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=contact-floor18-v1';
+import {arrivalSettings,newArrivalRule,arrivalEvidence,arrivalRuleForRetry,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=unified-pairs-v1';
+import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,shortLegRecoveryEvidence} from './short-leg-recovery.mjs?v=unified-pairs-v1';
+import {flagContactCurveSettings,newFlagContactCurve,flagContactCurveEligible,flagContactReduction} from './flag-contact-curve.mjs?v=unified-pairs-v1';
+import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from './vocabulary-release.mjs?v=unified-pairs-v1';
+import {bunkerSettings,bunkerCatch,bunkerActive} from './semantic-bunker.mjs?v=unified-pairs-v1';
+import {checkLiveVocabulary,isBlockedPlayWord} from './playable-vocabulary.mjs?v=unified-pairs-v1';
+import {SPELLING_EQUIVALENCE,spellingResolver} from './spelling-equivalence.mjs?v=unified-pairs-v1';
+import {familyVariants} from './word-families.mjs?v=unified-pairs-v1';
+import {STROKE_PLAY,maximumStrokes,retryPrefix} from './stroke-play.mjs?v=unified-pairs-v1';
+import {progressiveModel} from './progressive-model.mjs?v=unified-pairs-v1';
+import {withHeadwind,headwindSettings} from './headwind.mjs?v=unified-pairs-v1';
+import { chipRange } from './chip-range.mjs?v=unified-pairs-v1';
+import { endpointHubs } from './hub-warning.mjs?v=unified-pairs-v1';
+import {withWordModel} from './word-model.mjs?v=unified-pairs-v1';
+import {localScalingModel} from './local-scaling.mjs?v=unified-pairs-v1';
+import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=unified-pairs-v1';
+import {successSettings,parUnreachable,challengeFailure} from './success-mode.mjs?v=unified-pairs-v1';
+import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=unified-pairs-v1';
 /** GloVe cosine scoring, independent of the map and animations. */
 export class Embeddings {
   constructor(words, vectors, dimensions = 300, hubs = null) {
@@ -541,6 +541,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     }
     // Retry selection preserves rules; adoption happens only on a committed suffix.
     if(standardContactEligible(saved))settings.contact_adjustment=contactRuleForRetry(saved.contact_adjustment,through);
+    if(standardContactEligible(saved))settings.pair_arrival=arrivalRuleForRetry(saved.pair_arrival,through);
     const candidate=new Game(embeddings,saved.start,saved.final_target??saved.target,saved.final_threshold??saved.threshold,settings);
     for(const event of saved.history.slice(0,through))candidate.submit(event.word);
     game=candidate;return {state:game.state()};
@@ -552,17 +553,17 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     await loader?.whenComplete();
     const model=await ensureModel((body.state??body).word_model);
     if(typeof Worker==='undefined'){
-      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=reviewed846-v4')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
-      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=reviewed846-v4')).assessWaypointHole(model,body);
-      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=reviewed846-v4')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=reviewed846-v4')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=reviewed846-v4')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=reviewed846-v4')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
-      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=reviewed846-v4')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=reviewed846-v4')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=reviewed846-v4')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
-      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=reviewed846-v4')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=reviewed846-v4')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
-      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=reviewed846-v4')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
-      if(operation==='skill')return new (await import('./skill.mjs?v=reviewed846-v4')).SkillAnalyser(model).analyse(body.state);
-      return (await import('./assessment.mjs?v=reviewed846-v4')).assessHole(model,body);
+      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=unified-pairs-v1')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
+      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=unified-pairs-v1')).assessWaypointHole(model,body);
+      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=unified-pairs-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=unified-pairs-v1')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=unified-pairs-v1')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=unified-pairs-v1')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
+      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=unified-pairs-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=unified-pairs-v1')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=unified-pairs-v1')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
+      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=unified-pairs-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=unified-pairs-v1')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
+      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=unified-pairs-v1')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
+      if(operation==='skill')return new (await import('./skill.mjs?v=unified-pairs-v1')).SkillAnalyser(model).analyse(body.state);
+      return (await import('./assessment.mjs?v=unified-pairs-v1')).assessHole(model,body);
     }
     if(!worker){
-      worker=new Worker(new URL('./assessment-worker.mjs?v=reviewed846-v4',import.meta.url),{type:'module'});
+      worker=new Worker(new URL('./assessment-worker.mjs?v=unified-pairs-v1',import.meta.url),{type:'module'});
       worker.onmessage=({data})=>{const p=pending.get(data.id);if(!p)return;pending.delete(data.id);data.error?p.reject(Error(data.error)):p.resolve(data.result);};
       worker.onerror=()=>{for(const p of pending.values())p.reject(Error('Hole assessment could not load. You can still choose a hole.'));pending.clear();worker.terminate();worker=null;workerModels.clear();};
 
@@ -576,7 +577,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     if(path==='display'){const saved=body.state;game=null;return {state:structuredClone(saved)};}
     if(path==='breadth')return endpointHubs(embeddings,body);
     await ensureModel((body.state??body).word_model);
-    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=reviewed846-v4')).reviewRoute(embeddings,body.state);}
+    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=unified-pairs-v1')).reviewRoute(embeddings,body.state);}
     if(path==='hybrid-eligibility'||path==='hybrid-legacy-eligibility')return assess(body,path);
     if(path==='assess'||path==='assess-waypoint'||path==='skill'||path==='semantic-analysis'||path==='cleverness-analysis'||path==='association-analysis'||path==='cleverness-v4'||path==='cleverness-v5'||path==='cleverness-vector'||path==='cleverness-warm')return assess(body,path);
     if(!['assess','skill'].includes(path))await prepare(path==='submit'?{...game?.state(),word:body.word}:body);
@@ -633,13 +634,13 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       // Adopt the correction on the next new shot, without replaying old shots
       // differently or changing the live game on an invalid input.
       const adoptContact=standardContactEligible(game)&&game.contact_adjustment?.version!==CONTACT_ADJUSTMENT_VERSION;
-      const adoptArrival=standardContactEligible(game)&&(!game.pair_arrival||game.history.length<game.pair_arrival.after);
+      const adoptArrival=standardContactEligible(game)&&(game.pair_arrival?.version!==ARRIVAL_VERSION||game.pair_arrival?.data!==ARRIVAL_DATA_ID||game.history.length<game.pair_arrival.after);
       const adoptDirect=standardContactEligible(game)&&(game.challenge?.par??5)===5&&(!game.no_direct_completion||game.history.length<game.no_direct_completion_after);
       const adoptRecovery=shortLegRecoveryEligible(game)&&(!game.short_leg_recovery||game.history.length<game.short_leg_recovery.after);
       const adoptCurve=flagContactCurveEligible(game)&&(!game.flag_contact_curve||game.history.length<game.flag_contact_curve.after);
       const adopt=adoptCurve||adoptRecovery||adoptArrival||adoptDirect||adoptContact||game.waypoint&&(!game.dogleg_finish_rule||game.stage===0&&!game.waypoint_rescue||game.semantic_bunker&&game.bunker_hit_only_after==null);
       const candidate=adopt?Object.assign(Object.create(Game.prototype),game,{...(game.semantic_bunker&&game.bunker_hit_only_after==null?{bunker_hit_only_after:game.history.length}:{}),history:game.history.slice(),route:game.route.slice(),automatic_shots:game.automatic_shots.slice(),dogleg_finish_rule:game.dogleg_finish_rule??{version:DOGLEG_FINISH_RULE,after:game.history.length},...(game.stage===0&&!game.waypoint_rescue?{waypoint_rescue:{version:WAYPOINT_RESCUE_GEOMETRY,after:game.history.length}}:{})}):game;
-      if(adoptArrival)candidate.pair_arrival=newArrivalRule(game.history.length);
+      if(adoptArrival)candidate.pair_arrival=newArrivalRule(game.history.length,game.pair_arrival);
       if(adoptDirect){candidate.no_direct_completion=true;candidate.no_direct_completion_after=game.history.length;}
       if(adoptContact)candidate.contact_adjustment=newContactRule(game.history.length,game.contact_adjustment);
       if(adoptRecovery)candidate.short_leg_recovery=newShortLegRecovery(game.history.length);

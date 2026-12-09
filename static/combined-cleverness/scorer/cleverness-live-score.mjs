@@ -1,11 +1,11 @@
-import {applyDoglegContinuation,CONTINUATION_VERSION} from './dogleg-continuation.mjs?v=reviewed846-v4';
-import {applyDoglegStrategyBonus} from './dogleg-strategy-bonus.mjs?v=reviewed846-v4';
-import {stretchBandFree} from '../../score-stretch.mjs?v=combined-cleverness-v1';
-import {FINISHING_ROLE_VERSION} from '../../finishing-role.mjs?v=reviewed846-v4';
-import {applyIncomingDoglegCredit} from './incoming-dogleg-credit.mjs?v=reviewed846-v4';
+import {applyDoglegContinuation,CONTINUATION_VERSION} from './dogleg-continuation.mjs?v=unified-pairs-v1';
+import {applyDoglegStrategyBonus} from './dogleg-strategy-bonus.mjs?v=unified-pairs-v1';
+import {stretchBandFree} from '../../score-stretch.mjs?v=unified-pairs-v1';
+import {FINISHING_ROLE_VERSION} from '../../finishing-role.mjs?v=unified-pairs-v1';
+import {applyIncomingDoglegCredit} from './incoming-dogleg-credit.mjs?v=unified-pairs-v1';
 /** Apply live-only opportunity/bonus settings; preserve historical comparison diagnostics. */
-import {bandFreeScore} from './vector-cleverness/band-free.mjs?v=combined-cleverness-v1';
-import {OPPORTUNITY_RATE,BAND_FREE_VERSION,INCOMING_BAND_FREE_VERSION,CONTINUATION_BAND_FREE_VERSION,PREVIOUS_BAND_FREE_VERSION,LEGACY_BAND_FREE_VERSION} from '../../cleverness-score-config.mjs?v=combined-cleverness-v1';
+import {bandFreeScore} from './vector-cleverness/band-free.mjs?v=unified-pairs-v1';
+import {OPPORTUNITY_RATE,BAND_FREE_VERSION,INCOMING_BAND_FREE_VERSION,CONTINUATION_BAND_FREE_VERSION,PREVIOUS_BAND_FREE_VERSION,LEGACY_BAND_FREE_VERSION} from '../../cleverness-score-config.mjs?v=unified-pairs-v1';
 export function applyLiveCleverness(report){
  const raw=report.opportunity?.raw_ingenuity,N=report.opportunity?.pivot_positions;
  if(!Number.isFinite(raw)||raw<0||raw>1||!Number.isInteger(N)||N<0)throw Error('Complete raw opportunity evidence is required.');

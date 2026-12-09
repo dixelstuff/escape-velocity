@@ -1,0 +1,19 @@
+/** Generated views of a single frozen source. No linguistic evidence is loaded here. */
+import data from './unified-pair-data.mjs?v=unified-pairs-v1';
+import {spellingIdentity} from './spelling-equivalence.mjs?v=unified-pairs-v1';
+export const UNIFIED_PAIR_ID=data.id;
+export const UNIFIED_PAIR_VERSION=data.version;
+export const UNIFIED_PAIR_BINDING=Object.freeze({model:data.model,vocabulary:data.vocabulary,wordCount:data.wordCount});
+export const UNIFIED_PAIR_COUNTS=Object.freeze({basic:data.pairs,high:data.highPairs.length});
+const bytes=Uint8Array.from(atob(data.keys),c=>c.charCodeAt(0)),grades=Uint8Array.from(atob(data.grades),c=>c.charCodeAt(0)),flags=Uint8Array.from(atob(data.flags),c=>c.charCodeAt(0));
+if(grades.length!==data.pairs||flags.length!==data.pairs)throw Error('Invalid unified pair data.');
+const keys=new Uint32Array(data.pairs);let at=0,key=0;
+for(let i=0;i<keys.length;i++){let value=0,multiplier=1,byte;do{if(at>=bytes.length)throw Error('Incomplete unified pair data.');byte=bytes[at++];value+=(byte&127)*multiplier;multiplier*=128;}while(byte&128);key+=value;keys[i]=key;if(i&&keys[i]<=keys[i-1])throw Error('Unsorted unified pairs.');}
+if(at!==bytes.length)throw Error('Invalid unified pair stream.');
+export function unifiedPair(a,b,index){
+  const x=index?.get(spellingIdentity(a)),y=index?.get(spellingIdentity(b));if(x==null||y==null||x===y)return null;
+  const k=Math.min(x,y)*65536+Math.max(x,y);let low=0,high=keys.length-1;
+  while(low<=high){const mid=(low+high)>>>1;if(keys[mid]===k)return {grade:grades[mid]||null,basic:!!(flags[mid]&1),high:!!(flags[mid]&2)};if(keys[mid]<k)low=mid+1;else high=mid-1;}return null;
+}
+const arrivals=new Map(data.highPairs);
+export const unifiedArrivalGrade=(a,b)=>arrivals.get([a,b].map(spellingIdentity).sort().join('|'))??null;

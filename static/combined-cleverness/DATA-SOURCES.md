@@ -34,3 +34,17 @@ explicit inherited reviewed weights remain frozen exceptions. Missing familiarit
 does not imply either zero human recognition or full promotion. The compiler
 preserves raw recognition, association, contact and promotion as separate fields.
 No arrival permission is assigned by this scorer release.
+
+## Unified effective-grade catalogue, v5 (9 December 2026)
+
+The current promotion view has 3,983 reviewed grade records, 2,651 with positive
+norm-backed/inherited weights. It is generated with contact/arrival membership
+from the same frozen master, accepted grades, user locks and pending-hold policy.
+Fifteen retained historical-only low-grade records acquire no positive weight.
+SEAT–PITCH is removed from current membership without assigning a numerical grade.
+Original SWOW/human/dictionary evidence, native geometry and the fixed monotone
+head remain unchanged; these source facts do not independently grant mechanical
+permission. Offline source/recognition/grading evidence is preserved outside the
+browser package. See `reports/unified-pairs-release-2026-12-09/README.md` and its
+hash-bound freeze/build checks. Previous releases and source acknowledgements
+above remain historical provenance.

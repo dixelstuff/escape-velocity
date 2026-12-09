@@ -50,7 +50,7 @@ try{
  assert.deepEqual(restoreGame(e,continued.state).state(),continued.state,'Mixed old/new boundary survives restore');
  const retry=client.retryNow(continued.state,1,2).state;assert.deepEqual(retry.contact_adjustment,newContactRule(1));
  assert.deepEqual(retry.history,prefix.history.map(h=>({...h,assumed:true})));
- const tee=client.retryNow(continued.state,0,2).state;assert.deepEqual(tee.contact_adjustment,newContactRule(0));
+ const tee=client.retryNow(continued.state,0,2).state;assert.equal(tee.contact_adjustment,undefined);
  const other={...first,semantic_bunker:{version:'unknown'}};
  await assert.rejects(client.request('new',other));
 }finally{globalThis.fetch=fetchBefore;globalThis.caches=cacheBefore;}

@@ -1,8 +1,8 @@
 /** Completed-route semantic experiments. Never used by shots, strokes or ranks. */
-import {Game} from './engine.mjs?v=reviewed846-v4';
-import {withWordModel} from './word-model.mjs?v=golf-v189';
-import {withHeadwind} from './headwind.mjs?v=golf-v189';
-import {analyseJourney} from './semantic-journey.mjs?v=golf-v189';
+import {Game} from './engine.mjs?v=unified-pairs-v1';
+import {withWordModel} from './word-model.mjs?v=unified-pairs-v1';
+import {withHeadwind} from './headwind.mjs?v=unified-pairs-v1';
+import {analyseJourney} from './semantic-journey.mjs?v=unified-pairs-v1';
 export const SEMANTIC_VERSION='bridge-journey-v2';
 export const NEIGHBOUR_COUNT=100;
 const EPS=1e-12;

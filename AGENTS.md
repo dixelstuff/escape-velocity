@@ -36,7 +36,7 @@ Current context: 6 December 2026. Prefer the executable live paths below over hi
 
 ## Live Cleverness
 
-Standard, default-vector dogleg holes now use **`combined-swow-monotone-target-norm-v4`**.
+Standard, default-vector dogleg holes now use **`combined-swow-monotone-target-norm-v5`**.
 `static/active-cleverness.mjs` owns application score/report identities and exact state keys;
 `static/combined-cleverness/release.mjs` binds the fixed model, catalogue and geometry hashes.
 `static/combined-cleverness/index.mjs` first rebuilds native mechanical evidence with the
@@ -136,3 +136,46 @@ The frozen native identity is **`band-free-harmonic-v9-finishing-role82`**, defi
 - Run relevant Node regression tests; `.github/workflows/pages.yml` lists deployment checks. Key areas include scoring, dogleg continuation/finish/geometry, spelling/input policy, persistence/reset, public ordering and mobile UI. For documentation-only changes, inspect references and diffs rather than running expensive research searches.
 - A simple preview is `python3 -m http.server 8767 --directory static` (use a free port if already running). Module imports use explicit `?v=` cache tokens: invalidate affected entry/worker import graphs when changing browser modules; do not rename scorer identities merely for asset caching.
 - Preserve unrelated working-tree changes and research files. Stage only intended files; never sweep the repository into a commit or reset unrelated work. Do not alter gameplay, thresholds, scoring or saved identities as incidental cleanup.
+
+## Unified recognised-pair release (9 December 2026)
+
+The current versioned implementation and verification are documented in
+`reports/unified-pairs-release-2026-12-09/README.md`. This section supersedes older
+live pair catalogue/contact/arrival counts above; their saved versions and frozen
+historical evidence remain available for replay. The release freeze binds the
+3,968-row accepted research view, current master membership, 308 locks and 761
+holds. No further grading is authorised.
+
+One symmetric membership view supplies basic contact (incoming .130, outgoing up
+to .040); eligible effective grades4/5 additionally receive the existing .18
+contact floor and maximum .025 arrival shortfall. Explicit grade locks override
+stale editorial flags. Unresolved holds and existing name/unstated-word exclusions
+remain withheld from larger permission. SWOW/recognition grant no mechanical
+permission. `frequency-phrases-v4` and `graded-recognised-arrival-v2` bind the same
+data ID. Original v1/v2/v3 contact and v1 arrival tables stay frozen. Restored games
+retain old prefixes; new rules adopt only on a committed suffix, never free retry
+selection or invalid input. No raw vectors, numeric thresholds, rescue, geometry,
+safety or automatic-stroke rules changed.
+
+The compact catalogue has 50,367 basic pairs and 2,163 eligible high pairs.
+Cleverness v5 contains 3,983 reviewed entries (2,651 positive weights) from the same
+effective grades; the fixed model, geometry and native identity remain unchanged.
+Complete source evidence stays offline in the hash-bound release freeze; gameplay
+loads compact generated data only. Preserve current/history/backup records and
+saved rule readers on future updates or rollback.
+
+Andrew removed MILK–FINISH–MAN and QUIT–POWER–POP from fresh hole selection,
+retaining definitions, saved history and achievements. COMMAND–PITCH–SEAT remains.
+SEAT–PITCH is permanently removed from active pair membership and future new,
+control or repeat grading; no numerical grade was assigned. See
+`reports/pair-mechanics-removals-2026-12-09/user-decisions.json` and
+`reports/pair-grading/pair-membership-exclusions.json`. Historical evidence is not
+deleted or retroactively changed. Default public/admin selection excludes the two
+withdrawn IDs; `includeWithdrawn:true` exists for frozen historical/offline checks.
+Do not expose it as a player control.
+
+Full certification covers 927 public plus 680 additional playable admin-only
+holes against all 38,128 words. `scripts/check-unified-pairs-release.mjs` is the
+publication gate. Preserve all certified hole thresholds; never raise them or
+remove pair assistance merely to pass certification. Andrew authorised deployment
+once the complete release gates pass; do not publish failed or stale certification.

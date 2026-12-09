@@ -1,5 +1,5 @@
-import {ACTIVE_CLEVERNESS_VERSION} from './active-cleverness.mjs?v=reviewed846-v4';
-import {PERSONAL_BATCH_KEY} from './personal-play-storage.mjs?v=four-styles-v1';
+import {ACTIVE_CLEVERNESS_VERSION} from './active-cleverness.mjs?v=unified-pairs-v1';
+import {PERSONAL_BATCH_KEY} from './personal-play-storage.mjs?v=unified-pairs-v1';
 const MARKER='word-golf.cleverness-storage-version';
 const KEYS=['escape-velocity.flight-log.v1','escape-velocity.flight-log.reset-backup.v1','word-golf.personal-daily.v1','word-golf.personal-daily.reset-backup.v1'];
 /** Preserve every byte of play/history/backups while fencing off older cached scoring tabs.

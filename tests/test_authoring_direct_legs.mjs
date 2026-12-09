@@ -37,7 +37,7 @@ assert.equal(fullGameLegAccess(e,both).allowed,false);
 for(const [words,expected] of [
  [['money','box','upset'],[true,false]],
  [['camp','affair','ticket'],[false,false]],
- [['quit','power','pop'],[false,false]]
+ [['quit','power','pop'],[false,true]]
 ]){
  const options=authoringSettings(researchSettings(...words)),before=JSON.stringify(options),result=fullGameLegAccess(e,options);
  assert.deepEqual(result.legs.map(l=>l.direct),expected,words.join('–'));

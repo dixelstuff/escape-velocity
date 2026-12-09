@@ -1,6 +1,6 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';import crypto from 'node:crypto';import {execFileSync}from 'node:child_process';
 import {dailyManifest as archive}from '../static/daily-manifest.mjs';
-import {adminHoleOrder}from '../static/admin-hole-order.mjs';import {DailyGame,DAILY_KEY}from '../static/daily-game.mjs';import {holeNumber}from '../static/daily-ui.mjs';
+import {adminHoleOrder as historicalAdminOrder}from '../static/admin-hole-order.mjs';import {DailyGame,DAILY_KEY}from '../static/daily-game.mjs';import {holeNumber}from '../static/daily-ui.mjs';
 import {Game,waypointLegAccess,DOGLEG_FINISH_RULE}from '../static/engine.mjs';import {requirePlayableWord}from '../static/playable-vocabulary.mjs';import {spellingIdentity}from '../static/spelling-equivalence.mjs';import {loadResearchModel}from '../scripts/cleverness-research-utils.mjs';
 const dir='reports/random-replacement-twenty/',read=f=>JSON.parse(fs.readFileSync(dir+f)),v=read('validation.json'),o=read('ordering.json'),pool=read('pool.json'),original=read('original-candidates.json'),review=read('candidate-review.json'),checks=read('opening-checks.json'),proposals=read('proposals.json'),{e}=loadResearchModel();
 // Reconstruct this cohort before later replacement and featured reordering.
@@ -28,3 +28,6 @@ for(const [i,id]of o.welcomingIds.entries())assert.equal(holeNumber(new DailyGam
 const ids=[o.featuredIds[0],o.priorFeaturedIds[0],o.retainedMiddleIds[0],o.withdrawnPublicIds[0]],records=Object.fromEntries(ids.map(id=>{const h=archive.holes.find(h=>h.id===id);return [id,{id,date:h.date,tee:h.settings.start,waypoint:h.settings.waypoint.word,flag:h.settings.target,bestStrokes:{strokes:4,route:[h.settings.start,'saved-word',h.settings.target]}}];}));
 const memory=new Map([[DAILY_KEY,JSON.stringify({version:1,selected:records[ids[0]].date,holes:records})]]),storage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,v)},game=new DailyGame(storage,publicCollection);assert.deepEqual(game.current(),records[ids[0]]);assert.deepEqual(game.data.holes,records);game.save();const archived=new DailyGame(storage,admin);archived.visit(records[ids[3]].date);assert.deepEqual(archived.current().bestStrokes,records[ids[3]].bestStrokes,'Withdrawal preserves existing results');assert.deepEqual(game.data.holes[ids[1]].bestStrokes,records[ids[1]].bestStrokes,'Reordering preserves existing results');
 console.log(`Random replacement passed: reproducible seed/pool/order, 20 unchanged survivors of 65 candidates, welcoming #1–40, new #324–343 (${hits}/120 forward probes), archive and progress retained.`);
+
+// Frozen curation assertions retain their original withdrawal scope.
+function adminHoleOrder(a,p){return historicalAdminOrder(a,p,{includeWithdrawn:true});}

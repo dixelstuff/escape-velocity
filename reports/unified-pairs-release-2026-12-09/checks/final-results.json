@@ -1,0 +1,1342 @@
+{
+  "commands": 191,
+  "passed": 191,
+  "blocked": 0,
+  "results": [
+    {
+      "command": "node tests/test_authoring_colours.mjs",
+      "exit_code": 0,
+      "seconds": 0.36,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/001.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_authoring_direct_legs.mjs",
+      "exit_code": 0,
+      "seconds": 0.79,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/002.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_authoring_checks.mjs",
+      "exit_code": 0,
+      "seconds": 3.87,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/003.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node scripts/build-arrival-pairs.mjs --check",
+      "exit_code": 0,
+      "seconds": 0.14,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/004.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_arrival_pairs.mjs",
+      "exit_code": 0,
+      "seconds": 1.49,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/005.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_arrival_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 2.61,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/006.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hybrid_arrival.mjs",
+      "exit_code": 0,
+      "seconds": 1.79,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/007.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hybrid_migration.mjs",
+      "exit_code": 0,
+      "seconds": 1.49,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/008.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hybrid_collection.mjs",
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-001.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_contact_adjustments.mjs",
+      "exit_code": 0,
+      "seconds": 3.41,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/010.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_contact_pairs_v2.mjs",
+      "exit_code": 0,
+      "seconds": 2.76,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/011.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_contact_pairs_v3.mjs",
+      "exit_code": 0,
+      "seconds": 1.61,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/012.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_vocabulary_expansion.mjs",
+      "exit_code": 0,
+      "seconds": 6.96,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/013.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_finishing_role82.mjs",
+      "exit_code": 0,
+      "seconds": 10.66,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/014.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_revisit.mjs",
+      "exit_code": 0,
+      "seconds": 0.26,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/015.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_unified_pair_release.mjs",
+      "exit_code": 0,
+      "seconds": 19.78,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/016.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_unified_removals.mjs",
+      "exit_code": 0,
+      "seconds": 0.89,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/017.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_combined_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 3.77,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/018.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_reviewed_catalogue_497.mjs",
+      "exit_code": 0,
+      "seconds": 8.89,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/019.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_reviewed_catalogue_737.mjs",
+      "exit_code": 0,
+      "seconds": 8.27,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/020.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_reviewed_catalogue_846.mjs",
+      "exit_code": 0,
+      "seconds": 15.69,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/021.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_storage_upgrade.mjs",
+      "exit_code": 0,
+      "seconds": 0.14,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/022.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node scripts/check-cleverness-release-assets.mjs",
+      "exit_code": 0,
+      "seconds": 0.49,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/023.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_live_opportunity08.mjs",
+      "exit_code": 0,
+      "seconds": 6.36,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/024.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_one_stroke_bonus.mjs",
+      "exit_code": 0,
+      "seconds": 4.35,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/025.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_best_route_selection.mjs",
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/026.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_interface_repairs.mjs",
+      "exit_code": 0,
+      "seconds": 0.49,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/027.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_personal_play_storage.mjs",
+      "exit_code": 0,
+      "seconds": 0.26,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/028.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_play_archive.mjs",
+      "exit_code": 0,
+      "seconds": 0.24,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/029.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_shared_play_storage.mjs",
+      "exit_code": 0,
+      "seconds": 0.25,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/030.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_semantic_bunker.mjs",
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/031.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_bunker_examples.mjs",
+      "exit_code": 0,
+      "seconds": 1.02,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/032.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_bunker_hit_only.mjs",
+      "exit_code": 0,
+      "seconds": 1.62,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/033.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_personal_completed_ui.mjs",
+      "exit_code": 0,
+      "seconds": 0.25,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/034.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_admin_ui_work.mjs",
+      "exit_code": 0,
+      "seconds": 0.4,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/035.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_semantic_warm.mjs",
+      "exit_code": 0,
+      "seconds": 2.37,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/036.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_personal_reset.mjs",
+      "exit_code": 0,
+      "seconds": 0.27,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/037.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_personal_daily.mjs",
+      "exit_code": 0,
+      "seconds": 0.46,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/038.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hole_retirement.mjs",
+      "exit_code": 0,
+      "seconds": 0.34,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/039.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_first_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.43,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/040.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_first_20.mjs",
+      "exit_code": 0,
+      "seconds": 0.85,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/041.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_landscape_30.mjs",
+      "exit_code": 0,
+      "seconds": 0.96,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/042.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_dogleg_choice_30.mjs",
+      "exit_code": 0,
+      "seconds": 3.62,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/043.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_simulation_pilot.mjs",
+      "exit_code": 0,
+      "seconds": 5.5,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/044.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_open_landscapes_30.mjs",
+      "exit_code": 0,
+      "seconds": 5.35,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/045.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_open_landscapes_30_v2.mjs",
+      "exit_code": 0,
+      "seconds": 8.45,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/046.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_public_fifty.mjs",
+      "exit_code": 0,
+      "seconds": 17.81,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/047.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_public_selection.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/048.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_fresh_public_fifty.mjs",
+      "exit_code": 0,
+      "seconds": 1.58,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/049.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_discovery_public_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.98,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/050.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_novel_public_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.96,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/051.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_clear_public_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.82,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/052.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_rich_associations_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-002.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_everyday_contexts_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 0.86,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-003.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_grounded_exploration_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 0.86,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-004.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_light_exploration_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.84,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/056.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_specific_words_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.84,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/057.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_concept_transitions_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.88,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/058.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_discovery_replacement_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.89,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/059.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_inviting_discovery_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.9,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/060.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_fresh_concepts_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.88,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/061.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_vivid_discovery_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/062.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_four_styles_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.85,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/063.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_everyday_transitions_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.86,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/064.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_landing_opportunities_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.85,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/065.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_meaningful_discovery_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.86,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/066.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_grounded_discoveries_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 0.88,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/067.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_landing_choice_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.86,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/068.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_varied_contexts_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.86,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/069.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_public_forty_and_new_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-005.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_random_replacement_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.02,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-006.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_familiar_replacement_nineteen.mjs",
+      "exit_code": 0,
+      "seconds": 0.99,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-007.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_reviewed_ten_and_new_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.02,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-008.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_feedback_promotions_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.97,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-009.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_append_twenty_379.mjs",
+      "exit_code": 0,
+      "seconds": 0.96,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-010.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_played_regression_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.95,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-011.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_append_ten_414.mjs",
+      "exit_code": 0,
+      "seconds": 0.92,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-012.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_promotions_and_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.1,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-013.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_top_seventy_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.06,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-014.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_top_hundred_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.05,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-015.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_top_one_twenty_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.02,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-016.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_inviting_access_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.03,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-017.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_familiar_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.03,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-018.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_top140_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.05,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-019.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_top160_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.06,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-020.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_broad_access_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.08,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-021.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_partial_broad_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.3,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-022.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_everyday_pool_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.15,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/088.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_watched_bridges_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.23,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/089.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_onward_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.3,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/090.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_broad_watch_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.24,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-023.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hybrid_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.24,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-024.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_family_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.34,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-025.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_december_five_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.23,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-026.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_december_seven_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 14.89,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/095.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_december_eight_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 15.38,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-027.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_december_eight_second_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 18.44,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-028.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_december_six_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.21,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-029.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_completed_december_six_curation.mjs",
+      "exit_code": 0,
+      "seconds": 0.36,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/rerun-030.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hole_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 0.24,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/100.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hole_one_replacement.mjs",
+      "exit_code": 0,
+      "seconds": 0.81,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/101.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_new_best_finish.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/102.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_tap_dogleg.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/103.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_dogleg_strategy_bonus.mjs",
+      "exit_code": 0,
+      "seconds": 0.79,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/104.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_dogleg_continuation.mjs",
+      "exit_code": 0,
+      "seconds": 18.25,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/105.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_incoming_dogleg_credit.mjs",
+      "exit_code": 0,
+      "seconds": 41.21,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/106.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_playable_vocabulary.mjs",
+      "exit_code": 0,
+      "seconds": 1.5,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/107.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_spelling_equivalence.mjs",
+      "exit_code": 0,
+      "seconds": 0.78,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/108.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_spelling_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 16.41,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/109.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_future_daily_proposals.mjs",
+      "exit_code": 0,
+      "seconds": 0.75,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/110.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_fresh_daily_30.mjs",
+      "exit_code": 0,
+      "seconds": 0.77,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/111.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_fresh_daily_50.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/112.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_discovery_daily_50.mjs",
+      "exit_code": 0,
+      "seconds": 0.79,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/113.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_personal_daily_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/114.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_band_free.mjs",
+      "exit_code": 0,
+      "seconds": 0.16,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/115.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_relaxed_leg_factors.mjs",
+      "exit_code": 0,
+      "seconds": 0.35,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/116.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_vector_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 11.27,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/117.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_progressive.mjs",
+      "exit_code": 0,
+      "seconds": 3.09,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/118.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_progressive_recovery.mjs",
+      "exit_code": 0,
+      "seconds": 4.25,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/119.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_browser.mjs",
+      "exit_code": 0,
+      "seconds": 0.85,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/120.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_round_summary.mjs",
+      "exit_code": 0,
+      "seconds": 0.23,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/121.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_log.mjs",
+      "exit_code": 0,
+      "seconds": 0.27,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/122.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_map.mjs",
+      "exit_code": 0,
+      "seconds": 0.56,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/123.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_course_appearance.mjs",
+      "exit_code": 0,
+      "seconds": 0.6,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/124.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_shot_motion.mjs",
+      "exit_code": 0,
+      "seconds": 0.14,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/125.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_typing_layout.mjs",
+      "exit_code": 0,
+      "seconds": 0.13,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/126.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_label_motion.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/127.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_taps.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/128.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_chip_range.mjs",
+      "exit_code": 0,
+      "seconds": 0.86,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/129.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_startup.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/130.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_new_discoveries.mjs",
+      "exit_code": 0,
+      "seconds": 0.75,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/131.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_course.mjs",
+      "exit_code": 0,
+      "seconds": 5.48,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/132.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_auto_finish.mjs",
+      "exit_code": 0,
+      "seconds": 2.56,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/133.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_short_second_leg_finish.mjs",
+      "exit_code": 0,
+      "seconds": 1.47,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/134.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_short_leg_recovery.mjs",
+      "exit_code": 0,
+      "seconds": 2.93,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/135.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_flag_contact_curve.mjs",
+      "exit_code": 0,
+      "seconds": 2.38,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/136.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_plural_rescue.mjs",
+      "exit_code": 0,
+      "seconds": 1.68,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/137.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_families.mjs",
+      "exit_code": 0,
+      "seconds": 0.98,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/138.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_waypoint.mjs",
+      "exit_code": 0,
+      "seconds": 1.43,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/139.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_waypoint_contact_geometry.mjs",
+      "exit_code": 0,
+      "seconds": 2.64,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/140.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_strong_dogleg_finish.mjs",
+      "exit_code": 0,
+      "seconds": 2.35,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/141.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_waypoint_assessment.mjs",
+      "exit_code": 0,
+      "seconds": 3.6,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/142.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_headwind.mjs",
+      "exit_code": 0,
+      "seconds": 2.39,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/143.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_model.mjs",
+      "exit_code": 0,
+      "seconds": 6.6,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/144.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_local_scaling.mjs",
+      "exit_code": 0,
+      "seconds": 7.79,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/145.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_daily_discoveries.mjs",
+      "exit_code": 0,
+      "seconds": 0.75,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/146.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_course_dialog.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/147.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_tour_course.mjs",
+      "exit_code": 0,
+      "seconds": 0.75,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/148.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_competitive_course.mjs",
+      "exit_code": 0,
+      "seconds": 0.16,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/149.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_semantic_analysis.mjs",
+      "exit_code": 0,
+      "seconds": 2.91,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/150.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_semantic_journey.mjs",
+      "exit_code": 0,
+      "seconds": 1.52,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/151.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 3.75,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/152.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.27,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/153.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.27,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/154.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_association.mjs",
+      "exit_code": 0,
+      "seconds": 6.22,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/155.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_association_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.29,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/156.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_association_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.37,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/157.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v4.mjs",
+      "exit_code": 0,
+      "seconds": 7.98,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/158.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v4_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.29,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/159.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v4_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.56,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/160.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v5.mjs",
+      "exit_code": 0,
+      "seconds": 9.79,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/161.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v5_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.31,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/162.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v5_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.64,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/163.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hole_solution_landscape.mjs",
+      "exit_code": 0,
+      "seconds": 8.0,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/164.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_semantic_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/165.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_rolling_course.mjs",
+      "exit_code": 0,
+      "seconds": 0.3,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/166.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_result_actions.mjs",
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/167.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_result_map_retry.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/168.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_result_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/169.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cubic_stretch.mjs",
+      "exit_code": 0,
+      "seconds": 0.26,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/170.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_durable_results.mjs",
+      "exit_code": 0,
+      "seconds": 0.27,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/171.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_completed_map_frame.mjs",
+      "exit_code": 0,
+      "seconds": 0.13,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/172.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_result_map_camera.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/173.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_how_to_play.mjs",
+      "exit_code": 0,
+      "seconds": 0.72,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/174.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_overlay_presentation.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/175.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_bag_play.mjs",
+      "exit_code": 0,
+      "seconds": 0.29,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/176.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_stroke_play.mjs",
+      "exit_code": 0,
+      "seconds": 1.36,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/177.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_success_mode.mjs",
+      "exit_code": 0,
+      "seconds": 0.28,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/178.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_course_round.mjs",
+      "exit_code": 0,
+      "seconds": 0.15,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/179.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_practice_scorecard.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/180.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_attempt_ghosts.mjs",
+      "exit_code": 0,
+      "seconds": 0.16,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/181.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_play_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/182.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hubs.mjs",
+      "exit_code": 0,
+      "seconds": 1.71,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/183.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hub_warning.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/184.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_skill.mjs",
+      "exit_code": 0,
+      "seconds": 4.02,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/185.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_skill_connections.mjs",
+      "exit_code": 0,
+      "seconds": 0.24,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/186.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_specificity.mjs",
+      "exit_code": 0,
+      "seconds": 0.29,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/187.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_route_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.72,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/188.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_bridge_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 1.16,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/189.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_skill_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 0.13,
+      "log": "reports/unified-pairs-release-2026-12-09/checks-after-removals/190.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node scripts/check-unified-pairs-release.mjs",
+      "exit_code": 0,
+      "log": "reports/unified-pairs-release-2026-12-09/release-gate.log"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "status": "resolved_by_explicit_user_decisions",
+  "public_arrival_conflicts": [
+    {
+      "id": "daily-2030-12-06",
+      "start": "milk",
+      "dogleg": "finish",
+      "flag": "man",
+      "vocabulary": 38128,
+      "blocked": 20,
+      "same_lie": 1,
+      "geometry_rejections": 37426,
+      "submitted_checks": 681,
+      "arrivals": 21,
+      "maximum": 0.4228785494733529,
+      "witness": {
+        "word": "out",
+        "landing": "out",
+        "qualifying_word": "out",
+        "flag_connection": 0.4228785494733529,
+        "actual_landing_flag_connection": 0.4228785494733529,
+        "contact": 0.17134236900346878,
+        "required": 0.10419105454025146
+      },
+      "saved_threshold": 0.4,
+      "new_authoring_threshold": 0.4328785494733529,
+      "hard_rejection": false,
+      "requires_threshold_increase": true,
+      "direct_completion_blocked": true,
+      "threshold_preserved": true
+    }
+  ],
+  "public_endpoint_changes": [
+    {
+      "id": "daily-2031-05-02",
+      "start": "command",
+      "dogleg": "pitch",
+      "flag": "seat",
+      "legs": [
+        {
+          "start": "pitch",
+          "target": "seat",
+          "screen": "independent-endpoint-connection",
+          "event": {
+            "word": "seat",
+            "origin": "pitch",
+            "launch": 0.16490731066551234,
+            "destination": 1,
+            "required": 0.07974999999999999,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false
+          }
+        }
+      ]
+    }
+  ],
+  "admin_only_arrival_conflicts": [],
+  "admin_only_endpoint_changes": [
+    {
+      "id": "daily-2031-01-15",
+      "start": "quit",
+      "dogleg": "power",
+      "flag": "pop",
+      "legs": [
+        {
+          "start": "power",
+          "target": "pop",
+          "screen": "independent-endpoint-connection",
+          "event": {
+            "word": "pop",
+            "origin": "power",
+            "launch": 0.16405008954006917,
+            "destination": 1,
+            "required": 0.0997892156862745,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 1,
+            "hub_surcharge": 0.020039215686274512,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false
+          }
+        }
+      ]
+    }
+  ],
+  "recommendation": "Exclude these three from fresh-hole selection, retaining original definitions, saved histories, achievements and numerical rules. Not applied.",
+  "resolution": {
+    "withdrawn_from_selection": [
+      "daily-2030-12-06",
+      "daily-2031-01-15"
+    ],
+    "pair_removed": "pitch|seat",
+    "retained_hole": "daily-2031-05-02",
+    "threshold_changes": false,
+    "remaining_public_conflicts": 0,
+    "remaining_admin_only_conflicts": 0,
+    "source": "reports/pair-mechanics-removals-2026-12-09/user-decisions.json"
+  }
+}

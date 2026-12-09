@@ -30,13 +30,15 @@ jobs:
           node tests/test_hybrid_arrival.mjs
           node tests/test_hybrid_migration.mjs
           node tests/test_hybrid_collection.mjs
-          node scripts/build-hybrid-arrival.mjs --check
+          node scripts/check-unified-pairs-release.mjs
           node tests/test_contact_adjustments.mjs
           node tests/test_contact_pairs_v2.mjs
           node tests/test_contact_pairs_v3.mjs
           node tests/test_vocabulary_expansion.mjs
           node tests/test_finishing_role82.mjs
           node tests/test_cleverness_revisit.mjs
+          node tests/test_unified_pair_release.mjs
+          node tests/test_unified_removals.mjs
           node tests/test_combined_cleverness.mjs
           node tests/test_reviewed_catalogue_497.mjs
           node tests/test_reviewed_catalogue_737.mjs

@@ -1,0 +1,14 @@
+{
+  "version": "pair-mechanics-removals-user-decisions-v1",
+  "date": "2026-12-09",
+  "authority": "Andrew's explicit instruction in the app update review",
+  "hole_selection_exclusions": [
+    {"id":"daily-2030-12-06","words":["milk","finish","man"],"decision":"REMOVE THIS HOLE"},
+    {"id":"daily-2031-01-15","words":["quit","power","pop"],"decision":"REMOVE HOLE"}
+  ],
+  "pair_membership_exclusions": {
+    "pitch|seat": {"words":["pitch","seat"],"decision":"REMOVE SEAT PITCH from pairs entirely","permanent":true,"exclude_from_membership":true,"exclude_from_new_grading":true,"exclude_from_controls":true,"exclude_from_repeats":true,"grade_assigned":null}
+  },
+  "preserve": ["historical source evidence and grades", "hole definitions and saved histories", "stroke achievements", "all numerical thresholds and allowance sizes", "historical versioned replay"],
+  "deploy_authorised": false
+}

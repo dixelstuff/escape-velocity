@@ -1,0 +1,2725 @@
+{
+  "version": "pair-grading-editorial-locks-v1",
+  "applies_to": "Future batches after this decision. Existing frozen batches and diagnostic results retain their historical controls and references.",
+  "reopen_policy": "Only explicit user instruction can reopen a locked grade or control exclusion.",
+  "control_purpose": "Test fresh grading calibration, especially false/missed 4–5 and 4-versus-5, and discover unresolved cases for editorial promotion/demotion and locking. Rotate unresolved references; do not repeatedly re-query settled locked cases.",
+  "pairs": {
+    "back|forward": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "stone|throw": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "hat|high": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "pool|stick": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-06-2026-12-07/adjudications.json",
+      "source_sha256": "1dbd722a9d957ac28db75a67e530ddbe1bc58b03a81b6879d357cee62de34258"
+    },
+    "dark|night": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-07-2026-12-07/adjudications.json",
+      "source_sha256": "b3cc8b9c1fb506774685e4513566ee2aa17427a6a61f010c1d05907e919791a0"
+    },
+    "high|table": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-07-2026-12-07/adjudications.json",
+      "source_sha256": "b3cc8b9c1fb506774685e4513566ee2aa17427a6a61f010c1d05907e919791a0"
+    },
+    "down|swear": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-07-2026-12-07/adjudications.json",
+      "source_sha256": "b3cc8b9c1fb506774685e4513566ee2aa17427a6a61f010c1d05907e919791a0"
+    },
+    "axe|wood": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-08-2026-12-08/adjudications.json",
+      "source_sha256": "129c04308a0235a560d3109f9d9a665295411a418290869b838b16cd2ea6bddf"
+    },
+    "couple|divorce": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-08-2026-12-08/adjudications.json",
+      "source_sha256": "129c04308a0235a560d3109f9d9a665295411a418290869b838b16cd2ea6bddf"
+    },
+    "film|movie": {
+      "grade": 1,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-09-2026-12-08/adjudications.json",
+      "source_sha256": "6eaab6cf3f8e6e3ca30f407c5aa9d708ab3e96e964d672e4deeda9b82a04ec04"
+    },
+    "price|value": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-09-2026-12-08/adjudications.json",
+      "source_sha256": "6eaab6cf3f8e6e3ca30f407c5aa9d708ab3e96e964d672e4deeda9b82a04ec04"
+    },
+    "decide|rule": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-09-2026-12-08/adjudications.json",
+      "source_sha256": "6eaab6cf3f8e6e3ca30f407c5aa9d708ab3e96e964d672e4deeda9b82a04ec04"
+    },
+    "speak|speech": {
+      "grade": 1,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/mixed-short-pair-review-09-2026-12-08/adjudications.json",
+      "source_sha256": "6eaab6cf3f8e6e3ca30f407c5aa9d708ab3e96e964d672e4deeda9b82a04ec04"
+    },
+    "left|right": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "blind|vision": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "gossip|rumor": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "ask|question": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "death|funeral": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "relax|unwind": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "rain|rainfall": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "elephant|nose": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "cuff|wrist": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "branch|tree": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "collaboration|teamwork": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "crossroads|intersection": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "gate|turnstile": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "business|commerce": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "hush|quiet": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "crossroads|road": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "mend|repair": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "bread|toaster": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "bottle|cork": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "music|sound": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "over|slip": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "dirt|farmer": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx18-22-2026-12-08/adjudications.json",
+      "source_sha256": "721ac523f09a5b69890fde781ff43e8e544b6aeafd74e0e43a404fcd62378c39"
+    },
+    "actor|cast": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "foot|leg": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "horse|pony": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "hand|knuckle": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "big|issue": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "star|telescope": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "cat|dog": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "beer|hop": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "patience|wait": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "daily|day": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "headline|newspaper": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "flicker|light": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "night|sky": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "bloom|flowers": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "cook|recipe": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "oath|truth": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "letter|stamp": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "smell|whiff": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "car|fast": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/dot-pair-grading-mx23-27-2026-12-08/adjudications.json",
+      "source_sha256": "636e0c7ce05e396547b5a701c6ff5e1c86b03a164e651fb773e72a4a207fbf12"
+    },
+    "clothes|dress": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/high-grade-random-spot-audit-mx27-2026-12-08/adjudications.json",
+      "source_sha256": "d7f21b67700033f67af702db80b0994a102423833ffbb78bd0df43508c829031"
+    },
+    "down|send": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "source": "reports/high-grade-random-spot-audit-mx27-2026-12-08/adjudications.json",
+      "source_sha256": "d7f21b67700033f67af702db80b0994a102423833ffbb78bd0df43508c829031"
+    },
+    "absolutely|not": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "absolute|threshold": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "age|third": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "analyst|intelligence": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "analyst|technical": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "bankrupt|discharged": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "beach|pebble": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "boy|shoeshine": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "candy|flipping": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "cherry|ripe": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "communicative|competence": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "computational|linguistics": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "consumer|debt": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "consumer|durable": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "costs|operating": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "credit|transfer": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "dementia|senile": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "dip|switch": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "fairytale|romance": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "fair|vanity": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "far|side": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "food|science": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "forward|press": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "goods|soft": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "gravity|wave": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "guard|home": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "hay|wain": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "instruments|woodwind": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "insurance|underwriter": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "lien|tax": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "nick|old": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "practice|teaching": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "religion|revealed": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "risk|take": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "syndrome|turner": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "267b4c576e6fadab7410a509b2eb170fd9d0f692b5ccb2387ead89687543e961"
+    },
+    "floating|voter": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-audit50-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7e65a26ed3768298ad93601a9a6b786edde6c8e460d649f4aa93905df640746d"
+    },
+    "riding|school": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-audit50-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7e65a26ed3768298ad93601a9a6b786edde6c8e460d649f4aa93905df640746d"
+    },
+    "out|wait": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-audit50-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7e65a26ed3768298ad93601a9a6b786edde6c8e460d649f4aa93905df640746d"
+    },
+    "cherry|wild": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-audit50-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7e65a26ed3768298ad93601a9a6b786edde6c8e460d649f4aa93905df640746d"
+    },
+    "bouquet|bride": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-audit50-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7e65a26ed3768298ad93601a9a6b786edde6c8e460d649f4aa93905df640746d"
+    },
+    "block|brake": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "source": "reports/ds15-24-audit50-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7e65a26ed3768298ad93601a9a6b786edde6c8e460d649f4aa93905df640746d"
+    },
+    "unicorn|valuation": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "cap|lying": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "online|wallet": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "handle|name": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "filing|iron": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "avatar|player": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "handle|mention": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "feeling|sentient": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "bot|robot": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "rare|unicorn": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "bot|farm": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "annoyed|salty": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "inches|ruler": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "catfish|dating": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "frost|over": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "forum|troll": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "forum|post": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "goat|greatest": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "agent|autonomous": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "company|unicorn": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "breadcrumb|link": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "call|zoom": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "provoke|troll": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "meeting|zoom": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "click|tap": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "video|viral": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "evidence|receipts": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "culture|meme": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "cram|full": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "dating|swipe": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "cookie|website": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "catfish|profile": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "feed|timeline": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "advertising|cookie": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "post|thread": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "delivery|drone": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "best|goat": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "bot|player": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "insult|shade": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "digital|token": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "code|sandbox": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "drone|pilot": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "catfish|identity": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "download|stream": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "post|tweet": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "cache|clear": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "handle|online": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "brag|flex": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "character|token": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "farm|gold": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "cap|lie": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "cookie|internet": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "bird|tweet": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "mention|tag": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "process|thread": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "match|swipe": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "account|bot": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "relationship|toxic": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "startup|unicorn": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "handle|username": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "dating|ghost": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "consent|cookie": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "handle|nickname": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "camera|drone": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "boast|flex": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/supplement-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "4727c73c3f84024618f41cdf4c5ee1e96ad0a6d46ae94337d99317b0315ee9a5"
+    },
+    "milk|mother": {
+      "grade": 2,
+      "grade_locked": true,
+      "exclude_from_controls": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_repeats": true,
+      "do_not_resurface_for_editorial_discussion": true,
+      "source": "reports/pair-mechanics-alignment-2026-12-09/user-decisions.json",
+      "source_sha256": "2b1a206712dbaf567a422136d18221b1d295f0595b2711246c7e4db4030ca059"
+    },
+    "fib|lie": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "snow|white": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "over|tick": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "place|upright": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "embrace|hug": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "cheddar|cheese": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "cow|moo": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "beer|keg": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "frog|toad": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "ocean|pacific": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "file|format": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "iron|travel": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "cat|kitty": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "main|sewer": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "calf|cow": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "face|paint": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "pull|push": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "automatic|pistol": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "chemical|process": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "green|moss": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "center|convention": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "answer|question": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "macho|man": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "computer|menu": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "flower|petal": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "allow|permit": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-priority-pilot-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "7b6bbe288b2944d22b03346814f0e253e1502f2f25aaede5f241b6eb69cae9c9"
+    },
+    "air|embolism": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "down|jot": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "down|lay": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "off|switch": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "good|money": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "apple|cider": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "egg|yolk": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "make|room": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "fan|out": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "shopping|spree": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "honeydew|melon": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "basket|case": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "opt|out": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "ear|lobe": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "cheese|grater": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "right|swipe": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "dunk|slam": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "bear|teddy": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/master-pilot-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "ca8d1f0184b7dba253a6b14d39ed6409a9f3d3568302642b1ac42ad9bffff24b"
+    },
+    "families|happy": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/happy-families-user-adjudication-2026-12-09/adjudication.json",
+      "source_sha256": "141f3360cdd4580d0429a580767ffea4f8d3d70a69fc281e3e437b796e8e58d2"
+    },
+    "age|bracket": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "berlin|wall": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "bronchial|tubes": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "buck|young": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "clerk|parish": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "code|fire": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "contrast|material": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "copy|out": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "dog|red": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "dried|fruit": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "field|gravitational": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "genital|herpes": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "grain|seed": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "gravy|pan": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "ischemic|stroke": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "joint|shoulder": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "kit|starter": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "led|light": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "manager|road": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "ship|training": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/mi-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "1a1788d6b620eaf9c1375995f110d7edd55ba5be42a251627f5fa6ba4934e431"
+    },
+    "ant|colony": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "back|rear": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "ball|power": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "bank|machine": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "beach|chair": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "bread|plate": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "cab|stand": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "cell|egg": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "center|day": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "ceremony|wedding": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "chart|weather": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "cloud|server": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "culture|mass": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "desk|sports": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "device|manager": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "district|line": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "double|room": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "family|single": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "fan|letter": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "fish|scale": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "hell|week": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "industry|primary": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "information|leak": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "man|railway": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "military|science": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "operations|room": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "plate|tea": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "primary|teeth": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "quiet|revolution": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "spot|weak": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-run-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "ea0607cc73b50c21af04c3c0bc8b98fbdf5694252a7b76bc8c344e41f7336efe"
+    },
+    "territory|union": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "list|wedding": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "duck|sea": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "dangerous|ground": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "boat|building": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "control|motor": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "eye|level": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "driving|iron": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "fire|walker": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "line|sky": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "laugh|lines": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "complex|number": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "cast|down": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "engineer|flight": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "pot|shot": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "description|job": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "match|safety": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "gold|strike": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "flood|light": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp-audit-feedback-2026-12-09/adjudications.json",
+      "source_sha256": "d31085cc5c5a51f49ec9cd0248c920ffcc8220f5db693ad9cc6c773fa697bb28"
+    },
+    "authority|figure": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "back|grow": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "bank|reserve": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "bell|church": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "benefit|death": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "booster|cable": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "boy|stable": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "care|residential": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "impacted|tooth": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "labor|manual": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "marching|season": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "paper|research": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "presidential|vice": {
+      "grade": 5,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "replacement|value": {
+      "grade": 4,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-keep14-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "0578d6159a26843c6f66849a62be019971cef4c7f08f44836e1aeaecf5185a71"
+    },
+    "accusative|case": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "beam|box": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "bedroom|set": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "book|trade": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "bowl|rose": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "cash|desk": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "cold|ice": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "control|inventory": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "counter|hit": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "fair|number": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "finger|first": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "forest|service": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "ground|staff": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "holiday|village": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "man|oil": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "note|program": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    },
+    "spoke|wheel": {
+      "grade": 3,
+      "grade_locked": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "source": "reports/bp06-09-demote17-user-adjudications-2026-12-09/adjudications.json",
+      "source_sha256": "50714df0913ad14e476246d04ea4cac8bd742aa432e9506951df2fc373fc4480"
+    }
+  }
+}

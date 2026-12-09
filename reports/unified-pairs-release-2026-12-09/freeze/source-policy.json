@@ -1,0 +1,50 @@
+{
+  "version": "dataset-pair-selection-v2",
+  "source": "Explicit user correction in this chat",
+  "instruction": "New ordinary work must use the exact-two-token source dataset. Additional outside-source pairs are allowed only when Andrew explicitly sends those exact pairs for grading; never mine played routes automatically. Exclude all historical/current reviewed keys, locks, unresolved holds and pending reservations. Follow FUTURE-PROCESS.md.",
+  "dataset_pair_list": "reports/mwe-human-recognition-2026-12-02/private/pair-candidates.json",
+  "dataset_pair_list_sha256": "14e2c2ada5cdf744fc9243c1dda26cc5bfecb28b3c13a83f3c6a27ffe453c34f",
+  "exact_two_token_candidates": 37306,
+  "preserve_reviewed_grades": true,
+  "exclude_reviewed_pairs": true,
+  "apply_editorial_locks": true,
+  "exclude_unresolved_holds": true,
+  "preserve_existing_rubric": true,
+  "preserve_recognition_and_promotion_separation": true,
+  "historical_batches_unchanged": true,
+  "live_changed": false,
+  "dataset_tier": "exact_two_token",
+  "membership_identity": "Unordered case-insensitive curated spelling equivalence only; no stemming, plural change or longer-expression projection.",
+  "active_catalogue_filter": "reports/bp06-09-demote17-user-adjudications-2026-12-09/research-filter-policy.json",
+  "active_catalogue_may_omit_published_rows": true,
+  "historical_review_exclusion_catalogue": "reports/bp06-09-demote17-user-adjudications-2026-12-09/historical-catalogue-update.json",
+  "historical_review_exclusion_sha256": "0201d4491bf829eb69a7d598cd96058db69c0ad1c25e52719453ecacff081477",
+  "outside_dataset_exceptions_path": "reports/dataset-filtered-pair-catalogue-2026-12-08/exceptions.json",
+  "explicit_user_submissions": {
+    "allowed": true,
+    "requires_explicit_exact_pair_submission": true,
+    "automatic_play_export_mining_allowed": false,
+    "registry": "reports/pair-grading/user-submitted-pairs.json",
+    "outside_dataset_new_pairs_are_additional_to_60": true,
+    "reviewed_or_locked_pairs_require_explicit_reopening": true
+  },
+  "future_process_path": "reports/pair-grading/FUTURE-PROCESS.md",
+  "approved_supplement_run": {
+    "path": "reports/recognised-pair-unification-2026-12-09/grading/run-config.json",
+    "sha256": "0cf3b20c0b2e1f0f743dfa70bd7e78c65cfc8279d397cdc2ea489a300fc053cd"
+  },
+  "approved_supplement_queue": {
+    "path": "reports/recognised-pair-unification-2026-12-09/supplement-grading-queue.json",
+    "sha256": "4c9e707f9ef91ddeeee23ebc1470be74dbfc26de595667cb60585d76ccdcd2ea"
+  },
+  "approved_master_priority_pilot": {
+    "path": "reports/mechanics-priority-run-mi01-06-2026-12-09/run-config.json",
+    "sha256": "ee85e267fc0ab15184883ac026cb2d1d5e9594f5a802ed8c683049a0bd068ec9"
+  },
+  "approved_bounded_priority_run": {
+    "path": "reports/bounded-priority-run-bp06-15-2026-12-09/run-config.json",
+    "sha256": "698616966bd9acc572c15fba2dc0a3caf72986fc53aeb2281dbf5cf37884a0d4",
+    "amendment_path": "reports/bounded-priority-run-bp06-15-2026-12-09/authorisation-amendment.json",
+    "amendment_sha256": "831227fa6303847081d56abb79cb2204b7dae486592e6fca33e83d0c6025e162"
+  }
+}

@@ -1,6 +1,6 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';import crypto from 'node:crypto';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
-import {adminHoleOrder} from '../static/admin-hole-order.mjs';
+import {adminHoleOrder as historicalAdminOrder} from '../static/admin-hole-order.mjs';
 import {DailyGame,DAILY_KEY} from '../static/daily-game.mjs';
 import {holeNumber} from '../static/daily-ui.mjs';
 import {Game,waypointLegAccess,DOGLEG_FINISH_RULE} from '../static/engine.mjs';
@@ -37,3 +37,6 @@ for(const [i,h]of v.holes.entries()){
 const ids=[c.selectedIds[0],c.retainedAfterFeaturedIds[0],c.withdrawnPublicIds[0]],records=Object.fromEntries(ids.map(id=>{const h=archive.holes.find(h=>h.id===id);return [id,{id,date:h.date,tee:h.settings.start,waypoint:h.settings.waypoint.word,flag:h.settings.target,bestStrokes:{strokes:4,route:[h.settings.start,'saved-word',h.settings.target]}}];}));
 const memory=new Map([[DAILY_KEY,JSON.stringify({version:1,selected:records[ids[0]].date,holes:records})]]),storage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,v)},game=new DailyGame(storage,publicCollection);assert.deepEqual(game.current(),records[ids[0]]);assert.equal(holeNumber(game,game.selected()),'#1');assert.deepEqual(game.data.holes,records);game.save();const archivedGame=new DailyGame(storage,admin);assert.deepEqual(archivedGame.data.holes,records);archivedGame.visit(records[ids[2]].date);assert.deepEqual(archivedGame.current().bestStrokes,records[ids[2]].bestStrokes,'Public withdrawal preserves archived progress');
 console.log(`Public forty and new twenty passed: rated curation, 17 public-only withdrawals, 20 new at #324–343 (${hits}/120 forward probes), stable IDs and retained progress.`);
+
+// Frozen curation assertions retain their original withdrawal scope.
+function adminHoleOrder(a,p){return historicalAdminOrder(a,p,{includeWithdrawn:true});}

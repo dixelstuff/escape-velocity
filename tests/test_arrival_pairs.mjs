@@ -1,18 +1,18 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {Game,restoreGame,createBrowserClient} from '../static/engine.mjs';
-import {arrivalPair,newArrivalRule,arrivalSettings,arrivalEvidence,ARRIVAL_DATA_ID} from '../static/arrival-pairs.mjs';
+import {arrivalPair,newArrivalRule,arrivalSettings,arrivalEvidence,ARRIVAL_DATA_ID,LEGACY_ARRIVAL_VERSION,LEGACY_ARRIVAL_DATA_ID} from '../static/arrival-pairs.mjs';
 import {loadResearchModel,researchSettings} from '../scripts/cleverness-research-utils.mjs';
 import {semanticRouteKey} from '../static/semantic-analysis.mjs';
 import {playtestHoleKey} from '../static/cleverness-playtest-data.mjs';
 import {activeClevernessKey,scoreVersionFor} from '../static/active-cleverness.mjs';
 import {waypointPosition,waypointAnchors} from '../static/waypoint-map.mjs';
 import {evaluateHybridArrival} from '../static/hybrid-arrival-evaluator.mjs';
-import {validHybridCertificate} from '../static/hybrid-arrival-policy.mjs';
+import {pairHybridSettings,validHybridCertificate} from '../static/hybrid-arrival-policy.mjs';
 const rule=newArrivalRule(0),audit=JSON.parse(fs.readFileSync('reports/recognised-pair-arrival-release-2026-12-06/membership.json'));
-assert.equal(audit.reviewed,217);assert.equal(audit.eligible,138);assert.equal(audit.id,ARRIVAL_DATA_ID);
-for(const r of audit.decisions){assert.equal(arrivalPair(...r.pair.split('|')),r.eligible?r.grade:null);assert.equal(arrivalPair(...r.pair.split('|').reverse()),r.eligible?r.grade:null);}
-for(const p of [['give','tip'],['tree','farmer'],['bank','building'],['glass','lead'],['gas','bag'],['big','sleep'],['unreviewed','pair']])assert.equal(arrivalPair(...p),null);
+assert.equal(audit.reviewed,217);assert.equal(audit.eligible,138);assert.equal(audit.id,LEGACY_ARRIVAL_DATA_ID);
+for(const r of audit.decisions){assert.equal(arrivalPair(...r.pair.split('|'),LEGACY_ARRIVAL_VERSION),r.eligible?r.grade:null);assert.equal(arrivalPair(...r.pair.split('|').reverse(),LEGACY_ARRIVAL_VERSION),r.eligible?r.grade:null);}
+for(const p of [['give','tip'],['tree','farmer'],['bank','building'],['glass','lead'],['gas','bag'],['big','sleep'],['unreviewed','pair']])assert.equal(arrivalPair(...p,LEGACY_ARRIVAL_VERSION),null);
 assert.equal(arrivalPair('home','plate'),5);assert.equal(arrivalPair('power','socket'),4);assert.equal(arrivalPair('bottle','neck'),5,'Zero scoring weight is not exclusion');
 assert.throws(()=>arrivalSettings({...rule,data:'new-data'}),/Unknown/);assert.throws(()=>arrivalSettings({...rule,allowance:.026}),/Unknown/);
 for(const [a,b]of [['home','plate'],['power','socket']]){
@@ -58,11 +58,11 @@ for(const word of ['coat','jacket']){const e=model({'plate|rain':.3,'rain|tee':.
 assert.equal(arrivalPair('homes','plate'),null);assert.equal(arrivalPair('powers','socket'),null);
 const {e}=loadResearchModel(),s={...researchSettings('perform','plate','charge'),dogleg_finish_rule:{version:'hybrid-arrival-v2',threshold:.4264733504148899,after:0},pair_arrival:rule,spelling_equivalence:'uk-us-v1'};
 const home=new Game(e,s.start,s.target,s.threshold,s);home.submit('show');const h=home.submit('home');assert.ok(h.waypoint_reached);assert.ok(h.pair_arrival);assert.equal(home.baseline,e.cosine('home','charge'));assert.equal(h.destination,.24346633137633944);home.submit('run');assert.ok(home.won);assert.equal(home.state().attempts,4);
-const current=home.state();assert.deepEqual(restoreGame(e,current).state(),current);for(const key of [semanticRouteKey,playtestHoleKey,activeClevernessKey])assert.notEqual(key(current),key({...current,pair_arrival:null}));assert.equal(scoreVersionFor(current),'combined-swow-monotone-target-norm-v4');
+const current=home.state();assert.deepEqual(restoreGame(e,current).state(),current);for(const key of [semanticRouteKey,playtestHoleKey,activeClevernessKey])assert.notEqual(key(current),key({...current,pair_arrival:null}));assert.equal(scoreVersionFor(current),'combined-swow-monotone-target-norm-v5');
 // Display placement is derived from saved evidence, without modifying semantic state.
 const d={width:900,left:60,right:800,teeY:280,holeY:270,bendX:430,bendY:130,artScale:.8,style:{phase:0}},before=JSON.stringify(current),p=waypointPosition(current,'home',d,h),bend=waypointAnchors(d).bend;assert.ok(Math.hypot((p.x-bend.x)/(d.width*.065),(p.y-bend.y)/40)<1);assert.equal(JSON.stringify(current),before);
 // Live adoption/retries use only in-memory states and local file fetches.
 const prior={...s,pair_arrival:null,no_direct_completion:false},old=new Game(e,s.start,s.target,s.threshold,prior);old.submit('show');const saved=old.state(),fetchBefore=globalThis.fetch,cacheBefore=globalThis.caches;globalThis.caches=undefined;globalThis.fetch=async url=>new Response(fs.readFileSync(new URL(url)));
-try{const client=await createBrowserClient({progressive:false});assert.deepEqual((await client.request('restore',{state:saved})).state,saved);await assert.rejects(client.request('submit',{word:'unavailableword'}),/supported/);assert.equal(client.restoreRetry(saved).state.pair_arrival,undefined);const continued=await client.request('submit',{word:'home'});assert.equal(continued.state.pair_arrival.after,1);assert.ok(continued.event.waypoint_reached);assert.deepEqual(continued.state.history[0],saved.history[0]);const retry=client.retryNow(continued.state,0,2).state;assert.equal(retry.pair_arrival.after,1,'Selection does not adopt');const shot=await client.request('submit',{word:'show'});assert.equal(shot.state.pair_arrival.after,0);assert.deepEqual(restoreGame(e,shot.state).state(),shot.state);const fresh=await client.request('new',s);assert.deepEqual(fresh.state.pair_arrival,rule);}finally{globalThis.fetch=fetchBefore;globalThis.caches=cacheBefore;}
-const certificate=evaluateHybridArrival(model(),settings());assert.equal(certificate.arrival_data,ARRIVAL_DATA_ID);assert.ok(validHybridCertificate(certificate,{...settings(),pair_arrival:rule,no_direct_completion:true}));assert.equal(validHybridCertificate({...certificate,arrival_data:'wrong'},{...settings(),no_direct_completion:true}),false);
+try{const client=await createBrowserClient({progressive:false});assert.deepEqual((await client.request('restore',{state:saved})).state,saved);await assert.rejects(client.request('submit',{word:'unavailableword'}),/supported/);assert.equal(client.restoreRetry(saved).state.pair_arrival,undefined);const continued=await client.request('submit',{word:'home'});assert.equal(continued.state.pair_arrival.after,1);assert.ok(continued.event.waypoint_reached);assert.deepEqual(continued.state.history[0],saved.history[0]);const retry=client.retryNow(continued.state,0,2).state;assert.equal(retry.pair_arrival,undefined,'Selection does not adopt');const shot=await client.request('submit',{word:'show'});assert.equal(shot.state.pair_arrival.after,0);assert.deepEqual(restoreGame(e,shot.state).state(),shot.state);const fresh=await client.request('new',s);assert.deepEqual(fresh.state.pair_arrival,rule);}finally{globalThis.fetch=fetchBefore;globalThis.caches=cacheBefore;}
+const certificate=evaluateHybridArrival(model(),settings());assert.equal(certificate.arrival_data,ARRIVAL_DATA_ID);assert.ok(validHybridCertificate(certificate,pairHybridSettings(settings())));assert.equal(validHybridCertificate({...certificate,arrival_data:'wrong'},pairHybridSettings(settings())),false);
 console.log('Pair arrival passed: 217 audited memberships, boundaries, contact/safety, fixed destination, actual anchoring, span finish, direct guard, replay/adoption/retries, cache keys, display and certification.');

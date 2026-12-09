@@ -1,0 +1,21 @@
+/** Publication gate: a preview may exist with unresolved holes; deployment may not. */
+import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
+import {UNIFIED_PAIR_ID} from '../static/unified-pairs.mjs';
+import {dailyManifest} from '../static/public-manifest.mjs';
+import {dailyManifest as archiveManifest} from '../static/daily-manifest.mjs';
+import {adminHoleOrder} from '../static/admin-hole-order.mjs';
+import {certifiedCollection} from '../static/hybrid-arrival-collection.mjs';
+import {isRetiredHole} from '../static/hole-retirement.mjs';
+import {RELEASE} from '../static/combined-cleverness/release.mjs';
+const R='reports/unified-pairs-release-2026-12-09',read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const freeze=read(R+'/freeze.json'),build=read(R+'/build.json'),cert=read(R+'/certification.json');
+for(const[k,r]of Object.entries(freeze.files))assert.equal(sha(R+'/freeze/'+k),r.sha256,'Frozen evidence changed');
+assert.equal(build.id,UNIFIED_PAIR_ID);assert.equal(RELEASE.pair_catalogue_id,UNIFIED_PAIR_ID);assert.equal(sha('static/unified-pair-data.mjs'),build.data_module_sha256);assert.equal(sha(R+'/freeze.json'),build.freeze_sha256);assert.deepEqual(build.release,RELEASE);
+for(const[p,h]of Object.entries(cert.bindings))assert.equal(sha(p),h,'Certification stale: '+p);
+assert.equal(cert.partial,false);assert.equal(cert.holes,certifiedCollection(dailyManifest).holes.length);assert.equal(cert.vocabulary,38128);assert.equal(cert.total_enumerated,cert.holes*cert.vocabulary);
+const archive=read(R+'/certification-archive.json'),publicIds=new Set(certifiedCollection(dailyManifest).holes.map(h=>h.id));for(const[p,h]of Object.entries(archive.bindings))assert.equal(sha(p),h,'Archive certification stale: '+p);assert.equal(archive.partial,false);assert.equal(archive.holes,adminHoleOrder(archiveManifest,certifiedCollection(dailyManifest)).holes.filter(h=>!publicIds.has(h.id)&&!isRetiredHole(h)).length);assert.equal(archive.total_enumerated,archive.holes*archive.vocabulary);
+assert.equal(archive.conflicts.length,0,'Admin archive arrival decision required.');assert.equal(archive.endpoint_changes.length,0,'Admin archive endpoint decision required.');
+assert.equal(cert.conflicts.length,0,'Retained-hole arrival decision required; do not change thresholds automatically.');
+assert.equal(cert.endpoint_changes.length,0,'New direct endpoint connection requires hole review.');
+const tests=read(R+'/unified-tests.json');assert.equal(tests.basic,build.basic_pairs);assert.equal(tests.high,build.high_pairs);assert.equal(tests.reviewed,RELEASE.reviewed_pairs);assert.equal(tests.positive,RELEASE.positive_pairs);
+console.log('Unified release freeze, runtime/scoring bindings and complete retained-hole certification passed.');

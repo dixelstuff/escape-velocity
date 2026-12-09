@@ -14,7 +14,7 @@ const fixtureOptions={existingTriples:[],colourChecks:false};
 // Independent oracle: direct Game construction and events, no validator involved.
 const money=settings('money'),mg=new Game(e,money.start,money.target,money.threshold,money),me=mg.submit('box');
 assert.equal(me.success,true);assert.equal(me.waypoint_reached,true);assert.equal(mg.won,false);
-assert.ok(me.required<me.launch);assert.equal(mg.state().contact_adjustment.version,'frequency-phrases-v3');
+assert.ok(me.required<(me.effective_contact??me.launch));assert.equal(mg.state().contact_adjustment.version,'frequency-phrases-v4');
 assert.equal(waypointLegAccess(e,money).allowed,true,'Faulty surrogate demonstrably misses this real direct shot');
 const access=mutation==='surrogate'?waypointLegAccess(e,money):fullGameLegAccess(e,money);
 assert.equal(access.allowed,false,'MONEY–BOX must be rejected from the actual Game event');
@@ -31,7 +31,7 @@ assert.equal(bounded.allowed,false,'ROOF–TILES–PATTERN must fail the bounded
 const tiles=bounded.followups.find(f=>f.word==='tiles');assert.equal(tiles.event.success,true);assert.equal(tiles.won,true);assert.equal(tiles.strokes,3);
 assert.equal(bounded.followups.filter(f=>f.word==='tiles').length,1);
 // Passing controls include a direct arrival whose literal follow-up does not finish.
-for(const tee of ['camp','quit']){
+for(const tee of ['camp']){
  const s=settings(tee),before=JSON.stringify(s),g=new Game(e,s.start,s.target,s.threshold,s);
  const literal=g.submit(s.waypoint.word);assert.equal(literal.success,false);
  assert.equal(fullGameLegAccess(e,s).legs.length,2);
@@ -59,7 +59,7 @@ for(const tee of ['camp','quit']){
  const tampered=structuredClone(receipt);tampered.result.allowed=false;assert.equal(receiptIsCurrent(tampered,binding),false);
  assert.equal(JSON.stringify(s),before,'No settings mutation');
 }
-for(const tee of ['money','roof'])assert.equal(checkAuthoringHole(e,settings(tee),ideas[tee],fixtureOptions).result.allowed,false);
+for(const tee of ['money','roof','quit'])assert.equal(checkAuthoringHole(e,settings(tee),ideas[tee],fixtureOptions).result.allowed,false);
 assert.match(checkAuthoringHole(e,settings('camp'),ideas.camp).result.reasons.join(),/duplicate/);
 const invalid=checkAuthoringHole(e,researchSettings('yes','pattern','show'),ideas.roof);assert.match(invalid.result.reasons.join(),/not allowed/);
 assert.throws(()=>boundedOpeningChecks(e,roof,ideas.roof.slice(1)),/six distinct/);

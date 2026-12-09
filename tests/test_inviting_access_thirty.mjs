@@ -4,7 +4,7 @@ import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
 
-import {adminHoleOrder} from '../static/admin-hole-order.mjs';
+import {adminHoleOrder as historicalAdminOrder} from '../static/admin-hole-order.mjs';
 import {DailyGame,DAILY_KEY} from '../static/daily-game.mjs';
 import {Game,waypointLegAccess} from '../static/engine.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
@@ -65,3 +65,6 @@ for(const [i,h]of v.holes.entries()){
 const ids=[pub.entryHoleId,...c.promotedIds,...c.withdrawnPublicIds],records=Object.fromEntries(ids.map(id=>{const h=archive.holes.find(x=>x.id===id);return[id,{id,date:h.date,tee:h.settings.start,waypoint:h.settings.waypoint.word,flag:h.settings.target,bestStrokes:{strokes:4,route:[h.settings.start,'saved-word',h.settings.target]}}]}));
 const memory=new Map([[DAILY_KEY,JSON.stringify({version:1,selected:records[ids[0]].date,holes:records})]]),store={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,v)},game=new DailyGame(store,pub);assert.deepEqual(game.data.holes,records);game.save();assert.deepEqual(new DailyGame(store,admin).data.holes,records);
 console.log(`Inviting access batch passed: 21 promotions, three withdrawals, new #532–561, ${hits}/180 forward probes; stable archive and saved progress.`);
+
+// Frozen curation assertions retain their original withdrawal scope.
+function adminHoleOrder(a,p){return historicalAdminOrder(a,p,{includeWithdrawn:true});}

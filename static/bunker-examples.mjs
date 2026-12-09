@@ -1,4 +1,4 @@
-import {bunkerExperimentSettings} from './semantic-bunker.mjs?v=hybrid-arrival-v2';
+import {bunkerExperimentSettings} from './semantic-bunker.mjs?v=unified-pairs-v1';
 /** Hand-picked opt-in examples. Neither original definitions nor public order change. */
 export const BUNKER_EXAMPLE_WORDS=Object.freeze([
  {tee:'spare',dogleg:'dream',flag:'tension',bunker:'sleep'},

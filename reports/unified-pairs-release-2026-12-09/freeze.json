@@ -1,0 +1,229 @@
+{
+  "version": "unified-pairs-release-freeze-v1",
+  "baseline_commit": "1db2378a895fc2e8d67400691a4ed9abcca2b125",
+  "research_pairs": 3968,
+  "master_pairs": 51503,
+  "locks": 308,
+  "holds": 761,
+  "files": {
+    "research.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/bp06-09-demote17-user-adjudications-2026-12-09/catalogue-update.json",
+      "sha256": "aa848c0658d01c85bc97ce5f4bded4bd013d2afc8aaabc2aecc66bdf8d56a5ee"
+    },
+    "master.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/pair-mechanics-removals-2026-12-09/master/catalogue.json",
+      "sha256": "57149007672187afcaa56c1feb91462ca0af5b9068f0f4a74be593ad9f123786"
+    },
+    "historical.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/bp06-09-demote17-user-adjudications-2026-12-09/historical-catalogue-update.json",
+      "sha256": "0201d4491bf829eb69a7d598cd96058db69c0ad1c25e52719453ecacff081477"
+    },
+    "locks.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/pair-grading/editorial-locks.json",
+      "sha256": "df05b20ed35b4986e89cf1f074f5ddb1422aa6c78451fe62c0ae0e744f5451d1"
+    },
+    "holds.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/pair-grading/pilot-pending-editorial-holds.json",
+      "sha256": "6ad9b70207b00fcea26098d4b5eb16616132e84a52103d98ad7e5fdc295606bc"
+    },
+    "research-pointer.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/pair-grading/current-reviewed-catalogue.json",
+      "sha256": "86009b6f9335bfb7c744e82392a1e52c4aee96a7cc23259b4825562000cf06c9"
+    },
+    "master-pointer.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/pair-grading/master-pair-catalogue.json",
+      "sha256": "da5d2824a51117beb50d14fe1e99b79f06378163938cdc33b4217883727cb0e6"
+    },
+    "source-policy.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/pair-grading/new-pair-source-policy.json",
+      "sha256": "0eb001a6ac415ebfce0dfa085b88f84b1d59ccc8925692a7a7a85b5d78ba1e00"
+    },
+    "assistance-tiers.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/pair-mechanics-alignment-2026-12-09/assistance-tiers.json",
+      "sha256": "e2e5c57a2ed1ef32ff83a0c18641ac0a80725fd865294b3642adacf9b8b84db1"
+    },
+    "published-catalogue.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/reviewed-pairs-846-release-2026-12-08/catalogue.json",
+      "sha256": "ac8eabfb1621cc213a5a6ac9e7e2f4d4f46179d0befb58dd16ae9bef0c021196"
+    },
+    "recognition-evidence.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/bp06-09-demote17-user-adjudications-2026-12-09/master/recognition-evidence.json",
+      "sha256": "1f172a807e9c15c6f3c8bc43fa6153b48ae8af3b49c4d6af0c65124eb7133665"
+    },
+    "membership-exclusions.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/pair-grading/pair-membership-exclusions.json",
+      "sha256": "e5403ad6adba8b91df0116f0f68a741ded8ba3ca0566fdaa4df93cc58cab4192"
+    },
+    "user-removals.json": {
+      "source": "/Users/andrew/Documents/Codex/escape velocity/reports/pair-mechanics-removals-2026-12-09/user-decisions.json",
+      "sha256": "d72a21f2f12aa49a0bd8302dc394393f7386731d0079ca48c7fdbe854c834c87"
+    }
+  },
+  "offline_evidence_bindings": {
+    "dataset": {
+      "path": "reports/mwe-human-recognition-2026-12-02/private/pair-candidates.json",
+      "sha256": "14e2c2ada5cdf744fc9243c1dda26cc5bfecb28b3c13a83f3c6a27ffe453c34f"
+    },
+    "research": {
+      "path": "reports/bp06-09-demote17-user-adjudications-2026-12-09/catalogue-update.json",
+      "sha256": "aa848c0658d01c85bc97ce5f4bded4bd013d2afc8aaabc2aecc66bdf8d56a5ee"
+    },
+    "historical": {
+      "path": "reports/bp06-09-demote17-user-adjudications-2026-12-09/historical-catalogue-update.json",
+      "sha256": "0201d4491bf829eb69a7d598cd96058db69c0ad1c25e52719453ecacff081477"
+    },
+    "locks": {
+      "path": "reports/pair-grading/editorial-locks.json",
+      "sha256": "df05b20ed35b4986e89cf1f074f5ddb1422aa6c78451fe62c0ae0e744f5451d1"
+    },
+    "holds": {
+      "path": "reports/pair-grading/pilot-pending-editorial-holds.json",
+      "sha256": "6ad9b70207b00fcea26098d4b5eb16616132e84a52103d98ad7e5fdc295606bc"
+    },
+    "live": {
+      "path": "reports/reviewed-pairs-846-release-2026-12-08/catalogue.json",
+      "sha256": "ac8eabfb1621cc213a5a6ac9e7e2f4d4f46179d0befb58dd16ae9bef0c021196"
+    },
+    "arrival": {
+      "path": "reports/recognised-pair-arrival-release-2026-12-06/membership.json",
+      "sha256": "804c743073f4178504b216a27972ef0219124846de279391e1e1e40fc46978e9"
+    },
+    "runtimeArrival": {
+      "path": "static/arrival-pair-data.mjs",
+      "sha256": "66befa8c5e29d43692d47d62ddeb53a4c7c55f9857be0bd9961318859fbfdbe2"
+    },
+    "contact": {
+      "path": "static/contact-pair-table.mjs",
+      "sha256": "543a1178a8d7d019175ca9bf1363f8cb4a0b18b54aa464a0a6abfb896ebb9cc4"
+    },
+    "contactSelection": {
+      "path": "reports/contact-pairs-v2/selection.json",
+      "sha256": "f2f05c0022aad8a81772bb7caff695525580b0b33674303b278561da9103fe1d"
+    },
+    "supplement": {
+      "path": "reports/contact-pairs-v3/selection.json",
+      "sha256": "f539d40a408ca30b061d2d6179fba301954c93c9ac586f1ce9f84cd5ce62d198"
+    },
+    "runtimeSupplement": {
+      "path": "static/contact-recognized-pairs.mjs",
+      "sha256": "4f10118fd129b2fd2393b898a62e0b4dbe81cb4ab4584ae6e289bf2b38242c3e"
+    },
+    "words": {
+      "path": "static/model/words-1190ab2354a10ee4.json",
+      "sha256": "1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c"
+    },
+    "supplementApprovals": {
+      "path": "reports/word-centred-modern-associations-2026-11-28/user-review.json",
+      "sha256": "e2840106ab0144492dce74f3ea67027f832e05765d9ecfcf7ac59005dc093cce"
+    },
+    "model": {
+      "path": "static/model/config.json",
+      "sha256": "ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628"
+    },
+    "researchPointer": {
+      "path": "reports/pair-grading/current-reviewed-catalogue.json",
+      "sha256": "86009b6f9335bfb7c744e82392a1e52c4aee96a7cc23259b4825562000cf06c9"
+    },
+    "sourcePolicy": {
+      "path": "reports/pair-grading/new-pair-source-policy.json",
+      "sha256": "0eb001a6ac415ebfce0dfa085b88f84b1d59ccc8925692a7a7a85b5d78ba1e00"
+    },
+    "futureProcess": {
+      "path": "reports/pair-grading/future-process-config.json",
+      "sha256": "e298bbbcb79ca1a2b1a4e59cffff249019b428244caad0ada1feca7ad4bc5913"
+    },
+    "decisions": {
+      "path": "reports/recognised-pair-unification-2026-12-09/master/decisions.json",
+      "sha256": "ba3c7d0614f5e5e9d1903ee19be1638ca4e0af045a5d8ebeed74e71ebca3d565"
+    },
+    "foundationDecisions": {
+      "path": "reports/recognised-pair-unification-2026-12-09/decisions.json",
+      "sha256": "a32f0f7e650d036f20502be40e8173d39b4933244fc37a5b944509a1541062a2"
+    },
+    "recognition": {
+      "path": "reports/mwe-human-recognition-2026-12-02/private/expression-index.json",
+      "sha256": "fe4644cee61a925af1cc1c0a87220d5a1c312e61b8240cff3922403a7fb244b1"
+    },
+    "recognitionProvenance": {
+      "path": "reports/mwe-human-recognition-2026-12-02/source-manifest.json",
+      "sha256": "6f7e2ac8e4facdfc776eb5d45de29cee120bdc6cd365f4dfaa79c4f9284d5a5a"
+    },
+    "contactLexicons": {
+      "path": "reports/contact-live/lexicon-sources.json",
+      "sha256": "fdf352cbe1989c0a8238147c8f828d2ea032c28d558c3c51322e845e6c77dd32"
+    },
+    "additionalEvidence": {
+      "path": "reports/additional-contact-pairs/candidates.json",
+      "sha256": "9e532800c324b8f7a920ce6fa253117708c1a87680f9e5b6f66657f7b6b51a11"
+    },
+    "contactAdditionReviews": {
+      "path": "reports/additional-contact-pairs/final-packet/qualified-additions.json",
+      "sha256": "101c0923943f9beab66e8a4e99f357e3480f16a3bffb06c3b85b56bba411f344"
+    },
+    "pairJudgments": {
+      "path": "reports/additional-contact-pairs/editorial-pairs.json",
+      "sha256": "d6bec0d1cda58562ab415ff4b16d31750e1e2b0aa1bae186c2d5f2e2bbb0a7cd"
+    },
+    "swow": {
+      "path": "reports/cleverness-data-size-2026-12-05/data/manifest.json",
+      "sha256": "434094020995ee3c0f4d7f5984bc48dae7cae594357b04025213da0963796463"
+    },
+    "supplementReservation": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP01/private/reservation.json",
+      "sha256": "6c07d5973b5cd4d7004aa216508a43bfd5ab0311fb83db751b12bd3e20cdc189"
+    },
+    "supplementPack": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP01/manifest.json",
+      "sha256": "186d902062d8daf4abaab446b2e428e31574128ad40c297334f61ee6273dc483"
+    },
+    "reservation_UP01": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP01/private/reservation.json",
+      "sha256": "6c07d5973b5cd4d7004aa216508a43bfd5ab0311fb83db751b12bd3e20cdc189"
+    },
+    "reservation_UP02": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP02/private/reservation.json",
+      "sha256": "d950391cf21e1b10a1937f4507b7f9bd9674fcb4f7ce54fde49a61dd86c9ab3a"
+    },
+    "reservation_UP03": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP03/private/reservation.json",
+      "sha256": "76ccb0272e83f6630a30c2daf49e6fed31b81fc54d7b7785e4ee22d60cc54182"
+    },
+    "reservation_UP04": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP04/private/reservation.json",
+      "sha256": "cd9e4d1f5d4ec48763ea8ae0c157079a26949df8e9c976d7f828f7b7e78c68f6"
+    },
+    "reservation_UP05": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP05/private/reservation.json",
+      "sha256": "ddd4ccf60b8e20fd3407032fed905a2fd72dfe80a563c6ea300b632dc20cf1ab"
+    },
+    "reservation_UP06": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP06/private/reservation.json",
+      "sha256": "f87656432db149221f58bea30031c26e9f653361d72e5aa08ed787d3916a2ab9"
+    },
+    "reservation_UP07": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP07/private/reservation.json",
+      "sha256": "fcb5d76b3ee122853ef7e76d231f12383855ba6795ac3c24457e6828f32f0c58"
+    },
+    "reservation_UP08": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP08/private/reservation.json",
+      "sha256": "0c545a6233dd2f07519489b193678401e33ac1273801abd7919258d62a44d115"
+    },
+    "reservation_UP09": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP09/private/reservation.json",
+      "sha256": "8e9c7016f61d09d58ca57db2bffdcfa6366828824c2334eeb74391fa545f627e"
+    },
+    "reservation_UP10": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP10/private/reservation.json",
+      "sha256": "43b63203012ea1b82d363249f312a88d93e0bf669870a2d118ba303fd26e1a11"
+    },
+    "reservation_UP11": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/UP11/private/reservation.json",
+      "sha256": "82db3408e52e9c9959e4b7326df8599a3604e20813e83c3e56982f2e1d38c469"
+    },
+    "supplementRun": {
+      "path": "reports/recognised-pair-unification-2026-12-09/grading/run-config.json",
+      "sha256": "0cf3b20c0b2e1f0f743dfa70bd7e78c65cfc8279d397cdc2ea489a300fc053cd"
+    }
+  },
+  "scope": "One frozen source, basic membership for in-scope master pairs and grade4/5 larger assistance; original raw evidence remains intact in source repository. No grading or deployment."
+}

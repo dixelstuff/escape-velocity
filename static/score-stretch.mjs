@@ -1,4 +1,4 @@
-import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=finishing-role82-v1';
+import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=unified-pairs-v1';
 /** Historical monotone cubic Hermite display scale: fixes 0, 70, 100; slope 2 at 70. */
 export function stretchScore(score){
  const s=Math.max(0,Math.min(100,score));

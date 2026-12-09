@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';import fs from 'node:fs';import crypto from 'node:crypto';
-import {dailyManifest as archive} from '../static/daily-manifest.mjs';import {adminHoleOrder} from '../static/admin-hole-order.mjs';
+import {dailyManifest as archive} from '../static/daily-manifest.mjs';import {adminHoleOrder as historicalAdminOrder} from '../static/admin-hole-order.mjs';
 import {DailyGame,DAILY_KEY} from '../static/daily-game.mjs';import {holeNumber} from '../static/daily-ui.mjs';import {Game,waypointLegAccess} from '../static/engine.mjs';import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';import {requirePlayableWord} from '../static/playable-vocabulary.mjs';
 const dir='reports/rich-associations-thirty/',read=n=>JSON.parse(fs.readFileSync(dir+n)),v=read('validation.json'),checks=read('opening-checks.json'),ps=read('proposals.json'),{e}=loadResearchModel();
 const publicCollection={version:1,view:'rich-associations-thirty-v1',entryHoleId:v.holes[0].id,holes:[...v.holes,...v.retainedPublicIds.map(id=>archive.holes.find(h=>h.id===id))]};
@@ -19,3 +19,6 @@ const old=publicCollection.holes[30],record={id:old.id,date:old.date,tee:old.set
 const map=new Map([[DAILY_KEY,JSON.stringify({version:1,selected:old.date,holes:{[old.id]:record}})]]),storage={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)};
 const game=new DailyGame(storage,publicCollection);assert.deepEqual(game.current(),record);assert.equal(holeNumber(game,old),'#31');assert.equal(game.stats().completed,0);
 console.log(`Rich associations passed: 30 new triples, ${advances} legal forward openings from 300 ordinary probes, direct-leg checks, stable archive, new batch first and earlier twenty/progress retained. No complete-route search.`);
+
+// Frozen curation assertions retain their original withdrawal scope.
+function adminHoleOrder(a,p){return historicalAdminOrder(a,p,{includeWithdrawn:true});}

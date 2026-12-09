@@ -1,0 +1,20 @@
+{
+  "version": "pair-membership-exclusions-v1",
+  "pairs": {
+    "pitch|seat": {
+      "words": [
+        "pitch",
+        "seat"
+      ],
+      "decision": "REMOVE SEAT PITCH from pairs entirely",
+      "permanent": true,
+      "exclude_from_membership": true,
+      "exclude_from_new_grading": true,
+      "exclude_from_controls": true,
+      "exclude_from_repeats": true,
+      "grade_assigned": null,
+      "source": "reports/pair-mechanics-removals-2026-12-09/user-decisions.json",
+      "source_sha256": "d72a21f2f12aa49a0bd8302dc394393f7386731d0079ca48c7fdbe854c834c87"
+    }
+  }
+}

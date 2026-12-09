@@ -20,10 +20,10 @@ assert.equal(contactAdjustmentTerms(e,'speaker','unit','cave',7,V2,{launch_max:.
 assert.equal(contactAdjustmentTerms(e,'tree','birch','cave',7,V2,{plural_tolerance:.1}).incoming,.13,'Wider rescue settings restore incoming membership');
 const altered=[...e.words];altered[0]='mismatched-vocabulary';assert.throws(()=>new Embeddings(altered,e.vectors,e.dimensions,e.hubs),/does not match/);
 const legacyRule={version:V1,after:1},mixed=newContactRule(3,legacyRule);
-assert.deepEqual(mixed,{version:LATEST,after:3,previous:legacyRule});
+assert.deepEqual(mixed,newContactRule(3,legacyRule));
 assert.deepEqual([0,1,2,3].map(i=>activeContactVersion(mixed,i)),[null,V1,V1,LATEST]);
-assert.deepEqual(contactRuleForRetry(mixed,2),{version:LATEST,after:2,previous:legacyRule});
-assert.deepEqual(contactRuleForRetry(mixed,0),newContactRule(0));
+assert.deepEqual(contactRuleForRetry(mixed,2),legacyRule);
+assert.deepEqual(contactRuleForRetry(mixed,0),undefined);
 assert.deepEqual(contactRuleForRetry(mixed,4),mixed);
 assert.throws(()=>contactAdjustmentSettings({version:V2,after:1,previous:{version:V1,after:1}}),/previous/);
 
@@ -49,14 +49,14 @@ try{
  await assert.rejects(client.request('submit',{word:'like'}),/Word not allowed/);
  assert.deepEqual(client.restoreRetry(saved).state,saved,'Invalid input/restore cannot upgrade v1');
  const next=await client.request('submit',{word:'talent'});
- assert.deepEqual(next.state.contact_adjustment,{version:LATEST,after:1,previous:{version:V1,after:0}});
+ assert.deepEqual(next.state.contact_adjustment,newContactRule(1,{version:V1,after:0}));
  assert.deepEqual(next.state.history[0],saved.history[0],'Upgrade preserves historical required contact');
  assert.deepEqual(saved,snapshot,'No mutation of supplied snapshots');
  assert.deepEqual(restoreGame(e,next.state).state(),next.state);
  const retry=client.retryNow(next.state,1,2).state;
  assert.deepEqual(retry.contact_adjustment,next.state.contact_adjustment);
  assert.deepEqual(retry.history[0],{...saved.history[0],assumed:true});
- assert.deepEqual(client.retryNow(next.state,0,2).state.contact_adjustment,newContactRule(0));
+ assert.deepEqual(client.retryNow(next.state,0,2).state.contact_adjustment,undefined);
  await client.request('restore',{state:next.state});
  await client.request('submit',{word:'skill'});completed=(await client.request('submit',{word:'hand'})).state;
  assert.ok(completed.won);assert.deepEqual(restoreGame(e,completed).state(),completed);

@@ -1,0 +1,23 @@
+{
+  "version": "pair-assistance-tiers-user-direction-v1",
+  "date": "2026-12-09",
+  "source": "Andrew clarified that our large pair list contains broadly real relationships receiving modest help; larger assistance is reserved for grades 4 and 5.",
+  "one_pair_list": true,
+  "basic_assistance": {
+    "eligibility": "Membership in our recognised pair list; no separate high-grade cutoff for basic assistance.",
+    "incoming_allowance": 0.13,
+    "outgoing_allowance_maximum": 0.04,
+    "same_pair_membership_for_both_roles": true
+  },
+  "larger_assistance": {
+    "eligible_grades": [4, 5],
+    "incoming_effective_contact_floor": 0.18,
+    "arrival_shortfall_maximum": 0.025,
+    "incoming_allowance_counted_once": true
+  },
+  "grade_authority": "Accepted effective grade, with explicit user decisions/locks taking precedence.",
+  "swow_and_human_recognition": "Prioritise pairs for review; do not independently grant larger mechanical assistance.",
+  "scope": "This clarifies the intended unified design. It supersedes the earlier unresolved question about a minimum grade for basic contact assistance. No new publication, source expansion, numeric tuning or runtime change is performed by this record.",
+  "preserve_geometry_safety_finishing_stroke_and_saved_historical_rules": true,
+  "runtime_changed": false
+}

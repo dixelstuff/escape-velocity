@@ -1,4 +1,4 @@
-import {spellingIdentity} from './spelling-equivalence.mjs?v=vocabulary-expansion-v1';
+import {spellingIdentity} from './spelling-equivalence.mjs?v=unified-pairs-v1';
 /** Retire from play and visible stats, retaining original definitions and saved history. */
 export const retiredHoleWords=[
  ['avocado','bravado','embargo'],

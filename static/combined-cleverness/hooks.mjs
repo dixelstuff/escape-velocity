@@ -1,4 +1,4 @@
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=combined-cleverness-v1';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=unified-pairs-v1';
 let mode='baseline',roles=new Map(),expressions={},roleContext={};const clip=x=>Math.max(0,Math.min(1,x)),selectionAudit=[];
 const assert={ok(value,message){if(!value)throw Error(message??'Candidate invariant');}};
 function stageBundle(stages,c,p,ranked,peak,support,weights,original){

@@ -1,5 +1,5 @@
 /** Approved selective clean migration. Never run against real storage in tests. */
-import {HYBRID_POLICY_VERSION,hybridSettings} from './hybrid-arrival-policy.mjs?v=gentle-flag-contact-v1';
+import {HYBRID_POLICY_VERSION,hybridSettings} from './hybrid-arrival-policy.mjs?v=unified-pairs-v1';
 const DAILY='word-golf.personal-daily.v1',LOG='escape-velocity.flight-log.v1',DAILY_BACKUP='word-golf.personal-daily.reset-backup.v1',LOG_BACKUP='escape-velocity.flight-log.reset-backup.v1';
 const ordinary=s=>!!s?.waypoint&&!s.semantic_bunker&&!s.bunker_experiment&&!s.headwind&&!s.word_model;
 export async function cleanHybridRecords(dailyData,logData,definitions,replay,{certifyCustom}={}){

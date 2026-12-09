@@ -1,8 +1,8 @@
-import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=reviewed846-v4';
-import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=reviewed846-v4';
-import {research} from './hooks.mjs?v=combined-cleverness-v1';
-import {infer} from './inference.mjs?v=combined-cleverness-v1';
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=combined-cleverness-v1';
+import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=unified-pairs-v1';
+import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=unified-pairs-v1';
+import {research} from './hooks.mjs?v=unified-pairs-v1';
+import {infer} from './inference.mjs?v=unified-pairs-v1';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=unified-pairs-v1';
 const clip=x=>Math.max(0,Math.min(1,x)),mean=values=>values.reduce((a,b)=>a+b,0)/values.length;
 let queue=Promise.resolve();
 function oldHead(model,features,anchors,L,ceiling){

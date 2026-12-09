@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';import fs from 'node:fs';import crypto from 'node:crypto';
 import {dailyManifest as currentPublic} from '../static/public-manifest.mjs';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
-import {adminHoleOrder} from '../static/admin-hole-order.mjs';
+import {adminHoleOrder as historicalAdminOrder} from '../static/admin-hole-order.mjs';
 import {certifiedDefinition} from '../static/hybrid-arrival-collection.mjs';
 import {scoreVersionFor} from '../static/active-cleverness.mjs';
 import {DailyGame,DAILY_KEY} from '../static/daily-game.mjs';
@@ -31,3 +31,6 @@ const data={version:1,selected:map.get(c.promotedIds[0]).date,holes:records,cust
 const game=new DailyGame(store,pub);assert.deepEqual(game.data.holes,records);assert.deepEqual(game.data.customHoles,data.customHoles);game.save();assert.deepEqual(new DailyGame(store,admin).data.holes,records);assert.deepEqual(new DailyGame(store,admin).data.customHoles,data.customHoles);
 assert.match(fs.readFileSync('static/index.html','utf8'),/app\.js\?v=[a-z0-9-]+/);assert.ok(fs.readFileSync('static/app.js','utf8').includes('public-manifest.mjs?v='));
 console.log('Completed December batch curation passed: 18 top-240 promotions, 8 public withdrawals, 4 retained later, exact definitions/thresholds/archive, historical proof and isolated progress preservation.');
+
+// Frozen curation assertions retain their original withdrawal scope.
+function adminHoleOrder(a,p){return historicalAdminOrder(a,p,{includeWithdrawn:true});}

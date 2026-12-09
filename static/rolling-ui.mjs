@@ -1,6 +1,6 @@
-import {openCourseDialog} from './course-dialog.mjs?v=golf-v189';
-import {holeBest,usedAttempts,endedAttempts,addDays,publicationDays,arrivalsPerDay} from './rolling-course.mjs?v=golf-v189';
-import {scoreText,resultText} from './course-round.mjs?v=golf-v189';
+import {openCourseDialog} from './course-dialog.mjs?v=unified-pairs-v1';
+import {holeBest,usedAttempts,endedAttempts,addDays,publicationDays,arrivalsPerDay} from './rolling-course.mjs?v=unified-pairs-v1';
+import {scoreText,resultText} from './course-round.mjs?v=unified-pairs-v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function mountRollingUI(rounds,{simulation,onDaily,onPractice,onNext,onSubmit,onView,onLocked}){
  const $=id=>document.getElementById(id);

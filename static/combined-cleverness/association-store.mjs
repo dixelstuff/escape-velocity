@@ -1,4 +1,4 @@
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=combined-cleverness-v1';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=unified-pairs-v1';
 const digest=async data=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',data))].map(n=>n.toString(16).padStart(2,'0')).join('');
 const zero={flags:0,outmass:0,inmass:0,out:[],incoming:[]};
 function overlap(a,b){let i=0,j=0,sum=0;while(i<a.length&&j<b.length){if(a.ids[i]<b.ids[j])i++;else if(a.ids[i]>b.ids[j])j++;else{sum+=(a.weights[i++]/a.scale)*(b.weights[j++]/b.scale);}}return sum;}

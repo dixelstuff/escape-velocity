@@ -1,4 +1,4 @@
-import {restartSettings} from './startup.mjs?v=hybrid-arrival-v2';
+import {restartSettings} from './startup.mjs?v=unified-pairs-v1';
 export const savedHoleKey=h=>[h.start,h.waypoint?.word??'',h.final_target??h.target].join('|');
 /** Recover custom layouts from scorecards while preserving them across log resets. */
 export function collectSavedHoles(stored,journeys,puzzles,retired=[]){

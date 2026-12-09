@@ -1,22 +1,31 @@
-/** Frozen mechanics view. No SWOW, dictionary or scoring resources are loaded. */
-import {ARRIVAL_PAIR_DATA as data} from './arrival-pair-data.mjs?v=pair-arrival-v1';
-import {spellingIdentity} from './spelling-equivalence.mjs?v=vocabulary-expansion-v1';
-export const ARRIVAL_VERSION=data.version;
-export const ARRIVAL_DATA_ID=data.id;
+/** Versioned arrival permissions; older tables and saved boundaries remain frozen. */
+import {ARRIVAL_PAIR_DATA as legacy} from './arrival-pair-data.mjs?v=unified-pairs-v1';
+import {spellingIdentity} from './spelling-equivalence.mjs?v=unified-pairs-v1';
+import {UNIFIED_PAIR_ID,unifiedArrivalGrade} from './unified-pairs.mjs?v=unified-pairs-v1';
+export const LEGACY_ARRIVAL_VERSION=legacy.version;
+export const LEGACY_ARRIVAL_DATA_ID=legacy.id;
+export const ARRIVAL_VERSION='graded-recognised-arrival-v2';
+export const ARRIVAL_DATA_ID=UNIFIED_PAIR_ID;
 export const ARRIVAL_ALLOWANCE=.025;
-const membership=new Map(data.pairs);
-export const arrivalPair=(a,b)=>membership.get([a,b].map(spellingIdentity).sort().join('|'))??null;
+const membership=new Map(legacy.pairs),versions=[LEGACY_ARRIVAL_VERSION,ARRIVAL_VERSION];
+export const arrivalPair=(a,b,version=ARRIVAL_VERSION)=>version===LEGACY_ARRIVAL_VERSION?membership.get([a,b].map(spellingIdentity).sort().join('|'))??null:unifiedArrivalGrade(a,b);
 export function arrivalSettings(value){
  if(value==null||value===false)return null;
- if(value.version!==ARRIVAL_VERSION||value.data!==ARRIVAL_DATA_ID||value.allowance!==ARRIVAL_ALLOWANCE||!Number.isInteger(value.after)||value.after<0)throw Error('Unknown recognised-pair arrival rule/data.');
- return {version:ARRIVAL_VERSION,data:ARRIVAL_DATA_ID,allowance:ARRIVAL_ALLOWANCE,after:value.after};
+ const data=value.version===LEGACY_ARRIVAL_VERSION?LEGACY_ARRIVAL_DATA_ID:value.version===ARRIVAL_VERSION?ARRIVAL_DATA_ID:null;
+ if(data===null||value.data!==data||value.allowance!==ARRIVAL_ALLOWANCE||!Number.isInteger(value.after)||value.after<0)throw Error('Unknown recognised-pair arrival rule/data.');
+ const result={version:value.version,data,allowance:ARRIVAL_ALLOWANCE,after:value.after};
+ if(value.previous!=null){const p=arrivalSettings(value.previous);if(versions.indexOf(p.version)>=versions.indexOf(value.version)||p.after>=value.after)throw Error('Invalid previous arrival rule.');result.previous=p;}
+ return result;
 }
-export const newArrivalRule=after=>arrivalSettings({version:ARRIVAL_VERSION,data:ARRIVAL_DATA_ID,allowance:ARRIVAL_ALLOWANCE,after});
-export const arrivalRuleForRetry=(rule,through)=>rule&&rule.after<=through?arrivalSettings(rule):newArrivalRule(through);
+export function newArrivalRule(after,previous=null){
+ let old=arrivalSettings(previous);if(old?.version===ARRIVAL_VERSION&&old.after<=after)return old;
+ while(old&&old.after>=after)old=old.previous;
+ return arrivalSettings({version:ARRIVAL_VERSION,data:ARRIVAL_DATA_ID,allowance:ARRIVAL_ALLOWANCE,after,...(old?{previous:old}:{})});
+}
+export function arrivalRuleForRetry(rule,through){let old=arrivalSettings(rule);while(old&&old.after>through)old=old.previous;return old??null;}
+export function activeArrivalRule(rule,through){if(!rule)return null;return through>=rule.after?rule:activeArrivalRule(rule.previous,through);}
 export function arrivalEvidence(rule,through,word,target,raw,boundary,kind){
- if(!rule||through<rule.after||!arrivalPair(word,target))return null;
- const gap=boundary-raw;
- // Only floating-point roundoff is tolerated, never an extra gameplay margin.
- if(!(gap>1e-7&&gap<=rule.allowance+Number.EPSILON*8))return null;
- return {version:rule.version,data:rule.data,allowance:rule.allowance,kind,word,target,grade:arrivalPair(word,target),raw,boundary,gap};
+ const active=activeArrivalRule(rule,through),grade=active&&arrivalPair(word,target,active.version);if(!active||!grade)return null;
+ const gap=boundary-raw;if(!(gap>1e-7&&gap<=ARRIVAL_ALLOWANCE+Number.EPSILON*8))return null;
+ return {version:active.version,data:active.data,allowance:ARRIVAL_ALLOWANCE,kind,word,target,grade,raw,boundary,gap};
 }

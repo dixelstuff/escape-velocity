@@ -34,3 +34,16 @@ The policy is `frequency-phrases-v1`. Its settings and migration boundary are sa
 `reports/contact-live/lexicon-sources.json` preserves the extracted source headwords and archive hashes; `data-manifest.json` preserves build statistics and hashes. These extracts were made uniformly across the existing game vocabulary, without selecting phrases from player routes or desired test outcomes. The historical played-shot comparison finds no additional outcome changes from the two supplementary phrase sources in the available sample. They add coverage for future words, not a claimed measured improvement in player enjoyment.
 
 The runtime does not consult these websites. Lookup data is local and loaded with the engine; indexed binary search and word maps provide synchronous per-shot access. Source attribution here applies to the data; gameplay/scoring code is separate.
+
+## Unified recognised-pair release (9 December 2026)
+
+New standard exploration uses `frequency-phrases-v4`. Its generated membership is
+`unified-pair-data.mjs`, shared with `graded-recognised-arrival-v2` and the v5
+Cleverness promotion catalogue. Basic contact uses the same unordered membership
+in both roles; the existing larger contact/arrival assistance requires eligible
+effective grades4/5. Explicit user grades/locks win; unresolved holds and existing
+name/unstated-word exclusions remain withheld from larger help. SEAT–PITCH is
+explicitly excluded from current membership. Numerical allowances, vector geometry,
+safety and finishing rules are unchanged. The earlier v1/v2/v3 data described
+above stays frozen for saved histories. Full source bindings and checks:
+`reports/unified-pairs-release-2026-12-09/README.md`.
