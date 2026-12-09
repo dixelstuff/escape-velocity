@@ -1,0 +1,22 @@
+[
+  {
+    "command": "node tests/test_authoring_directions.mjs",
+    "exit": 0,
+    "seconds": 1.01
+  },
+  {
+    "command": "node tests/test_authoring_direct_legs.mjs",
+    "exit": 0,
+    "seconds": 0.75
+  },
+  {
+    "command": "node tests/test_authoring_colours.mjs",
+    "exit": 0,
+    "seconds": 0.31
+  },
+  {
+    "command": "node tests/test_authoring_checks.mjs",
+    "exit": 0,
+    "seconds": 3.77
+  }
+]

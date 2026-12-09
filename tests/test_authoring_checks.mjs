@@ -5,12 +5,12 @@ import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
 import {evaluateHybridArrival} from '../static/hybrid-arrival-evaluator.mjs';
 import {loadResearchModel,researchSettings} from '../scripts/cleverness-research-utils.mjs';
 import {authoringSettings,fullGameLegAccess,boundedOpeningChecks as currentBoundedOpeningChecks,checkAuthoringHole,authoringBinding,receiptIsCurrent,WATCH_WORDS} from '../scripts/authoring-checks.mjs';
-const boundedOpeningChecks=(e,s,ideas)=>currentBoundedOpeningChecks(e,s,ideas,{colourChecks:false});
+const boundedOpeningChecks=(e,s,ideas)=>currentBoundedOpeningChecks(e,s,ideas,{colourChecks:false,directionChecks:false});
 const {e}=loadResearchModel(),read=f=>JSON.parse(fs.readFileSync('reports/december-six-thirty/'+f)),ideas=read('tee-ideas.json'),holes=read('validation.json').holes;
 const settings=tee=>authoringSettings(holes.find(h=>h.settings.start===tee).settings);
 const mutation=process.env.AUTHORING_MUTATION;
 // Historical fixtures explicitly bypass only duplicate rejection; all mechanics run.
-const fixtureOptions={existingTriples:[],colourChecks:false};
+const fixtureOptions={existingTriples:[],colourChecks:false,directionChecks:false};
 // Independent oracle: direct Game construction and events, no validator involved.
 const money=settings('money'),mg=new Game(e,money.start,money.target,money.threshold,money),me=mg.submit('box');
 assert.equal(me.success,true);assert.equal(me.waypoint_reached,true);assert.equal(mg.won,false);

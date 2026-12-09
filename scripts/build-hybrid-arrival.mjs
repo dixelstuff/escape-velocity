@@ -4,6 +4,10 @@ import {loadResearchModel} from './cleverness-research-utils.mjs';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
 import {evaluateHybridArrival} from '../static/hybrid-arrival-evaluator.mjs';
 import {PAIR_HYBRID_POLICY_VERSION as HYBRID_POLICY_VERSION,pairHybridSettings as hybridSettings} from '../static/hybrid-arrival-policy.mjs';
+// The documented public check uses complete current-rule certification once the
+// unified policy is released. Preserve the older additive check below for its
+// historical policy; do not relabel or rebuild its frozen input bindings.
+if(process.argv.includes('--check')&&HYBRID_POLICY_VERSION==='hybrid-arrival-policy-v3-unified-pairs'){await import('./check-unified-pairs-release.mjs');process.exit(0);}
 // Retained v1 holes keep their exact thresholds; validate their additive v2 proof.
 if(process.argv.includes('--check')){const {hybridCatalogue}=await import('../static/hybrid-arrival-catalogue.mjs');if(hybridCatalogue.version==='hybrid-arrival-policy-v1'){await import('./verify-arrival-release.mjs');process.exit(0);}}
 const check=process.argv.includes('--check'),dir='reports/hybrid-arrival-release/',read=f=>JSON.parse(fs.readFileSync(dir+f)),sha=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
