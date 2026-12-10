@@ -4,6 +4,7 @@ import {mergeDailyRecords} from './play-record-merge.mjs?v=unified-pairs-v1';
 import {isRetiredHole} from './hole-retirement.mjs?v=unified-pairs-v1';
 import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=unified-pairs-v1';
 import {scoreVersionFor} from './active-cleverness.mjs?v=unified-pairs-v1';
+import {hasActiveHoleSelection,isActiveHole} from './hole-selection-policy.mjs?v=selection-cleanup-v1';
 /** Personal daily archive. No attempt budgets, submission state or scoring formulas. */
 export const DAILY_KEY='word-golf.personal-daily.v1';
 export const dayUTC=(date=new Date())=>date.toISOString().slice(0,10);
@@ -32,11 +33,11 @@ export class DailyGame{
   if(this.unreadable)return;
   try{const raw=this.storage?.getItem(DAILY_KEY);if(raw&&raw!==this.savedRaw){this.data=mergeDailyRecords(JSON.parse(raw),this.data);this.savedRaw=raw;}}catch{}
  }
- published(){return this.manifest.holes.filter(h=>h.date<=this.today()&&!isRetiredHole(h));}
- available(){return this.manifest.holes.concat(this.manifest.includeCustom===false?[]:this.data.customHoles??[]).filter(h=>!isRetiredHole(h));}
+ published(){return this.manifest.holes.filter(h=>h.date<=this.today()&&!isRetiredHole(h)&&(!hasActiveHoleSelection(this.manifest)||isActiveHole(h)));}
+ available(){const active=hasActiveHoleSelection(this.manifest);return this.manifest.holes.concat(active||this.manifest.includeCustom===false?[]:this.data.customHoles??[]).filter(h=>!isRetiredHole(h)&&(!active||isActiveHole(h)));}
  visibleRecords(){const ids=this.manifest.scopeToManifest?new Set(this.available().map(h=>h.id)):null;return Object.values(this.data.holes).filter(h=>!h.id.startsWith('custom-bunker-')&&!isRetiredHole(h)&&(!ids||ids.has(h.id)));}
  definition(day){return this.available().find(h=>h.date===day);}
- addCustom(settings){if(this.manifest.hybridPolicy&&settings.waypoint&&!settings.semantic_bunker&&!settings.bunker_experiment&&!validHybridCertificate(settings.hybrid_certificate,settings))throw Error('This hole needs a passing hybrid finishing check.');if(isRetiredHole(settings))throw Error('This hole has been retired. Choose a different combination.');const key=settings.bunker_experiment?bunkerExperimentId(settings):'custom-'+[settings.start,settings.waypoint.word,settings.target].map(encodeURIComponent).join('~');this.data.customHoles??=[];let def=this.data.customHoles.find(h=>h.id===key);if(!def){def={id:key,date:key,custom:true,settings:{...settings,par:5,continuous_play:true,golden_paths:[]}};this.data.customHoles.push(def);this.save();}return def;}
+ addCustom(settings){if(hasActiveHoleSelection(this.manifest))throw Error('Custom holes are no longer available.');if(this.manifest.hybridPolicy&&settings.waypoint&&!settings.semantic_bunker&&!settings.bunker_experiment&&!validHybridCertificate(settings.hybrid_certificate,settings))throw Error('This hole needs a passing hybrid finishing check.');if(isRetiredHole(settings))throw Error('This hole has been retired. Choose a different combination.');const key=settings.bunker_experiment?bunkerExperimentId(settings):'custom-'+[settings.start,settings.waypoint.word,settings.target].map(encodeURIComponent).join('~');this.data.customHoles??=[];let def=this.data.customHoles.find(h=>h.id===key);if(!def){def={id:key,date:key,custom:true,settings:{...settings,par:5,continuous_play:true,golden_paths:[]}};this.data.customHoles.push(def);this.save();}return def;}
  latest(){return this.manifest.entryHoleId?this.available().find(h=>h.id===this.manifest.entryHoleId):this.published().at(-1);}
  selected(){return this.definition(this.data.selected)??this.latest();}
  save(){try{if(!this.storage||this.unreadable)throw Error();const raw=this.storage.getItem(DAILY_KEY);if(raw)this.data=mergeDailyRecords(JSON.parse(raw),this.data);const encoded=JSON.stringify(this.data);this.storage.setItem(DAILY_KEY,encoded);this.savedRaw=encoded;this.warning='';this.saveError='';}catch(error){this.saveError=error.name+': '+error.message;this.warning=error.code==='STALE_PLAY_BATCH'?error.message:error.name==='QuotaExceededError'?'Device storage is full. Export your play data before closing this page.':'Progress could not be saved on this device. Export your play data before closing this page.';}}

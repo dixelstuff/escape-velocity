@@ -1,7 +1,10 @@
 import {excludedFromHoleSelection} from './hole-selection-exclusions.mjs?v=unified-pairs-v1';
+import {hasActiveHoleSelection,activeHoleSelection} from './hole-selection-policy.mjs?v=selection-cleanup-v1';
 /** Keep the current public playtest first without changing permanent archive identity. */
 import {certifiedDefinition} from './hybrid-arrival-collection.mjs?v=december-eleven-thirty-v1';
 export function adminHoleOrder(archive,publicCollection,{includeWithdrawn=false}={}){
+ // The archive remains a reference library, never an extra active-selection cohort.
+ if(hasActiveHoleSelection(publicCollection))return activeHoleSelection(publicCollection);
  if(publicCollection.hybridPolicy&&!includeWithdrawn){archive={...archive,holes:archive.holes.filter(h=>!excludedFromHoleSelection(h))};publicCollection={...publicCollection,holes:publicCollection.holes.filter(h=>!excludedFromHoleSelection(h))};}
  const first=new Set(publicCollection.holes.map(h=>h.id));
  if(publicCollection.hybridPolicy){const rest=archive.holes.filter(h=>!first.has(h.id)).map(certifiedDefinition).filter(Boolean);return {...archive,hybridPolicy:publicCollection.hybridPolicy,entryHoleId:publicCollection.entryHoleId,holes:[...publicCollection.holes,...rest]};}

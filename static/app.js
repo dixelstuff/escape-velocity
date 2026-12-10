@@ -1,3 +1,4 @@
+import {activeHoleSelection,usesStandardSelection,hasActiveHoleSelection} from './hole-selection-policy.mjs?v=selection-cleanup-v1';
 import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=unified-pairs-v1';
 import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=unified-pairs-v1';
 import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=december-eleven-thirty-v1';
@@ -18,10 +19,10 @@ import {animateLabelBody} from './label-motion.mjs?v=unified-pairs-v1';
 import {openPlayArchive} from './play-archive.mjs?v=unified-pairs-v1';
 import {featuredRoutes} from './best-route-selection.mjs?v=unified-pairs-v1';
 import {PersonalPlayStorage,PERSONAL_BATCH_KEY,personalPlayExport} from './personal-play-storage.mjs?v=unified-pairs-v1';
-import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=unified-pairs-v1';
-import {DailyGame,golfResult} from './daily-game.mjs?v=unified-pairs-v1';
+import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=selection-cleanup-v1';
+import {DailyGame,golfResult} from './daily-game.mjs?v=selection-cleanup-v1';
 import {isNewBestFinish} from './new-best-finish.mjs?v=unified-pairs-v1';
-import {mountDailyUI} from './daily-ui.mjs?v=unified-pairs-v1';
+import {mountDailyUI} from './daily-ui.mjs?v=selection-cleanup-v1';
 import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=unified-pairs-v1';
 import {completedPlaytests} from './cleverness-playtest-data.mjs?v=unified-pairs-v1';
 import {openCourseDialog} from './course-dialog.mjs?v=unified-pairs-v1';
@@ -51,9 +52,11 @@ import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisp
 import {attemptNotice,usefulForwardMiss,entryNotice,shortSecondShot} from './play-feedback.mjs?v=unified-pairs-v1';
 import {nearestWordTarget} from './word-taps.mjs?v=unified-pairs-v1';
 const $=id=>document.getElementById(id);
-const rollingParams=new URLSearchParams(location.search),adminMode=rollingParams.get('admin')==='1',simpleDaily=!adminMode||!rollingParams.has('lab'),competitiveMode=!simpleDaily&&rollingParams.get('mode')==='competitive',tourMode=!simpleDaily&&(competitiveMode||rollingParams.get('mode')==='tour'),rollingMode=!simpleDaily&&(tourMode||rollingParams.get('mode')==='rolling');
-const publicCollection=certifiedCollection((await import('./public-manifest.mjs?v=december-eleven-thirty-v1')).dailyManifest);
-const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=december-eleven-thirty-v1')).adminHoleOrder((await import('./daily-manifest.mjs?v=december-eleven-thirty-v1')).dailyManifest,publicCollection):publicCollection;
+const publicCollection=activeHoleSelection(certifiedCollection((await import('./public-manifest.mjs?v=selection-cleanup-v1')).dailyManifest));
+const customSelectionEnabled=!hasActiveHoleSelection(publicCollection);
+const rollingParams=new URLSearchParams(location.search),adminMode=rollingParams.get('admin')==='1',simpleDaily=usesStandardSelection(rollingParams,publicCollection),competitiveMode=!simpleDaily&&rollingParams.get('mode')==='competitive',tourMode=!simpleDaily&&(competitiveMode||rollingParams.get('mode')==='tour'),rollingMode=!simpleDaily&&(tourMode||rollingParams.get('mode')==='rolling');
+
+const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=selection-cleanup-v1')).adminHoleOrder((await import('./daily-manifest.mjs?v=december-eleven-thirty-v1')).dailyManifest,publicCollection):publicCollection;
 document.body.classList.toggle('admin-mode',adminMode);
 document.body.classList.toggle('personal-daily',simpleDaily);document.body.classList.toggle('developer-mode',!simpleDaily);
 const rollingTestDay=rollingParams.get('date'),rollingSimulation=rollingMode&&/^\d{4}-\d{2}-\d{2}$/.test(rollingTestDay??'')&&Number.isFinite(Date.parse(rollingTestDay+'T00:00:00Z'));
@@ -1348,7 +1351,7 @@ function previewHole(){
 }
 for(const id of ['custom-start','custom-waypoint','custom-target'])$(id).addEventListener('input',previewHole);
 $('custom-form').onsubmit=async event=>{
- event.preventDefault();if(!adminMode||busy||!config||creatingCustom)return;
+ event.preventDefault();if(!customSelectionEnabled||!adminMode||busy||!config||creatingCustom)return;
  const start=$('custom-start').value.trim().toLowerCase(),middle=$('custom-waypoint').value.trim().toLowerCase(),target=$('custom-target').value.trim().toLowerCase(),key=customWordsKey();
  $('custom-start').blur();$('custom-waypoint').blur();$('custom-target').blur();$('custom-feedback').textContent='';creatingCustom=true;
  const button=document.querySelector('#custom-form button');button.disabled=true;
@@ -1427,7 +1430,7 @@ if(simpleDaily){
   lock(true);$('status').textContent='Preparing the hole…';
   client=await createBrowserClient({onProgress:p=>{const note=$('word-loading-note');note.hidden=p.complete;note.textContent=p.error?'Some words are still loading.':'More words are loading in the background…';}});config=client.config;lock(false);
   if(config.vector_sha256!==hybridCatalogue.model)throw Error('The hole collection and word data are updating. Reload to continue.');
-  $('personal-create-hole').hidden=!adminMode;$('personal-testing').querySelector('summary').textContent=adminMode?'Choose or create a hole':'Choose a hole';
+  $('personal-create-hole').hidden=!adminMode||!customSelectionEnabled;$('personal-testing').querySelector('summary').textContent=adminMode&&customSelectionEnabled?'Choose or create a hole':'Choose a hole';
   $('personal-create-hole').append($('create-journey'));$('custom-waypoint').required=true;$('custom-waypoint').parentElement.firstChild.textContent='Dogleg word';$('create-journey').querySelector('p').textContent='Choose three words for a Par 5 hole. Your holes are saved on this device.';
   dailyUI=mountDailyUI(daily,{storageWarning:()=>({message:flightLog.warning||personalStorage?.root?.archiveWarning||'',detail:flightLog.saveError}),onNavigate:navigateDaily,onToday:()=>navigateDaily(daily.latest().date)});
   if((daily.data.hybridMigration!==HYBRID_POLICY_VERSION||flightLog.data.hybridMigration!==HYBRID_POLICY_VERSION)){
@@ -1441,7 +1444,7 @@ if(simpleDaily){
    await migrateHybridPlay(daily,flightLog,api,archive.holes.map(certifiedDefinition).filter(Boolean),{certifyCustom:async h=>{const c=await api('hybrid-legacy-eligibility',h.settings);return c.allowed?{...h,settings:{...hybridSettings(h.settings),dogleg_finish_rule:c.rule,hybrid_certificate:c}}:null;}});
    state=null;lock(false);$('status').textContent='';
   }
-  if(adminMode)bunkerPrototype=mountBunkerPrototype({examples:bunkerExamples(dailyManifest),onExample:async example=>{const definitions=bunkerExamples(dailyManifest).map(e=>daily.addCustom(e.settings));await navigateDaily(definitions[example.number-1].date);if(daily.selected()?.id!==definitions[example.number-1].id)throw Error('The example hole could not open.');},parent:$('personal-testing'),isBusy:()=>busy,getCurrent:()=>daily.selected(),getSource:()=>{const selected=daily.selected();return daily.available().find(h=>h.id===selected?.settings.bunker_experiment?.source_id)??selected;},onTest:async(source,settings)=>{
+  if(adminMode&&customSelectionEnabled)bunkerPrototype=mountBunkerPrototype({examples:bunkerExamples(dailyManifest),onExample:async example=>{const definitions=bunkerExamples(dailyManifest).map(e=>daily.addCustom(e.settings));await navigateDaily(definitions[example.number-1].date);if(daily.selected()?.id!==definitions[example.number-1].id)throw Error('The example hole could not open.');},parent:$('personal-testing'),isBusy:()=>busy,getCurrent:()=>daily.selected(),getSource:()=>{const selected=daily.selected();return daily.available().find(h=>h.id===selected?.settings.bunker_experiment?.source_id)??selected;},onTest:async(source,settings)=>{
    if(!settings){await navigateDaily(source.date);return;}
    if(settings.semantic_bunker)settings.semantic_bunker=(await api('bunker-check',{semantic_bunker:settings.semantic_bunker})).bunker;
    const def=daily.addCustom(settings);await navigateDaily(def.date);

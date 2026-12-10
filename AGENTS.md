@@ -5,7 +5,7 @@ Current context: 6 December 2026. Prefer the executable live paths below over hi
 ## Product and architecture
 
 - Standard Word Golf is a collection of numbered, three-word **Par 5 dogleg holes**, with unlimited strokes and attempts. Players explore and improve independently recorded fewest strokes and highest Cleverness. There are no standard-mode course submissions, attempt locks, golf-result score caps or leaderboards.
-- Public players get the curated collection and a choose-hole selector. `?admin=1` adds the archive, custom-hole creation and experimental controls. Normal public/admin play shares persistence. Legacy modes behind admin `lab` parameters are not the current product.
+- Public players and `?admin=1` share the curated active collection and choose-hole selector. Archive-only and custom holes are no longer added to app selection; older lab bookmarks open standard curated play. Public/admin play shares persistence. Permanent archive definitions and offline experimental implementations remain preserved.
 - The deployed application is static: `static/index.html`, `static/app.js`, `static/style.css`. GitHub Pages publishes `static/` at <https://dixelstuff.github.io/escape-velocity/> through `.github/workflows/pages.yml`.
 - **`static/engine.mjs` is the authoritative game engine**, including `Game` and the browser client. Python/offline research implementations are not the authority for live mechanics.
 - `static/progressive-model.mjs` loads the existing GloVe vocabulary/vectors progressively from `static/model/`. Render the hole before word data finishes loading; fetch missing chunks and reuse caches. Keep gameplay and Cleverness standalone in the browser, without live dictionary APIs, LLM or scoring-server dependencies.
@@ -179,3 +179,26 @@ holes against all 38,128 words. `scripts/check-unified-pairs-release.mjs` is the
 publication gate. Preserve all certified hole thresholds; never raise them or
 remove pair assistance merely to pass certification. Andrew authorised deployment
 once the complete release gates pass; do not publish failed or stale certification.
+
+
+## Approved selection cleanup (11 December 2026)
+
+Active play is 583 holes: 537 effective enjoyment-4/5 holes, sixteen retained
+missed-rating gaps, and the latest unreviewed thirty (#554–583). Public and admin
+share exactly this selection; the admin archive/custom creation affordances no
+longer add playable entries. `static/hole-selection-policy.mjs` is the versioned
+active-ID/triple authority, bound to `static/public-manifest.mjs`. Future batches
+must explicitly update that policy; unreviewed additions need deliberate approval.
+The thirty remain at the end; default entry is `daily-2031-06-10`, BIT–ARROW–STRANGE.
+All 1,724 permanent archive definitions remain unchanged in daily-manifest.mjs.
+All custom holes, including unknown device-local entries, are hidden from app
+selection/creation. Older lab bookmarks open curated standard play; offline
+legacy engines remain available. Do not reintroduce retired entries through admin
+ordering, custom merging, restore, saved-hole recovery or personal result buttons.
+This is selection-only: no deletion of personal histories, bests, custom arrays,
+saved rule versions or stats; no scoring/physics/input change or storage reset.
+Raw exports and the complete local hole-library snapshot stay in the original
+workspace data/ folder, not public static assets. A phone reload is required;
+older running tabs cannot be remotely updated by static deployment.
+Specification/evidence: reports/selection-cleanup-2026-12-11/.
+Regression: node tests/test_selection_cleanup.mjs.
