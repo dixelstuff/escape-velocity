@@ -1,6 +1,6 @@
 import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=unified-pairs-v1';
 import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=unified-pairs-v1';
-import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=december-nine-thirty-v1';
+import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=december-eleven-thirty-v1';
 import {HYBRID_POLICY_VERSION,hybridSettings,pairHybridSettings} from './hybrid-arrival-policy.mjs?v=unified-pairs-v1';
 import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=unified-pairs-v1';
 import {bunkerExamples} from './bunker-examples.mjs?v=unified-pairs-v1';
@@ -52,8 +52,8 @@ import {attemptNotice,usefulForwardMiss,entryNotice,shortSecondShot} from './pla
 import {nearestWordTarget} from './word-taps.mjs?v=unified-pairs-v1';
 const $=id=>document.getElementById(id);
 const rollingParams=new URLSearchParams(location.search),adminMode=rollingParams.get('admin')==='1',simpleDaily=!adminMode||!rollingParams.has('lab'),competitiveMode=!simpleDaily&&rollingParams.get('mode')==='competitive',tourMode=!simpleDaily&&(competitiveMode||rollingParams.get('mode')==='tour'),rollingMode=!simpleDaily&&(tourMode||rollingParams.get('mode')==='rolling');
-const publicCollection=certifiedCollection((await import('./public-manifest.mjs?v=december-nine-thirty-v1')).dailyManifest);
-const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=december-nine-thirty-v1')).adminHoleOrder((await import('./daily-manifest.mjs?v=december-nine-thirty-v1')).dailyManifest,publicCollection):publicCollection;
+const publicCollection=certifiedCollection((await import('./public-manifest.mjs?v=december-eleven-thirty-v1')).dailyManifest);
+const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=december-eleven-thirty-v1')).adminHoleOrder((await import('./daily-manifest.mjs?v=december-eleven-thirty-v1')).dailyManifest,publicCollection):publicCollection;
 document.body.classList.toggle('admin-mode',adminMode);
 document.body.classList.toggle('personal-daily',simpleDaily);document.body.classList.toggle('developer-mode',!simpleDaily);
 const rollingTestDay=rollingParams.get('date'),rollingSimulation=rollingMode&&/^\d{4}-\d{2}-\d{2}$/.test(rollingTestDay??'')&&Number.isFinite(Date.parse(rollingTestDay+'T00:00:00Z'));
@@ -1437,7 +1437,7 @@ if(simpleDaily){
    for(const label of document.querySelectorAll('[data-current-word]'))label.textContent=state.current.toUpperCase();
    for(const label of document.querySelectorAll('[data-target-word]'))label.textContent=state.target.toUpperCase();
    map();dailyUI.render();await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
-   const archive=(await import('./daily-manifest.mjs?v=december-nine-thirty-v1')).dailyManifest;
+   const archive=(await import('./daily-manifest.mjs?v=december-eleven-thirty-v1')).dailyManifest;
    await migrateHybridPlay(daily,flightLog,api,archive.holes.map(certifiedDefinition).filter(Boolean),{certifyCustom:async h=>{const c=await api('hybrid-legacy-eligibility',h.settings);return c.allowed?{...h,settings:{...hybridSettings(h.settings),dogleg_finish_rule:c.rule,hybrid_certificate:c}}:null;}});
    state=null;lock(false);$('status').textContent='';
   }

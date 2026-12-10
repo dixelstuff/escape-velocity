@@ -1,6 +1,6 @@
 import {excludedFromHoleSelection} from './hole-selection-exclusions.mjs?v=unified-pairs-v1';
 /** Keep the current public playtest first without changing permanent archive identity. */
-import {certifiedDefinition} from './hybrid-arrival-collection.mjs?v=december-nine-thirty-v1';
+import {certifiedDefinition} from './hybrid-arrival-collection.mjs?v=december-eleven-thirty-v1';
 export function adminHoleOrder(archive,publicCollection,{includeWithdrawn=false}={}){
  if(publicCollection.hybridPolicy&&!includeWithdrawn){archive={...archive,holes:archive.holes.filter(h=>!excludedFromHoleSelection(h))};publicCollection={...publicCollection,holes:publicCollection.holes.filter(h=>!excludedFromHoleSelection(h))};}
  const first=new Set(publicCollection.holes.map(h=>h.id));
