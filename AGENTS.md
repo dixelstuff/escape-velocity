@@ -103,6 +103,7 @@ The frozen native identity is **`band-free-harmonic-v9-finishing-role82`**, defi
 
 - **Read `LEVEL_DESIGN.md` from disk before every batch. It is the single editorial generation brief.** Do not reconstruct a second brief from chat history, favourite routes, historical reports or this reference. Explicit current user instructions take precedence; incorporate design changes into that file before generation.
 - Follow its light random nomination and rejection process, and record the design-file hash, candidate pool/seed/order and rejection reasons. Do not tune triples to pass opening checks or engineer intended routes, landings or scores.
+- Post-play curation groups enjoyment ratings 1–3 for removal and 4–5 for retention/promotion; leave unrated holes for an explicit decision.
 - Follow the requested publishing order. Reviewed promotions go early in the app; append new playtest batches after all retained public holes, preserving their relative order. `static/public-manifest.mjs` is the curated view, `static/daily-manifest.mjs` the permanent archive and `static/admin-hole-order.mjs` the admin ordering. Preserve definitions, IDs and progress; public withdrawal alone does not retire a hole globally.
 
 ## Identity, persistence and exports
@@ -268,3 +269,22 @@ original new-holes.json is frozen historical evidence. Current complete audit
 pointer is reports/hole-certification/current.json; original release audits remain
 preserved. Implementation source: /private/tmp/wg-synonym-opening-20261211.
 Publication/evidence: reports/synonym-opening-refresh-2026-12-11/README.md.
+
+
+## Fresh batch and top300 curation (11 December 2026)
+
+Current authoring follows the refreshed LEVEL_DESIGN.md: broaden beyond old
+nomination lists, favour familiar words used less often, and record recent/full
+archive endpoint counts across roles and withdrawn definitions. No quotas or
+mechanics changes accompany that editorial update.
+
+The completed batch has23 enjoyment4 promotions mixed at10..296; six ratings1–3
+withdrawn from active public/admin selection, with all definitions/progress kept.
+Unrated TRUST–FLOOR–MEMORY stays available, now#577. New30 appended#578–607,
+permanent dates2031-07-13..2031-08-11;607 active,1757 permanently archived.
+All1727 previous definitions/certificates and retained thresholds remain exact.
+New batch pointer: reports/fresh-top300-thirty-2026-12-11/current-batch.json.
+Current full audit pointer: reports/hole-certification/current.json. Earlier
+reports/pointers remain historical. Default entry is the first new hole.
+Implementation source: /private/tmp/wg-fresh-top300-thirty-20261211.
+Publication/evidence: reports/fresh-top300-thirty-2026-12-11/README.md.

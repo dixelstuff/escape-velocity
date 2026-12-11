@@ -1,0 +1,4411 @@
+{
+  "brief": "Current LEVEL_DESIGN.md only; newly broadened familiar bank and soft published-use preference. Thirty accepted whole triples in original random order, no route search, score analysis, stroke quota or slot tuning.",
+  "accepted": [
+    2,
+    3,
+    8,
+    23,
+    31,
+    42,
+    47,
+    57,
+    62,
+    63,
+    69,
+    85,
+    98,
+    102,
+    106,
+    109,
+    127,
+    133,
+    138,
+    144,
+    146,
+    159,
+    162,
+    163,
+    177,
+    178,
+    179,
+    189,
+    205,
+    212
+  ],
+  "reviewedThrough": 212,
+  "mechanicallyScreenedThrough": 400,
+  "freshness": {
+    "endpoints": 90,
+    "distinctEndpoints": 89,
+    "repeats": {
+      "panel": 2
+    },
+    "neverPreviouslyPublishedEndpointOccurrences": 38,
+    "notUsedInRecent90HoleEndpointOccurrences": 84,
+    "wholeArchiveUseCounts": {
+      "aisle": 0,
+      "atlas": 0,
+      "basil": 0,
+      "beep": 0,
+      "bill": 2,
+      "blister": 0,
+      "bloom": 2,
+      "branch": 3,
+      "bristle": 0,
+      "broth": 0,
+      "bulb": 3,
+      "cage": 2,
+      "canal": 2,
+      "charm": 2,
+      "chunk": 0,
+      "claw": 0,
+      "clinic": 1,
+      "clump": 0,
+      "collar": 7,
+      "compass": 2,
+      "copper": 5,
+      "cower": 0,
+      "cushion": 3,
+      "dam": 1,
+      "date": 2,
+      "depot": 0,
+      "drench": 0,
+      "dunk": 0,
+      "ember": 2,
+      "foil": 0,
+      "fragile": 1,
+      "frank": 0,
+      "glance": 2,
+      "gleam": 2,
+      "glue": 2,
+      "gravel": 1,
+      "haul": 1,
+      "huddle": 0,
+      "lattice": 0,
+      "limp": 0,
+      "palm": 2,
+      "panel": 0,
+      "pat": 1,
+      "patch": 4,
+      "pickle": 2,
+      "plank": 1,
+      "plead": 1,
+      "porch": 1,
+      "prick": 0,
+      "reed": 2,
+      "refund": 0,
+      "rib": 0,
+      "scale": 5,
+      "shard": 0,
+      "shed": 2,
+      "shrill": 0,
+      "sieve": 0,
+      "sigh": 1,
+      "skid": 0,
+      "slab": 0,
+      "slack": 0,
+      "slate": 2,
+      "slice": 1,
+      "slip": 3,
+      "sniff": 1,
+      "sole": 1,
+      "splash": 3,
+      "stable": 1,
+      "stoop": 0,
+      "studio": 1,
+      "stump": 1,
+      "summit": 0,
+      "sway": 1,
+      "swerve": 0,
+      "syrup": 1,
+      "tacky": 0,
+      "tang": 0,
+      "taut": 0,
+      "tempo": 1,
+      "tile": 1,
+      "tin": 1,
+      "toast": 1,
+      "trickle": 0,
+      "tune": 3,
+      "twist": 4,
+      "voucher": 1,
+      "wallet": 1,
+      "web": 2,
+      "wrist": 0
+    }
+  },
+  "records": [
+    {
+      "candidate": 1,
+      "words": [
+        "dust",
+        "melon",
+        "hem"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "green",
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 2,
+      "words": [
+        "syrup",
+        "bill",
+        "tile"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "Familiar everyday words with varied BILL senses and four useful SYRUP setups. No first-thought whole-hole chain or obvious restricted opening; TILE retains ordinary associations rather than novelty for its own sake."
+    },
+    {
+      "candidate": 3,
+      "words": [
+        "gravel",
+        "shed",
+        "slice"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "yellow",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "GRAVEL offers natural stone/road/size setups with useful small progress. SHED has ordinary building and shedding senses; SLICE has familiar cutting, food and sport uses. No clear hollow shortcut."
+    },
+    {
+      "candidate": 4,
+      "words": [
+        "rosette",
+        "garland",
+        "lattice"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [
+        {
+          "word": "flower",
+          "actualLanding": "flower",
+          "flagConnection": 0.06228449455647933
+        }
+      ],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 5,
+      "words": [
+        "relish",
+        "anvil",
+        "broth"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 6,
+      "words": [
+        "screw",
+        "refund",
+        "anvil"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "REFUND feels arbitrary from the ordinary screw/tool associations; the apparent onward move to ANVIL is another narrow gap. A passing count does not establish a natural opening."
+    },
+    {
+      "candidate": 7,
+      "words": [
+        "resin",
+        "socket",
+        "stiff"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 8,
+      "words": [
+        "ember",
+        "fragile",
+        "slip"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "GLOW/ASH/BURN provide three useful ordinary setups. FRAGILE and SLIP have familiar everyday associations; the opening does not depend on obscure language or tiny numerical gains."
+    },
+    {
+      "candidate": 9,
+      "words": [
+        "polish",
+        "pollen",
+        "plug"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "black",
+          "white"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "The ordinary polish/shoe/shine contexts leave POLLEN feeling arbitrary on sight; numerical progress does not resolve that restrictive opening."
+    },
+    {
+      "candidate": 10,
+      "words": [
+        "lug",
+        "scab",
+        "matte"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 11,
+      "words": [
+        "aroma",
+        "click",
+        "clod"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 12,
+      "words": [
+        "candid",
+        "almond",
+        "stable"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 5,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "CANDID to ALMOND is a clear narrow/arbitrary opening despite five numerical hits. Familiar individual words do not excuse that gap."
+    },
+    {
+      "candidate": 13,
+      "words": [
+        "husky",
+        "bolt",
+        "socket"
+      ],
+      "allowed": false,
+      "reasons": [
+        "SOCKET can be played directly from BOLT.",
+        "SOCKET can be played directly from BOLT."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: SOCKET can be played directly from BOLT.; SOCKET can be played directly from BOLT."
+    },
+    {
+      "candidate": 14,
+      "words": [
+        "wallet",
+        "nursery",
+        "buoy"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 15,
+      "words": [
+        "stew",
+        "wince",
+        "gasp"
+      ],
+      "allowed": false,
+      "reasons": [
+        "GASP can be played directly from WINCE.",
+        "GASP can be played directly from WINCE."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: GASP can be played directly from WINCE.; GASP can be played directly from WINCE."
+    },
+    {
+      "candidate": 16,
+      "words": [
+        "broom",
+        "velvet",
+        "jelly"
+      ],
+      "allowed": false,
+      "reasons": [
+        "JELLY can be played directly from VELVET.",
+        "JELLY can be played directly from VELVET."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: JELLY can be played directly from VELVET.; JELLY can be played directly from VELVET."
+    },
+    {
+      "candidate": 17,
+      "words": [
+        "mop",
+        "gasp",
+        "tang"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 18,
+      "words": [
+        "fidget",
+        "stumble",
+        "wafer"
+      ],
+      "allowed": false,
+      "reasons": [
+        "STUMBLE can be played directly from FIDGET.",
+        "STUMBLE can be played directly from FIDGET."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: STUMBLE can be played directly from FIDGET.; STUMBLE can be played directly from FIDGET."
+    },
+    {
+      "candidate": 19,
+      "words": [
+        "bill",
+        "flake",
+        "thumb"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "white",
+          "brown",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 20,
+      "words": [
+        "ledge",
+        "octave",
+        "smear"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 21,
+      "words": [
+        "raisin",
+        "squirt",
+        "serene"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Three counted gains are only about.007\u2013.015; the meaningful access depends on a narrow fruit family and SQUIRT feels arbitrary. Replace instead of treating the count as sufficient."
+    },
+    {
+      "candidate": 22,
+      "words": [
+        "skid",
+        "brim",
+        "brew"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 23,
+      "words": [
+        "bristle",
+        "bloom",
+        "canal"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "BRUSH/HAIR and ANGER supply natural BRISTLE contexts and usable setups. BLOOM has flowering and flourishing senses; CANAL is familiar. No obvious first-thought shortcut or narrow quality-only chain."
+    },
+    {
+      "candidate": 24,
+      "words": [
+        "gravel",
+        "weave",
+        "biscuit"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "blue",
+          "yellow",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 25,
+      "words": [
+        "harbour",
+        "peek",
+        "chalk"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "white",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 26,
+      "words": [
+        "stride",
+        "sage",
+        "shrill"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Ordinary walking/pace ideas leave SAGE feeling arbitrary on sight, with a narrow voice/quality flag. Do not select contrast or difficulty as a virtue."
+    },
+    {
+      "candidate": 27,
+      "words": [
+        "toast",
+        "parcel",
+        "spatter"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "white",
+          "brown"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "BROWN and DRINK give only tiny gains; the useful access is too restricted and the ordinary TOAST ideas leave PARCEL unrewarding despite the count."
+    },
+    {
+      "candidate": 28,
+      "words": [
+        "thumb",
+        "pleat",
+        "slice"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "blue",
+          "yellow",
+          "brown"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 29,
+      "words": [
+        "thaw",
+        "prune",
+        "rebate"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 30,
+      "words": [
+        "thump",
+        "swipe",
+        "steam"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 31,
+      "words": [
+        "twist",
+        "frank",
+        "slab"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "TWIST has ordinary turning, story and dance associations, all usable setups. FRANK and SLAB are familiar words with several natural contexts; no clear arbitrary opening or routine whole-hole chain."
+    },
+    {
+      "candidate": 32,
+      "words": [
+        "rivet",
+        "cuff",
+        "wary"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 33,
+      "words": [
+        "muffled",
+        "boulder",
+        "furnace"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 34,
+      "words": [
+        "brass",
+        "broom",
+        "peak"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "white"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 35,
+      "words": [
+        "reef",
+        "tacky",
+        "hostel"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "blue",
+          "yellow",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 36,
+      "words": [
+        "sauce",
+        "chant",
+        "bead"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "blue",
+          "yellow",
+          "white"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "The ordinary sauce/food associations leave CHANT arbitrary; passing numerical movement does not make a convincing natural opening."
+    },
+    {
+      "candidate": 37,
+      "words": [
+        "crease",
+        "fuse",
+        "mill"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 38,
+      "words": [
+        "latch",
+        "porch",
+        "saunter"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Literal dogleg follow-up completes the hole"
+      ],
+      "forwardHits": 3,
+      "arrivals": [
+        {
+          "word": "door",
+          "actualLanding": "door",
+          "flagConnection": -0.05467840755113684
+        },
+        {
+          "word": "gate",
+          "actualLanding": "gate",
+          "flagConnection": -0.042134214176257956
+        }
+      ],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Literal dogleg follow-up completes the hole"
+    },
+    {
+      "candidate": 39,
+      "words": [
+        "tacky",
+        "stall",
+        "tin"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "GLUE contributes only a tiny gain, leaving fewer than three convincing useful setups. TACKY/TIN also point towards a routine cheap-material context."
+    },
+    {
+      "candidate": 40,
+      "words": [
+        "amble",
+        "dunk",
+        "trunk"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 41,
+      "words": [
+        "rhyme",
+        "earnest",
+        "whisker"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 5,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "The poetry-to-EARNEST/WHISKER context feels forced and restricted on sight rather than a natural exploratory opening."
+    },
+    {
+      "candidate": 42,
+      "words": [
+        "splash",
+        "stable",
+        "swerve"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 5,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "brown"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "Five familiar SPLASH ideas give substantial usable openings. STABLE offers horse/building and steadiness contexts, while SWERVE is an ordinary action. No easy fixed-probe arrival or obvious endpoint shortcut."
+    },
+    {
+      "candidate": 43,
+      "words": [
+        "clang",
+        "depot",
+        "nimble"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 44,
+      "words": [
+        "odour",
+        "carpet",
+        "tile"
+      ],
+      "allowed": false,
+      "reasons": [
+        "TILE can be played directly from CARPET.",
+        "TILE can be played directly from CARPET."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: TILE can be played directly from CARPET.; TILE can be played directly from CARPET."
+    },
+    {
+      "candidate": 45,
+      "words": [
+        "bristle",
+        "smoke",
+        "plug"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [
+        {
+          "word": "brush",
+          "actualLanding": "brush",
+          "flagConnection": 0.16517562129683938
+        }
+      ],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 46,
+      "words": [
+        "itch",
+        "skid",
+        "whisker"
+      ],
+      "allowed": false,
+      "reasons": [
+        "SKID can be played directly from ITCH.",
+        "SKID can be played directly from ITCH."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: SKID can be played directly from ITCH.; SKID can be played directly from ITCH."
+    },
+    {
+      "candidate": 47,
+      "words": [
+        "refund",
+        "stump",
+        "gleam"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 6,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "REFUND has six natural usable setups. STUMP has tree, cricket and puzzlement senses, including an ordinary payment-related use; GLEAM is familiar. No clear remote opening or soft immediate finish."
+    },
+    {
+      "candidate": 48,
+      "words": [
+        "depot",
+        "thud",
+        "twitch"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 49,
+      "words": [
+        "shower",
+        "poke",
+        "veer"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 50,
+      "words": [
+        "petal",
+        "frank",
+        "rudder"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Ordinary PETAL associations leave FRANK arbitrary, followed by another narrow context in RUDDER. Do not accept merely because all individual words are familiar."
+    },
+    {
+      "candidate": 51,
+      "words": [
+        "gutter",
+        "buoy",
+        "hum"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 52,
+      "words": [
+        "locket",
+        "candid",
+        "scab"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 53,
+      "words": [
+        "mist",
+        "awkward",
+        "sauce"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "green",
+          "black",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "MIST to AWKWARD feels arbitrary despite a passing count; the plausible fog/damp approaches do not offer a convincing ordinary opening context."
+    },
+    {
+      "candidate": 54,
+      "words": [
+        "tile",
+        "pliers",
+        "pulley"
+      ],
+      "allowed": false,
+      "reasons": [
+        "PULLEY can be played directly from PLIERS.",
+        "PULLEY can be played directly from PLIERS."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: PULLEY can be played directly from PLIERS.; PULLEY can be played directly from PLIERS."
+    },
+    {
+      "candidate": 55,
+      "words": [
+        "lime",
+        "drip",
+        "coax"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 56,
+      "words": [
+        "click",
+        "pickle",
+        "crisp"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 57,
+      "words": [
+        "atlas",
+        "glue",
+        "web"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "ATLAS has map and physical-book contexts; MAP/BOOK/GEOGRAPHY/PAGE are usable setups. GLUE and WEB have ordinary physical and connection uses. No obvious bridge settles the whole triple or one narrow quality family."
+    },
+    {
+      "candidate": 58,
+      "words": [
+        "hoist",
+        "coil",
+        "foyer"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [
+        {
+          "word": "rope",
+          "actualLanding": "rope",
+          "flagConnection": 0.033110148521700467
+        }
+      ],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 59,
+      "words": [
+        "wreath",
+        "gravel",
+        "flute"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "blue",
+          "green",
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 60,
+      "words": [
+        "ladder",
+        "jab",
+        "steam"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "RUNG adds only.001 and HEIGHT goes backwards; the apparent three-hit pass consists of only two useful openings."
+    },
+    {
+      "candidate": 61,
+      "words": [
+        "tuft",
+        "apricot",
+        "drum"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "blue",
+          "white",
+          "brown"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "TUFT to APRICOT is a narrow arbitrary opening from ordinary hair/grass/wool ideas. Replace instead of requiring a contrived association."
+    },
+    {
+      "candidate": 62,
+      "words": [
+        "glance",
+        "collar",
+        "wallet"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 5,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "GLANCE has looking and glancing/bouncing senses. LOOK/EYE/QUICK/BOUNCE give natural substantial openings; COLLAR has clothing, animal and catching uses, and WALLET is familiar. No direct synonym or watched arrival."
+    },
+    {
+      "candidate": 63,
+      "words": [
+        "tempo",
+        "rib",
+        "sniff"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "TEMPO has ordinary pace/rhythm associations and four useful setups. RIB has physical and teasing uses, and SNIFF has smelling and dismissive uses. No clear remote or inexplicable opening on sight; no route proof required."
+    },
+    {
+      "candidate": 64,
+      "words": [
+        "dent",
+        "shoot",
+        "wafer"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [
+        {
+          "word": "knock",
+          "actualLanding": "knock",
+          "flagConnection": -0.06799614765395745
+        }
+      ],
+      "colours": {
+        "successfulWords": [
+          "brown"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 65,
+      "words": [
+        "coax",
+        "anvil",
+        "mesh"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 66,
+      "words": [
+        "deck",
+        "stare",
+        "murmur"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "blue",
+          "green",
+          "black",
+          "white"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Ordinary deck floor/wood/card ideas leave STARE arbitrary; a passing count and small wood gain do not establish rewarding access."
+    },
+    {
+      "candidate": 67,
+      "words": [
+        "matte",
+        "cuff",
+        "eager"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: sleeve"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "black",
+          "white"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: sleeve"
+    },
+    {
+      "candidate": 68,
+      "words": [
+        "stale",
+        "pliant",
+        "deposit"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 69,
+      "words": [
+        "cushion",
+        "palm",
+        "summit"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 5,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "CUSHION has physical comfort and buffering senses, with four substantial usable setups. PALM has hand/tree/concealment contexts and SUMMIT a peak/meeting sense. No clear routine chain or narrow opening."
+    },
+    {
+      "candidate": 70,
+      "words": [
+        "drench",
+        "clumsy",
+        "ping"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "The wet/flood family gives small numerical movements into CLUMSY without a convincing natural opening context. Avoid an arbitrary-feeling target."
+    },
+    {
+      "candidate": 71,
+      "words": [
+        "gouge",
+        "rattle",
+        "pliers"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 72,
+      "words": [
+        "mallet",
+        "apricot",
+        "kettle"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 73,
+      "words": [
+        "vice",
+        "rim",
+        "weave"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "black",
+          "white",
+          "brown",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 74,
+      "words": [
+        "hutch",
+        "clod",
+        "crest"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 75,
+      "words": [
+        "hostel",
+        "polish",
+        "stoop"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 76,
+      "words": [
+        "brittle",
+        "taut",
+        "clap"
+      ],
+      "allowed": false,
+      "reasons": [
+        "TAUT can be played directly from BRITTLE.",
+        "TAUT can be played directly from BRITTLE."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: TAUT can be played directly from BRITTLE.; TAUT can be played directly from BRITTLE."
+    },
+    {
+      "candidate": 77,
+      "words": [
+        "motel",
+        "eddy",
+        "banner"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "blue"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 78,
+      "words": [
+        "meadow",
+        "lattice",
+        "denim"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: trellis"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: trellis"
+    },
+    {
+      "candidate": 79,
+      "words": [
+        "whistle",
+        "depot",
+        "latch"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [
+        {
+          "word": "train",
+          "actualLanding": "train",
+          "flagConnection": 0.020042245405875292
+        }
+      ],
+      "colours": {
+        "successfulWords": [
+          "yellow",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "TRAIN is a first-thought WHISTLE association and a routine DEPOT association. Its direct arrival is clearly low-thought access; a low flag cosine does not redeem that opening."
+    },
+    {
+      "candidate": 80,
+      "words": [
+        "dash",
+        "thud",
+        "swing"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [
+        {
+          "word": "splash",
+          "actualLanding": "splash",
+          "flagConnection": 0.14362217922825948
+        }
+      ],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 81,
+      "words": [
+        "grout",
+        "bill",
+        "cluster"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "TILE adds only.008; the remaining plausible progress is too narrow. A repeated BILL endpoint would also add little freshness here, but no numerical reuse cap is applied."
+    },
+    {
+      "candidate": 82,
+      "words": [
+        "dash",
+        "chunk",
+        "sliver"
+      ],
+      "allowed": false,
+      "reasons": [
+        "SLIVER can be played directly from CHUNK.",
+        "SLIVER can be played directly from CHUNK."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: SLIVER can be played directly from CHUNK.; SLIVER can be played directly from CHUNK."
+    },
+    {
+      "candidate": 83,
+      "words": [
+        "thud",
+        "thaw",
+        "tuft"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "The alliterative juxtaposition feels forced and THAW arbitrary from the ordinary THUD ideas; contrast alone is not a positive selection target."
+    },
+    {
+      "candidate": 84,
+      "words": [
+        "frail",
+        "tassel",
+        "sprint"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "All three legal advances are about.003\u2013.011; these are tiny numerical gains rather than three useful openings towards TASSEL."
+    },
+    {
+      "candidate": 85,
+      "words": [
+        "compass",
+        "plank",
+        "taut"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "COMPASS offers familiar navigation and drawing contexts; NEEDLE/MAP/POINT give useful setups. PLANK and TAUT have ordinary physical associations. No first-thought bridge settles both legs or obvious input-friction warning."
+    },
+    {
+      "candidate": 86,
+      "words": [
+        "rivet",
+        "locket",
+        "squirm"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 87,
+      "words": [
+        "muted",
+        "peep",
+        "pant"
+      ],
+      "allowed": false,
+      "reasons": [
+        "PANT can be played directly from PEEP.",
+        "PANT can be played directly from PEEP."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: PANT can be played directly from PEEP.; PANT can be played directly from PEEP."
+    },
+    {
+      "candidate": 88,
+      "words": [
+        "weave",
+        "oar",
+        "dunk"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: paddle"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: paddle"
+    },
+    {
+      "candidate": 89,
+      "words": [
+        "shrill",
+        "refund",
+        "lemon"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 90,
+      "words": [
+        "rim",
+        "puncture",
+        "booth"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Opening access relies mostly on WHEEL while the other advances are tiny. BOOTH adds another narrow context; do not pass on the numerical count alone."
+    },
+    {
+      "candidate": 91,
+      "words": [
+        "sieve",
+        "scar",
+        "plait"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "The ordinary SIEVE associations leave SCAR feeling arbitrary. Familiar words and three numerical hits do not resolve that gap."
+    },
+    {
+      "candidate": 92,
+      "words": [
+        "crust",
+        "rebate",
+        "gouge"
+      ],
+      "allowed": false,
+      "reasons": [
+        "GOUGE can be played directly from REBATE.",
+        "GOUGE can be played directly from REBATE."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: GOUGE can be played directly from REBATE.; GOUGE can be played directly from REBATE."
+    },
+    {
+      "candidate": 93,
+      "words": [
+        "bulb",
+        "batter",
+        "clamp"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "blue",
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "BULB/CLAMP share an obvious electrical-fixture context, with BATTER inviting the routine BATTERY word-family shortcut. Reject the clear stale/stock context without testing an extra continuation."
+    },
+    {
+      "candidate": 94,
+      "words": [
+        "locket",
+        "whip",
+        "elastic"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "The familiar jewellery/keepsake ideas leave WHIP feeling arbitrary on sight. Do not manufacture a pivot to justify the gap."
+    },
+    {
+      "candidate": 95,
+      "words": [
+        "fiddle",
+        "dip",
+        "clove"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 96,
+      "words": [
+        "waver",
+        "chalk",
+        "cheque"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 97,
+      "words": [
+        "aisle",
+        "slab",
+        "chip"
+      ],
+      "allowed": false,
+      "reasons": [
+        "SLAB can be played directly from AISLE.",
+        "SLAB can be played directly from AISLE."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: SLAB can be played directly from AISLE.; SLAB can be played directly from AISLE."
+    },
+    {
+      "candidate": 98,
+      "words": [
+        "charm",
+        "prick",
+        "dunk"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "CHARM has appeal, magic and jewellery contexts, with three natural usable setups. PRICK has everyday piercing and person-related senses; DUNK has food, water and sport contexts. No obvious stock chain or direct dogleg synonym."
+    },
+    {
+      "candidate": 99,
+      "words": [
+        "whisker",
+        "spanner",
+        "pry"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 100,
+      "words": [
+        "stare",
+        "refund",
+        "hushed"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 101,
+      "words": [
+        "glare",
+        "wrinkle",
+        "mallet"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 102,
+      "words": [
+        "trickle",
+        "toast",
+        "panel"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "TRICKLE gives four useful ordinary water/movement setups. TOAST has food and praise/drink senses, and PANEL a board/group sense. No clear arbitrary opening or immediately routine whole-hole shortcut."
+    },
+    {
+      "candidate": 103,
+      "words": [
+        "mirror",
+        "ginger",
+        "cinnamon"
+      ],
+      "allowed": false,
+      "reasons": [
+        "CINNAMON can be played directly from GINGER.",
+        "CINNAMON can be played directly from GINGER."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: CINNAMON can be played directly from GINGER.; CINNAMON can be played directly from GINGER."
+    },
+    {
+      "candidate": 104,
+      "words": [
+        "chisel",
+        "poke",
+        "hem"
+      ],
+      "allowed": false,
+      "reasons": [
+        "POKE can be played directly from CHISEL. HEM can be played directly from POKE.",
+        "POKE can be played directly from CHISEL. HEM can be played directly from POKE."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: POKE can be played directly from CHISEL. HEM can be played directly from POKE.; POKE can be played directly from CHISEL. HEM can be played directly from POKE."
+    },
+    {
+      "candidate": 105,
+      "words": [
+        "pop",
+        "stroll",
+        "whirl"
+      ],
+      "allowed": false,
+      "reasons": [
+        "WHIRL can be played directly from STROLL.",
+        "WHIRL can be played directly from STROLL."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: WHIRL can be played directly from STROLL.; WHIRL can be played directly from STROLL."
+    },
+    {
+      "candidate": 106,
+      "words": [
+        "basil",
+        "chunk",
+        "huddle"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "green",
+          "yellow",
+          "brown",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "BASIL is familiar kitchen vocabulary; TOMATO/LEAF/KITCHEN give useful setups. CHUNK has ordinary piece/portion senses and HUDDLE group/movement uses. No narrow numerical-only opening or clear soft finish; ambiguity is not required in every word."
+    },
+    {
+      "candidate": 107,
+      "words": [
+        "dab",
+        "muted",
+        "fidget"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: muffled"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: muffled"
+    },
+    {
+      "candidate": 108,
+      "words": [
+        "harbour",
+        "chisel",
+        "thumb"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "blue",
+          "yellow",
+          "black",
+          "white"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 109,
+      "words": [
+        "sway",
+        "clinic",
+        "stoop"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "SWAY has movement and influence contexts with four substantial setups. CLINIC and STOOP are familiar everyday words, including STOOP as action and entrance. No clear low-thought direct opening or unexplained escape."
+    },
+    {
+      "candidate": 110,
+      "words": [
+        "drizzle",
+        "lump",
+        "pant"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 111,
+      "words": [
+        "whip",
+        "noodle",
+        "apricot"
+      ],
+      "allowed": false,
+      "reasons": [
+        "NOODLE can be played directly from WHIP. APRICOT can be played directly from NOODLE.",
+        "NOODLE can be played directly from WHIP. APRICOT can be played directly from NOODLE."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: NOODLE can be played directly from WHIP. APRICOT can be played directly from NOODLE.; NOODLE can be played directly from WHIP. APRICOT can be played directly from NOODLE."
+    },
+    {
+      "candidate": 112,
+      "words": [
+        "thump",
+        "vice",
+        "bristle"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 113,
+      "words": [
+        "gloss",
+        "twirl",
+        "crisp"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 114,
+      "words": [
+        "seam",
+        "nudge",
+        "smoke"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 115,
+      "words": [
+        "slant",
+        "beak",
+        "medal"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 116,
+      "words": [
+        "stare",
+        "shrill",
+        "squirm"
+      ],
+      "allowed": false,
+      "reasons": [
+        "SQUIRM can be played directly from SHRILL.",
+        "SQUIRM can be played directly from SHRILL."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: SQUIRM can be played directly from SHRILL.; SQUIRM can be played directly from SHRILL."
+    },
+    {
+      "candidate": 117,
+      "words": [
+        "swirl",
+        "clove",
+        "smudge"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: spice"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: spice"
+    },
+    {
+      "candidate": 118,
+      "words": [
+        "whisker",
+        "muffin",
+        "putty"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 119,
+      "words": [
+        "horn",
+        "taut",
+        "rudder"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 120,
+      "words": [
+        "chunk",
+        "steep",
+        "dodge"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [
+        {
+          "word": "large",
+          "actualLanding": "large",
+          "flagConnection": 0.09295855488198868
+        },
+        {
+          "word": "cut",
+          "actualLanding": "cut",
+          "flagConnection": 0.06282549465322518
+        },
+        {
+          "word": "small",
+          "actualLanding": "small",
+          "flagConnection": 0.13443347295242347
+        }
+      ],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 121,
+      "words": [
+        "ledge",
+        "ooze",
+        "cower"
+      ],
+      "allowed": false,
+      "reasons": [
+        "COWER can be played directly from OOZE.",
+        "COWER can be played directly from OOZE."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: COWER can be played directly from OOZE.; COWER can be played directly from OOZE."
+    },
+    {
+      "candidate": 122,
+      "words": [
+        "claw",
+        "poke",
+        "urge"
+      ],
+      "allowed": false,
+      "reasons": [
+        "POKE can be played directly from CLAW.",
+        "POKE can be played directly from CLAW."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: POKE can be played directly from CLAW.; POKE can be played directly from CLAW."
+    },
+    {
+      "candidate": 123,
+      "words": [
+        "rustle",
+        "pop",
+        "studio"
+      ],
+      "allowed": false,
+      "reasons": [
+        "STUDIO can be played directly from POP.",
+        "STUDIO can be played directly from POP."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: STUDIO can be played directly from POP.; STUDIO can be played directly from POP."
+    },
+    {
+      "candidate": 124,
+      "words": [
+        "globe",
+        "plod",
+        "thorn"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 125,
+      "words": [
+        "sieve",
+        "spanner",
+        "dust"
+      ],
+      "allowed": false,
+      "reasons": [
+        "SPANNER can be played directly from SIEVE.",
+        "SPANNER can be played directly from SIEVE."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: SPANNER can be played directly from SIEVE.; SPANNER can be played directly from SIEVE."
+    },
+    {
+      "candidate": 126,
+      "words": [
+        "waver",
+        "crane",
+        "heave"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "CRANE/HEAVE largely recycle one routine lifting/movement family. This is a hollow whole-hole context rather than a worthwhile discovery."
+    },
+    {
+      "candidate": 127,
+      "words": [
+        "limp",
+        "foil",
+        "shard"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 5,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "LIMP has physical weakness and walking uses with five useful setups. FOIL has metal and thwarting senses; SHARD has familiar broken-material associations. No clear restricted onward context or routine whole-hole bridge."
+    },
+    {
+      "candidate": 128,
+      "words": [
+        "frail",
+        "lug",
+        "dip"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 129,
+      "words": [
+        "drip",
+        "falter",
+        "glimpse"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 130,
+      "words": [
+        "hinge",
+        "rhyme",
+        "cringe"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "HINGE/CRINGE foreground a sound/rhyme pattern that the ordinary semantic opening does not naturally support. Avoid a gimmicky/inexplicable context."
+    },
+    {
+      "candidate": 131,
+      "words": [
+        "clang",
+        "ripple",
+        "denim"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 132,
+      "words": [
+        "buoy",
+        "wafer",
+        "elastic"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 133,
+      "words": [
+        "voucher",
+        "tune",
+        "patch"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "VOUCHER gives four useful ordinary gift/payment/ticket setups. TUNE has musical and adjusting senses, PATCH repairs, fabric and area uses. No clearly narrow or hollow chain; no direct arrival from the fixed opening lists."
+    },
+    {
+      "candidate": 134,
+      "words": [
+        "pantry",
+        "linger",
+        "winch"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "FOOD/KITCHEN give tiny gains and CUPBOARD is flat; only two useful opening moves remain towards LINGER."
+    },
+    {
+      "candidate": 135,
+      "words": [
+        "tongs",
+        "jam",
+        "cluster"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "GRIP adds only.002, leaving only two useful setups. The food/container grouping context offers little extra depth."
+    },
+    {
+      "candidate": 136,
+      "words": [
+        "tacky",
+        "gruff",
+        "swirl"
+      ],
+      "allowed": false,
+      "reasons": [
+        "GRUFF can be played directly from TACKY.",
+        "GRUFF can be played directly from TACKY."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: GRUFF can be played directly from TACKY.; GRUFF can be played directly from TACKY."
+    },
+    {
+      "candidate": 137,
+      "words": [
+        "chant",
+        "puncture",
+        "buoy"
+      ],
+      "allowed": false,
+      "reasons": [
+        "BUOY can be played directly from PUNCTURE.",
+        "BUOY can be played directly from PUNCTURE."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: BUOY can be played directly from PUNCTURE.; BUOY can be played directly from PUNCTURE."
+    },
+    {
+      "candidate": 138,
+      "words": [
+        "dam",
+        "pat",
+        "cower"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 6,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "DAM has water-barrier and animal-parent senses; all six familiar ideas give useful progress. PAT and COWER are ordinary action words with readily available associations. No clear inexplicable opening or first-thought finish."
+    },
+    {
+      "candidate": 139,
+      "words": [
+        "drain",
+        "dust",
+        "broth"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Direct dogleg arrival reaches the hard 0.50 flag-connection cutoff"
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: Direct dogleg arrival reaches the hard 0.50 flag-connection cutoff"
+    },
+    {
+      "candidate": 140,
+      "words": [
+        "putty",
+        "ravioli",
+        "tacky"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Direct dogleg arrival reaches the hard 0.50 flag-connection cutoff"
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: Direct dogleg arrival reaches the hard 0.50 flag-connection cutoff"
+    },
+    {
+      "candidate": 141,
+      "words": [
+        "crouch",
+        "mast",
+        "spatter"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 142,
+      "words": [
+        "prick",
+        "crumb",
+        "broom"
+      ],
+      "allowed": false,
+      "reasons": [
+        "CRUMB can be played directly from PRICK.",
+        "CRUMB can be played directly from PRICK."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: CRUMB can be played directly from PRICK.; CRUMB can be played directly from PRICK."
+    },
+    {
+      "candidate": 143,
+      "words": [
+        "tune",
+        "click",
+        "musty"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 144,
+      "words": [
+        "pickle",
+        "sieve",
+        "haul"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [
+        {
+          "word": "jar",
+          "actualLanding": "jar",
+          "flagConnection": 0.013521098589990288
+        }
+      ],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "Three familiar PICKLE ideas are useful openings. Actual direct arrival JAR is a contextual container association rather than a SIEVE synonym; HAUL is not an immediately routine category or stock-phrase finish from JAR. HAUL has ordinary pulling/carrying and catch/quantity uses. Retain that actual landing with this editorial judgment; numerical eligibility alone is insufficient and no extra continuation is tested."
+    },
+    {
+      "candidate": 145,
+      "words": [
+        "hinge",
+        "waver",
+        "rib"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: falter"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: falter"
+    },
+    {
+      "candidate": 146,
+      "words": [
+        "cage",
+        "branch",
+        "blister"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 5,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "CAGE offers five strong familiar animal/structure setups. BRANCH has tree and organisational contexts; BLISTER is familiar with ordinary skin, heat and surface associations. No clear arbitrary first-leg gap or routine complete chain."
+    },
+    {
+      "candidate": 147,
+      "words": [
+        "splash",
+        "tang",
+        "thorn"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "brown"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 148,
+      "words": [
+        "zest",
+        "paste",
+        "nimble"
+      ],
+      "allowed": false,
+      "reasons": [
+        "PASTE can be played directly from ZEST.",
+        "PASTE can be played directly from ZEST."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: PASTE can be played directly from ZEST.; PASTE can be played directly from ZEST."
+    },
+    {
+      "candidate": 149,
+      "words": [
+        "awkward",
+        "claw",
+        "bead"
+      ],
+      "allowed": false,
+      "reasons": [
+        "BEAD can be played directly from CLAW.",
+        "BEAD can be played directly from CLAW."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: BEAD can be played directly from CLAW.; BEAD can be played directly from CLAW."
+    },
+    {
+      "candidate": 150,
+      "words": [
+        "octave",
+        "dam",
+        "queue"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 151,
+      "words": [
+        "stroll",
+        "crackle",
+        "alley"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 152,
+      "words": [
+        "sage",
+        "washer",
+        "hum"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 5,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "blue",
+          "green",
+          "yellow",
+          "white",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "SAGE to WASHER feels arbitrary from its wise/herb associations. The washer/noise context does not repair the weak opening."
+    },
+    {
+      "candidate": 153,
+      "words": [
+        "bow",
+        "anchor",
+        "screw"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "blue",
+          "black",
+          "white",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "BOW/ANCHOR/SCREW mostly recycle the ordinary boat/hardware context. An unrelated interpretation does not remove the readily apparent stock family."
+    },
+    {
+      "candidate": 154,
+      "words": [
+        "cringe",
+        "wick",
+        "frost"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 155,
+      "words": [
+        "mesh",
+        "fringe",
+        "garland"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "blue"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 156,
+      "words": [
+        "grout",
+        "nudge",
+        "crust"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 157,
+      "words": [
+        "tongs",
+        "bucket",
+        "daub"
+      ],
+      "allowed": false,
+      "reasons": [
+        "BUCKET can be played directly from TONGS.",
+        "BUCKET can be played directly from TONGS."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: BUCKET can be played directly from TONGS.; BUCKET can be played directly from TONGS."
+    },
+    {
+      "candidate": 158,
+      "words": [
+        "veer",
+        "muggy",
+        "wallet"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 159,
+      "words": [
+        "copper",
+        "beep",
+        "sole"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "blue",
+          "yellow",
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "COPPER has metal and police uses, with four useful everyday material setups. BEEP is a familiar signal word and SOLE has foot, fish and single/only senses. No clear restricted opening or dogleg-only shortcut."
+    },
+    {
+      "candidate": 160,
+      "words": [
+        "fidget",
+        "olive",
+        "waver"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 161,
+      "words": [
+        "horn",
+        "cymbal",
+        "slant"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: percussion"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: percussion"
+    },
+    {
+      "candidate": 162,
+      "words": [
+        "aisle",
+        "tin",
+        "wrist"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 6,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "white"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "AISLE has several ordinary shop, seating and ceremonial contexts; all six ideas give useful progress. TIN and WRIST have familiar readily available associations. No clear routine bridge settles the whole triple."
+    },
+    {
+      "candidate": 163,
+      "words": [
+        "broth",
+        "claw",
+        "shrill"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 5,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "green",
+          "brown"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "BROTH has five useful ordinary food/heat setups. CLAW has physical, grabbing and animal contexts; SHRILL is familiar sound vocabulary. No clear remote opening or first-thought immediate completion; do not require a demonstrated complete route."
+    },
+    {
+      "candidate": 164,
+      "words": [
+        "tune",
+        "deposit",
+        "tile"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [
+        {
+          "word": "money",
+          "actualLanding": "money",
+          "flagConnection": 0.026702529730755487
+        }
+      ],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "blue",
+          "green"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 165,
+      "words": [
+        "panel",
+        "pliant",
+        "bolt"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "grey"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 166,
+      "words": [
+        "hesitate",
+        "lug",
+        "rhyme"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 167,
+      "words": [
+        "sneeze",
+        "zip",
+        "sleek"
+      ],
+      "allowed": false,
+      "reasons": [
+        "SLEEK can be played directly from ZIP.",
+        "SLEEK can be played directly from ZIP."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: SLEEK can be played directly from ZIP.; SLEEK can be played directly from ZIP."
+    },
+    {
+      "candidate": 168,
+      "words": [
+        "chimney",
+        "spiral",
+        "tide"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 169,
+      "words": [
+        "peep",
+        "hutch",
+        "gasp"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 170,
+      "words": [
+        "murmur",
+        "glare",
+        "socket"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 171,
+      "words": [
+        "nimble",
+        "beak",
+        "scab"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 172,
+      "words": [
+        "stale",
+        "cymbal",
+        "voucher"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 173,
+      "words": [
+        "reef",
+        "slat",
+        "cellar"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 174,
+      "words": [
+        "drain",
+        "gust",
+        "forge"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 175,
+      "words": [
+        "crease",
+        "gong",
+        "mesh"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 176,
+      "words": [
+        "drain",
+        "dough",
+        "knead"
+      ],
+      "allowed": false,
+      "reasons": [
+        "DOUGH can be played directly from DRAIN. KNEAD can be played directly from DOUGH.",
+        "DOUGH can be played directly from DRAIN. KNEAD can be played directly from DOUGH."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: DOUGH can be played directly from DRAIN. KNEAD can be played directly from DOUGH.; DOUGH can be played directly from DRAIN. KNEAD can be played directly from DOUGH."
+    },
+    {
+      "candidate": 177,
+      "words": [
+        "panel",
+        "clump",
+        "depot"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "blue",
+          "black",
+          "white"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "PANEL has board and group senses and four substantial familiar setups. CLUMP has grouping, material and movement uses; DEPOT is familiar. PANEL appears once earlier as a flag: this single repeat in different ordinary contexts does not form a stale pattern across this broad batch, and no reuse quota is imposed."
+    },
+    {
+      "candidate": 178,
+      "words": [
+        "bulb",
+        "lattice",
+        "skid"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "LAMP/GLASS/SOCKET give three useful BULB setups; the tiny PLANT gain is not needed to pass. BULB has lighting and plant senses, LATTICE a familiar structure/pattern, and SKID motion/support contexts. No clear restricted opening or hollow whole-hole chain."
+    },
+    {
+      "candidate": 179,
+      "words": [
+        "slack",
+        "scale",
+        "tang"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "SLACK has looseness, spare capacity and clothing contexts, with three natural useful setups. SCALE has measurement, music, fish and climbing senses, TANG familiar flavour/edge associations. No obvious direct synonym arrival or routine shared finish."
+    },
+    {
+      "candidate": 180,
+      "words": [
+        "foyer",
+        "cringe",
+        "muted"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 181,
+      "words": [
+        "booth",
+        "dunk",
+        "stare"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 5,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "brown"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "BOOTH/DUNK readily invite the stock DUNKING-booth word-family opening; STARE adds a routine watching context. Reject the clear giveaway without extra probes."
+    },
+    {
+      "candidate": 182,
+      "words": [
+        "amble",
+        "slope",
+        "rigid"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: incline"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: incline"
+    },
+    {
+      "candidate": 183,
+      "words": [
+        "grill",
+        "aroma",
+        "cower"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 184,
+      "words": [
+        "foil",
+        "swerve",
+        "nursery"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 185,
+      "words": [
+        "sturdy",
+        "stroll",
+        "furnace"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 186,
+      "words": [
+        "hazel",
+        "ping",
+        "tempo"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "blue",
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 187,
+      "words": [
+        "aroma",
+        "sprint",
+        "plait"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Three advances are about.010\u2013.014 and the opening into SPRINT feels arbitrary. The six-count pass is not enough."
+    },
+    {
+      "candidate": 188,
+      "words": [
+        "matte",
+        "yawn",
+        "slack"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 189,
+      "words": [
+        "tacky",
+        "date",
+        "drench"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 6,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "TACKY has sticky and taste/style senses; all six independent associations are useful setups. DATE has fruit, calendar and meeting uses; DRENCH is a familiar action. No obvious dogleg-only access or one narrow family of qualities."
+    },
+    {
+      "candidate": 190,
+      "words": [
+        "drizzle",
+        "antler",
+        "rigid"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 191,
+      "words": [
+        "bristle",
+        "root",
+        "grout"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "BRISTLE already appears in the proposed batch and ROOT reuses a familiar tree/hair context; this further texture/root chain would add noticeable repetition rather than broaden the mix. Replace the whole triple; no fixed word-use cap."
+    },
+    {
+      "candidate": 192,
+      "words": [
+        "brisk",
+        "hum",
+        "stoop"
+      ],
+      "allowed": false,
+      "reasons": [
+        "HUM can be played directly from BRISK.",
+        "HUM can be played directly from BRISK."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: HUM can be played directly from BRISK.; HUM can be played directly from BRISK."
+    },
+    {
+      "candidate": 193,
+      "words": [
+        "brim",
+        "ember",
+        "pant"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 194,
+      "words": [
+        "awkward",
+        "swerve",
+        "depot"
+      ],
+      "allowed": false,
+      "reasons": [
+        "SWERVE can be played directly from AWKWARD.",
+        "SWERVE can be played directly from AWKWARD."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: SWERVE can be played directly from AWKWARD.; SWERVE can be played directly from AWKWARD."
+    },
+    {
+      "candidate": 195,
+      "words": [
+        "thorn",
+        "rattle",
+        "rudder"
+      ],
+      "allowed": false,
+      "reasons": [
+        "RATTLE can be played directly from THORN.",
+        "RATTLE can be played directly from THORN."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: RATTLE can be played directly from THORN.; RATTLE can be played directly from THORN."
+    },
+    {
+      "candidate": 196,
+      "words": [
+        "canal",
+        "rigid",
+        "copper"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 6,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "green"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "CANAL/COPPER suggest a routine water/plumbing/material chain, with RIGID another narrow quality. CANAL also repeats an existing batch endpoint; avoid this stale pattern."
+    },
+    {
+      "candidate": 197,
+      "words": [
+        "wax",
+        "net",
+        "sleek"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 6,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red",
+          "yellow",
+          "black",
+          "white",
+          "brown"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "WAX/SLEEK already share an obvious polishing/hair/appearance context, while NET invites the same routine grooming family. Reject the hollow whole-hole shortcut."
+    },
+    {
+      "candidate": 198,
+      "words": [
+        "poke",
+        "melody",
+        "sieve"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "The ordinary POKE associations leave MELODY feeling arbitrary and SIEVE another narrow jump. Passing numerical setups do not excuse a contrived opening."
+    },
+    {
+      "candidate": 199,
+      "words": [
+        "slat",
+        "anvil",
+        "humid"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 200,
+      "words": [
+        "sway",
+        "rudder",
+        "peek"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: steering"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: steering"
+    },
+    {
+      "candidate": 201,
+      "words": [
+        "torch",
+        "sleek",
+        "silo"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 202,
+      "words": [
+        "clamp",
+        "cove",
+        "ash"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "CLAMP to COVE is a restricted/arbitrary opening from its ordinary gripping/tool senses. The three-hit count includes only a very small GRIP gain."
+    },
+    {
+      "candidate": 203,
+      "words": [
+        "pennant",
+        "cellar",
+        "washer"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 1,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "red"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 204,
+      "words": [
+        "toast",
+        "shuffle",
+        "rhythm"
+      ],
+      "allowed": false,
+      "reasons": [
+        "RHYTHM can be played directly from SHUFFLE.",
+        "RHYTHM can be played directly from SHUFFLE."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: RHYTHM can be played directly from SHUFFLE.; RHYTHM can be played directly from SHUFFLE."
+    },
+    {
+      "candidate": 205,
+      "words": [
+        "plead",
+        "studio",
+        "slate"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 4,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "PLEAD offers four useful everyday court/request setups. STUDIO has artistic, working and living contexts; SLATE has stone, writing and listing uses. No clear restricted opening or first-thought bridge settles the hole; related later contexts are not inherently bad."
+    },
+    {
+      "candidate": 206,
+      "words": [
+        "cower",
+        "vanilla",
+        "scamper"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "COWER/SCAMPER already share a routine fearful-animal movement context, with VANILLA an arbitrary dogleg that does not rescue the whole-hole relationship."
+    },
+    {
+      "candidate": 207,
+      "words": [
+        "steam",
+        "flute",
+        "gruff"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: pipe"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [
+          "blue",
+          "yellow"
+        ],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: pipe"
+    },
+    {
+      "candidate": 208,
+      "words": [
+        "slack",
+        "stiff",
+        "rustle"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves",
+        "Obvious dogleg synonym reaches the dogleg directly: inflexible"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves; Obvious dogleg synonym reaches the dogleg directly: inflexible"
+    },
+    {
+      "candidate": 209,
+      "words": [
+        "lug",
+        "brick",
+        "pepper"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 0,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 210,
+      "words": [
+        "skid",
+        "octave",
+        "crackle"
+      ],
+      "allowed": false,
+      "reasons": [
+        "Fewer than three legal forward opening moves"
+      ],
+      "forwardHits": 2,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "reject",
+      "editorialReason": "Mechanical: Fewer than three legal forward opening moves"
+    },
+    {
+      "candidate": 211,
+      "words": [
+        "basil",
+        "prune",
+        "sap"
+      ],
+      "allowed": false,
+      "reasons": [
+        "PRUNE can be played directly from BASIL.",
+        "PRUNE can be played directly from BASIL."
+      ],
+      "arrivals": [],
+      "colours": null,
+      "decision": "reject",
+      "editorialReason": "Mechanical: PRUNE can be played directly from BASIL.; PRUNE can be played directly from BASIL."
+    },
+    {
+      "candidate": 212,
+      "words": [
+        "sigh",
+        "porch",
+        "reed"
+      ],
+      "allowed": true,
+      "reasons": [],
+      "forwardHits": 3,
+      "arrivals": [],
+      "colours": {
+        "successfulWords": [],
+        "arrivalWords": []
+      },
+      "decision": "accept",
+      "editorialReason": "SIGH has ordinary breath and feeling contexts and three useful setups, beyond mere tiny gains. PORCH and REED have familiar everyday associations, including REED as plant and instrument. No clear low-thought arrival, restricted opening or routine whole-hole shortcut."
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+[
+  {
+    "command": "node tests/test_fresh_top300_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 17.12,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/001.log"
+  },
+  {
+    "command": "node tests/test_authoring_synonyms.mjs",
+    "exitCode": 0,
+    "seconds": 1.88,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/002.log"
+  },
+  {
+    "command": "node tests/test_synonym_opening_refresh.mjs",
+    "exitCode": 0,
+    "seconds": 2.9,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/003.log"
+  },
+  {
+    "command": "node tests/test_authoring_directions.mjs",
+    "exitCode": 0,
+    "seconds": 1.09,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/004.log"
+  },
+  {
+    "command": "node tests/test_authoring_colours.mjs",
+    "exitCode": 0,
+    "seconds": 0.39,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/005.log"
+  },
+  {
+    "command": "node tests/test_authoring_direct_legs.mjs",
+    "exitCode": 0,
+    "seconds": 0.79,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/006.log"
+  },
+  {
+    "command": "node tests/test_authoring_checks.mjs",
+    "exitCode": 0,
+    "seconds": 3.81,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/007.log"
+  },
+  {
+    "command": "node scripts/build-arrival-pairs.mjs --check",
+    "exitCode": 0,
+    "seconds": 0.15,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/008.log"
+  },
+  {
+    "command": "node scripts/build-dogleg-entry-data.mjs --check",
+    "exitCode": 0,
+    "seconds": 0.28,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/009.log"
+  },
+  {
+    "command": "node tests/test_setup_earned_entry.mjs",
+    "exitCode": 0,
+    "seconds": 2.72,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/010.log"
+  },
+  {
+    "command": "node tests/test_pair_refresh_compatibility.mjs",
+    "exitCode": 0,
+    "seconds": 1.83,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/011.log"
+  },
+  {
+    "command": "node tests/test_arrival_pairs.mjs",
+    "exitCode": 0,
+    "seconds": 1.69,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/012.log"
+  },
+  {
+    "command": "node tests/test_arrival_cleverness.mjs",
+    "exitCode": 0,
+    "seconds": 2.53,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/013.log"
+  },
+  {
+    "command": "node tests/test_hybrid_arrival.mjs",
+    "exitCode": 0,
+    "seconds": 1.82,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/014.log"
+  },
+  {
+    "command": "node tests/test_hybrid_migration.mjs",
+    "exitCode": 0,
+    "seconds": 1.48,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/015.log"
+  },
+  {
+    "command": "node tests/test_hybrid_collection.mjs",
+    "exitCode": 0,
+    "seconds": 0.37,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/016.log"
+  },
+  {
+    "command": "node scripts/check-unified-pairs-release.mjs",
+    "exitCode": 0,
+    "seconds": 0.56,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/017.log"
+  },
+  {
+    "command": "node tests/test_contact_adjustments.mjs",
+    "exitCode": 0,
+    "seconds": 3.45,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/018.log"
+  },
+  {
+    "command": "node tests/test_contact_pairs_v2.mjs",
+    "exitCode": 0,
+    "seconds": 2.66,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/019.log"
+  },
+  {
+    "command": "node tests/test_contact_pairs_v3.mjs",
+    "exitCode": 0,
+    "seconds": 1.6,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/020.log"
+  },
+  {
+    "command": "node tests/test_vocabulary_expansion.mjs",
+    "exitCode": 0,
+    "seconds": 6.73,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/021.log"
+  },
+  {
+    "command": "node tests/test_finishing_role82.mjs",
+    "exitCode": 0,
+    "seconds": 9.77,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/022.log"
+  },
+  {
+    "command": "node tests/test_cleverness_revisit.mjs",
+    "exitCode": 0,
+    "seconds": 0.28,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/023.log"
+  },
+  {
+    "command": "node tests/test_unified_pair_release.mjs",
+    "exitCode": 0,
+    "seconds": 20.06,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/024.log"
+  },
+  {
+    "command": "node tests/test_unified_removals.mjs",
+    "exitCode": 1,
+    "seconds": 0.85,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/025.log"
+  },
+  {
+    "command": "node tests/test_combined_cleverness.mjs",
+    "exitCode": 0,
+    "seconds": 3.73,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/026.log"
+  },
+  {
+    "command": "node tests/test_reviewed_catalogue_497.mjs",
+    "exitCode": 0,
+    "seconds": 8.63,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/027.log"
+  },
+  {
+    "command": "node tests/test_reviewed_catalogue_737.mjs",
+    "exitCode": 0,
+    "seconds": 7.87,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/028.log"
+  },
+  {
+    "command": "node tests/test_reviewed_catalogue_846.mjs",
+    "exitCode": 0,
+    "seconds": 15.57,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/029.log"
+  },
+  {
+    "command": "node tests/test_cleverness_storage_upgrade.mjs",
+    "exitCode": 0,
+    "seconds": 0.14,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/030.log"
+  },
+  {
+    "command": "node scripts/check-cleverness-release-assets.mjs",
+    "exitCode": 0,
+    "seconds": 0.51,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/031.log"
+  },
+  {
+    "command": "node tests/test_live_opportunity08.mjs",
+    "exitCode": 0,
+    "seconds": 6.37,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/032.log"
+  },
+  {
+    "command": "node tests/test_one_stroke_bonus.mjs",
+    "exitCode": 0,
+    "seconds": 4.45,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/033.log"
+  },
+  {
+    "command": "node tests/test_best_route_selection.mjs",
+    "exitCode": 0,
+    "seconds": 0.27,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/034.log"
+  },
+  {
+    "command": "node tests/test_interface_repairs.mjs",
+    "exitCode": 0,
+    "seconds": 0.47,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/035.log"
+  },
+  {
+    "command": "node tests/test_personal_play_storage.mjs",
+    "exitCode": 0,
+    "seconds": 0.28,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/036.log"
+  },
+  {
+    "command": "node tests/test_play_archive.mjs",
+    "exitCode": 0,
+    "seconds": 0.29,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/037.log"
+  },
+  {
+    "command": "node tests/test_shared_play_storage.mjs",
+    "exitCode": 0,
+    "seconds": 0.31,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/038.log"
+  },
+  {
+    "command": "node tests/test_semantic_bunker.mjs",
+    "exitCode": 0,
+    "seconds": 0.43,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/039.log"
+  },
+  {
+    "command": "node tests/test_bunker_examples.mjs",
+    "exitCode": 0,
+    "seconds": 0.91,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/040.log"
+  },
+  {
+    "command": "node tests/test_bunker_hit_only.mjs",
+    "exitCode": 0,
+    "seconds": 1.49,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/041.log"
+  },
+  {
+    "command": "node tests/test_personal_completed_ui.mjs",
+    "exitCode": 0,
+    "seconds": 0.29,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/042.log"
+  },
+  {
+    "command": "node tests/test_admin_ui_work.mjs",
+    "exitCode": 0,
+    "seconds": 0.38,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/043.log"
+  },
+  {
+    "command": "node tests/test_semantic_warm.mjs",
+    "exitCode": 0,
+    "seconds": 2.17,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/044.log"
+  },
+  {
+    "command": "node tests/test_personal_reset.mjs",
+    "exitCode": 0,
+    "seconds": 0.28,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/045.log"
+  },
+  {
+    "command": "node tests/test_personal_daily.mjs",
+    "exitCode": 0,
+    "seconds": 0.45,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/046.log"
+  },
+  {
+    "command": "node tests/test_selection_cleanup.mjs",
+    "exitCode": 0,
+    "seconds": 0.51,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/047.log"
+  },
+  {
+    "command": "node tests/test_hole_retirement.mjs",
+    "exitCode": 0,
+    "seconds": 0.36,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/048.log"
+  },
+  {
+    "command": "node tests/test_word_first_review.mjs",
+    "exitCode": 0,
+    "seconds": 0.44,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/049.log"
+  },
+  {
+    "command": "node tests/test_word_first_20.mjs",
+    "exitCode": 0,
+    "seconds": 0.82,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/050.log"
+  },
+  {
+    "command": "node tests/test_word_landscape_30.mjs",
+    "exitCode": 0,
+    "seconds": 0.98,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/051.log"
+  },
+  {
+    "command": "node tests/test_dogleg_choice_30.mjs",
+    "exitCode": 0,
+    "seconds": 3.42,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/052.log"
+  },
+  {
+    "command": "node tests/test_simulation_pilot.mjs",
+    "exitCode": 0,
+    "seconds": 5.16,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/053.log"
+  },
+  {
+    "command": "node tests/test_open_landscapes_30.mjs",
+    "exitCode": 0,
+    "seconds": 5.14,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/054.log"
+  },
+  {
+    "command": "node tests/test_open_landscapes_30_v2.mjs",
+    "exitCode": 0,
+    "seconds": 8.27,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/055.log"
+  },
+  {
+    "command": "node tests/test_public_fifty.mjs",
+    "exitCode": 0,
+    "seconds": 16.79,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/056.log"
+  },
+  {
+    "command": "node tests/test_public_selection.mjs",
+    "exitCode": 0,
+    "seconds": 0.88,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/057.log"
+  },
+  {
+    "command": "node tests/test_fresh_public_fifty.mjs",
+    "exitCode": 0,
+    "seconds": 1.49,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/058.log"
+  },
+  {
+    "command": "node tests/test_discovery_public_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.94,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/059.log"
+  },
+  {
+    "command": "node tests/test_novel_public_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.93,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/060.log"
+  },
+  {
+    "command": "node tests/test_clear_public_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.8,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/061.log"
+  },
+  {
+    "command": "node tests/test_rich_associations_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 0.83,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/062.log"
+  },
+  {
+    "command": "node tests/test_everyday_contexts_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 0.85,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/063.log"
+  },
+  {
+    "command": "node tests/test_grounded_exploration_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 0.84,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/064.log"
+  },
+  {
+    "command": "node tests/test_light_exploration_ten.mjs",
+    "exitCode": 0,
+    "seconds": 0.81,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/065.log"
+  },
+  {
+    "command": "node tests/test_specific_words_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.82,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/066.log"
+  },
+  {
+    "command": "node tests/test_concept_transitions_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.83,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/067.log"
+  },
+  {
+    "command": "node tests/test_discovery_replacement_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.83,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/068.log"
+  },
+  {
+    "command": "node tests/test_inviting_discovery_ten.mjs",
+    "exitCode": 0,
+    "seconds": 0.8,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/069.log"
+  },
+  {
+    "command": "node tests/test_fresh_concepts_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.82,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/070.log"
+  },
+  {
+    "command": "node tests/test_vivid_discovery_ten.mjs",
+    "exitCode": 0,
+    "seconds": 0.82,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/071.log"
+  },
+  {
+    "command": "node tests/test_four_styles_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.83,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/072.log"
+  },
+  {
+    "command": "node tests/test_everyday_transitions_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.84,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/073.log"
+  },
+  {
+    "command": "node tests/test_landing_opportunities_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.84,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/074.log"
+  },
+  {
+    "command": "node tests/test_meaningful_discovery_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.84,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/075.log"
+  },
+  {
+    "command": "node tests/test_grounded_discoveries_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 0.85,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/076.log"
+  },
+  {
+    "command": "node tests/test_landing_choice_ten.mjs",
+    "exitCode": 0,
+    "seconds": 0.84,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/077.log"
+  },
+  {
+    "command": "node tests/test_varied_contexts_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.84,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/078.log"
+  },
+  {
+    "command": "node tests/test_public_forty_and_new_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.84,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/079.log"
+  },
+  {
+    "command": "node tests/test_random_replacement_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.93,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/080.log"
+  },
+  {
+    "command": "node tests/test_familiar_replacement_nineteen.mjs",
+    "exitCode": 0,
+    "seconds": 0.95,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/081.log"
+  },
+  {
+    "command": "node tests/test_reviewed_ten_and_new_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.94,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/082.log"
+  },
+  {
+    "command": "node tests/test_feedback_promotions_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.91,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/083.log"
+  },
+  {
+    "command": "node tests/test_append_twenty_379.mjs",
+    "exitCode": 0,
+    "seconds": 0.91,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/084.log"
+  },
+  {
+    "command": "node tests/test_played_regression_twenty.mjs",
+    "exitCode": 0,
+    "seconds": 0.9,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/085.log"
+  },
+  {
+    "command": "node tests/test_append_ten_414.mjs",
+    "exitCode": 0,
+    "seconds": 0.9,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/086.log"
+  },
+  {
+    "command": "node tests/test_promotions_and_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.04,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/087.log"
+  },
+  {
+    "command": "node tests/test_top_seventy_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.05,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/088.log"
+  },
+  {
+    "command": "node tests/test_top_hundred_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.04,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/089.log"
+  },
+  {
+    "command": "node tests/test_top_one_twenty_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.01,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/090.log"
+  },
+  {
+    "command": "node tests/test_inviting_access_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 0.99,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/091.log"
+  },
+  {
+    "command": "node tests/test_familiar_discovery_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 0.97,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/092.log"
+  },
+  {
+    "command": "node tests/test_top140_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 0.98,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/093.log"
+  },
+  {
+    "command": "node tests/test_top160_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.02,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/094.log"
+  },
+  {
+    "command": "node tests/test_broad_access_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.04,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/095.log"
+  },
+  {
+    "command": "node tests/test_partial_broad_review.mjs",
+    "exitCode": 0,
+    "seconds": 0.32,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/096.log"
+  },
+  {
+    "command": "node tests/test_everyday_pool_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.08,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/097.log"
+  },
+  {
+    "command": "node tests/test_watched_bridges_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.13,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/098.log"
+  },
+  {
+    "command": "node tests/test_onward_discovery_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.13,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/099.log"
+  },
+  {
+    "command": "node tests/test_broad_watch_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.19,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/100.log"
+  },
+  {
+    "command": "node tests/test_hybrid_discovery_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.19,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/101.log"
+  },
+  {
+    "command": "node tests/test_family_discovery_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.26,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/102.log"
+  },
+  {
+    "command": "node tests/test_december_five_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.17,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/103.log"
+  },
+  {
+    "command": "node tests/test_december_seven_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 13.7,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/104.log"
+  },
+  {
+    "command": "node tests/test_december_eight_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 13.85,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/105.log"
+  },
+  {
+    "command": "node tests/test_december_eight_second_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 16.62,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/106.log"
+  },
+  {
+    "command": "node tests/test_december_nine_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 17.57,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/107.log"
+  },
+  {
+    "command": "node tests/test_december_eleven_thirty.mjs",
+    "exitCode": 1,
+    "seconds": 1.54,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/108.log"
+  },
+  {
+    "command": "node tests/test_december_six_thirty.mjs",
+    "exitCode": 0,
+    "seconds": 1.16,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/109.log"
+  },
+  {
+    "command": "node tests/test_completed_december_six_curation.mjs",
+    "exitCode": 0,
+    "seconds": 0.37,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/110.log"
+  },
+  {
+    "command": "node tests/test_hole_feedback.mjs",
+    "exitCode": 0,
+    "seconds": 0.27,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/111.log"
+  },
+  {
+    "command": "node tests/test_hole_one_replacement.mjs",
+    "exitCode": 0,
+    "seconds": 0.8,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/112.log"
+  },
+  {
+    "command": "node tests/test_new_best_finish.mjs",
+    "exitCode": 0,
+    "seconds": 0.11,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/113.log"
+  },
+  {
+    "command": "node tests/test_tap_dogleg.mjs",
+    "exitCode": 0,
+    "seconds": 0.83,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/114.log"
+  },
+  {
+    "command": "node tests/test_dogleg_strategy_bonus.mjs",
+    "exitCode": 0,
+    "seconds": 0.75,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/115.log"
+  },
+  {
+    "command": "node tests/test_dogleg_continuation.mjs",
+    "exitCode": 0,
+    "seconds": 16.09,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/116.log"
+  },
+  {
+    "command": "node tests/test_incoming_dogleg_credit.mjs",
+    "exitCode": 0,
+    "seconds": 40.28,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/117.log"
+  },
+  {
+    "command": "node tests/test_playable_vocabulary.mjs",
+    "exitCode": 0,
+    "seconds": 1.4,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/118.log"
+  },
+  {
+    "command": "node tests/test_spelling_equivalence.mjs",
+    "exitCode": 0,
+    "seconds": 0.76,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/119.log"
+  },
+  {
+    "command": "node tests/test_spelling_cleverness.mjs",
+    "exitCode": 0,
+    "seconds": 15.56,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/120.log"
+  },
+  {
+    "command": "node tests/test_future_daily_proposals.mjs",
+    "exitCode": 0,
+    "seconds": 0.75,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/121.log"
+  },
+  {
+    "command": "node tests/test_fresh_daily_30.mjs",
+    "exitCode": 0,
+    "seconds": 0.78,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/122.log"
+  },
+  {
+    "command": "node tests/test_fresh_daily_50.mjs",
+    "exitCode": 0,
+    "seconds": 0.78,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/123.log"
+  },
+  {
+    "command": "node tests/test_discovery_daily_50.mjs",
+    "exitCode": 0,
+    "seconds": 0.78,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/124.log"
+  },
+  {
+    "command": "node tests/test_personal_daily_panel.mjs",
+    "exitCode": 0,
+    "seconds": 0.11,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/125.log"
+  },
+  {
+    "command": "node tests/test_band_free.mjs",
+    "exitCode": 0,
+    "seconds": 0.15,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/126.log"
+  },
+  {
+    "command": "node tests/test_relaxed_leg_factors.mjs",
+    "exitCode": 0,
+    "seconds": 0.33,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/127.log"
+  },
+  {
+    "command": "node tests/test_vector_cleverness.mjs",
+    "exitCode": 0,
+    "seconds": 10.55,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/128.log"
+  },
+  {
+    "command": "node tests/test_progressive.mjs",
+    "exitCode": 0,
+    "seconds": 3.06,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/129.log"
+  },
+  {
+    "command": "node tests/test_progressive_recovery.mjs",
+    "exitCode": 0,
+    "seconds": 4.14,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/130.log"
+  },
+  {
+    "command": "node tests/test_browser.mjs",
+    "exitCode": 0,
+    "seconds": 0.84,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/131.log"
+  },
+  {
+    "command": "node tests/test_round_summary.mjs",
+    "exitCode": 0,
+    "seconds": 0.27,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/132.log"
+  },
+  {
+    "command": "node tests/test_log.mjs",
+    "exitCode": 0,
+    "seconds": 0.32,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/133.log"
+  },
+  {
+    "command": "node tests/test_map.mjs",
+    "exitCode": 0,
+    "seconds": 0.52,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/134.log"
+  },
+  {
+    "command": "node tests/test_course_appearance.mjs",
+    "exitCode": 0,
+    "seconds": 0.53,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/135.log"
+  },
+  {
+    "command": "node tests/test_shot_motion.mjs",
+    "exitCode": 0,
+    "seconds": 0.12,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/136.log"
+  },
+  {
+    "command": "node tests/test_typing_layout.mjs",
+    "exitCode": 0,
+    "seconds": 0.11,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/137.log"
+  },
+  {
+    "command": "node tests/test_label_motion.mjs",
+    "exitCode": 0,
+    "seconds": 0.1,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/138.log"
+  },
+  {
+    "command": "node tests/test_word_taps.mjs",
+    "exitCode": 0,
+    "seconds": 0.1,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/139.log"
+  },
+  {
+    "command": "node tests/test_chip_range.mjs",
+    "exitCode": 0,
+    "seconds": 0.82,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/140.log"
+  },
+  {
+    "command": "node tests/test_startup.mjs",
+    "exitCode": 0,
+    "seconds": 0.1,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/141.log"
+  },
+  {
+    "command": "node tests/test_new_discoveries.mjs",
+    "exitCode": 0,
+    "seconds": 0.74,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/142.log"
+  },
+  {
+    "command": "node tests/test_course.mjs",
+    "exitCode": 0,
+    "seconds": 5.03,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/143.log"
+  },
+  {
+    "command": "node tests/test_auto_finish.mjs",
+    "exitCode": 0,
+    "seconds": 2.48,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/144.log"
+  },
+  {
+    "command": "node tests/test_short_second_leg_finish.mjs",
+    "exitCode": 0,
+    "seconds": 1.44,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/145.log"
+  },
+  {
+    "command": "node tests/test_short_leg_recovery.mjs",
+    "exitCode": 0,
+    "seconds": 2.8,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/146.log"
+  },
+  {
+    "command": "node tests/test_flag_contact_curve.mjs",
+    "exitCode": 0,
+    "seconds": 2.29,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/147.log"
+  },
+  {
+    "command": "node tests/test_plural_rescue.mjs",
+    "exitCode": 0,
+    "seconds": 1.63,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/148.log"
+  },
+  {
+    "command": "node tests/test_word_families.mjs",
+    "exitCode": 0,
+    "seconds": 0.96,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/149.log"
+  },
+  {
+    "command": "node tests/test_waypoint.mjs",
+    "exitCode": 0,
+    "seconds": 1.32,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/150.log"
+  },
+  {
+    "command": "node tests/test_waypoint_contact_geometry.mjs",
+    "exitCode": 0,
+    "seconds": 2.31,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/151.log"
+  },
+  {
+    "command": "node tests/test_strong_dogleg_finish.mjs",
+    "exitCode": 0,
+    "seconds": 2.08,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/152.log"
+  },
+  {
+    "command": "node tests/test_waypoint_assessment.mjs",
+    "exitCode": 0,
+    "seconds": 3.44,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/153.log"
+  },
+  {
+    "command": "node tests/test_headwind.mjs",
+    "exitCode": 0,
+    "seconds": 2.51,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/154.log"
+  },
+  {
+    "command": "node tests/test_word_model.mjs",
+    "exitCode": 0,
+    "seconds": 6.23,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/155.log"
+  },
+  {
+    "command": "node tests/test_local_scaling.mjs",
+    "exitCode": 0,
+    "seconds": 7.65,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/156.log"
+  },
+  {
+    "command": "node tests/test_daily_discoveries.mjs",
+    "exitCode": 0,
+    "seconds": 0.73,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/157.log"
+  },
+  {
+    "command": "node tests/test_course_dialog.mjs",
+    "exitCode": 0,
+    "seconds": 0.1,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/158.log"
+  },
+  {
+    "command": "node tests/test_tour_course.mjs",
+    "exitCode": 0,
+    "seconds": 0.77,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/159.log"
+  },
+  {
+    "command": "node tests/test_competitive_course.mjs",
+    "exitCode": 0,
+    "seconds": 0.14,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/160.log"
+  },
+  {
+    "command": "node tests/test_semantic_analysis.mjs",
+    "exitCode": 0,
+    "seconds": 2.68,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/161.log"
+  },
+  {
+    "command": "node tests/test_semantic_journey.mjs",
+    "exitCode": 0,
+    "seconds": 1.49,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/162.log"
+  },
+  {
+    "command": "node tests/test_cleverness.mjs",
+    "exitCode": 0,
+    "seconds": 3.48,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/163.log"
+  },
+  {
+    "command": "node tests/test_cleverness_panel.mjs",
+    "exitCode": 0,
+    "seconds": 0.29,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/164.log"
+  },
+  {
+    "command": "node tests/test_cleverness_worker.mjs",
+    "exitCode": 0,
+    "seconds": 1.28,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/165.log"
+  },
+  {
+    "command": "node tests/test_association.mjs",
+    "exitCode": 0,
+    "seconds": 5.99,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/166.log"
+  },
+  {
+    "command": "node tests/test_association_panel.mjs",
+    "exitCode": 0,
+    "seconds": 0.32,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/167.log"
+  },
+  {
+    "command": "node tests/test_association_worker.mjs",
+    "exitCode": 0,
+    "seconds": 1.32,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/168.log"
+  },
+  {
+    "command": "node tests/test_cleverness_v4.mjs",
+    "exitCode": 0,
+    "seconds": 7.56,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/169.log"
+  },
+  {
+    "command": "node tests/test_cleverness_v4_panel.mjs",
+    "exitCode": 0,
+    "seconds": 0.32,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/170.log"
+  },
+  {
+    "command": "node tests/test_cleverness_v4_worker.mjs",
+    "exitCode": 0,
+    "seconds": 1.5,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/171.log"
+  },
+  {
+    "command": "node tests/test_cleverness_v5.mjs",
+    "exitCode": 0,
+    "seconds": 9.25,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/172.log"
+  },
+  {
+    "command": "node tests/test_cleverness_v5_panel.mjs",
+    "exitCode": 0,
+    "seconds": 0.33,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/173.log"
+  },
+  {
+    "command": "node tests/test_cleverness_v5_worker.mjs",
+    "exitCode": 0,
+    "seconds": 1.57,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/174.log"
+  },
+  {
+    "command": "node tests/test_hole_solution_landscape.mjs",
+    "exitCode": 0,
+    "seconds": 7.34,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/175.log"
+  },
+  {
+    "command": "node tests/test_semantic_panel.mjs",
+    "exitCode": 0,
+    "seconds": 0.25,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/176.log"
+  },
+  {
+    "command": "node tests/test_rolling_course.mjs",
+    "exitCode": 0,
+    "seconds": 0.31,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/177.log"
+  },
+  {
+    "command": "node tests/test_result_actions.mjs",
+    "exitCode": 0,
+    "seconds": 0.27,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/178.log"
+  },
+  {
+    "command": "node tests/test_result_map_retry.mjs",
+    "exitCode": 0,
+    "seconds": 0.1,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/179.log"
+  },
+  {
+    "command": "node tests/test_result_review.mjs",
+    "exitCode": 0,
+    "seconds": 0.1,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/180.log"
+  },
+  {
+    "command": "node tests/test_cubic_stretch.mjs",
+    "exitCode": 0,
+    "seconds": 0.27,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/181.log"
+  },
+  {
+    "command": "node tests/test_durable_results.mjs",
+    "exitCode": 0,
+    "seconds": 0.27,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/182.log"
+  },
+  {
+    "command": "node tests/test_completed_map_frame.mjs",
+    "exitCode": 0,
+    "seconds": 0.12,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/183.log"
+  },
+  {
+    "command": "node tests/test_result_map_camera.mjs",
+    "exitCode": 0,
+    "seconds": 0.1,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/184.log"
+  },
+  {
+    "command": "node tests/test_how_to_play.mjs",
+    "exitCode": 0,
+    "seconds": 0.73,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/185.log"
+  },
+  {
+    "command": "node tests/test_overlay_presentation.mjs",
+    "exitCode": 0,
+    "seconds": 0.12,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/186.log"
+  },
+  {
+    "command": "node tests/test_bag_play.mjs",
+    "exitCode": 0,
+    "seconds": 0.3,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/187.log"
+  },
+  {
+    "command": "node tests/test_stroke_play.mjs",
+    "exitCode": 0,
+    "seconds": 1.3,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/188.log"
+  },
+  {
+    "command": "node tests/test_success_mode.mjs",
+    "exitCode": 0,
+    "seconds": 0.27,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/189.log"
+  },
+  {
+    "command": "node tests/test_course_round.mjs",
+    "exitCode": 0,
+    "seconds": 0.14,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/190.log"
+  },
+  {
+    "command": "node tests/test_practice_scorecard.mjs",
+    "exitCode": 0,
+    "seconds": 0.1,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/191.log"
+  },
+  {
+    "command": "node tests/test_attempt_ghosts.mjs",
+    "exitCode": 0,
+    "seconds": 0.15,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/192.log"
+  },
+  {
+    "command": "node tests/test_play_feedback.mjs",
+    "exitCode": 0,
+    "seconds": 0.1,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/193.log"
+  },
+  {
+    "command": "node tests/test_hubs.mjs",
+    "exitCode": 0,
+    "seconds": 1.63,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/194.log"
+  },
+  {
+    "command": "node tests/test_hub_warning.mjs",
+    "exitCode": 0,
+    "seconds": 0.1,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/195.log"
+  },
+  {
+    "command": "node tests/test_skill.mjs",
+    "exitCode": 0,
+    "seconds": 4.14,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/196.log"
+  },
+  {
+    "command": "node tests/test_skill_connections.mjs",
+    "exitCode": 0,
+    "seconds": 0.3,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/197.log"
+  },
+  {
+    "command": "node tests/test_specificity.mjs",
+    "exitCode": 0,
+    "seconds": 0.3,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/198.log"
+  },
+  {
+    "command": "node tests/test_route_review.mjs",
+    "exitCode": 0,
+    "seconds": 0.76,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/199.log"
+  },
+  {
+    "command": "node tests/test_bridge_feedback.mjs",
+    "exitCode": 0,
+    "seconds": 1.17,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/200.log"
+  },
+  {
+    "command": "node tests/test_skill_feedback.mjs",
+    "exitCode": 0,
+    "seconds": 0.12,
+    "log": "reports/fresh-top300-thirty-2026-12-11/workflow-logs/201.log"
+  }
+]

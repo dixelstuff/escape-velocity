@@ -1,0 +1,32 @@
+{
+  "method": "Canonical UK/US identity counts; original weights and candidate order remain frozen rather than retuned after results.",
+  "corrections": [
+    {
+      "word": "harbour",
+      "identity": "harbor",
+      "before": {
+        "wholeArchive": 0,
+        "recent90Holes": 0
+      },
+      "after": {
+        "wholeArchive": 5,
+        "recent90Holes": 0
+      },
+      "frozenNominationWeight": 1
+    },
+    {
+      "word": "rumour",
+      "identity": "rumor",
+      "before": {
+        "wholeArchive": 0,
+        "recent90Holes": 0
+      },
+      "after": {
+        "wholeArchive": 4,
+        "recent90Holes": 0
+      },
+      "frozenNominationWeight": 1
+    }
+  ],
+  "selectedBatchAffected": false
+}

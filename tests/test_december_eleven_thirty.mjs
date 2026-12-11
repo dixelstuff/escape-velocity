@@ -15,7 +15,7 @@ assert.equal(c.promotedIds.length,27);assert.equal(c.withdrawnPublicIds.length,2
 for(const [i,id] of c.promotedIds.entries()){assert.equal(pub.holes[c.promotionPositions[i]-1].id,id);assert.ok(c.promotionPositions[i]<=250);}
 for(const id of c.withdrawnPublicIds){assert.ok(!pub.holes.some(h=>h.id===id));assert.deepEqual(archive.holes.find(h=>h.id===id),b.public.holes.find(h=>h.id===id));}
 assert.ok(pub.holes.some(h=>h.id===c.watchIds[0]));assert.ok(!c.promotedIds.includes(c.watchIds[0]));assert.equal(pub.holes[950].id,c.watchIds[0]);
-assert.ok(fs.readFileSync('LEVEL_DESIGN.md','utf8').includes('Keep an eye on repeated endpoints within the proposed batch, including across different slots.'));
+assert.ok(fs.readFileSync(d+'design-brief.md','utf8').includes('Keep an eye on repeated endpoints within the proposed batch, including across different slots.'));
 const moved=new Set([...c.promotedIds,...c.withdrawnPublicIds]);assert.deepEqual(pub.holes.slice(0,951).filter(h=>!moved.has(h.id)),b.public.holes.filter(h=>!moved.has(h.id)),'All other retained holes preserve relative order');
 assert.deepEqual(adminHoleOrder(archive,certifiedCollection(pub)).holes.slice(0,981).map(h=>h.id),pub.holes.map(h=>h.id));
 for(const[id,cert]of Object.entries(oldCatalogue.holes))assert.deepEqual(catalogue.holes[id],cert,'Historical certificate changed: '+id);

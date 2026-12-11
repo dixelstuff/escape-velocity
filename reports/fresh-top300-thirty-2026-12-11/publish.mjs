@@ -1,0 +1,28 @@
+import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
+import {dailyManifest as archive} from '../../static/daily-manifest.mjs';
+import {dailyManifest as pub} from '../../static/public-manifest.mjs';
+import {hybridCatalogue as catalogue} from '../../static/hybrid-arrival-catalogue.mjs';
+import {validHybridCertificate} from '../../static/hybrid-arrival-policy.mjs';
+import {addDay} from '../../static/daily-game.mjs';
+const D='reports/fresh-top300-thirty-2026-12-11/',read=f=>JSON.parse(fs.readFileSync(D+f)),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+const curation=read('curation.json'),before=read('before.json'),review=read('review.json');
+assert.equal(pub.holes.length,583);assert.equal(archive.holes.length,1727);assert.equal(review.accepted.length,30);assert(!fs.existsSync(D+'new-holes.json'),'Publish once with new permanent IDs.');
+assert.deepEqual(pub,before.public);
+fs.copyFileSync('static/daily-manifest.mjs',D+'archive-before.mjs');
+const protectedFiles=['static/engine.mjs','static/unified-pair-data.mjs','static/unified-pairs.mjs','static/dogleg-entry.mjs','static/dogleg-entry-data.mjs','static/active-cleverness.mjs','static/combined-cleverness/release.mjs','static/play-archive.mjs','static/personal-play-storage.mjs','static/reset-personal-play.mjs'];
+fs.writeFileSync(D+'preserved-baseline.json',JSON.stringify({archiveCount:1727,archiveDefinitionsSha256:sha(JSON.stringify(archive.holes)),certificateHashes:Object.fromEntries(Object.entries(catalogue.holes).map(([id,c])=>[id,sha(JSON.stringify(c))])),protectedRuntime:Object.fromEntries(protectedFiles.map(p=>[p,sha(fs.readFileSync(p))])),normalizedRuntime:Object.fromEntries(protectedFiles.map(p=>[p,sha(fs.readFileSync(p,'utf8').replace(/\?v=[\w.-]+/g,'?v=cache'))]))},null,2)+'\n');
+const holes=review.accepted.map((n,i)=>{
+ const receipt=read('receipts/'+n+'.json'),date=addDay(archive.holes.at(-1).date,i+1),s=structuredClone(receipt.result.settings);
+ assert(receipt.result.allowed&&receipt.result.synonyms.allowed);assert(receipt.binding.synonymChecks&&receipt.binding.colourChecks&&receipt.binding.directionChecks);
+ delete s.challenge;Object.assign(s,{par:5,success_mode:true,success_version:'stroke-play-v1',course_set:'fresh-top300-thirty-2026-12-11',course_number:i+1,golden_paths:[],editorial_style:{experiment:'fresh-top300-thirty-2026-12-11',style:'familiar-random-broadened-freshness',position:i+1}});s.waypoint.turn=i%2?'down':'up';
+ const h={id:'daily-'+date,date,settings:s};assert(!catalogue.holes[h.id]);assert(validHybridCertificate(receipt.result.certificate,s));catalogue.holes[h.id]=receipt.result.certificate;return h;
+});
+const next={...curation.retainedPublic,view:'fresh-top300-thirty-v1',selectionRevision:'fresh-top300-thirty-v1',entryHoleId:holes[0].id,holes:[...curation.retainedPublic.holes,...holes]};
+assert.equal(next.holes.length,607);assert.equal(new Set(next.holes.map(h=>h.id)).size,607);
+fs.writeFileSync('static/daily-manifest.mjs','/** Permanent archive: preserve every original definition and append fresh identities. */\nexport const dailyManifest='+JSON.stringify({...archive,holes:[...archive.holes,...holes]})+';\n');
+fs.writeFileSync('static/public-manifest.mjs','/** Reviewed positives mixed through top300; fresh thirty appended after577 retained holes. */\nexport const dailyManifest='+JSON.stringify(next)+';\n');
+fs.writeFileSync('static/hybrid-arrival-catalogue.mjs','/** Current and historical frozen certificates; previous records remain exact. */\nexport const hybridCatalogue='+JSON.stringify(catalogue)+';\n');
+const path='static/hole-selection-policy.mjs',policy=fs.readFileSync(path,'utf8'),entries=next.holes.map(h=>[h.id,h.settings.start,h.settings.waypoint.word,h.settings.target]);
+fs.writeFileSync(path,policy.replace(/const entries=\[.*?\];/s,'const entries='+JSON.stringify(entries)+';'));
+fs.writeFileSync(D+'new-holes.json',JSON.stringify(holes,null,2)+'\n');
+console.log('Published definitions prepared:23 promotions/top300, six withdrawals, unrated retained, new#578–607;607 public,1757 archived.');

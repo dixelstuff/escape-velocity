@@ -1,0 +1,16 @@
+[
+  {
+    "command": "node tests/test_unified_removals.mjs",
+    "initialExitCode": 1,
+    "exitCode": 0,
+    "log": "reports/fresh-top300-thirty-2026-12-11/unified-removals-recheck.log",
+    "reason": "Obsolete collection count / historical brief reference updated; actual independent tool executions returned0 and retained all physics/preservation checks."
+  },
+  {
+    "command": "node tests/test_december_eleven_thirty.mjs",
+    "initialExitCode": 1,
+    "exitCode": 0,
+    "log": "reports/fresh-top300-thirty-2026-12-11/historical-december-eleven-recheck.log",
+    "reason": "Obsolete collection count / historical brief reference updated; actual independent tool executions returned0 and retained all physics/preservation checks."
+  }
+]

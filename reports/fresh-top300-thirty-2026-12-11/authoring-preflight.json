@@ -1,0 +1,42 @@
+[
+  {
+    "check": "synonyms",
+    "exitCode": 0,
+    "seconds": 2.15
+  },
+  {
+    "check": "directions",
+    "exitCode": 0,
+    "seconds": 1.15
+  },
+  {
+    "check": "colours",
+    "exitCode": 0,
+    "seconds": 0.36
+  },
+  {
+    "check": "direct_legs",
+    "exitCode": 0,
+    "seconds": 0.79
+  },
+  {
+    "check": "checks",
+    "exitCode": 0,
+    "seconds": 3.86
+  },
+  {
+    "mutation": "omit-screen",
+    "exitCode": 1,
+    "expectedFailure": true
+  },
+  {
+    "mutation": "surrogate",
+    "exitCode": 1,
+    "expectedFailure": true
+  },
+  {
+    "mutation": "omit-followup",
+    "exitCode": 1,
+    "expectedFailure": true
+  }
+]
