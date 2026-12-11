@@ -7,9 +7,10 @@ import {dailyManifest} from '../static/daily-manifest.mjs';
 import {evaluateHybridArrival} from '../static/hybrid-arrival-evaluator.mjs';
 import {pairHybridSettings} from '../static/hybrid-arrival-policy.mjs';
 import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
+import {newDoglegEntry} from '../static/dogleg-entry.mjs';
 import {requirePlayableWord} from '../static/playable-vocabulary.mjs';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
-export const AUTHORING_VERSION='full-game-authoring-v4-direction-watch';
+export const AUTHORING_VERSION='full-game-authoring-v5-dogleg-synonyms';
 export const LEGACY_WATCH_WORDS=Object.freeze(['light','money','love','long','short','high','low','big','large','small','good','bad','happy','sad']);
 export const WATCH_WORDS=Object.freeze([...LEGACY_WATCH_WORDS.slice(0,3),'right','left',...LEGACY_WATCH_WORDS.slice(3)]);
 export const BASIC_COLOURS=Object.freeze(['red','blue','green','yellow','black','white','brown','grey']);
@@ -17,7 +18,10 @@ const archiveTriples=dailyManifest.holes.map(h=>[h.settings.start,h.settings.way
 const root=new URL('../',import.meta.url);
 const sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
 const canonical=x=>JSON.stringify(x,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.entries(v).sort(([a],[b])=>a.localeCompare(b))):v);
-export const authoringSettings=s=>({...pairHybridSettings(s),short_leg_recovery:newShortLegRecovery(0)});
+// The exhaustive evaluator first assigns the required certified threshold.
+// Setup-earned entry is enabled below only after that assignment, never on its
+// temporary strong-arrival enumeration settings (which cannot use this rule).
+export const authoringSettings=s=>({...pairHybridSettings(s),short_leg_recovery:newShortLegRecovery(0),dogleg_entry:null});
 export const authoringGame=(e,s)=>new Game(e,s.start,s.target,s.threshold,s);
 function submit(g,word){try{requirePlayableWord(word);return {event:g.submit(word),won:g.won,strokes:g.state().attempts};}catch(error){return {error:error.message,won:g.won,strokes:g.state().attempts};}}
 /** Screen both original endpoint connections independently in the full saved
@@ -38,6 +42,18 @@ export function fullGameLegAccess(e,s){
  ];
  const invalid=legs.filter(l=>l.direct);
  return {allowed:!invalid.length,legs,message:invalid.map(l=>`${l.target.toUpperCase()} can be played directly from ${l.start.toUpperCase()}.`).join(' ')};
+}
+/** Fixed first-thought dogleg synonyms are nominated independently of the tee.
+ * A direct arrival fails regardless of its onward prospects. No follow-ups. */
+export function doglegSynonymChecks(e,s,words,{reuse=[]}={}){
+ if(!Array.isArray(words)||words.length>3||words.some(w=>typeof w!=='string'||!w.trim())||new Set(words.map(spellingIdentity)).size!==words.length)throw Error('Supply an explicit list of up to three distinct first-thought dogleg synonyms.');
+ const prior=new Map(reuse.map(shot=>[spellingIdentity(shot.word),shot]));
+ const shots=words.map(word=>{
+  if(spellingIdentity(word)===spellingIdentity(s.waypoint.word))throw Error('Use a synonym rather than the literal dogleg.');
+  return prior.get(spellingIdentity(word))??{word,...submit(authoringGame(e,s),word)};
+ });
+ const arrivalWords=shots.filter(shot=>shot.event?.success&&shot.event.waypoint_reached).map(shot=>shot.word);
+ return {enabled:true,words:[...words],shots,arrivalWords,allowed:arrivalWords.length===0,reasons:arrivalWords.length?['Obvious dogleg synonym reaches the dogleg directly: '+arrivalWords.join(', ')]:[]};
 }
 /** One tee submission per spelling identity; one literal-dogleg follow-up per
  * distinct actual arrival, plus the fixed other-colour follow-ups for basic
@@ -76,7 +92,7 @@ export function boundedOpeningChecks(e,s,ideas,{colourChecks=true,directionCheck
 /** Bind receipts to all executable browser dependencies and local checker code,
  * model bytes, full settings, fixed probes, duplicates and the current brief.
  * Conservative invalidation is intentional. Old unbound caches never qualify. */
-export function authoringBinding(settings,ideas,{existingTriples=archiveTriples,colourChecks=true,directionChecks=true,designFile=new URL('../LEVEL_DESIGN.md',import.meta.url)}={}){
+export function authoringBinding(settings,ideas,{existingTriples=archiveTriples,colourChecks=true,directionChecks=true,synonymChecks=true,doglegSynonyms=null,designFile=new URL('../LEVEL_DESIGN.md',import.meta.url)}={}){
  const files=[];
  function walk(dir){for(const entry of fs.readdirSync(new URL(dir,root),{withFileTypes:true})){const p=dir+'/'+entry.name;if(entry.isDirectory())walk(p);else if(p.endsWith('.mjs'))files.push(p);}}
  walk('static');
@@ -85,28 +101,34 @@ export function authoringBinding(settings,ideas,{existingTriples=archiveTriples,
  files.push('static/model/config.json',...['vector_fallback','words_file','hub_file'].map(k=>'static/model/'+config[k]));
  const bindings=Object.fromEntries(files.sort().map(p=>[p,sha(fs.readFileSync(new URL(p,root)))]));
  if(bindings['static/model/'+config.vector_fallback]!==config.vector_sha256||bindings['static/model/'+config.hub_file]!==config.hub_sha256)throw Error('Model bytes do not match declared hashes');
- return {version:AUTHORING_VERSION,colourChecks,directionChecks,bindings,designSha256:sha(fs.readFileSync(designFile)),settings,ideas,existingTriples:[...existingTriples].sort()};
+ return {version:AUTHORING_VERSION,colourChecks,directionChecks,synonymChecks,doglegSynonyms,bindings,designSha256:sha(fs.readFileSync(designFile)),settings,ideas,existingTriples:[...existingTriples].sort()};
 }
 export const receiptIsCurrent=(receipt,binding)=>!!receipt?.binding&&receipt.version===AUTHORING_VERSION&&canonical(receipt.binding)===canonical(binding)&&receipt.bindingHash===sha(canonical(binding))&&receipt.resultHash===sha(canonical(receipt.result));
 export function checkAuthoringHole(e,settings,ideas,options={}){
  const s=authoringSettings(settings),binding=authoringBinding(s,ideas,options);
  if(receiptIsCurrent(options.cached,binding))return options.cached;
- const result={allowed:false,editorialReviewRequired:true,access:null,certificate:null,opening:null,reasons:[]};
+ const result={allowed:false,editorialReviewRequired:true,access:null,certificate:null,opening:null,synonyms:null,reasons:[]};
  try{
   for(const word of [s.start,s.waypoint.word,s.target]){requirePlayableWord(word);if(!e.index.has(word))throw Error('Unsupported endpoint: '+word);}
   const triple=[s.start,s.waypoint.word,s.target].map(spellingIdentity).join('|');
   if(new Set(triple.split('|')).size!==3)throw Error('Choose three different words');
   if((options.existingTriples??archiveTriples).includes(triple))throw Error('Existing duplicate triple');
+  // Missing nominations must not silently become approval under the new brief.
+  if(options.synonymChecks!==false&&!Array.isArray(options.doglegSynonyms))throw Error('Supply an explicit list of up to three distinct first-thought dogleg synonyms.');
   result.access=fullGameLegAccess(e,s);if(!result.access.allowed)result.reasons.push(result.access.message);
   // Exhaustive gate is independent of the bounded checks. It never grants
   // editorial approval, nor replaces any retained historical certificate.
   result.certificate=evaluateHybridArrival(e,s,{accessCheck:fullGameLegAccess});
   if(!result.certificate.allowed)result.reasons.push(result.certificate.reason);
   if(result.certificate.allowed){
-   const certified={...s,dogleg_finish_rule:result.certificate.rule};
+   const certified={...s,dogleg_finish_rule:result.certificate.rule,dogleg_entry:newDoglegEntry(0)};
    result.settings=certified;
    result.opening=boundedOpeningChecks(e,certified,ideas,{colourChecks:options.colourChecks??true,directionChecks:options.directionChecks??true});
    result.reasons.push(...result.opening.reasons);
+   if(options.synonymChecks!==false){
+    result.synonyms=doglegSynonymChecks(e,certified,options.doglegSynonyms,{reuse:[...result.opening.shots,...result.opening.watchShots,...result.opening.colours.shots]});
+    result.reasons.push(...result.synonyms.reasons);
+   }
   }
   result.allowed=result.reasons.length===0;
  }catch(error){result.reasons.push(error.message);}

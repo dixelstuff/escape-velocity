@@ -1,0 +1,1113 @@
+[
+  {
+    "candidate": 1,
+    "words": [
+      "lease",
+      "seek",
+      "register"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Literal dogleg follow-up completes the hole"
+    ],
+    "forwardHits": 4,
+    "probeArrivals": [
+      {
+        "word": "contract",
+        "flagConnection": 0.12344801723702403
+      },
+      {
+        "word": "property",
+        "flagConnection": 0.36606168552134477
+      },
+      {
+        "word": "hire",
+        "flagConnection": 0.15759617597632314
+      },
+      {
+        "word": "agreement",
+        "flagConnection": 0.13359849506923638
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 2,
+    "words": [
+      "lock",
+      "work",
+      "breath"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 5,
+    "probeArrivals": [
+      {
+        "word": "key",
+        "flagConnection": 0.09903272677001951
+      },
+      {
+        "word": "door",
+        "flagConnection": 0.1541563522153524
+      },
+      {
+        "word": "secure",
+        "flagConnection": -0.012971826938837694
+      },
+      {
+        "word": "shut",
+        "flagConnection": 0.11383387093519559
+      },
+      {
+        "word": "right",
+        "flagConnection": 0.1967323009489519
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 3,
+    "words": [
+      "agree",
+      "control",
+      "pack"
+    ],
+    "allowed": false,
+    "reasons": [
+      "CONTROL can be played directly from AGREE.",
+      "CONTROL can be played directly from AGREE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 4,
+    "words": [
+      "guess",
+      "give",
+      "oil"
+    ],
+    "allowed": false,
+    "reasons": [
+      "GIVE can be played directly from GUESS.",
+      "GIVE can be played directly from GUESS."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 5,
+    "words": [
+      "good",
+      "easy",
+      "money"
+    ],
+    "allowed": false,
+    "reasons": [
+      "EASY can be played directly from GOOD. MONEY can be played directly from EASY.",
+      "EASY can be played directly from GOOD. MONEY can be played directly from EASY."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 6,
+    "words": [
+      "boss",
+      "make",
+      "end"
+    ],
+    "allowed": false,
+    "reasons": [
+      "END can be played directly from MAKE.",
+      "END can be played directly from MAKE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 7,
+    "words": [
+      "feed",
+      "century",
+      "party"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 5,
+    "probeArrivals": [
+      {
+        "word": "large",
+        "flagConnection": 0.22543185157337575
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 8,
+    "words": [
+      "problem",
+      "style",
+      "region"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Direct dogleg arrival reaches the hard 0.50 flag-connection cutoff"
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 9,
+    "words": [
+      "broad",
+      "standard",
+      "loss"
+    ],
+    "allowed": false,
+    "reasons": [
+      "STANDARD can be played directly from BROAD.",
+      "STANDARD can be played directly from BROAD."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 10,
+    "words": [
+      "equal",
+      "bring",
+      "uncle"
+    ],
+    "allowed": false,
+    "reasons": [
+      "BRING can be played directly from EQUAL.",
+      "BRING can be played directly from EQUAL."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 11,
+    "words": [
+      "blow",
+      "word",
+      "final"
+    ],
+    "allowed": false,
+    "reasons": [
+      "FINAL can be played directly from WORD.",
+      "FINAL can be played directly from WORD."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 12,
+    "words": [
+      "able",
+      "regular",
+      "brick"
+    ],
+    "allowed": false,
+    "reasons": [
+      "REGULAR can be played directly from ABLE.",
+      "REGULAR can be played directly from ABLE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 13,
+    "words": [
+      "culture",
+      "social",
+      "straight"
+    ],
+    "allowed": false,
+    "reasons": [
+      "SOCIAL can be played directly from CULTURE.",
+      "SOCIAL can be played directly from CULTURE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 14,
+    "words": [
+      "city",
+      "start",
+      "sad"
+    ],
+    "allowed": false,
+    "reasons": [
+      "START can be played directly from CITY.",
+      "START can be played directly from CITY."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 15,
+    "words": [
+      "might",
+      "worry",
+      "half"
+    ],
+    "allowed": false,
+    "reasons": [
+      "WORRY can be played directly from MIGHT.",
+      "WORRY can be played directly from MIGHT."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 16,
+    "words": [
+      "prefer",
+      "note",
+      "wind"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Obvious dogleg synonym reaches the dogleg directly: tone"
+    ],
+    "forwardHits": 4,
+    "probeArrivals": [
+      {
+        "word": "rather",
+        "flagConnection": 0.2617907133208064
+      },
+      {
+        "word": "want",
+        "flagConnection": 0.175684599385022
+      },
+      {
+        "word": "low",
+        "flagConnection": 0.3551596192173747
+      },
+      {
+        "word": "good",
+        "flagConnection": 0.30236394766689045
+      },
+      {
+        "word": "happy",
+        "flagConnection": 0.17387299300298764
+      }
+    ],
+    "synonymArrivals": [
+      "tone"
+    ]
+  },
+  {
+    "candidate": 17,
+    "words": [
+      "loss",
+      "smell",
+      "morning"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 3,
+    "probeArrivals": [
+      {
+        "word": "good",
+        "flagConnection": 0.36404167963792133
+      },
+      {
+        "word": "bad",
+        "flagConnection": 0.27747880667490676
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 18,
+    "words": [
+      "result",
+      "observe",
+      "half"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Obvious dogleg synonym reaches the dogleg directly: notice, see"
+    ],
+    "forwardHits": 4,
+    "probeArrivals": [],
+    "synonymArrivals": [
+      "notice",
+      "see"
+    ]
+  },
+  {
+    "candidate": 19,
+    "words": [
+      "river",
+      "dismiss",
+      "gift"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 5,
+    "probeArrivals": [],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 20,
+    "words": [
+      "post",
+      "party",
+      "play"
+    ],
+    "allowed": false,
+    "reasons": [
+      "PARTY can be played directly from POST.",
+      "PARTY can be played directly from POST."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 21,
+    "words": [
+      "jar",
+      "log",
+      "remain"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Fewer than three legal forward opening moves"
+    ],
+    "forwardHits": 2,
+    "probeArrivals": [],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 22,
+    "words": [
+      "adopt",
+      "country",
+      "near"
+    ],
+    "allowed": false,
+    "reasons": [
+      "COUNTRY can be played directly from ADOPT. NEAR can be played directly from COUNTRY.",
+      "COUNTRY can be played directly from ADOPT. NEAR can be played directly from COUNTRY."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 23,
+    "words": [
+      "table",
+      "sudden",
+      "due"
+    ],
+    "allowed": false,
+    "reasons": [
+      "DUE can be played directly from SUDDEN.",
+      "DUE can be played directly from SUDDEN."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 24,
+    "words": [
+      "see",
+      "market",
+      "section"
+    ],
+    "allowed": false,
+    "reasons": [
+      "MARKET can be played directly from SEE.",
+      "MARKET can be played directly from SEE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 25,
+    "words": [
+      "lot",
+      "approve",
+      "sudden"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Obvious dogleg synonym reaches the dogleg directly: agree"
+    ],
+    "forwardHits": 6,
+    "probeArrivals": [],
+    "synonymArrivals": [
+      "agree"
+    ]
+  },
+  {
+    "candidate": 26,
+    "words": [
+      "sure",
+      "great",
+      "wild"
+    ],
+    "allowed": false,
+    "reasons": [
+      "GREAT can be played directly from SURE. WILD can be played directly from GREAT.",
+      "GREAT can be played directly from SURE. WILD can be played directly from GREAT."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 27,
+    "words": [
+      "cotton",
+      "gain",
+      "vote"
+    ],
+    "allowed": false,
+    "reasons": [
+      "VOTE can be played directly from GAIN.",
+      "VOTE can be played directly from GAIN."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 28,
+    "words": [
+      "hope",
+      "world",
+      "jaw"
+    ],
+    "allowed": false,
+    "reasons": [
+      "WORLD can be played directly from HOPE.",
+      "WORLD can be played directly from HOPE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 29,
+    "words": [
+      "box",
+      "lead",
+      "white"
+    ],
+    "allowed": false,
+    "reasons": [
+      "WHITE can be played directly from LEAD.",
+      "WHITE can be played directly from LEAD."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 30,
+    "words": [
+      "stage",
+      "seed",
+      "boot"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Fewer than three legal forward opening moves"
+    ],
+    "forwardHits": 0,
+    "probeArrivals": [],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 31,
+    "words": [
+      "guess",
+      "attention",
+      "baby"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Obvious dogleg synonym reaches the dogleg directly: notice"
+    ],
+    "forwardHits": 4,
+    "probeArrivals": [
+      {
+        "word": "answer",
+        "flagConnection": 0.20005215181936364
+      },
+      {
+        "word": "question",
+        "flagConnection": 0.2293783331888335
+      },
+      {
+        "word": "think",
+        "flagConnection": 0.3064294735340809
+      },
+      {
+        "word": "chance",
+        "flagConnection": 0.2343947933477466
+      },
+      {
+        "word": "money",
+        "flagConnection": 0.24946636362710706
+      },
+      {
+        "word": "love",
+        "flagConnection": 0.3647014119042069
+      },
+      {
+        "word": "right",
+        "flagConnection": 0.228921322115184
+      },
+      {
+        "word": "big",
+        "flagConnection": 0.38377226940156106
+      },
+      {
+        "word": "good",
+        "flagConnection": 0.27135882431184655
+      }
+    ],
+    "synonymArrivals": [
+      "notice"
+    ]
+  },
+  {
+    "candidate": 32,
+    "words": [
+      "author",
+      "business",
+      "stone"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 5,
+    "probeArrivals": [
+      {
+        "word": "book",
+        "flagConnection": 0.26786761993844266
+      },
+      {
+        "word": "write",
+        "flagConnection": 0.12522373570027412
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 33,
+    "words": [
+      "sing",
+      "set",
+      "tool"
+    ],
+    "allowed": false,
+    "reasons": [
+      "TOOL can be played directly from SET.",
+      "TOOL can be played directly from SET."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 34,
+    "words": [
+      "ship",
+      "pink",
+      "board"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 3,
+    "probeArrivals": [
+      {
+        "word": "light",
+        "flagConnection": 0.20995037581997167
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 35,
+    "words": [
+      "spring",
+      "present",
+      "cut"
+    ],
+    "allowed": false,
+    "reasons": [
+      "PRESENT can be played directly from SPRING.",
+      "PRESENT can be played directly from SPRING."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 36,
+    "words": [
+      "urban",
+      "jar",
+      "method"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 6,
+    "probeArrivals": [],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 37,
+    "words": [
+      "large",
+      "step",
+      "pressure"
+    ],
+    "allowed": false,
+    "reasons": [
+      "STEP can be played directly from LARGE. PRESSURE can be played directly from STEP.",
+      "STEP can be played directly from LARGE. PRESSURE can be played directly from STEP."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 38,
+    "words": [
+      "walk",
+      "put",
+      "badge"
+    ],
+    "allowed": false,
+    "reasons": [
+      "PUT can be played directly from WALK.",
+      "PUT can be played directly from WALK."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 39,
+    "words": [
+      "little",
+      "raise",
+      "try"
+    ],
+    "allowed": false,
+    "reasons": [
+      "RAISE can be played directly from LITTLE. TRY can be played directly from RAISE.",
+      "RAISE can be played directly from LITTLE. TRY can be played directly from RAISE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 40,
+    "words": [
+      "mass",
+      "chest",
+      "album"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 4,
+    "probeArrivals": [
+      {
+        "word": "weight",
+        "flagConnection": 0.09492824352196294
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 41,
+    "words": [
+      "death",
+      "string",
+      "loss"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Direct dogleg arrival reaches the hard 0.50 flag-connection cutoff"
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 42,
+    "words": [
+      "decide",
+      "select",
+      "risk"
+    ],
+    "allowed": false,
+    "reasons": [
+      "SELECT can be played directly from DECIDE.",
+      "SELECT can be played directly from DECIDE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 43,
+    "words": [
+      "agency",
+      "breath",
+      "agree"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Direct dogleg arrival reaches the hard 0.50 flag-connection cutoff"
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 44,
+    "words": [
+      "boat",
+      "float",
+      "survive"
+    ],
+    "allowed": false,
+    "reasons": [
+      "FLOAT can be played directly from BOAT.",
+      "FLOAT can be played directly from BOAT."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 45,
+    "words": [
+      "chest",
+      "sure",
+      "chain"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 3,
+    "probeArrivals": [
+      {
+        "word": "body",
+        "flagConnection": 0.14775717882730532
+      },
+      {
+        "word": "box",
+        "flagConnection": 0.25037676461852243
+      },
+      {
+        "word": "heart",
+        "flagConnection": 0.2139019571177414
+      },
+      {
+        "word": "right",
+        "flagConnection": 0.1374690357970394
+      },
+      {
+        "word": "left",
+        "flagConnection": 0.1337157467896759
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 46,
+    "words": [
+      "risk",
+      "school",
+      "perform"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Direct dogleg arrival reaches the hard 0.50 flag-connection cutoff"
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 47,
+    "words": [
+      "leave",
+      "day",
+      "neck"
+    ],
+    "allowed": false,
+    "reasons": [
+      "DAY can be played directly from LEAVE.",
+      "DAY can be played directly from LEAVE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 48,
+    "words": [
+      "float",
+      "apply",
+      "star"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 3,
+    "probeArrivals": [],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 49,
+    "words": [
+      "goal",
+      "girl",
+      "sir"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 5,
+    "probeArrivals": [
+      {
+        "word": "big",
+        "flagConnection": 0.0910857114204191
+      },
+      {
+        "word": "good",
+        "flagConnection": 0.12291657386685984
+      },
+      {
+        "word": "happy",
+        "flagConnection": 0.13439429590698637
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 50,
+    "words": [
+      "worth",
+      "present",
+      "share"
+    ],
+    "allowed": false,
+    "reasons": [
+      "PRESENT can be played directly from WORTH. SHARE can be played directly from PRESENT.",
+      "PRESENT can be played directly from WORTH. SHARE can be played directly from PRESENT."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 51,
+    "words": [
+      "fund",
+      "leg",
+      "lay"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 5,
+    "probeArrivals": [
+      {
+        "word": "long",
+        "flagConnection": 0.31110750249717967
+      },
+      {
+        "word": "short",
+        "flagConnection": 0.20220311591310747
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 52,
+    "words": [
+      "fat",
+      "clear",
+      "old"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Direct dogleg arrival reaches the hard 0.50 flag-connection cutoff"
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 53,
+    "words": [
+      "kind",
+      "receive",
+      "plenty"
+    ],
+    "allowed": false,
+    "reasons": [
+      "RECEIVE can be played directly from KIND. PLENTY can be played directly from RECEIVE.",
+      "RECEIVE can be played directly from KIND. PLENTY can be played directly from RECEIVE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 54,
+    "words": [
+      "hunt",
+      "box",
+      "wrong"
+    ],
+    "allowed": false,
+    "reasons": [
+      "WRONG can be played directly from BOX.",
+      "WRONG can be played directly from BOX."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 55,
+    "words": [
+      "clear",
+      "fund",
+      "social"
+    ],
+    "allowed": false,
+    "reasons": [
+      "SOCIAL can be played directly from FUND.",
+      "SOCIAL can be played directly from FUND."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 56,
+    "words": [
+      "winner",
+      "favour",
+      "soft"
+    ],
+    "allowed": false,
+    "reasons": [
+      "SOFT can be played directly from FAVOUR.",
+      "SOFT can be played directly from FAVOUR."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 57,
+    "words": [
+      "test",
+      "favour",
+      "keep"
+    ],
+    "allowed": false,
+    "reasons": [
+      "KEEP can be played directly from FAVOUR.",
+      "KEEP can be played directly from FAVOUR."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 58,
+    "words": [
+      "aware",
+      "positive",
+      "problem"
+    ],
+    "allowed": false,
+    "reasons": [
+      "POSITIVE can be played directly from AWARE. PROBLEM can be played directly from POSITIVE.",
+      "POSITIVE can be played directly from AWARE. PROBLEM can be played directly from POSITIVE."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 59,
+    "words": [
+      "food",
+      "connect",
+      "background"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 3,
+    "probeArrivals": [],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 60,
+    "words": [
+      "spot",
+      "word",
+      "paper"
+    ],
+    "allowed": false,
+    "reasons": [
+      "PAPER can be played directly from WORD.",
+      "PAPER can be played directly from WORD."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 61,
+    "words": [
+      "guilt",
+      "return",
+      "local"
+    ],
+    "allowed": false,
+    "reasons": [
+      "LOCAL can be played directly from RETURN.",
+      "LOCAL can be played directly from RETURN."
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 62,
+    "words": [
+      "pull",
+      "beach",
+      "wide"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Obvious dogleg synonym reaches the dogleg directly: shore"
+    ],
+    "forwardHits": 3,
+    "probeArrivals": [
+      {
+        "word": "long",
+        "flagConnection": 0.497847047635787
+      }
+    ],
+    "synonymArrivals": [
+      "shore"
+    ]
+  },
+  {
+    "candidate": 63,
+    "words": [
+      "remain",
+      "spring",
+      "step"
+    ],
+    "allowed": false,
+    "reasons": [
+      "Direct dogleg arrival reaches the hard 0.50 flag-connection cutoff"
+    ],
+    "probeArrivals": []
+  },
+  {
+    "candidate": 64,
+    "words": [
+      "silver",
+      "order",
+      "pain"
+    ],
+    "allowed": true,
+    "reasons": [],
+    "forwardHits": 3,
+    "probeArrivals": [
+      {
+        "word": "light",
+        "flagConnection": 0.19208534856443293
+      },
+      {
+        "word": "short",
+        "flagConnection": 0.20336935323030048
+      },
+      {
+        "word": "high",
+        "flagConnection": 0.17027115880955535
+      },
+      {
+        "word": "large",
+        "flagConnection": 0.11206683743512258
+      },
+      {
+        "word": "small",
+        "flagConnection": 0.16679245937848464
+      },
+      {
+        "word": "white",
+        "flagConnection": 0.08488824685446161
+      }
+    ],
+    "synonymArrivals": []
+  },
+  {
+    "candidate": 65,
+    "words": [
+      "mean",
+      "bring",
+      "think"
+    ],
+    "allowed": false,
+    "reasons": [
+      "BRING can be played directly from MEAN. THINK can be played directly from BRING.",
+      "BRING can be played directly from MEAN. THINK can be played directly from BRING."
+    ],
+    "probeArrivals": []
+  }
+]

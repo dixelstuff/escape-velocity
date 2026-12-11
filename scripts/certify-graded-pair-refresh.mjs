@@ -11,7 +11,8 @@ import {certifiedCollection} from '../static/hybrid-arrival-collection.mjs';
 import {isRetiredHole} from '../static/hole-retirement.mjs';
 import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
 import {loadResearchModel} from './cleverness-research-utils.mjs';
-const OUT='reports/graded-pairs-refresh-2026-12-11',sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const outArg=process.argv.indexOf('--out'),OUT=outArg<0?'reports/graded-pairs-refresh-2026-12-11':process.argv[outArg+1],sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+fs.mkdirSync(OUT,{recursive:true});
 const {e,config}=loadResearchModel(),rawCos=e.cosine.bind(e),model=Object.create(e),columns=new Map(),formCache=new Map();let active=[];
 function column(word){if(columns.has(word)){const x=columns.get(word);columns.delete(word);columns.set(word,x);return x;}const x=new Float64Array(e.words.length);x.fill(NaN);columns.set(word,x);if(columns.size>64)columns.delete(columns.keys().next().value);return x;}
 model.cosine=(a,b)=>{

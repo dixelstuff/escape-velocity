@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {dailyManifest as raw} from '../static/public-manifest.mjs';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
+import {dailyManifest as frozenArchive} from '../reports/synonym-opening-refresh-2026-12-11/archive-before.mjs';
 import {certifiedCollection} from '../static/hybrid-arrival-collection.mjs';
 import {adminHoleOrder} from '../static/admin-hole-order.mjs';
 import {DailyGame,DAILY_KEY} from '../static/daily-game.mjs';
@@ -13,14 +14,15 @@ import {HOLE_SELECTION_VERSION,activeHoleSelection,usesStandardSelection} from '
 import {ACTIVE_CLEVERNESS_VERSION} from '../static/active-cleverness.mjs';
 const dir='reports/selection-cleanup-2026-12-11/',selection=JSON.parse(fs.readFileSync(dir+'selection.json')),before=JSON.parse(fs.readFileSync(dir+'previous-public.json'));
 const sha=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
-assert.equal(archive.holes.length,1724);assert.equal(sha('static/daily-manifest.mjs'),selection.archiveSha256);// Engine/design hashes describe the frozen selection-only release. Later authorised
+assert.equal(frozenArchive.holes.length,1724);assert.equal(sha('reports/synonym-opening-refresh-2026-12-11/archive-before.mjs'),selection.archiveSha256);assert.deepEqual(archive.holes.slice(0,1724),frozenArchive.holes);
+const replacements=JSON.parse(fs.readFileSync('reports/synonym-opening-refresh-2026-12-11/replacements.json')),replacementMap=new Map(replacements.map(r=>[r.previousId,r.newId])),project=h=>replacementMap.has(h.id)?archive.holes.find(n=>n.id===replacementMap.get(h.id)):h;// Engine/design hashes describe the frozen selection-only release. Later authorised
 // mechanics changes do not alter its preserved selection/archive invariants.
 const pub=activeHoleSelection(certifiedCollection(raw)),admin=adminHoleOrder(archive,pub),ids=pub.holes.map(h=>h.id);
 assert.equal(ids.length,583);assert.equal(new Set(ids).size,583);assert.deepEqual(admin.holes,pub.holes);assert.equal(admin.includeCustom,false);assert.equal(pub.selectionPolicy,HOLE_SELECTION_VERSION);
-assert.deepEqual(ids,before.holes.filter(h=>selection.active.some(r=>r.id===h.id)).map(h=>h.id),'Retained order stays fixed');
+assert.deepEqual(ids,before.holes.filter(h=>selection.active.some(r=>r.id===h.id)).map(project).map(h=>h.id),'Retained order stays fixed');
 assert.equal(selection.active.filter(r=>r.enjoyment>=4).length,537);assert.equal(selection.active.filter(r=>r.reason==='missed-rating-exception').length,16);
-const latest=JSON.parse(fs.readFileSync('reports/december-eleven-thirty/new-holes.json'));assert.deepEqual(pub.holes.slice(-30),latest);assert.equal(pub.entryHoleId,latest[0].id);
-for(const r of selection.active){const h=before.holes.find(h=>h.id===r.id);assert.ok(h);assert.deepEqual(pub.holes.find(h=>h.id===r.id),h,'Settings and rules remain exact');assert.ok(r.enjoyment>=4||['missed-rating-exception','latest-unreviewed-thirty'].includes(r.reason));}
+const latest=JSON.parse(fs.readFileSync('reports/december-eleven-thirty/new-holes.json')).map(project);assert.deepEqual(pub.holes.slice(-30),latest);assert.equal(pub.entryHoleId,latest[0].id);
+for(const r of selection.active){const h=project(before.holes.find(h=>h.id===r.id));assert.ok(h);assert.deepEqual(pub.holes.find(n=>n.id===h.id),h,'Settings and rules remain exact');assert.ok(r.enjoyment>=4||['missed-rating-exception','latest-unreviewed-thirty'].includes(r.reason));}
 for(const id of ['daily-2031-01-06','daily-2031-02-26'])assert.equal(selection.active.find(r=>r.id===id)?.enjoyment,4,'Explicit chat correction survives');
 for(const r of selection.hiddenFromPreviousPublic){assert.ok(!ids.includes(r.id));assert.ok(archive.holes.some(h=>h.id===r.id));}
 for(const query of ['', '?admin=1','?admin=1&lab=1','?admin=1&lab=1&mode=rolling','?admin=1&lab=1&mode=tour'])assert.equal(usesStandardSelection(new URLSearchParams(query),pub),true,'Old bookmarks cannot reopen old/custom banks');
@@ -49,5 +51,5 @@ assert.equal(restorePersonalPlay(game,log),true);assert.deepEqual(game.available
 // Even a stale full archive carrying the new policy cannot inject a withdrawn ID.
 const injected=new DailyGame(storage,{...pub,holes:archive.holes});assert.deepEqual(new Set(injected.available().map(h=>h.id)),new Set(ids));assert.equal(injected.available().length,583);
 const app=fs.readFileSync('static/app.js','utf8');assert.ok(app.includes("$('personal-create-hole').hidden=!adminMode||!customSelectionEnabled"));assert.ok(app.includes('if(adminMode&&customSelectionEnabled)bunkerPrototype='));assert.ok(app.includes('if(!customSelectionEnabled||!adminMode||busy||!config||creatingCustom)return;'));
-assert.ok(fs.readFileSync('static/index.html','utf8').includes('./app.js?v=pairs-refresh-v2'));
+assert.ok(fs.readFileSync('static/index.html','utf8').includes('./app.js?v=synonym-opening-v1'));
 console.log('Selection cleanup passed: 583 exact public/admin holes, 537 positives +16 gaps +30 new, unchanged definitions/selection, unknown/duplicate customs hidden, old bookmarks fenced, stale merges/restores cannot reintroduce entries, byte-preserved records and chooser/results verified using isolated memory only.');
