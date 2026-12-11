@@ -1,0 +1,74 @@
+[
+  {
+    "name": "synonyms",
+    "command": [
+      "node",
+      "tests/test_authoring_synonyms.mjs"
+    ],
+    "expectedFailure": false,
+    "exitCode": 0
+  },
+  {
+    "name": "directions",
+    "command": [
+      "node",
+      "tests/test_authoring_directions.mjs"
+    ],
+    "expectedFailure": false,
+    "exitCode": 0
+  },
+  {
+    "name": "colours",
+    "command": [
+      "node",
+      "tests/test_authoring_colours.mjs"
+    ],
+    "expectedFailure": false,
+    "exitCode": 0
+  },
+  {
+    "name": "direct_legs",
+    "command": [
+      "node",
+      "tests/test_authoring_direct_legs.mjs"
+    ],
+    "expectedFailure": false,
+    "exitCode": 0
+  },
+  {
+    "name": "checks",
+    "command": [
+      "node",
+      "tests/test_authoring_checks.mjs"
+    ],
+    "expectedFailure": false,
+    "exitCode": 0
+  },
+  {
+    "name": "mutation-omit-screen",
+    "command": [
+      "node",
+      "tests/test_authoring_synonyms.mjs"
+    ],
+    "expectedFailure": true,
+    "exitCode": 1
+  },
+  {
+    "name": "mutation-surrogate",
+    "command": [
+      "node",
+      "tests/test_authoring_checks.mjs"
+    ],
+    "expectedFailure": true,
+    "exitCode": 1
+  },
+  {
+    "name": "mutation-omit-followup",
+    "command": [
+      "node",
+      "tests/test_authoring_checks.mjs"
+    ],
+    "expectedFailure": true,
+    "exitCode": 1
+  }
+]

@@ -4,7 +4,7 @@ import {mergeDailyRecords} from './play-record-merge.mjs?v=pairs-refresh-v2';
 import {isRetiredHole} from './hole-retirement.mjs?v=unified-pairs-v1';
 import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=pairs-refresh-v2';
 import {scoreVersionFor} from './active-cleverness.mjs?v=pairs-refresh-v2';
-import {hasActiveHoleSelection,isActiveHole} from './hole-selection-policy.mjs?v=fresh-top300-v1';
+import {hasActiveHoleSelection,isActiveHole} from './hole-selection-policy.mjs?v=forward-opening-v1';
 /** Personal daily archive. No attempt budgets, submission state or scoring formulas. */
 export const DAILY_KEY='word-golf.personal-daily.v1';
 export const dayUTC=(date=new Date())=>date.toISOString().slice(0,10);

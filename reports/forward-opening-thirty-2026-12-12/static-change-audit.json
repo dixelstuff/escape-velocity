@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "baseCommit": "40f6ea4a05cf89cca25855e69caa34d6541ad86e",
+  "onlyFourManifestPolicyCertificateDataChanges": true,
+  "allOtherChangedStaticFilesAreCacheTokensOnly": true,
+  "files": [
+    {
+      "path": "static/admin-hole-order.mjs",
+      "change": "import cache token only",
+      "sha256": "11f0fab9e4b332b24a4fb6c2584c059b32a075da478fbf46625e5e90c9c1f74c"
+    },
+    {
+      "path": "static/app.js",
+      "change": "import cache token only",
+      "sha256": "0c0656fe6653fea0bb41867552ea2e62b55f185a6182ca6ac919750b78eefcfc"
+    },
+    {
+      "path": "static/daily-game.mjs",
+      "change": "import cache token only",
+      "sha256": "4bb48eca747fc59025e70369ea7ba119b99e15b22de2a7f31f45efefc8cf787d"
+    },
+    {
+      "path": "static/daily-manifest.mjs",
+      "change": "selection/certificates",
+      "sha256": "b9d5cdc8b543f8d982c6bd8556fbc51aa9c3aa2d04e640dc5183ebf51e46c895"
+    },
+    {
+      "path": "static/daily-ui.mjs",
+      "change": "import cache token only",
+      "sha256": "59fb8e86e127379afe1b5528dfc19cef7c923b4e1229059ceca28c15f87cf4c6"
+    },
+    {
+      "path": "static/hole-selection-policy.mjs",
+      "change": "selection/certificates",
+      "sha256": "7b653fa63be57c9a1373de6b2b92a66600356ddf14a1490b6c05094f2911f7aa"
+    },
+    {
+      "path": "static/hybrid-arrival-catalogue.mjs",
+      "change": "selection/certificates",
+      "sha256": "b9d32c4b86c84853924dc05b2192e0c493f34ca7ed862490346f2d57347bcea2"
+    },
+    {
+      "path": "static/hybrid-arrival-collection.mjs",
+      "change": "import cache token only",
+      "sha256": "14e0da57265e785a9f4d9144ebf44b68bde05e9c5809e4eb140b5290c9c69be0"
+    },
+    {
+      "path": "static/index.html",
+      "change": "import cache token only",
+      "sha256": "3475e146990585b650fee778a198e8d7ddac98c2e9bad2b04eff8f7934397217"
+    },
+    {
+      "path": "static/public-manifest.mjs",
+      "change": "selection/certificates",
+      "sha256": "7fb1e8b36549c33ec9ccc4d0613cb03cc6d0ec28902194046887e4d756fa9469"
+    },
+    {
+      "path": "static/reset-personal-play.mjs",
+      "change": "import cache token only",
+      "sha256": "c3a9d2629efd07a7434eb4e24de71c547d58cb192faf249fe0099148d165e8a1"
+    }
+  ]
+}

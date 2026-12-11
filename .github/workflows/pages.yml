@@ -22,6 +22,7 @@ jobs:
       - name: Check browser scoring against Python fixtures
         run: |
           node tests/test_fresh_top300_thirty.mjs
+          node tests/test_forward_opening_thirty.mjs
           node tests/test_authoring_synonyms.mjs
           node tests/test_synonym_opening_refresh.mjs
           node tests/test_authoring_directions.mjs

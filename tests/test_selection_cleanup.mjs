@@ -18,8 +18,8 @@ assert.equal(frozenArchive.holes.length,1724);assert.equal(sha('reports/synonym-
 const replacements=JSON.parse(fs.readFileSync('reports/synonym-opening-refresh-2026-12-11/replacements.json')),replacementMap=new Map(replacements.map(r=>[r.previousId,r.newId])),project=h=>replacementMap.has(h.id)?archive.holes.find(n=>n.id===replacementMap.get(h.id)):h;// Engine/design hashes describe the frozen selection-only release. Later authorised
 // mechanics changes do not alter its preserved selection/archive invariants.
 const pub=activeHoleSelection(certifiedCollection(raw)),admin=adminHoleOrder(archive,pub),ids=pub.holes.map(h=>h.id);
-const currentCuration=JSON.parse(fs.readFileSync('reports/fresh-top300-thirty-2026-12-11/curation.json')),currentNew=JSON.parse(fs.readFileSync('reports/fresh-top300-thirty-2026-12-11/new-holes.json')),previous=JSON.parse(fs.readFileSync('reports/fresh-top300-thirty-2026-12-11/before.json')).public;
-const currentWithdrawn=new Set(currentCuration.withdrawnIds);
+const earlierCuration=JSON.parse(fs.readFileSync('reports/fresh-top300-thirty-2026-12-11/curation.json')),currentCuration=JSON.parse(fs.readFileSync('reports/forward-opening-thirty-2026-12-12/curation.json')),currentNew=JSON.parse(fs.readFileSync('reports/forward-opening-thirty-2026-12-12/new-holes.json')),previous=JSON.parse(fs.readFileSync('reports/fresh-top300-thirty-2026-12-11/before.json')).public;
+const currentWithdrawn=new Set([...earlierCuration.withdrawnIds,...currentCuration.withdrawnIds]);
 assert.equal(ids.length,607);assert.equal(new Set(ids).size,607);assert.deepEqual(admin.holes,pub.holes);assert.equal(admin.includeCustom,false);assert.equal(pub.selectionPolicy,HOLE_SELECTION_VERSION);
 assert.deepEqual(previous.holes.map(h=>h.id),before.holes.filter(h=>selection.active.some(r=>r.id===h.id)).map(project).map(h=>h.id),'Frozen cleanup/synonym order stays exact');assert.deepEqual(pub.holes,[...currentCuration.retainedPublic.holes,...currentNew],'Only approved current curation and append may change selection');
 assert.equal(selection.active.filter(r=>r.enjoyment>=4).length,537);assert.equal(selection.active.filter(r=>r.reason==='missed-rating-exception').length,16);
@@ -53,5 +53,5 @@ assert.equal(restorePersonalPlay(game,log),true);assert.deepEqual(game.available
 // Even a stale full archive carrying the new policy cannot inject a withdrawn ID.
 const injected=new DailyGame(storage,{...pub,holes:archive.holes});assert.deepEqual(new Set(injected.available().map(h=>h.id)),new Set(ids));assert.equal(injected.available().length,607);
 const app=fs.readFileSync('static/app.js','utf8');assert.ok(app.includes("$('personal-create-hole').hidden=!adminMode||!customSelectionEnabled"));assert.ok(app.includes('if(adminMode&&customSelectionEnabled)bunkerPrototype='));assert.ok(app.includes('if(!customSelectionEnabled||!adminMode||busy||!config||creatingCustom)return;'));
-assert.ok(fs.readFileSync('static/index.html','utf8').includes('./app.js?v=fresh-top300-v1'));
+assert.ok(fs.readFileSync('static/index.html','utf8').includes('./app.js?v=forward-opening-v1'));
 console.log('Selection cleanup passed: 583 exact public/admin holes, 537 positives +16 gaps +30 new, unchanged definitions/selection, unknown/duplicate customs hidden, old bookmarks fenced, stale merges/restores cannot reintroduce entries, byte-preserved records and chooser/results verified using isolated memory only.');
