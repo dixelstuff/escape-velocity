@@ -202,3 +202,14 @@ workspace data/ folder, not public static assets. A phone reload is required;
 older running tabs cannot be remotely updated by static deployment.
 Specification/evidence: reports/selection-cleanup-2026-12-11/.
 Regression: node tests/test_selection_cleanup.mjs.
+
+
+## Setup-earned dogleg-entry finishing (11 December 2026)
+
+Implementation candidate, not deployed: saved `setup-earned-entry-v1` (`dogleg_entry`, data-bound, suffix `after`). On standard certified Par 5 distance holes, after at least two successful first-leg strokes, a landing unavailable directly from the tee uses .34 for automatic flag qualification. The frozen 66-word penalty tier uses max(.50, its original certified threshold), rescued to .38 by an eligible exact effective grade2/3 flag pair and .34 by grade4/5. FORM and TAKEN are explicitly excluded from the tier. Use both entered and actual scoring identities; do not apply universal stemming or infer pair grades for derivatives. Contact, destinations, safety, dogleg qualification, mid-leg/span finishing, pair-arrival allowances and the finishing stroke remain unchanged.
+
+Direct reachability is exhaustive under the landing shot’s active saved first-leg rules rebased to the tee, over the full allowed vocabulary, including spelling, fixed-destination and contact/arrival rescue. Another entered form scoring as that lie also excludes the setup exception. Memoise only complete evidence with exact mechanical/model identity. Progressive browser play completes missing word packs only before a relevant setup entry needs that proof; render and ordinary play remain progressive. Frozen scoring-reference vocabulary retains a separate full mechanical model for this check.
+
+Fresh browser games activate at zero. Restore, display, invalid input and free retry selection never adopt. Restored games adopt on the next valid committed suffix. Offline Game construction requires the explicit saved rule. Saved rule and entry evidence bind caches; older routes/numbers/records are preserved, and no selection or storage reset is performed. The score formula/native/application scorer identities stay fixed.
+
+The original M≥.50 authoring rejection and max(.40,M+.01) certified thresholds remain unchanged, as does the independent one-retained-word guard. No holes or certificates are rewritten. Entry rescues use a frozen entry-only view of the published catalogue plus explicit current user numerical locks/removals, not unreviewed research model promotions; contact, mid-leg and Cleverness pair tables stay frozen. Rule, list/data and validation: `static/dogleg-entry.mjs`, `static/dogleg-entry-data.mjs`, `reports/setup-earned-entry-release-2026-12-11/`. New word-list/data changes require a new preserved version.

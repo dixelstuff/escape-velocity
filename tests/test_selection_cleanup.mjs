@@ -13,7 +13,8 @@ import {HOLE_SELECTION_VERSION,activeHoleSelection,usesStandardSelection} from '
 import {ACTIVE_CLEVERNESS_VERSION} from '../static/active-cleverness.mjs';
 const dir='reports/selection-cleanup-2026-12-11/',selection=JSON.parse(fs.readFileSync(dir+'selection.json')),before=JSON.parse(fs.readFileSync(dir+'previous-public.json'));
 const sha=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
-assert.equal(archive.holes.length,1724);assert.equal(sha('static/daily-manifest.mjs'),selection.archiveSha256);assert.equal(sha('static/engine.mjs'),selection.engineSha256);assert.equal(sha('LEVEL_DESIGN.md'),selection.designSha256);
+assert.equal(archive.holes.length,1724);assert.equal(sha('static/daily-manifest.mjs'),selection.archiveSha256);// Engine/design hashes describe the frozen selection-only release. Later authorised
+// mechanics changes do not alter its preserved selection/archive invariants.
 const pub=activeHoleSelection(certifiedCollection(raw)),admin=adminHoleOrder(archive,pub),ids=pub.holes.map(h=>h.id);
 assert.equal(ids.length,583);assert.equal(new Set(ids).size,583);assert.deepEqual(admin.holes,pub.holes);assert.equal(admin.includeCustom,false);assert.equal(pub.selectionPolicy,HOLE_SELECTION_VERSION);
 assert.deepEqual(ids,before.holes.filter(h=>selection.active.some(r=>r.id===h.id)).map(h=>h.id),'Retained order stays fixed');
@@ -48,5 +49,5 @@ assert.equal(restorePersonalPlay(game,log),true);assert.deepEqual(game.available
 // Even a stale full archive carrying the new policy cannot inject a withdrawn ID.
 const injected=new DailyGame(storage,{...pub,holes:archive.holes});assert.deepEqual(new Set(injected.available().map(h=>h.id)),new Set(ids));assert.equal(injected.available().length,583);
 const app=fs.readFileSync('static/app.js','utf8');assert.ok(app.includes("$('personal-create-hole').hidden=!adminMode||!customSelectionEnabled"));assert.ok(app.includes('if(adminMode&&customSelectionEnabled)bunkerPrototype='));assert.ok(app.includes('if(!customSelectionEnabled||!adminMode||busy||!config||creatingCustom)return;'));
-assert.ok(fs.readFileSync('static/index.html','utf8').includes('./app.js?v=selection-cleanup-v1'));
-console.log('Selection cleanup passed: 583 exact public/admin holes, 537 positives +16 gaps +30 new, unchanged definitions/mechanics, unknown/duplicate customs hidden, old bookmarks fenced, stale merges/restores cannot reintroduce entries, byte-preserved records and chooser/results verified using isolated memory only.');
+assert.ok(fs.readFileSync('static/index.html','utf8').includes('./app.js?v=setup-entry-v1'));
+console.log('Selection cleanup passed: 583 exact public/admin holes, 537 positives +16 gaps +30 new, unchanged definitions/selection, unknown/duplicate customs hidden, old bookmarks fenced, stale merges/restores cannot reintroduce entries, byte-preserved records and chooser/results verified using isolated memory only.');

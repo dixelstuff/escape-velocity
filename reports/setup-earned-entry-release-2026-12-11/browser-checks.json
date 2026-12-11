@@ -1,0 +1,87 @@
+[
+  {
+    "mobileEmulation": false,
+    "won": {
+      "route": [
+        "pot",
+        "plant",
+        "home",
+        "moving"
+      ],
+      "strokes": 3,
+      "entryRule": {
+        "version": "setup-earned-entry-v1",
+        "data": "068c2d17fd56263ad1d14abc9737063d988fdbf4753cefe3119efa15092160ff",
+        "after": 0
+      }
+    },
+    "penalty": {
+      "route": [
+        "affair",
+        "violent",
+        "only"
+      ],
+      "threshold": 0.5,
+      "arrivalPreserved": true
+    },
+    "reloadReusedScore": true,
+    "emptyFocusPreservedLabels": true,
+    "errors": []
+  },
+  {
+    "mobileEmulation": true,
+    "won": {
+      "route": [
+        "pot",
+        "plant",
+        "home",
+        "moving"
+      ],
+      "strokes": 3,
+      "entryRule": {
+        "version": "setup-earned-entry-v1",
+        "data": "068c2d17fd56263ad1d14abc9737063d988fdbf4753cefe3119efa15092160ff",
+        "after": 0
+      }
+    },
+    "penalty": {
+      "route": [
+        "affair",
+        "violent",
+        "only"
+      ],
+      "threshold": 0.5,
+      "arrivalPreserved": true
+    },
+    "reloadReusedScore": true,
+    "emptyFocusPreservedLabels": true,
+    "errors": []
+  },
+  {
+    "progressive": {
+      "atNew": {
+        "loaded": 7308,
+        "total": 38128,
+        "complete": false
+      },
+      "afterSetup": {
+        "loaded": 7308,
+        "total": 38128,
+        "complete": false
+      },
+      "afterEntry": {
+        "loaded": 38128,
+        "total": 38128,
+        "complete": true
+      },
+      "won": true,
+      "strokes": 3,
+      "missingEvidenceRestore": {
+        "won": true,
+        "strokes": 3,
+        "complete": true,
+        "rebuilt": true
+      }
+    }
+  }
+]

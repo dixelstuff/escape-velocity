@@ -1,0 +1,110 @@
+{
+  "status": "recommendations_only_not_added",
+  "approvedRuntimeWords": 66,
+  "explicitlyExcluded": [
+    "form",
+    "taken"
+  ],
+  "candidates": [
+    {
+      "word": "get",
+      "reason": "General verb; weak GET–CLOSE finishing case, but also useful acquisition/change meanings.",
+      "examples": [
+        {
+          "hole": [
+            "reserve",
+            "snap",
+            "close"
+          ],
+          "setup": "direction",
+          "entered": "get",
+          "scoring": "get",
+          "flag": "close",
+          "connection": 0.40432883482208126,
+          "entryGrade": null,
+          "thresholdIfAdded": 0.5,
+          "blockedIfAdded": true
+        }
+      ]
+    },
+    {
+      "word": "first",
+      "reason": "Ordinal/discourse bridge; investigate FIRST–NAME and other meanings with exact recognised-pair exceptions.",
+      "examples": [
+        {
+          "hole": [
+            "affair",
+            "injury",
+            "name"
+          ],
+          "setup": "violent",
+          "entered": "first",
+          "scoring": "first",
+          "flag": "name",
+          "connection": 0.4133102811192657,
+          "entryGrade": null,
+          "thresholdIfAdded": 0.5,
+          "blockedIfAdded": true
+        },
+        {
+          "hole": [
+            "teach",
+            "profit",
+            "tie"
+          ],
+          "setup": "learn",
+          "entered": "first",
+          "scoring": "first",
+          "flag": "tie",
+          "connection": 0.36396463938035595,
+          "entryGrade": null,
+          "thresholdIfAdded": 0.5,
+          "blockedIfAdded": true
+        }
+      ]
+    },
+    {
+      "word": "later",
+      "reason": "Broad temporal relation; weak LATER–NAME shortcut, but legitimate time-related discoveries exist.",
+      "examples": [
+        {
+          "hole": [
+            "affair",
+            "injury",
+            "name"
+          ],
+          "setup": "violent",
+          "entered": "later",
+          "scoring": "later",
+          "flag": "name",
+          "connection": 0.4598275761007926,
+          "entryGrade": null,
+          "thresholdIfAdded": 0.5,
+          "blockedIfAdded": true
+        }
+      ]
+    },
+    {
+      "word": "given",
+      "reason": "Broad participial/grammatical relation; GIVEN–LIST is weak, but genuine giving/assignment meanings need protection.",
+      "examples": [
+        {
+          "hole": [
+            "load",
+            "ring",
+            "list"
+          ],
+          "setup": "car",
+          "entered": "given",
+          "scoring": "given",
+          "flag": "list",
+          "connection": 0.4117683180975291,
+          "entryGrade": null,
+          "thresholdIfAdded": 0.5,
+          "blockedIfAdded": true
+        }
+      ]
+    }
+  ],
+  "decision": "GET, FIRST, LATER and GIVEN merit targeted review. Keep the approved list at 66 until the user chooses additions; do not apply a broad frequency/POS penalty."
+}

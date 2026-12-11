@@ -1,10 +1,10 @@
-import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=unified-pairs-v1';
+import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=setup-entry-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=unified-pairs-v1';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=unified-pairs-v1';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=setup-entry-v1';
 import {RELEASE} from './release.mjs?v=unified-pairs-v1';
 import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=unified-pairs-v1';
 import {SharedEvidenceStore} from './catalogue.mjs?v=unified-pairs-v1';
-import {scoreCandidate} from './candidate.mjs?v=unified-pairs-v1';
+import {scoreCandidate} from './candidate.mjs?v=setup-entry-v1';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */
@@ -13,7 +13,7 @@ export class CombinedClevernessAnalyser{
   this.release=release;this.e=e;this.modelSha=modelSha;this.base=base;this.fetcher=fetcher;this.cache=new Map();
   const geometry=name=>new MinimalGeometryStore(release.geometry[name],{base,fetcher});
   this.native=new VectorClevernessAnalyser(e,{modelSha,store:geometry(e.words.length===EXPANDED_VOCABULARY?'expanded':'original')});
-  if(e.words.length===EXPANDED_VOCABULARY){const n=VOCABULARY_REFERENCE.base_vocabulary,reference=Object.create(e);Object.assign(reference,{words:e.words.slice(0,n),index:new Map(e.words.slice(0,n).map((w,i)=>[w,i])),vectors:e.vectors.subarray(0,n*e.dimensions),hubs:e.hubs?.subarray(0,n),referenceVocabulary:n});this.native.referenceAnalyser=new VectorClevernessAnalyser(reference,{modelSha:VOCABULARY_REFERENCE.base_vector_sha256,store:geometry('original')});}
+  if(e.words.length===EXPANDED_VOCABULARY){const n=VOCABULARY_REFERENCE.base_vocabulary,reference=Object.create(e);Object.assign(reference,{words:e.words.slice(0,n),index:new Map(e.words.slice(0,n).map((w,i)=>[w,i])),vectors:e.vectors.subarray(0,n*e.dimensions),hubs:e.hubs?.subarray(0,n),referenceVocabulary:n,mechanicalEmbeddings:e.mechanicalEmbeddings??e});this.native.referenceAnalyser=new VectorClevernessAnalyser(reference,{modelSha:VOCABULARY_REFERENCE.base_vector_sha256,store:geometry('original')});}
  }
  async resources(){
   const RELEASE=this.release;

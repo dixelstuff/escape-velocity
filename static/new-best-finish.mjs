@@ -1,4 +1,4 @@
-import {scoreVersionFor} from './active-cleverness.mjs?v=unified-pairs-v1';
+import {scoreVersionFor} from './active-cleverness.mjs?v=setup-entry-v1';
 /** Compare against the best retained BEFORE this completion, never its updated copy.
  * An equal-stroke improvement waits for comparable unrounded Cleverness evidence.
  */

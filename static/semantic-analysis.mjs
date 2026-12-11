@@ -1,5 +1,5 @@
 /** Completed-route semantic experiments. Never used by shots, strokes or ranks. */
-import {Game} from './engine.mjs?v=unified-pairs-v1';
+import {Game} from './engine.mjs?v=setup-entry-v1';
 import {withWordModel} from './word-model.mjs?v=unified-pairs-v1';
 import {withHeadwind} from './headwind.mjs?v=unified-pairs-v1';
 import {analyseJourney} from './semantic-journey.mjs?v=unified-pairs-v1';
@@ -42,6 +42,7 @@ export function semanticRouteKey(saved){
  if(saved.waypoint_rescue)key.push({waypoint_rescue:saved.waypoint_rescue});
  if(saved.pair_arrival)key.push({pair_arrival:saved.pair_arrival});
  if(saved.short_leg_recovery)key.push({short_leg_recovery:saved.short_leg_recovery});
+ if(saved.dogleg_entry)key.push({dogleg_entry:saved.dogleg_entry});
  if(saved.flag_contact_curve)key.push({flag_contact_curve:saved.flag_contact_curve});
  if(saved.no_direct_completion)key.push({no_direct_completion:true,after:saved.no_direct_completion_after??0});
  if(saved.contact_adjustment)key.push({contact_adjustment:saved.contact_adjustment});

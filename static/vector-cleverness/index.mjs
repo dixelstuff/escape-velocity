@@ -1,17 +1,17 @@
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=unified-pairs-v1';
 import {SemanticProfileStore} from '../semantic-profile-store.mjs?v=unified-pairs-v1';
-import {CONTINUATION_VERSION} from '../dogleg-continuation.mjs?v=unified-pairs-v1';
+import {CONTINUATION_VERSION} from '../dogleg-continuation.mjs?v=setup-entry-v1';
 import {SPELLING_EQUIVALENCE,canonicalSpellingState} from '../spelling-equivalence.mjs?v=unified-pairs-v1';
-import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=unified-pairs-v1';
+import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=setup-entry-v1';
 /** Standalone vector-only scoring. Runs inside the game's assessment worker. */
-import {ClevernessV5Analyser} from './cleverness-v5.mjs?v=unified-pairs-v1';
-import {buildLiveEvidence,evidenceFor,replayCompleted} from './evidence.mjs?v=unified-pairs-v1';
+import {ClevernessV5Analyser} from './cleverness-v5.mjs?v=setup-entry-v1';
+import {buildLiveEvidence,evidenceFor,replayCompleted} from './evidence.mjs?v=setup-entry-v1';
 import {scoreV6,selectMoments,opportunityCorrection,applyLegEfficiency} from './cleverness-v6.mjs?v=unified-pairs-v1';
 import {relevance,stageAssessment,PARAMETERS as P} from './cleverness-v6.5.mjs?v=unified-pairs-v1';
 import {aggregateStages} from './cleverness-v6.6.mjs?v=unified-pairs-v1';
 import {rescoreV66} from './cleverness-v6.7.mjs?v=unified-pairs-v1';
-import {makePlaytestReport,playtestKey,playtestHoleKey} from '../cleverness-playtest-data.mjs?v=unified-pairs-v1';
-import {restoreFinishingRole,FINISHING_ROLE_VERSION} from '../finishing-role.mjs?v=unified-pairs-v1';
+import {makePlaytestReport,playtestKey,playtestHoleKey} from '../cleverness-playtest-data.mjs?v=setup-entry-v1';
+import {restoreFinishingRole,FINISHING_ROLE_VERSION} from '../finishing-role.mjs?v=setup-entry-v1';
 export function vectorInput(input){const out=structuredClone(input);for(const pair of out.pairs)delete pair.lexical;if(out.waypoint_pair)delete out.waypoint_pair.lexical;for(const b of out.diagnostics.bridges){const e=b.association_evidence;if(e){delete e.incoming_wordnet;delete e.outgoing_wordnet;}}return out;}
 export function vectorEvidence(evidence){const out=structuredClone(evidence);if(out.dogleg_context)out.dogleg_context.lexical=Object.fromEntries(Object.keys(out.dogleg_context.lexical).map(k=>[k,null]));return out;}
 export async function scoreVectorInput(input,evidence,modelSha){
@@ -33,7 +33,7 @@ export class VectorClevernessAnalyser{
   const n=VOCABULARY_REFERENCE.base_vocabulary,canonical=canonicalSpellingState(state,this.e),words=[canonical.start,canonical.final_target??canonical.target,canonical.waypoint?.word,...(canonical.history??[]).map(h=>h.word),...(canonical.route??[])].filter(Boolean);
   if(words.some(w=>this.e.index.get(w)==null||this.e.index.get(w)>=n))return null;
   if(!this.referenceAnalyser){
-   const e=Object.create(this.e);Object.assign(e,{words:this.e.words.slice(0,n),index:new Map(this.e.words.slice(0,n).map((w,i)=>[w,i])),vectors:this.e.vectors.subarray(0,n*this.e.dimensions),hubs:this.e.hubs?.subarray(0,n),referenceVocabulary:n});
+   const e=Object.create(this.e);Object.assign(e,{words:this.e.words.slice(0,n),index:new Map(this.e.words.slice(0,n).map((w,i)=>[w,i])),vectors:this.e.vectors.subarray(0,n*this.e.dimensions),hubs:this.e.hubs?.subarray(0,n),referenceVocabulary:n,mechanicalEmbeddings:this.e.mechanicalEmbeddings??this.e});
    const store=new SemanticProfileStore({modelSha:VOCABULARY_REFERENCE.base_vector_sha256,manifestFile:VOCABULARY_REFERENCE.base_profile_manifest,fetcher:this.options.store?.fetcher,base:this.options.store?.base});
    this.referenceAnalyser=new VectorClevernessAnalyser(e,{modelSha:VOCABULARY_REFERENCE.base_vector_sha256,store});
   }
