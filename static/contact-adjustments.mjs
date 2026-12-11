@@ -2,12 +2,13 @@
 import data from './contact-pair-table.mjs?v=unified-pairs-v1';
 import recognized from './contact-recognized-pairs.mjs?v=unified-pairs-v1';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=unified-pairs-v1';
-import {unifiedPair,UNIFIED_PAIR_ID,UNIFIED_PAIR_BINDING} from './unified-pairs.mjs?v=unified-pairs-v1';
-export const CONTACT_ADJUSTMENT_VERSION='frequency-phrases-v4';
+import {unifiedPair,UNIFIED_PAIR_ID,UNIFIED_PAIR_BINDING,PREVIOUS_UNIFIED_PAIR_ID} from './unified-pairs.mjs?v=pairs-refresh-v2';
+export const CONTACT_ADJUSTMENT_VERSION='frequency-phrases-v5';
+export const PREVIOUS_UNIFIED_CONTACT_VERSION='frequency-phrases-v4';
 export const SUPPLEMENT_CONTACT_ADJUSTMENT_VERSION='frequency-phrases-v3';
 export const PREVIOUS_CONTACT_ADJUSTMENT_VERSION='frequency-phrases-v2';
 export const LEGACY_CONTACT_ADJUSTMENT_VERSION='frequency-phrases-v1';
-const versions=[LEGACY_CONTACT_ADJUSTMENT_VERSION,PREVIOUS_CONTACT_ADJUSTMENT_VERSION,SUPPLEMENT_CONTACT_ADJUSTMENT_VERSION,CONTACT_ADJUSTMENT_VERSION];
+const versions=[LEGACY_CONTACT_ADJUSTMENT_VERSION,PREVIOUS_CONTACT_ADJUSTMENT_VERSION,SUPPLEMENT_CONTACT_ADJUSTMENT_VERSION,PREVIOUS_UNIFIED_CONTACT_VERSION,CONTACT_ADJUSTMENT_VERSION];
 if(UNIFIED_PAIR_BINDING.model!==data.model||UNIFIED_PAIR_BINDING.vocabulary!==data.vocabulary||UNIFIED_PAIR_BINDING.wordCount!==data.wordCount)throw Error('Unified pair data does not match the word model.');
 if(recognized.version!==SUPPLEMENT_CONTACT_ADJUSTMENT_VERSION||recognized.vocabulary!==data.vocabulary||recognized.wordCount!==data.wordCount||recognized.model!==data.model||recognized.keys.length!==recognized.flags.length)throw Error('Recognized contact data does not match the word model.');
 const unpack=base64=>Uint8Array.from(atob(base64),c=>c.charCodeAt(0));
@@ -56,11 +57,11 @@ export function contactAdjustmentTerms(e,origin,word,target,sourceMask=7,version
  const frequency=contactFrequency(word,e),rawContact=e.cosine(origin,word);
  const incomingFlags=contactPairFlags(origin,word,e),outgoingFlags=contactPairFlags(word,target,e);
  let incoming,outgoing,unifiedIncoming=null;
- if(version===CONTACT_ADJUSTMENT_VERSION&&sourceMask===7){
-  const index=vocabulary(e);unifiedIncoming=unifiedPair(origin,word,index);
-  incoming=!!unifiedIncoming?.basic;outgoing=!!unifiedPair(word,target,index)?.basic;
+ if([CONTACT_ADJUSTMENT_VERSION,PREVIOUS_UNIFIED_CONTACT_VERSION].includes(version)&&sourceMask===7){
+  const index=vocabulary(e),pairVersion=version===CONTACT_ADJUSTMENT_VERSION?"unified-pairs-v2":"unified-pairs-v1";unifiedIncoming=unifiedPair(origin,word,index,pairVersion);
+  incoming=!!unifiedIncoming?.basic;outgoing=!!unifiedPair(word,target,index,pairVersion)?.basic;
  }else if(version===LEGACY_CONTACT_ADJUSTMENT_VERSION){incoming=!!(incomingFlags&sourceMask);outgoing=!!(outgoingFlags&sourceMask);}
- else if(version===PREVIOUS_CONTACT_ADJUSTMENT_VERSION||version===SUPPLEMENT_CONTACT_ADJUSTMENT_VERSION||version===CONTACT_ADJUSTMENT_VERSION){
+ else if(version===PREVIOUS_CONTACT_ADJUSTMENT_VERSION||version===SUPPLEMENT_CONTACT_ADJUSTMENT_VERSION||[CONTACT_ADJUSTMENT_VERSION,PREVIOUS_UNIFIED_CONTACT_VERSION].includes(version)){
   // Wider custom settings retain full membership, including old exclusions.
   const fallback=settings.launch_max>data.maximumBaseContact||settings.plural_tolerance>data.maximumPluralTolerance||settings.mode&&settings.mode!=='distance';
   incoming=fallback?!!incomingFlags:!!((incomingFlags>>3)&1);
@@ -83,7 +84,7 @@ export function contactAdjustmentSettings(value){
  if(value==null||value===false)return null;
  if(!versions.includes(value.version)||!Number.isInteger(value.after)||value.after<0)throw Error('Unknown contact adjustment rule.');
  const result={version:value.version,after:value.after};
- if(value.version===CONTACT_ADJUSTMENT_VERSION){if(value.data!==UNIFIED_PAIR_ID)throw Error('Unknown unified contact data.');result.data=value.data;}
+ if([CONTACT_ADJUSTMENT_VERSION,PREVIOUS_UNIFIED_CONTACT_VERSION].includes(value.version)){if(value.data!==(value.version===CONTACT_ADJUSTMENT_VERSION?UNIFIED_PAIR_ID:PREVIOUS_UNIFIED_PAIR_ID))throw Error('Unknown unified contact data.');result.data=value.data;}
  if(value.previous!=null){
   const p=value.previous;
   if(!versions.includes(p.version)||versions.indexOf(p.version)>=versions.indexOf(value.version)||!Number.isInteger(p.after)||p.after<0||p.after>=value.after)throw Error('Unknown previous contact adjustment rule.');

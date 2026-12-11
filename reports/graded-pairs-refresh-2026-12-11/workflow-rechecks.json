@@ -1,0 +1,38 @@
+[
+  {
+    "command": "node tests/test_authoring_directions.mjs",
+    "passed": true,
+    "seconds": 1.08,
+    "output": "Direction checks passed: independent RIGHT/LEFT arrivals and literal-dogleg automatic finishes, meaningful-onward passing controls, probe reuse, no extra continuation search, actual CURRENT\u2013TOE\u2013SCALE and separate historical/cache coverage.\n"
+  },
+  {
+    "command": "node tests/test_authoring_checks.mjs",
+    "passed": true,
+    "seconds": 3.86,
+    "output": "Authoring checks passed: independent full Game oracles, both diagnosed defects, positive controls, exact saved replay, bounded probe reuse and stale-cache rejection.\n"
+  },
+  {
+    "command": "node scripts/check-unified-pairs-release.mjs",
+    "passed": true,
+    "seconds": 0.53,
+    "output": "Unified release freeze, runtime/scoring bindings and complete retained-hole certification passed.\n"
+  },
+  {
+    "command": "node tests/test_unified_removals.mjs",
+    "passed": true,
+    "seconds": 0.84,
+    "output": "User removals passed: both chooser entries absent, archive/save/achievements retained, SEAT\u2013PITCH removed in both roles/orders, COMMAND\u2013PITCH\u2013SEAT retained and passes direct-leg screen.\n"
+  },
+  {
+    "command": "node tests/test_december_nine_thirty.mjs",
+    "passed": true,
+    "seconds": 19.08,
+    "output": "December nine batch: 26 promotions/top250, four public-only withdrawals, new #924\u2013953 appended; all 1664 old archive definitions and certificates unchanged; progress retained; thirty fresh direction/colour receipts and independent complete-vocabulary replay pass.\n"
+  },
+  {
+    "command": "node tests/test_december_eleven_thirty.mjs",
+    "passed": true,
+    "seconds": 15.88,
+    "output": "December eleven: 27 promotions/top250, two public-only withdrawals, one retained hold, new #952\u2013981 appended; all 1694 old definitions/certificates unchanged; saved progress and thirty independent full-vocabulary replays pass.\n"
+  }
+]

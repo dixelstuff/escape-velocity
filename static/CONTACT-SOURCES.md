@@ -47,3 +47,12 @@ explicitly excluded from current membership. Numerical allowances, vector geomet
 safety and finishing rules are unchanged. The earlier v1/v2/v3 data described
 above stays frozen for saved histories. Full source bindings and checks:
 `reports/unified-pairs-release-2026-12-09/README.md`.
+
+
+The 11 December refresh uses `unified-pairs-v2` with `frequency-phrases-v5`,
+`graded-recognised-arrival-v3` and combined Cleverness v6. Catalogue grades are
+updated through BP56/current explicit user decisions; 66-word dogleg-entry
+rescues use the same eligible grades. Numerical allowances are unchanged.
+`unified-pair-data-v1.mjs` preserves the preceding membership/grades for exact
+contact-v4/arrival-v2 replay. Frozen inputs/build/tests are in
+`reports/graded-pairs-refresh-2026-12-11/`.

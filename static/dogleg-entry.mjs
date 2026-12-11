@@ -1,7 +1,7 @@
 /** Versioned setup-earned automatic finishing. Never changes a submitted shot. */
-import data from './dogleg-entry-data.mjs?v=setup-entry-v1';
+import data from './dogleg-entry-data.mjs?v=pairs-refresh-v2';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=unified-pairs-v1';
-import {standardContactEligible} from './contact-adjustments.mjs?v=unified-pairs-v1';
+import {standardContactEligible} from './contact-adjustments.mjs?v=pairs-refresh-v2';
 export const DOGLEG_ENTRY_VERSION='setup-earned-entry-v1';
 export const DOGLEG_ENTRY_DATA_ID=data.id;
 export const DOGLEG_ENTRY_BASE=.34, DOGLEG_ENTRY_PENALTY=.50, DOGLEG_ENTRY_GRADE23=.38;

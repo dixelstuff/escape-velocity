@@ -1,0 +1,45 @@
+{
+  "version": "graded-pairs-refresh-freeze-v1",
+  "files": {
+    "master.json": {
+      "sha256": "8d2989cf37aa83c70a935eaed0ed73ac0b40611f38929d58276431a1266f39f9",
+      "source": "reports/bp52-56-user-adjudications-2026-12-10/master/catalogue.json",
+      "source_sha256": "15fc132b0a7252946f4ff01d595db5d58388788c4e7f83e07925f654b7fcab91",
+      "projection": true
+    },
+    "research.json": {
+      "sha256": "c087ffdd9e0c918d03a71f7fc489ee5d59b89ed17b4cbd4e650197cd05c464cf",
+      "source": "reports/bp52-56-user-adjudications-2026-12-10/catalogue-update.json",
+      "source_sha256": "fd19acb2ba82f18a71424d2ab63d02937804bdbcad9bbe4ebc8dd79a9022da26",
+      "projection": true
+    },
+    "locks.json": {
+      "sha256": "4781ff39225bac584eeadf41f602e78cd25b01f5b921d83a0ae950c807f5ae3a",
+      "source": "reports/pair-grading/editorial-locks.json",
+      "source_sha256": "99880e6f62c845a351edc677a9b6316f638a5bfdbcd4cd926ef0052e2171161e",
+      "projection": false
+    },
+    "holds.json": {
+      "sha256": "66731573c09fb30cd5b8e086cecbd779208b63a1169e565edb2b0fddffed49a2",
+      "source": "reports/pair-grading/pilot-pending-editorial-holds.json",
+      "source_sha256": "53c01658d75308108695ba6ed2c246533992b5f200c0dfb635ba514c6e5d9dc8",
+      "projection": false
+    },
+    "membership-exclusions.json": {
+      "sha256": "297f25ba0e8d09c9ef244d80c8721a54f5c5c19db727e99f1b36dbf18cc933a5",
+      "source": "reports/pair-grading/pair-membership-exclusions.json",
+      "source_sha256": "981644ee277328198010bc960ac3a3785aa0773e4994519301e95b2b0aabccb9",
+      "projection": false
+    },
+    "published-catalogue.json": {
+      "sha256": "7a2c326b30e59061abc8b72b5fd8ed8133d4fa6b12386f9cae4c226d9b56f29f",
+      "source": "reports/unified-pairs-app-update-2026-12-09/published-catalogue.json",
+      "source_sha256": "76c00d730ba25bb66a9c798336c653af0537e7cbfbfd8f6090b066e92a65bd3e",
+      "projection": false
+    }
+  },
+  "researchRows": 6789,
+  "locks": 815,
+  "holds": 762,
+  "membershipExclusions": 33
+}

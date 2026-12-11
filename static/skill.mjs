@@ -1,6 +1,6 @@
 import {withHeadwind,headwindKey} from './headwind.mjs?v=unified-pairs-v1';
 /** Experimental vector choice efficiency. No map pixels or stroke-count benchmark. */
-import { Game } from './engine.mjs?v=setup-entry-v1';
+import { Game } from './engine.mjs?v=pairs-refresh-v2';
 export const SKILL_VERSION='vector-skill-v4';
 const clamp=(v,lo=0,hi=1)=>Math.max(lo,Math.min(hi,v));
 const TOP=8,DISCOUNT=.75;

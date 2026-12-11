@@ -1,0 +1,266 @@
+{
+  "settings": {
+    "spelling_equivalence": "uk-us-v1",
+    "semantic_bunker": null,
+    "bunker_hit_only_after": null,
+    "headwind": null,
+    "start": "discovery",
+    "current": "method",
+    "target": "tonic",
+    "threshold": 0.27,
+    "mode": "distance",
+    "launch_min": 0.095,
+    "launch_max": 0.215,
+    "rules": "golf-distance-v3",
+    "modern": true,
+    "finish_mode": "range",
+    "automatic_shots": [],
+    "waypoint": {
+      "word": "tactic",
+      "threshold": 0.265,
+      "turn": "up"
+    },
+    "final_target": "tonic",
+    "final_threshold": 0.27,
+    "stage": 1,
+    "leg_start": "method",
+    "waypoint_rescue": {
+      "version": "fixed-destination-v1",
+      "after": 0
+    },
+    "dogleg_finish_rule": {
+      "version": "strong-arrival-v1",
+      "after": 0
+    },
+    "waypoint_auto_finish": true,
+    "second_leg_finish_span": 0.12,
+    "second_leg_finish_after": 0,
+    "allow_backtracking": false,
+    "golden_paths": [],
+    "resumed_from": {
+      "attempt": 12,
+      "through": 1
+    },
+    "challenge": {
+      "version": "stroke-play-v1",
+      "par": 5,
+      "attempt": 13,
+      "id": "daily-2030-01-22",
+      "unlimited": true
+    },
+    "challenge_failed": false,
+    "baseline": 0.15294031334974534,
+    "route": [
+      "discovery",
+      "method"
+    ],
+    "history": [
+      {
+        "word": "method",
+        "origin": "discovery",
+        "launch": 0.2632058315421091,
+        "destination": 0.4399343380700884,
+        "required": 0.2333921568627451,
+        "trip_fraction": 1,
+        "boundary": true,
+        "success": true,
+        "inside": true,
+        "won": false,
+        "attempt": 1,
+        "hub_surcharge": 0.0183921568627451,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "waypoint",
+        "backtrack": false,
+        "assumed": true,
+        "stage": 0,
+        "leg_target": "tactic",
+        "leg_baseline": 0.05227660895707231,
+        "leg_threshold": 0.265,
+        "waypoint_reached": true
+      }
+    ],
+    "won": false,
+    "best_progress": 0.15294031334974534,
+    "plural_rescue": true,
+    "continuous_play": true,
+    "family_rescue": true,
+    "plural_tolerance": 0.025,
+    "backward_allowance": 0.01,
+    "pair_arrival": {
+      "version": "graded-recognised-arrival-v3",
+      "data": "85e945faba272c547d08124ed79310bb896d37d26c7714482fbb6c6a7ae20b0e",
+      "allowance": 0.025,
+      "after": 0
+    },
+    "no_direct_completion": true
+  },
+  "state": {
+    "start": "discovery",
+    "current": "tonic",
+    "target": "tonic",
+    "threshold": 0.27,
+    "mode": "distance",
+    "rules": "golf-distance-v3",
+    "launch_min": 0.095,
+    "launch_max": 0.215,
+    "baseline": 0.15294031334974534,
+    "progress": 1,
+    "attempts": 3,
+    "route": [
+      "discovery",
+      "method",
+      "water",
+      "tonic"
+    ],
+    "history": [
+      {
+        "word": "method",
+        "origin": "discovery",
+        "launch": 0.2632058315421091,
+        "destination": 0.4399343380700884,
+        "required": 0.2333921568627451,
+        "trip_fraction": 1,
+        "boundary": true,
+        "success": true,
+        "inside": true,
+        "won": false,
+        "attempt": 1,
+        "hub_surcharge": 0.0183921568627451,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "waypoint",
+        "backtrack": false,
+        "assumed": true,
+        "stage": 0,
+        "leg_target": "tactic",
+        "leg_baseline": 0.05227660895707231,
+        "leg_threshold": 0.265,
+        "waypoint_reached": true
+      },
+      {
+        "word": "water",
+        "origin": "method",
+        "launch": 0.23612090298411204,
+        "destination": 0.18430341599014355,
+        "required": 0.12871744784788644,
+        "trip_fraction": 0.2679240269462141,
+        "boundary": true,
+        "success": true,
+        "inside": false,
+        "won": true,
+        "attempt": 2,
+        "hub_surcharge": 0.0015665646143407687,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "green",
+        "backtrack": false,
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v3",
+          "data": "85e945faba272c547d08124ed79310bb896d37d26c7714482fbb6c6a7ae20b0e",
+          "allowance": 0.025,
+          "kind": "finish",
+          "word": "water",
+          "target": "tonic",
+          "grade": 5,
+          "raw": 0.18430341599014355,
+          "boundary": 0.1918264392940295,
+          "gap": 0.007523023303885962
+        },
+        "stage": 1,
+        "leg_target": "tonic",
+        "leg_baseline": 0.15294031334974534,
+        "leg_threshold": 0.27,
+        "finish_reason": "range",
+        "automatic_shot": {
+          "word": "tonic",
+          "origin": "water",
+          "automatic": true,
+          "outcome": "chip",
+          "attempt": 3,
+          "success": true,
+          "inside": true,
+          "won": true,
+          "finish_reason": "range",
+          "required": 0.1918264392940295,
+          "trip_fraction": 0.7141382000821372,
+          "hub_surcharge": 0.011129855284173045,
+          "launch": 0.18430341599014355,
+          "destination": 1
+        }
+      }
+    ],
+    "won": true,
+    "spelling_equivalence": "uk-us-v1",
+    "pair_arrival": {
+      "version": "graded-recognised-arrival-v3",
+      "data": "85e945faba272c547d08124ed79310bb896d37d26c7714482fbb6c6a7ae20b0e",
+      "allowance": 0.025,
+      "after": 0
+    },
+    "no_direct_completion": true,
+    "no_direct_completion_version": "no-direct-completion-v1",
+    "no_direct_completion_after": 0,
+    "resumed_from": {
+      "attempt": 12,
+      "through": 1
+    },
+    "waypoint": {
+      "word": "tactic",
+      "threshold": 0.265,
+      "turn": "up"
+    },
+    "final_target": "tonic",
+    "final_threshold": 0.27,
+    "stage": 1,
+    "leg_start": "method",
+    "waypoint_rescue": {
+      "version": "fixed-destination-v1",
+      "after": 0
+    },
+    "dogleg_finish_rule": {
+      "version": "strong-arrival-v1",
+      "after": 0
+    },
+    "second_leg_finish_span": 0.12,
+    "second_leg_finish_after": 0,
+    "waypoint_auto_finish": true,
+    "plural_rescue": true,
+    "family_rescue": true,
+    "continuous_play": true,
+    "plural_tolerance": 0.025,
+    "allow_backtracking": false,
+    "finish_mode": "range",
+    "challenge": {
+      "version": "stroke-play-v1",
+      "par": 5,
+      "attempt": 13,
+      "id": "daily-2030-01-22",
+      "unlimited": true
+    },
+    "challenge_failed": false,
+    "automatic_shots": [
+      {
+        "word": "tonic",
+        "origin": "water",
+        "automatic": true,
+        "outcome": "chip",
+        "attempt": 3,
+        "success": true,
+        "inside": true,
+        "won": true,
+        "finish_reason": "range",
+        "required": 0.1918264392940295,
+        "trip_fraction": 0.7141382000821372,
+        "hub_surcharge": 0.011129855284173045,
+        "launch": 0.18430341599014355,
+        "destination": 1
+      }
+    ],
+    "best_progress": 0.18430341599014355,
+    "backward_allowance": 0.01
+  }
+}

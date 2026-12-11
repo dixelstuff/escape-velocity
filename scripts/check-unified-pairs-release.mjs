@@ -7,7 +7,7 @@ import {adminHoleOrder} from '../static/admin-hole-order.mjs';
 import {certifiedCollection} from '../static/hybrid-arrival-collection.mjs';
 import {isRetiredHole} from '../static/hole-retirement.mjs';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
-const R='reports/unified-pairs-release-2026-12-09',read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const R='reports/graded-pairs-refresh-2026-12-11',read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 const freeze=read(R+'/freeze.json'),build=read(R+'/build.json'),cert=read(R+'/certification.json');
 for(const[k,r]of Object.entries(freeze.files))assert.equal(sha(R+'/freeze/'+k),r.sha256,'Frozen evidence changed');
 assert.equal(build.id,UNIFIED_PAIR_ID);assert.equal(RELEASE.pair_catalogue_id,UNIFIED_PAIR_ID);assert.equal(sha('static/unified-pair-data.mjs'),build.data_module_sha256);assert.equal(sha(R+'/freeze.json'),build.freeze_sha256);assert.deepEqual(build.release,RELEASE);
@@ -18,4 +18,5 @@ assert.equal(archive.conflicts.length,0,'Admin archive arrival decision required
 assert.equal(cert.conflicts.length,0,'Retained-hole arrival decision required; do not change thresholds automatically.');
 assert.equal(cert.endpoint_changes.length,0,'New direct endpoint connection requires hole review.');
 const tests=read(R+'/unified-tests.json');assert.equal(tests.basic,build.basic_pairs);assert.equal(tests.high,build.high_pairs);assert.equal(tests.reviewed,RELEASE.reviewed_pairs);assert.equal(tests.positive,RELEASE.positive_pairs);
+const entry=read('reports/setup-earned-entry-release-2026-12-11/complete-audit.json');for(const[p,h]of Object.entries(entry.bindings))assert.equal(sha(p),h,'Entry audit stale: '+p);assert.equal(entry.activeHoles,cert.holes);assert.equal(entry.completeVocabulary,38128);assert.equal(entry.totalWordsConsidered,cert.holes*38128);assert.equal(entry.directAlbatrosses,0);assert.equal(entry.allSavedMThresholdsPreserved,true);assert.equal(entry.historical.errors.length,0);
 console.log('Unified release freeze, runtime/scoring bindings and complete retained-hole certification passed.');

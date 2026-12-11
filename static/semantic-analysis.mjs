@@ -1,5 +1,5 @@
 /** Completed-route semantic experiments. Never used by shots, strokes or ranks. */
-import {Game} from './engine.mjs?v=setup-entry-v1';
+import {Game} from './engine.mjs?v=pairs-refresh-v2';
 import {withWordModel} from './word-model.mjs?v=unified-pairs-v1';
 import {withHeadwind} from './headwind.mjs?v=unified-pairs-v1';
 import {analyseJourney} from './semantic-journey.mjs?v=unified-pairs-v1';

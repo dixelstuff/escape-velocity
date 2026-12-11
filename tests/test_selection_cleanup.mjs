@@ -49,5 +49,5 @@ assert.equal(restorePersonalPlay(game,log),true);assert.deepEqual(game.available
 // Even a stale full archive carrying the new policy cannot inject a withdrawn ID.
 const injected=new DailyGame(storage,{...pub,holes:archive.holes});assert.deepEqual(new Set(injected.available().map(h=>h.id)),new Set(ids));assert.equal(injected.available().length,583);
 const app=fs.readFileSync('static/app.js','utf8');assert.ok(app.includes("$('personal-create-hole').hidden=!adminMode||!customSelectionEnabled"));assert.ok(app.includes('if(adminMode&&customSelectionEnabled)bunkerPrototype='));assert.ok(app.includes('if(!customSelectionEnabled||!adminMode||busy||!config||creatingCustom)return;'));
-assert.ok(fs.readFileSync('static/index.html','utf8').includes('./app.js?v=setup-entry-v1'));
+assert.ok(fs.readFileSync('static/index.html','utf8').includes('./app.js?v=pairs-refresh-v2'));
 console.log('Selection cleanup passed: 583 exact public/admin holes, 537 positives +16 gaps +30 new, unchanged definitions/selection, unknown/duplicate customs hidden, old bookmarks fenced, stale merges/restores cannot reintroduce entries, byte-preserved records and chooser/results verified using isolated memory only.');

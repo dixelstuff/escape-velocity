@@ -50,3 +50,15 @@ Historical reasoning: [design reset review](reports/level-design-reset-2026-11-1
 The approved implementation adds saved `setup-earned-entry-v1` without changing the mandatory M≥.50 rejection, original threshold assignment or direct-arrival authoring checks above. Preserve those frozen thresholds as the baseline. On committed exploration with this rule, an actual landing after at least two successful first-leg shots can finish at .34 only when neither its entered nor scoring identity is directly reachable from the tee under the same active first-leg rules. The frozen 66-word low-specificity tier instead requires max(.50, baseline), with exact eligible flag-pair rescue to .38 for grades2–3 and .34 for grades4–5. FORM and TAKEN are not penalised. All ordinary qualification and the automatic stroke remain; mid-leg finishing is unchanged. The independent one-word completion guard remains.
 
 This rule does not approve generic shortcuts or require any eagle rate. Keep the existing editorial giveaway checks, bounded probes, random nomination and selection order. Do not manufacture routes or add words to the tier incidentally. No new holes, public reordering, certificate rewrite, historical migration or deployment is part of the implementation request.
+
+
+### 11 December 2026 graded-pair publication
+
+Use the frozen unified-pairs-v2 effective grade view for new research/authoring
+and browser exploration, including setup-entry pair rescue. Contact-v5 and
+recognised-arrival-v3 keep all numerical allowances unchanged. Current grade
+locks/removals/holds are bound in reports/graded-pairs-refresh-2026-12-11/.
+Historical contact-v4/arrival-v2 permissions and certificates remain frozen.
+The authoring M≥.50 veto and max(.40,M+.01) assignment remain unchanged; no
+existing hole threshold is recalculated. Ordinary mid-leg finishing stays
+unchanged apart from which pairs qualify under the published effective grades.

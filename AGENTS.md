@@ -213,3 +213,36 @@ Direct reachability is exhaustive under the landing shot’s active saved first-
 Fresh browser games activate at zero. Restore, display, invalid input and free retry selection never adopt. Restored games adopt on the next valid committed suffix. Offline Game construction requires the explicit saved rule. Saved rule and entry evidence bind caches; older routes/numbers/records are preserved, and no selection or storage reset is performed. The score formula/native/application scorer identities stay fixed.
 
 The original M≥.50 authoring rejection and max(.40,M+.01) certified thresholds remain unchanged, as does the independent one-retained-word guard. No holes or certificates are rewritten. Entry rescues use a frozen entry-only view of the published catalogue plus explicit current user numerical locks/removals, not unreviewed research model promotions; contact, mid-leg and Cleverness pair tables stay frozen. Rule, list/data and validation: `static/dogleg-entry.mjs`, `static/dogleg-entry-data.mjs`, `reports/setup-earned-entry-release-2026-12-11/`. New word-list/data changes require a new preserved version.
+
+
+## Graded-pair refresh and setup-earned entry release (11 December 2026)
+
+Andrew authorised deployment of setup-earned-entry-v1 together with all current
+graded research pairs through BP56 and explicit user adjudications. The frozen
+release is reports/graded-pairs-refresh-2026-12-11/. It contains 6,772 in-scope
+graded/unknown records (6,763 numerical grades, nine preserved unknowns), including
+fifteen historical-only low grades; 32 research records are explicit membership
+exclusions. All 815 locks, 33 membership exclusions and 762 pending holds are
+preserved. New runtime unified-pairs-v2 has 50,335 basic memberships and 3,641
+eligible grade4/5 larger-assistance pairs. Unresolved flags/name/unstated-word
+caveats do not gain new high assistance or positive promotion weight.
+
+New browser suffixes use frequency-phrases-v5 and graded-recognised-arrival-v3;
+all allowance sizes and mid-leg finishing calculations remain unchanged. The
+old unified-pairs-v1 data, contact-v4, arrival-v2 and combined score-v5 release
+remain readable and frozen for saved histories. Restore/invalid input/free retry
+selection do not adopt new rules; next valid committed suffix does.
+
+Current application Cleverness becomes combined-swow-monotone-target-norm-v6
+with 5,209 positive norm-backed/inherited weights. Formula/model/geometry/native
+v9 unchanged; exact saved mechanics are replayed, old numeric scores recalculate
+on visit, existing namespace backup/stale-tab fences preserve player records.
+
+The previously unpublished setup-earned-entry-v1 now binds this same current
+grade view for exact pair rescues: 6,222 eligible grade2–5 pairs. Its 66-word
+penalty list remains unchanged; FORM/TAKEN excluded. Entry thresholds .34 ordinary,
+.50 listed without rescue, .38 eligible grade2/3, .34 eligible grade4/5. Only after
+at least two successful first-leg submissions and full-vocabulary proof that
+entered/scoring landing identity cannot arrive directly from the tee. Direct
+thresholds, M veto, independent no-direct guard and automatic stroke retained.
+No hole generation, selection/order/certificate edits or player storage reset.

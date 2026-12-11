@@ -1,6 +1,6 @@
 # Setup-earned dogleg-entry implementation
 
-Implemented and tested locally; **not deployed**. Source branch `feature/setup-earned-entry-v1` in `/tmp/wg-dogleg-entry-implementation-20261211`, based on deployed `e92713982334f232498b2cd3a3e139c6bb9c7585`. The original research working tree is preserved. No holes were generated, no definitions/order/certificates were edited, and no user storage was accessed or migrated.
+Initial implementation was tested locally before publication. The final combined grade-refresh release is documented in `reports/graded-pairs-refresh-2026-12-11/README.md`; it supersedes the initial grade view below. Source branch `feature/setup-earned-entry-v1` in `/tmp/wg-dogleg-entry-implementation-20261211`, based on deployed `e92713982334f232498b2cd3a3e139c6bb9c7585`. The original research working tree is preserved. No holes were generated, no definitions/order/certificates were edited, and no user storage was accessed or migrated.
 
 ## Result
 
@@ -31,15 +31,15 @@ The frozen original-vocabulary scoring reference keeps a separate full mechanica
 
 ## Data and scoring
 
-The entry-only grade view contains 3,911 eligible grade2–5 pairs from the **released catalogue plus explicit current user locks and removals**. It does not promote the unadjudicated remainder of newer research model grades. The current lock metadata preserves active membership and name/unstated-word exclusions; explicit locks resolve stale numerical/editorial flags. All source snapshots and hashes are frozen alongside the report.
+The final entry-only grade view contains 6,222 eligible grade2–5 pairs from the **current published research refresh through BP56**, with explicit user locks/removals taking precedence. The current eligibility preserves unresolved holds, review flags and name/unstated-word exclusions. The original 3,911-pair candidate view remains in commit569da18; it was not deployed. Current frozen sources are in the combined grade-refresh release.
 
-`static/dogleg-entry-data.mjs` is about76 KB and carries data identity `068c2d17fd56263ad1d14abc9737063d988fdbf4753cefe3119efa15092160ff`. `node scripts/build-dogleg-entry-data.mjs --check` reproduces it exactly. Future list/grade changes require a new preserved version; do not replace this reader/data in place while retaining its identity.
+`static/dogleg-entry-data.mjs` is about120 KB and carries data identity `678f0e93bdf947ae0ed7b21dc180d3c4f0ead34e169a5539430dc672a3a25c81`. `node scripts/build-dogleg-entry-data.mjs --check` reproduces it exactly. Future list/grade changes require a new preserved version; do not replace this reader/data in place while retaining its identity.
 
-The existing contact, recognised-arrival and Cleverness pair tables are unchanged. Mid-leg `finishRequirement`, span handling, pair shortfall, short-leg recovery and contact curve remain unchanged. The native/application scorer identities and formula/model/weights are unchanged. Explicit mechanical cache keys now include `dogleg_entry`; full-state keys already bind it and the replay evidence. Old routes/reports do not get relabelled. Browser import edges use `setup-entry-v1` to keep the updated engine/worker/key graph coherent. Most modified static files are cache-query changes only.
+The final combined release deliberately refreshes the contact, recognised-arrival and Cleverness pair grades under new preserved rule/data versions. Mid-leg `finishRequirement`, span handling, pair shortfall, short-leg recovery and contact curve remain unchanged. The native identity and formula/model/geometry remain unchanged; the combined pair refresh uses application v6 and its updated reviewed promotion weights. Explicit mechanical cache keys now include `dogleg_entry`; full-state keys already bind it and the replay evidence. Old routes/reports do not get relabelled. Browser import edges use `pairs-refresh-v2` to keep the updated engine/worker/key graph coherent. Most modified static files are cache-query changes only.
 
 ## Verification
 
-- **583 active holes × 38,128 vocabulary candidates = 22,228,624 considered words.** All complete direct-arrival maxima remain below .50 and below their exact saved thresholds with the .01 margin. 377,672 possible-shot submissions with the runtime guard disabled produce **zero direct albatrosses**. Definitions, selection and certificates remain byte-identical.
+- **583 active holes × 38,128 vocabulary candidates = 22,228,624 considered words.** All complete direct-arrival maxima remain below .50 and below their exact saved thresholds with the .01 margin. 377,897 possible-shot submissions with the runtime guard disabled produce **zero direct albatrosses**. Definitions, selection and certificates remain byte-identical.
 - **5,722 deduplicated compatible saved histories** from55 local exports replay under their original saved rules with zero route/completion/stroke mismatches. The original export files are read-only research inputs, not copied into public assets.
 - **234 recorded 1+2 eagle histories** retain identical shot events, routes and automatic strokes: 181 with the new rule enabled; 53 historical other-rule routes preserved unchanged.
 - The new mechanics suite covers all seven actually played .34 setup finishes; direct/padding exclusion; another entered form sharing the scoring identity; UK/US spelling identity; full-vocabulary proof from a truncated scoring reference; grade2, grade3, grade4/5 and penalty boundaries; no derivative-inherited pair credit; FORM/TAKEN exclusions; lifetime misses; restore/retry/adoption; exact cache identities and automatic-stroke accounting.
@@ -69,4 +69,4 @@ GET, FIRST, LATER and GIVEN are the strongest **next review candidates**, based 
 
 ## Deployment and compatibility
 
-No push, merge or deployment was performed. A release should publish this tested coherent module graph and retain its frozen saved-rule readers/data. Older open tabs cannot be remotely replaced by a static deployment; reload is required to use the new code. No history reset or retrospective threshold/score migration is part of this implementation.
+Publication status is recorded in the combined release handoff. The initial standalone candidate was never deployed. A release should publish this tested coherent module graph and retain its frozen saved-rule readers/data. Older open tabs cannot be remotely replaced by a static deployment; reload is required to use the new code. No history reset or retrospective threshold/score migration is part of this implementation.

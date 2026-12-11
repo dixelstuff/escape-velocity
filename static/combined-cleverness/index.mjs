@@ -1,10 +1,10 @@
-import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=setup-entry-v1';
+import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=pairs-refresh-v2';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=unified-pairs-v1';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=setup-entry-v1';
-import {RELEASE} from './release.mjs?v=unified-pairs-v1';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=pairs-refresh-v2';
+import {RELEASE} from './release.mjs?v=pairs-refresh-v2';
 import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=unified-pairs-v1';
 import {SharedEvidenceStore} from './catalogue.mjs?v=unified-pairs-v1';
-import {scoreCandidate} from './candidate.mjs?v=setup-entry-v1';
+import {scoreCandidate} from './candidate.mjs?v=pairs-refresh-v2';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */

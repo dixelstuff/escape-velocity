@@ -1,0 +1,266 @@
+{
+  "settings": {
+    "spelling_equivalence": "uk-us-v1",
+    "semantic_bunker": null,
+    "bunker_hit_only_after": null,
+    "headwind": null,
+    "start": "train",
+    "current": "woman",
+    "target": "socket",
+    "threshold": 0.27,
+    "mode": "distance",
+    "launch_min": 0.095,
+    "launch_max": 0.215,
+    "rules": "golf-distance-v3",
+    "modern": true,
+    "finish_mode": "range",
+    "automatic_shots": [],
+    "waypoint": {
+      "word": "beauty",
+      "threshold": 0.265,
+      "turn": "down"
+    },
+    "final_target": "socket",
+    "final_threshold": 0.27,
+    "stage": 1,
+    "leg_start": "woman",
+    "waypoint_rescue": {
+      "version": "fixed-destination-v1",
+      "after": 0
+    },
+    "dogleg_finish_rule": {
+      "version": "strong-arrival-v1",
+      "after": 0
+    },
+    "waypoint_auto_finish": true,
+    "second_leg_finish_span": 0.12,
+    "second_leg_finish_after": 0,
+    "allow_backtracking": false,
+    "golden_paths": [],
+    "resumed_from": {
+      "attempt": 40,
+      "through": 1
+    },
+    "challenge": {
+      "version": "stroke-play-v1",
+      "par": 5,
+      "attempt": 41,
+      "id": "daily-2028-05-29",
+      "unlimited": true
+    },
+    "challenge_failed": false,
+    "baseline": -0.10665069033120744,
+    "route": [
+      "train",
+      "woman"
+    ],
+    "history": [
+      {
+        "word": "woman",
+        "origin": "train",
+        "launch": 0.23331845218490344,
+        "destination": 0.39422897032272886,
+        "required": 0.2316078431372549,
+        "trip_fraction": 1,
+        "boundary": true,
+        "success": true,
+        "inside": true,
+        "won": false,
+        "attempt": 1,
+        "hub_surcharge": 0.016607843137254902,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "waypoint",
+        "backtrack": false,
+        "assumed": true,
+        "stage": 0,
+        "leg_target": "beauty",
+        "leg_baseline": 0.09710571973846527,
+        "leg_threshold": 0.265,
+        "waypoint_reached": true
+      }
+    ],
+    "won": false,
+    "best_progress": -0.10665069033120744,
+    "plural_rescue": true,
+    "continuous_play": true,
+    "family_rescue": true,
+    "plural_tolerance": 0.025,
+    "backward_allowance": 0.01,
+    "pair_arrival": {
+      "version": "graded-recognised-arrival-v3",
+      "data": "85e945faba272c547d08124ed79310bb896d37d26c7714482fbb6c6a7ae20b0e",
+      "allowance": 0.025,
+      "after": 0
+    },
+    "no_direct_completion": true
+  },
+  "state": {
+    "start": "train",
+    "current": "socket",
+    "target": "socket",
+    "threshold": 0.27,
+    "mode": "distance",
+    "rules": "golf-distance-v3",
+    "launch_min": 0.095,
+    "launch_max": 0.215,
+    "baseline": -0.10665069033120744,
+    "progress": 0.9999618556116872,
+    "attempts": 3,
+    "route": [
+      "train",
+      "woman",
+      "power",
+      "socket"
+    ],
+    "history": [
+      {
+        "word": "woman",
+        "origin": "train",
+        "launch": 0.23331845218490344,
+        "destination": 0.39422897032272886,
+        "required": 0.2316078431372549,
+        "trip_fraction": 1,
+        "boundary": true,
+        "success": true,
+        "inside": true,
+        "won": false,
+        "attempt": 1,
+        "hub_surcharge": 0.016607843137254902,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "waypoint",
+        "backtrack": false,
+        "assumed": true,
+        "stage": 0,
+        "leg_target": "beauty",
+        "leg_baseline": 0.09710571973846527,
+        "leg_threshold": 0.265,
+        "waypoint_reached": true
+      },
+      {
+        "word": "power",
+        "origin": "woman",
+        "launch": 0.19506215449246156,
+        "destination": 0.1318799430391664,
+        "required": 0.17903223798216994,
+        "trip_fraction": 0.6332940294377852,
+        "boundary": true,
+        "success": true,
+        "inside": false,
+        "won": true,
+        "attempt": 2,
+        "hub_surcharge": 0.008036954449635696,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "green",
+        "backtrack": false,
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v3",
+          "data": "85e945faba272c547d08124ed79310bb896d37d26c7714482fbb6c6a7ae20b0e",
+          "allowance": 0.025,
+          "kind": "finish",
+          "word": "power",
+          "target": "socket",
+          "grade": 4,
+          "raw": 0.1318799430391664,
+          "boundary": 0.14169945530590866,
+          "gap": 0.00981951226674227
+        },
+        "stage": 1,
+        "leg_target": "socket",
+        "leg_baseline": -0.10665069033120744,
+        "leg_threshold": 0.27,
+        "finish_reason": "range",
+        "automatic_shot": {
+          "word": "socket",
+          "origin": "power",
+          "automatic": true,
+          "outcome": "chip",
+          "attempt": 3,
+          "success": true,
+          "inside": true,
+          "won": true,
+          "finish_reason": "range",
+          "required": 0.14169945530590866,
+          "trip_fraction": 0.36670597056221477,
+          "hub_surcharge": 0.0026947388384428905,
+          "launch": 0.1318799430391664,
+          "destination": 0.9999618556116872
+        }
+      }
+    ],
+    "won": true,
+    "spelling_equivalence": "uk-us-v1",
+    "pair_arrival": {
+      "version": "graded-recognised-arrival-v3",
+      "data": "85e945faba272c547d08124ed79310bb896d37d26c7714482fbb6c6a7ae20b0e",
+      "allowance": 0.025,
+      "after": 0
+    },
+    "no_direct_completion": true,
+    "no_direct_completion_version": "no-direct-completion-v1",
+    "no_direct_completion_after": 0,
+    "resumed_from": {
+      "attempt": 40,
+      "through": 1
+    },
+    "waypoint": {
+      "word": "beauty",
+      "threshold": 0.265,
+      "turn": "down"
+    },
+    "final_target": "socket",
+    "final_threshold": 0.27,
+    "stage": 1,
+    "leg_start": "woman",
+    "waypoint_rescue": {
+      "version": "fixed-destination-v1",
+      "after": 0
+    },
+    "dogleg_finish_rule": {
+      "version": "strong-arrival-v1",
+      "after": 0
+    },
+    "second_leg_finish_span": 0.12,
+    "second_leg_finish_after": 0,
+    "waypoint_auto_finish": true,
+    "plural_rescue": true,
+    "family_rescue": true,
+    "continuous_play": true,
+    "plural_tolerance": 0.025,
+    "allow_backtracking": false,
+    "finish_mode": "range",
+    "challenge": {
+      "version": "stroke-play-v1",
+      "par": 5,
+      "attempt": 41,
+      "id": "daily-2028-05-29",
+      "unlimited": true
+    },
+    "challenge_failed": false,
+    "automatic_shots": [
+      {
+        "word": "socket",
+        "origin": "power",
+        "automatic": true,
+        "outcome": "chip",
+        "attempt": 3,
+        "success": true,
+        "inside": true,
+        "won": true,
+        "finish_reason": "range",
+        "required": 0.14169945530590866,
+        "trip_fraction": 0.36670597056221477,
+        "hub_surcharge": 0.0026947388384428905,
+        "launch": 0.1318799430391664,
+        "destination": 0.9999618556116872
+      }
+    ],
+    "best_progress": 0.1318799430391664,
+    "backward_allowance": 0.01
+  }
+}
