@@ -1,0 +1,23 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Stale certification static/hole-selection-policy.mjs
++ actual - expected
+
++ '71735109055eb363aa511b6e4b0704b76ce669a05aa956111e1fadddae8d7ce1'
+- '7b653fa63be57c9a1373de6b2b92a66600356ddf14a1490b6c05094f2911f7aa'
+
+    at file:///private/tmp/wg-familiar-forward-thirty-20261213/scripts/verify-pair-data-release.mjs:3:765
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async file:///private/tmp/wg-familiar-forward-thirty-20261213/scripts/check-unified-pairs-release.mjs:10:33 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '71735109055eb363aa511b6e4b0704b76ce669a05aa956111e1fadddae8d7ce1',
+  expected: '7b653fa63be57c9a1373de6b2b92a66600356ddf14a1490b6c05094f2911f7aa',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

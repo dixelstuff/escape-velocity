@@ -1,0 +1,66 @@
+{
+  "version": "authorised-hole-selection-overlay-v1",
+  "baselineCommit": "a09cd815b6bcdd0985fd72f5f6fb0785e20025f3",
+  "baselinePairRelease": "reports/pair-data-release-2026-12-12",
+  "addedWorkflowCommands": [
+    "node tests/test_familiar_forward_thirty.mjs",
+    "node tests/test_pair_selection_scope.mjs"
+  ],
+  "files": {
+    "static/admin-hole-order.mjs": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/static/admin-hole-order.mjs",
+      "currentSha256": "d4521ef0be0308f7ae1cb9f33c906f0b9b47325ad10f4f868c639832d34016ef",
+      "mode": "cache-imports-only"
+    },
+    "static/app.js": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/static/app.js",
+      "currentSha256": "5ce82cf3129306b89768dd5ae58bc80f51403b6236458b5ef9c00c764ad36d1c",
+      "mode": "cache-imports-only"
+    },
+    "static/daily-game.mjs": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/static/daily-game.mjs",
+      "currentSha256": "91935231025ab9eabffd1ce9f7e77d7adb6df8bbfb823f586256fd665234e0a3",
+      "mode": "cache-imports-only"
+    },
+    "static/daily-ui.mjs": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/static/daily-ui.mjs",
+      "currentSha256": "447bdee816b067e906f214d21eb2e3fb01ef975b66d27a30da8f3a88dc0bb597",
+      "mode": "cache-imports-only"
+    },
+    "static/hybrid-arrival-collection.mjs": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/static/hybrid-arrival-collection.mjs",
+      "currentSha256": "d4ab2583fd0d542d7f8c7d845047f169111cfc719a965e8d4d2244def5662bbc",
+      "mode": "cache-imports-only"
+    },
+    "static/index.html": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/static/index.html",
+      "currentSha256": "b68940a8ac6fb93bf9926541dfc534ec9866adde9a6344cc4a2f34aed124b968",
+      "mode": "cache-imports-only"
+    },
+    "static/reset-personal-play.mjs": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/static/reset-personal-play.mjs",
+      "currentSha256": "a00bb34e33b4bba58f684a349ffbaf165ed50ae6e4530bb5c6209ba68840d4a7",
+      "mode": "cache-imports-only"
+    },
+    ".github/workflows/pages.yml": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/.github/workflows/pages.yml",
+      "currentSha256": "47c003880ae0e399cc683227e12cfd9925992fccb6bfa1e05cc696c815bf9f62",
+      "mode": "workflow-additive"
+    },
+    "static/public-manifest.mjs": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/static/public-manifest.mjs",
+      "currentSha256": "c72d2b8a7c36a28b8a2f29a21fb4dbeb557bb5349b94a2d594c871b0cb728d05",
+      "mode": "selection-only"
+    },
+    "static/daily-manifest.mjs": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/static/daily-manifest.mjs",
+      "currentSha256": "26abe5c13b6737ae9028aa6bcbd2e6b522de5f9472ec6ba7aa15cabde8b46166",
+      "mode": "selection-only"
+    },
+    "static/hole-selection-policy.mjs": {
+      "baseline": "reports/familiar-forward-thirty-2026-12-13/scope-baseline/static/hole-selection-policy.mjs",
+      "currentSha256": "71735109055eb363aa511b6e4b0704b76ce669a05aa956111e1fadddae8d7ce1",
+      "mode": "selection-only"
+    }
+  }
+}

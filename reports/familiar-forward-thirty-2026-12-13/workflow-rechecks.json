@@ -1,0 +1,14 @@
+[
+  {
+    "command": "node scripts/check-unified-pairs-release.mjs",
+    "exitCode": 0,
+    "seconds": 0.71,
+    "log": "reports/familiar-forward-thirty-2026-12-13/recheck-publication-gate.log"
+  },
+  {
+    "command": "node tests/test_pair_selection_scope.mjs",
+    "exitCode": 0,
+    "seconds": 0.12,
+    "log": "reports/familiar-forward-thirty-2026-12-13/recheck-scope-regression.log"
+  }
+]
