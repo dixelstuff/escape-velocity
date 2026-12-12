@@ -1,12 +1,12 @@
 /** Every old permission remains replayable; current views bind the same effective grades. */
 import fs from 'node:fs';import assert from 'node:assert/strict';
 import {loadResearchModel,researchSettings} from '../scripts/cleverness-research-utils.mjs';
-import {unifiedPair,PREVIOUS_UNIFIED_PAIR_ID,UNIFIED_PAIR_ID} from '../static/unified-pairs.mjs';
+import {unifiedPair as pairLookup,PREVIOUS_UNIFIED_PAIR_ID,V2_UNIFIED_PAIR_ID as UNIFIED_PAIR_ID} from '../static/unified-pairs.mjs';
 import {contactAdjustmentTerms,bindContactModel,newContactRule,contactAdjustmentSettings} from '../static/contact-adjustments.mjs';
-import {arrivalPair,newArrivalRule,arrivalSettings,PREVIOUS_ARRIVAL_VERSION,PREVIOUS_ARRIVAL_DATA_ID} from '../static/arrival-pairs.mjs';
-import {doglegEntryGrade,DOGLEG_ENTRY_PENALTY_WORDS} from '../static/dogleg-entry.mjs';
+import {arrivalPair as arrivalLookup,newArrivalRule,arrivalSettings,PREVIOUS_ARRIVAL_VERSION,PREVIOUS_ARRIVAL_DATA_ID} from '../static/arrival-pairs.mjs';
+import {doglegEntryGrade as entryLookup,DOGLEG_ENTRY_PENALTY_WORDS} from '../static/dogleg-entry.mjs';
 import {Game,restoreGame,createBrowserClient} from '../static/engine.mjs';
-import {RELEASE} from '../static/combined-cleverness/release.mjs';
+import {RELEASE} from '../static/combined-cleverness/release-v6.mjs';
 import {RELEASE as OLD} from '../static/combined-cleverness/release-v5.mjs';
 const read=p=>JSON.parse(fs.readFileSync(p)),R='reports/graded-pairs-refresh-2026-12-11',prior=read('reports/unified-pairs-release-2026-12-09/membership.json'),current=read(R+'/catalogue.json'),removed=read(R+'/freeze/membership-exclusions.json').pairs,{e}=loadResearchModel(),index=bindContactModel(e);
 assert.notEqual(UNIFIED_PAIR_ID,PREVIOUS_UNIFIED_PAIR_ID);assert.equal(OLD.pair_catalogue_id,PREVIOUS_UNIFIED_PAIR_ID);assert.equal(RELEASE.score_version,'combined-swow-monotone-target-norm-v6');
@@ -26,3 +26,8 @@ try{const client=await createBrowserClient({progressive:false});assert.deepEqual
 finally{globalThis.fetch=fetchBefore;globalThis.caches=cacheBefore;}
 fs.writeFileSync(R+'/compatibility-tests.json',JSON.stringify({oldPermissionRoleChecks:checks,allOldMembershipsAndGradesFrozen:true,allEntryRescuesMatchSharedGrades:true,allMembershipExclusionsApplied:true,oldSavedRulesAndSuffixAdoption:true,penaltyWords:66},null,2)+'\n');
 console.log('Pair refresh compatibility passed: complete old permissions, exact new grades/exclusions/entry rescues, old saved replay and commit-only adoption.');
+
+// Frozen v6 data assertions remain separate from the current release.
+function unifiedPair(a,b,index,version='unified-pairs-v2'){return pairLookup(a,b,index,version);}
+function arrivalPair(a,b,version='graded-recognised-arrival-v3'){return arrivalLookup(a,b,version);}
+function doglegEntryGrade(a,b){return entryLookup(a,b,'setup-earned-entry-v1');}

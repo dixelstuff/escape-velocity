@@ -1,0 +1,45 @@
+{
+  "version": "pair-data-source-bindings-v1",
+  "baseline_commit": "3b74e55d9c14ae87b35d8ea5b3943e188c17de71",
+  "files": {
+    "master.json": {
+      "source": "reports/bp77-84-user-adjudications-2026-12-12/master/catalogue.json",
+      "source_sha256": "07d62a6c9ccba90f82562c0e33633750bba0ae142a7d728fc18115a4b94f2b88",
+      "projection_sha256": "c283edcc1c5c077e1253fa7dcc4de7aeb1eb031feab7dd5f860edea8031864bf"
+    },
+    "research.json": {
+      "source": "reports/bp77-84-user-adjudications-2026-12-12/catalogue-update.json",
+      "source_sha256": "9bde17d44a1fe12ce94f5437085e69471a4e7a8c0a69a1397e72044a499a2066",
+      "projection_sha256": "e675ca263bd60c774af58311051fac3a375525de78fb71194c0335167b1d8ffd"
+    },
+    "locks.json": {
+      "source": "reports/pair-grading/editorial-locks.json",
+      "source_sha256": "9a045200f5fb1299866d5b5167d7e15d104332f213a009f10c66f1a72d4d0956",
+      "projection_sha256": "0441fbef02f59b2cfa68dceb8d261efb28464db313e69624c72007b86507ed95"
+    },
+    "holds.json": {
+      "source": "reports/pair-grading/pilot-pending-editorial-holds.json",
+      "source_sha256": "7366be6fb23b2a9a4b3c30ef5e2b723621e99104d9dac6b3c988b4d7897193c0",
+      "projection_sha256": "c77bd6181c14681edf8fb175bf85e915d1a32f292680609b5dc57e8f5c3716f1"
+    },
+    "membership-exclusions.json": {
+      "source": "reports/pair-grading/pair-membership-exclusions.json",
+      "source_sha256": "a65224eca45f253576ddf4fc91450919ec435cae9abd48607961c3fa65dd1dda",
+      "projection_sha256": "535a7bbea46eb114d82d78c0218f3d93d419239eed4689e340e3fefbef4f7972"
+    },
+    "published-catalogue.json": {
+      "source": "published v6 catalogue",
+      "source_sha256": "8c1a157c92f0713fdab8361d24e7184b057d1ac92a89d148f73fb10e1f139257",
+      "projection_sha256": "8c1a157c92f0713fdab8361d24e7184b057d1ac92a89d148f73fb10e1f139257"
+    }
+  },
+  "counts": {
+    "master_records": 51503,
+    "research_source_rows": 8427,
+    "locks": 1057,
+    "holds": 762,
+    "membership_exclusions": 76
+  },
+  "no_raw_source_artifacts_in_candidate": true,
+  "recipe": "Existing v6 effective-grade, hold, caveat and norm-weight recipe; no new model coefficients or numerical settings."
+}

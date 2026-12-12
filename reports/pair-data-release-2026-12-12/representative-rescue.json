@@ -1,0 +1,47 @@
+{
+  "id": "daily-2030-05-07",
+  "word": "out",
+  "pair": "out|pile",
+  "grade": 4,
+  "triple": [
+    "catch",
+    "pile",
+    "adjustment"
+  ],
+  "event": {
+    "word": "out",
+    "origin": "catch",
+    "launch": 0.4398860474138928,
+    "destination": 0.25932547434240405,
+    "required": 0.07257681225006163,
+    "trip_fraction": 0.9423417937198353,
+    "boundary": true,
+    "success": true,
+    "inside": true,
+    "won": false,
+    "attempt": 1,
+    "hub_surcharge": 0.029495797003681403,
+    "forward": true,
+    "connected": true,
+    "safe": true,
+    "outcome": "waypoint",
+    "backtrack": false,
+    "pair_arrival": {
+      "version": "graded-recognised-arrival-v4",
+      "data": "6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa",
+      "allowance": 0.025,
+      "kind": "dogleg",
+      "word": "out",
+      "target": "pile",
+      "grade": 4,
+      "raw": 0.25932547434240405,
+      "boundary": 0.265,
+      "gap": 0.0056745256575959635
+    },
+    "stage": 0,
+    "leg_target": "pile",
+    "leg_baseline": 0.16658338207707857,
+    "leg_threshold": 0.265,
+    "waypoint_reached": true
+  }
+}

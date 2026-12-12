@@ -1,0 +1,1412 @@
+{
+  "commands": 201,
+  "results": [
+    {
+      "command": "node tests/test_fresh_top300_thirty.mjs",
+      "exit_code": 1,
+      "seconds": 0.85,
+      "log": "reports/pair-data-release-2026-12-12/regressions/001.log",
+      "error_tail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Protected runtime/data static/engine.mjs\n+ actual - expected\n\n+ '2a618bcec3ae5657a2a2165d3ac74964563de2f54e863c5b87f59a03e2f04316'\n- '3ad37c0c9b0f542ebe8ea878a35edc3cbc880f9e5df124441d50e59fceb77021'\n\n    at file:///private/tmp/word-golf-pair-data-release-20261212/tests/test_fresh_top300_thirty.mjs:23:80\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: '2a618bcec3ae5657a2a2165d3ac74964563de2f54e863c5b87f59a03e2f04316',\n  expected: '3ad37c0c9b0f542ebe8ea878a35edc3cbc880f9e5df124441d50e59fceb77021',\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+    },
+    {
+      "command": "node tests/test_forward_opening_thirty.mjs",
+      "exit_code": 1,
+      "seconds": 0.89,
+      "log": "reports/pair-data-release-2026-12-12/regressions/002.log",
+      "error_tail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Protected runtime/data static/engine.mjs\n+ actual - expected\n\n+ '2a618bcec3ae5657a2a2165d3ac74964563de2f54e863c5b87f59a03e2f04316'\n- '3ad37c0c9b0f542ebe8ea878a35edc3cbc880f9e5df124441d50e59fceb77021'\n\n    at file:///private/tmp/word-golf-pair-data-release-20261212/tests/test_forward_opening_thirty.mjs:22:80\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: '2a618bcec3ae5657a2a2165d3ac74964563de2f54e863c5b87f59a03e2f04316',\n  expected: '3ad37c0c9b0f542ebe8ea878a35edc3cbc880f9e5df124441d50e59fceb77021',\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+    },
+    {
+      "command": "node tests/test_authoring_synonyms.mjs",
+      "exit_code": 0,
+      "seconds": 1.86,
+      "log": "reports/pair-data-release-2026-12-12/regressions/003.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_synonym_opening_refresh.mjs",
+      "exit_code": 1,
+      "seconds": 0.47,
+      "log": "reports/pair-data-release-2026-12-12/regressions/004.log",
+      "error_tail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Protected mechanics/data/storage static/engine.mjs\n+ actual - expected\n\n+ '2a618bcec3ae5657a2a2165d3ac74964563de2f54e863c5b87f59a03e2f04316'\n- '3ad37c0c9b0f542ebe8ea878a35edc3cbc880f9e5df124441d50e59fceb77021'\n\n    at file:///private/tmp/word-golf-pair-data-release-20261212/tests/test_synonym_opening_refresh.mjs:21:81\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: '2a618bcec3ae5657a2a2165d3ac74964563de2f54e863c5b87f59a03e2f04316',\n  expected: '3ad37c0c9b0f542ebe8ea878a35edc3cbc880f9e5df124441d50e59fceb77021',\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+    },
+    {
+      "command": "node tests/test_authoring_directions.mjs",
+      "exit_code": 1,
+      "seconds": 0.32,
+      "log": "reports/pair-data-release-2026-12-12/regressions/005.log",
+      "error_tail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'frequency-phrases-v6'\n- 'frequency-phrases-v5'\n                      ^\n\n    at file:///private/tmp/word-golf-pair-data-release-20261212/tests/test_authoring_directions.mjs:4:179\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 'frequency-phrases-v6',\n  expected: 'frequency-phrases-v5',\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+    },
+    {
+      "command": "node tests/test_authoring_colours.mjs",
+      "exit_code": 0,
+      "seconds": 0.39,
+      "log": "reports/pair-data-release-2026-12-12/regressions/006.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_authoring_direct_legs.mjs",
+      "exit_code": 0,
+      "seconds": 0.8,
+      "log": "reports/pair-data-release-2026-12-12/regressions/007.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_authoring_checks.mjs",
+      "exit_code": 0,
+      "seconds": 3.74,
+      "log": "reports/pair-data-release-2026-12-12/regressions/008.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node scripts/build-arrival-pairs.mjs --check",
+      "exit_code": 0,
+      "seconds": 0.15,
+      "log": "reports/pair-data-release-2026-12-12/regressions/009.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node scripts/build-dogleg-entry-data.mjs --check",
+      "exit_code": 0,
+      "seconds": 0.29,
+      "log": "reports/pair-data-release-2026-12-12/regressions/010.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_setup_earned_entry.mjs",
+      "exit_code": 0,
+      "seconds": 2.52,
+      "log": "reports/pair-data-release-2026-12-12/regressions/011.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_pair_refresh_compatibility.mjs",
+      "exit_code": 0,
+      "seconds": 1.82,
+      "log": "reports/pair-data-release-2026-12-12/regressions/012.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_arrival_pairs.mjs",
+      "exit_code": 1,
+      "seconds": 0.79,
+      "log": "reports/pair-data-release-2026-12-12/regressions/013.log",
+      "error_tail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'combined-swow-monotone-target-norm-v7'\n- 'combined-swow-monotone-target-norm-v6'\n                                       ^\n\n    at file:///private/tmp/word-golf-pair-data-release-20261212/tests/test_arrival_pairs.mjs:61:230\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 'combined-swow-monotone-target-norm-v7',\n  expected: 'combined-swow-monotone-target-norm-v6',\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+    },
+    {
+      "command": "node tests/test_arrival_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 2.48,
+      "log": "reports/pair-data-release-2026-12-12/regressions/014.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hybrid_arrival.mjs",
+      "exit_code": 0,
+      "seconds": 1.77,
+      "log": "reports/pair-data-release-2026-12-12/regressions/015.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hybrid_migration.mjs",
+      "exit_code": 0,
+      "seconds": 1.48,
+      "log": "reports/pair-data-release-2026-12-12/regressions/016.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hybrid_collection.mjs",
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "reports/pair-data-release-2026-12-12/regressions/017.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_contact_adjustments.mjs",
+      "exit_code": 0,
+      "seconds": 3.34,
+      "log": "reports/pair-data-release-2026-12-12/regressions/018.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_contact_pairs_v2.mjs",
+      "exit_code": 0,
+      "seconds": 2.57,
+      "log": "reports/pair-data-release-2026-12-12/regressions/019.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_contact_pairs_v3.mjs",
+      "exit_code": 0,
+      "seconds": 1.58,
+      "log": "reports/pair-data-release-2026-12-12/regressions/020.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_vocabulary_expansion.mjs",
+      "exit_code": 0,
+      "seconds": 6.52,
+      "log": "reports/pair-data-release-2026-12-12/regressions/021.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_finishing_role82.mjs",
+      "exit_code": 0,
+      "seconds": 9.61,
+      "log": "reports/pair-data-release-2026-12-12/regressions/022.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_revisit.mjs",
+      "exit_code": 0,
+      "seconds": 0.29,
+      "log": "reports/pair-data-release-2026-12-12/regressions/023.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_unified_pair_release.mjs",
+      "exit_code": 0,
+      "seconds": 17.78,
+      "log": "reports/pair-data-release-2026-12-12/regressions/024.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_unified_removals.mjs",
+      "exit_code": 1,
+      "seconds": 0.89,
+      "log": "reports/pair-data-release-2026-12-12/regressions/025.log",
+      "error_tail": " bestStrokes: {\n-       cleverness: 80,\n        route: [\n          'retained'\n        ],\n        scoreVersion: 'combined-swow-monotone-target-norm-v6',\n        strokes: 4\n\n    at file:///private/tmp/word-golf-pair-data-release-20261212/tests/test_unified_removals.mjs:5:355\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: {\n    'daily-2030-12-06': {\n      id: 'daily-2030-12-06',\n      bestStrokes: {\n        strokes: 4,\n        route: [ 'retained' ],\n        scoreVersion: 'combined-swow-monotone-target-norm-v6'\n      }\n    },\n    'daily-2031-01-15': {\n      id: 'daily-2031-01-15',\n      bestStrokes: {\n        strokes: 4,\n        route: [ 'retained' ],\n        scoreVersion: 'combined-swow-monotone-target-norm-v6'\n      }\n    }\n  },\n  expected: {\n    'daily-2030-12-06': {\n      id: 'daily-2030-12-06',\n      bestStrokes: {\n        strokes: 4,\n        route: [ 'retained' ],\n        scoreVersion: 'combined-swow-monotone-target-norm-v6',\n        cleverness: 80\n      }\n    },\n    'daily-2031-01-15': {\n      id: 'daily-2031-01-15',\n      bestStrokes: {\n        strokes: 4,\n        route: [ 'retained' ],\n        scoreVersion: 'combined-swow-monotone-target-norm-v6',\n        cleverness: 80\n      }\n    }\n  },\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+    },
+    {
+      "command": "node tests/test_combined_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 3.59,
+      "log": "reports/pair-data-release-2026-12-12/regressions/026.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_reviewed_catalogue_497.mjs",
+      "exit_code": 0,
+      "seconds": 8.32,
+      "log": "reports/pair-data-release-2026-12-12/regressions/027.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_reviewed_catalogue_737.mjs",
+      "exit_code": 0,
+      "seconds": 7.49,
+      "log": "reports/pair-data-release-2026-12-12/regressions/028.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_reviewed_catalogue_846.mjs",
+      "exit_code": 0,
+      "seconds": 15.01,
+      "log": "reports/pair-data-release-2026-12-12/regressions/029.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_storage_upgrade.mjs",
+      "exit_code": 0,
+      "seconds": 0.13,
+      "log": "reports/pair-data-release-2026-12-12/regressions/030.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node scripts/check-cleverness-release-assets.mjs",
+      "exit_code": 0,
+      "seconds": 0.48,
+      "log": "reports/pair-data-release-2026-12-12/regressions/031.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_live_opportunity08.mjs",
+      "exit_code": 0,
+      "seconds": 6.13,
+      "log": "reports/pair-data-release-2026-12-12/regressions/032.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_one_stroke_bonus.mjs",
+      "exit_code": 0,
+      "seconds": 4.23,
+      "log": "reports/pair-data-release-2026-12-12/regressions/033.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_best_route_selection.mjs",
+      "exit_code": 0,
+      "seconds": 0.3,
+      "log": "reports/pair-data-release-2026-12-12/regressions/034.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_interface_repairs.mjs",
+      "exit_code": 0,
+      "seconds": 0.44,
+      "log": "reports/pair-data-release-2026-12-12/regressions/035.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_personal_play_storage.mjs",
+      "exit_code": 0,
+      "seconds": 0.29,
+      "log": "reports/pair-data-release-2026-12-12/regressions/036.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_play_archive.mjs",
+      "exit_code": 0,
+      "seconds": 0.3,
+      "log": "reports/pair-data-release-2026-12-12/regressions/037.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_shared_play_storage.mjs",
+      "exit_code": 0,
+      "seconds": 0.31,
+      "log": "reports/pair-data-release-2026-12-12/regressions/038.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_semantic_bunker.mjs",
+      "exit_code": 0,
+      "seconds": 0.38,
+      "log": "reports/pair-data-release-2026-12-12/regressions/039.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_bunker_examples.mjs",
+      "exit_code": 0,
+      "seconds": 0.88,
+      "log": "reports/pair-data-release-2026-12-12/regressions/040.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_bunker_hit_only.mjs",
+      "exit_code": 0,
+      "seconds": 1.53,
+      "log": "reports/pair-data-release-2026-12-12/regressions/041.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_personal_completed_ui.mjs",
+      "exit_code": 0,
+      "seconds": 0.3,
+      "log": "reports/pair-data-release-2026-12-12/regressions/042.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_admin_ui_work.mjs",
+      "exit_code": 0,
+      "seconds": 0.36,
+      "log": "reports/pair-data-release-2026-12-12/regressions/043.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_semantic_warm.mjs",
+      "exit_code": 0,
+      "seconds": 2.13,
+      "log": "reports/pair-data-release-2026-12-12/regressions/044.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_personal_reset.mjs",
+      "exit_code": 0,
+      "seconds": 0.28,
+      "log": "reports/pair-data-release-2026-12-12/regressions/045.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_personal_daily.mjs",
+      "exit_code": 0,
+      "seconds": 0.43,
+      "log": "reports/pair-data-release-2026-12-12/regressions/046.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_selection_cleanup.mjs",
+      "exit_code": 1,
+      "seconds": 0.51,
+      "log": "reports/pair-data-release-2026-12-12/regressions/047.log",
+      "error_tail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(fs.readFileSync('static/index.html','utf8').includes('./app.js?v=forward-opening-v1'))\n\n    at file:///private/tmp/word-golf-pair-data-release-20261212/tests/test_selection_cleanup.mjs:56:8\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+    },
+    {
+      "command": "node tests/test_hole_retirement.mjs",
+      "exit_code": 0,
+      "seconds": 0.35,
+      "log": "reports/pair-data-release-2026-12-12/regressions/048.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_first_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.45,
+      "log": "reports/pair-data-release-2026-12-12/regressions/049.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_first_20.mjs",
+      "exit_code": 0,
+      "seconds": 0.83,
+      "log": "reports/pair-data-release-2026-12-12/regressions/050.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_landscape_30.mjs",
+      "exit_code": 0,
+      "seconds": 0.97,
+      "log": "reports/pair-data-release-2026-12-12/regressions/051.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_dogleg_choice_30.mjs",
+      "exit_code": 0,
+      "seconds": 3.29,
+      "log": "reports/pair-data-release-2026-12-12/regressions/052.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_simulation_pilot.mjs",
+      "exit_code": 0,
+      "seconds": 5.02,
+      "log": "reports/pair-data-release-2026-12-12/regressions/053.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_open_landscapes_30.mjs",
+      "exit_code": 0,
+      "seconds": 5.03,
+      "log": "reports/pair-data-release-2026-12-12/regressions/054.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_open_landscapes_30_v2.mjs",
+      "exit_code": 0,
+      "seconds": 8.22,
+      "log": "reports/pair-data-release-2026-12-12/regressions/055.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_public_fifty.mjs",
+      "exit_code": 0,
+      "seconds": 17.42,
+      "log": "reports/pair-data-release-2026-12-12/regressions/056.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_public_selection.mjs",
+      "exit_code": 0,
+      "seconds": 0.89,
+      "log": "reports/pair-data-release-2026-12-12/regressions/057.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_fresh_public_fifty.mjs",
+      "exit_code": 0,
+      "seconds": 1.55,
+      "log": "reports/pair-data-release-2026-12-12/regressions/058.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_discovery_public_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.95,
+      "log": "reports/pair-data-release-2026-12-12/regressions/059.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_novel_public_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.96,
+      "log": "reports/pair-data-release-2026-12-12/regressions/060.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_clear_public_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.85,
+      "log": "reports/pair-data-release-2026-12-12/regressions/061.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_rich_associations_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/pair-data-release-2026-12-12/regressions/062.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_everyday_contexts_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/pair-data-release-2026-12-12/regressions/063.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_grounded_exploration_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 0.89,
+      "log": "reports/pair-data-release-2026-12-12/regressions/064.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_light_exploration_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.83,
+      "log": "reports/pair-data-release-2026-12-12/regressions/065.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_specific_words_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.85,
+      "log": "reports/pair-data-release-2026-12-12/regressions/066.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_concept_transitions_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.85,
+      "log": "reports/pair-data-release-2026-12-12/regressions/067.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_discovery_replacement_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.86,
+      "log": "reports/pair-data-release-2026-12-12/regressions/068.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_inviting_discovery_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.85,
+      "log": "reports/pair-data-release-2026-12-12/regressions/069.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_fresh_concepts_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.88,
+      "log": "reports/pair-data-release-2026-12-12/regressions/070.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_vivid_discovery_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.86,
+      "log": "reports/pair-data-release-2026-12-12/regressions/071.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_four_styles_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.88,
+      "log": "reports/pair-data-release-2026-12-12/regressions/072.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_everyday_transitions_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/pair-data-release-2026-12-12/regressions/073.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_landing_opportunities_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/pair-data-release-2026-12-12/regressions/074.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_meaningful_discovery_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.87,
+      "log": "reports/pair-data-release-2026-12-12/regressions/075.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_grounded_discoveries_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9,
+      "log": "reports/pair-data-release-2026-12-12/regressions/076.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_landing_choice_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.88,
+      "log": "reports/pair-data-release-2026-12-12/regressions/077.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_varied_contexts_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.89,
+      "log": "reports/pair-data-release-2026-12-12/regressions/078.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_public_forty_and_new_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9,
+      "log": "reports/pair-data-release-2026-12-12/regressions/079.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_random_replacement_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.01,
+      "log": "reports/pair-data-release-2026-12-12/regressions/080.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_familiar_replacement_nineteen.mjs",
+      "exit_code": 0,
+      "seconds": 0.99,
+      "log": "reports/pair-data-release-2026-12-12/regressions/081.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_reviewed_ten_and_new_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.98,
+      "log": "reports/pair-data-release-2026-12-12/regressions/082.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_feedback_promotions_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.98,
+      "log": "reports/pair-data-release-2026-12-12/regressions/083.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_append_twenty_379.mjs",
+      "exit_code": 0,
+      "seconds": 0.97,
+      "log": "reports/pair-data-release-2026-12-12/regressions/084.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_played_regression_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.97,
+      "log": "reports/pair-data-release-2026-12-12/regressions/085.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_append_ten_414.mjs",
+      "exit_code": 0,
+      "seconds": 0.95,
+      "log": "reports/pair-data-release-2026-12-12/regressions/086.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_promotions_and_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.1,
+      "log": "reports/pair-data-release-2026-12-12/regressions/087.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_top_seventy_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.08,
+      "log": "reports/pair-data-release-2026-12-12/regressions/088.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_top_hundred_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.09,
+      "log": "reports/pair-data-release-2026-12-12/regressions/089.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_top_one_twenty_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.06,
+      "log": "reports/pair-data-release-2026-12-12/regressions/090.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_inviting_access_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.06,
+      "log": "reports/pair-data-release-2026-12-12/regressions/091.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_familiar_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.02,
+      "log": "reports/pair-data-release-2026-12-12/regressions/092.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_top140_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.07,
+      "log": "reports/pair-data-release-2026-12-12/regressions/093.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_top160_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.07,
+      "log": "reports/pair-data-release-2026-12-12/regressions/094.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_broad_access_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.11,
+      "log": "reports/pair-data-release-2026-12-12/regressions/095.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_partial_broad_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.36,
+      "log": "reports/pair-data-release-2026-12-12/regressions/096.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_everyday_pool_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.15,
+      "log": "reports/pair-data-release-2026-12-12/regressions/097.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_watched_bridges_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.2,
+      "log": "reports/pair-data-release-2026-12-12/regressions/098.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_onward_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.2,
+      "log": "reports/pair-data-release-2026-12-12/regressions/099.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_broad_watch_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.27,
+      "log": "reports/pair-data-release-2026-12-12/regressions/100.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hybrid_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.28,
+      "log": "reports/pair-data-release-2026-12-12/regressions/101.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_family_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.35,
+      "log": "reports/pair-data-release-2026-12-12/regressions/102.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_december_five_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.25,
+      "log": "reports/pair-data-release-2026-12-12/regressions/103.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_december_seven_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 13.98,
+      "log": "reports/pair-data-release-2026-12-12/regressions/104.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_december_eight_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 14.66,
+      "log": "reports/pair-data-release-2026-12-12/regressions/105.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_december_eight_second_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 17.93,
+      "log": "reports/pair-data-release-2026-12-12/regressions/106.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_december_nine_thirty.mjs",
+      "exit_code": 1,
+      "seconds": 0.86,
+      "log": "reports/pair-data-release-2026-12-12/regressions/107.log",
+      "error_tail": " node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  status: 1,\n  signal: null,\n  output: [\n    null,\n    Buffer(0) [Uint8Array] [],\n    Buffer(933) [Uint8Array] [\n      110, 111, 100, 101,  58, 105, 110, 116, 101, 114, 110,  97,\n      108,  47, 109, 111, 100, 117, 108, 101, 115,  47, 114, 117,\n      110,  95, 109,  97, 105, 110,  58,  49,  48,  55,  10,  32,\n       32,  32,  32, 116, 114, 105, 103, 103, 101, 114,  85, 110,\n       99,  97, 117, 103, 104, 116,  69, 120,  99, 101, 112, 116,\n      105, 111, 110,  40,  10,  32,  32,  32,  32,  94,  10,  10,\n       65, 115, 115, 101, 114, 116, 105, 111, 110,  69, 114, 114,\n      111, 114,  32,  91,  69,  82,  82,  95,  65,  83,  83,  69,\n       82,  84,  73,  79,\n      ... 833 more items\n    ]\n  ],\n  pid: 18886,\n  stdout: Buffer(0) [Uint8Array] [],\n  stderr: Buffer(933) [Uint8Array] [\n    110, 111, 100, 101,  58, 105, 110, 116, 101, 114, 110,  97,\n    108,  47, 109, 111, 100, 117, 108, 101, 115,  47, 114, 117,\n    110,  95, 109,  97, 105, 110,  58,  49,  48,  55,  10,  32,\n     32,  32,  32, 116, 114, 105, 103, 103, 101, 114,  85, 110,\n     99,  97, 117, 103, 104, 116,  69, 120,  99, 101, 112, 116,\n    105, 111, 110,  40,  10,  32,  32,  32,  32,  94,  10,  10,\n     65, 115, 115, 101, 114, 116, 105, 111, 110,  69, 114, 114,\n    111, 114,  32,  91,  69,  82,  82,  95,  65,  83,  83,  69,\n     82,  84,  73,  79,\n    ... 833 more items\n  ]\n}\n\nNode.js v26.5.0\n"
+    },
+    {
+      "command": "node tests/test_december_eleven_thirty.mjs",
+      "exit_code": 1,
+      "seconds": 0.85,
+      "log": "reports/pair-data-release-2026-12-12/regressions/108.log",
+      "error_tail": " node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  status: 1,\n  signal: null,\n  output: [\n    null,\n    Buffer(0) [Uint8Array] [],\n    Buffer(933) [Uint8Array] [\n      110, 111, 100, 101,  58, 105, 110, 116, 101, 114, 110,  97,\n      108,  47, 109, 111, 100, 117, 108, 101, 115,  47, 114, 117,\n      110,  95, 109,  97, 105, 110,  58,  49,  48,  55,  10,  32,\n       32,  32,  32, 116, 114, 105, 103, 103, 101, 114,  85, 110,\n       99,  97, 117, 103, 104, 116,  69, 120,  99, 101, 112, 116,\n      105, 111, 110,  40,  10,  32,  32,  32,  32,  94,  10,  10,\n       65, 115, 115, 101, 114, 116, 105, 111, 110,  69, 114, 114,\n      111, 114,  32,  91,  69,  82,  82,  95,  65,  83,  83,  69,\n       82,  84,  73,  79,\n      ... 833 more items\n    ]\n  ],\n  pid: 18889,\n  stdout: Buffer(0) [Uint8Array] [],\n  stderr: Buffer(933) [Uint8Array] [\n    110, 111, 100, 101,  58, 105, 110, 116, 101, 114, 110,  97,\n    108,  47, 109, 111, 100, 117, 108, 101, 115,  47, 114, 117,\n    110,  95, 109,  97, 105, 110,  58,  49,  48,  55,  10,  32,\n     32,  32,  32, 116, 114, 105, 103, 103, 101, 114,  85, 110,\n     99,  97, 117, 103, 104, 116,  69, 120,  99, 101, 112, 116,\n    105, 111, 110,  40,  10,  32,  32,  32,  32,  94,  10,  10,\n     65, 115, 115, 101, 114, 116, 105, 111, 110,  69, 114, 114,\n    111, 114,  32,  91,  69,  82,  82,  95,  65,  83,  83,  69,\n     82,  84,  73,  79,\n    ... 833 more items\n  ]\n}\n\nNode.js v26.5.0\n"
+    },
+    {
+      "command": "node tests/test_december_six_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.23,
+      "log": "reports/pair-data-release-2026-12-12/regressions/109.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_completed_december_six_curation.mjs",
+      "exit_code": 0,
+      "seconds": 0.38,
+      "log": "reports/pair-data-release-2026-12-12/regressions/110.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hole_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 0.3,
+      "log": "reports/pair-data-release-2026-12-12/regressions/111.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hole_one_replacement.mjs",
+      "exit_code": 0,
+      "seconds": 0.82,
+      "log": "reports/pair-data-release-2026-12-12/regressions/112.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_new_best_finish.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/pair-data-release-2026-12-12/regressions/113.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_tap_dogleg.mjs",
+      "exit_code": 0,
+      "seconds": 0.89,
+      "log": "reports/pair-data-release-2026-12-12/regressions/114.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_dogleg_strategy_bonus.mjs",
+      "exit_code": 0,
+      "seconds": 0.79,
+      "log": "reports/pair-data-release-2026-12-12/regressions/115.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_dogleg_continuation.mjs",
+      "exit_code": 0,
+      "seconds": 16.87,
+      "log": "reports/pair-data-release-2026-12-12/regressions/116.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_incoming_dogleg_credit.mjs",
+      "exit_code": 0,
+      "seconds": 39.77,
+      "log": "reports/pair-data-release-2026-12-12/regressions/117.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_playable_vocabulary.mjs",
+      "exit_code": 0,
+      "seconds": 1.44,
+      "log": "reports/pair-data-release-2026-12-12/regressions/118.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_spelling_equivalence.mjs",
+      "exit_code": 0,
+      "seconds": 0.8,
+      "log": "reports/pair-data-release-2026-12-12/regressions/119.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_spelling_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 15.51,
+      "log": "reports/pair-data-release-2026-12-12/regressions/120.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_future_daily_proposals.mjs",
+      "exit_code": 0,
+      "seconds": 0.81,
+      "log": "reports/pair-data-release-2026-12-12/regressions/121.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_fresh_daily_30.mjs",
+      "exit_code": 0,
+      "seconds": 0.84,
+      "log": "reports/pair-data-release-2026-12-12/regressions/122.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_fresh_daily_50.mjs",
+      "exit_code": 0,
+      "seconds": 0.84,
+      "log": "reports/pair-data-release-2026-12-12/regressions/123.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_discovery_daily_50.mjs",
+      "exit_code": 0,
+      "seconds": 0.84,
+      "log": "reports/pair-data-release-2026-12-12/regressions/124.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_personal_daily_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/pair-data-release-2026-12-12/regressions/125.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_band_free.mjs",
+      "exit_code": 0,
+      "seconds": 0.16,
+      "log": "reports/pair-data-release-2026-12-12/regressions/126.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_relaxed_leg_factors.mjs",
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "reports/pair-data-release-2026-12-12/regressions/127.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_vector_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 10.62,
+      "log": "reports/pair-data-release-2026-12-12/regressions/128.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_progressive.mjs",
+      "exit_code": 0,
+      "seconds": 3.12,
+      "log": "reports/pair-data-release-2026-12-12/regressions/129.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_progressive_recovery.mjs",
+      "exit_code": 0,
+      "seconds": 4.24,
+      "log": "reports/pair-data-release-2026-12-12/regressions/130.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_browser.mjs",
+      "exit_code": 0,
+      "seconds": 0.88,
+      "log": "reports/pair-data-release-2026-12-12/regressions/131.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_round_summary.mjs",
+      "exit_code": 0,
+      "seconds": 0.3,
+      "log": "reports/pair-data-release-2026-12-12/regressions/132.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_log.mjs",
+      "exit_code": 0,
+      "seconds": 0.34,
+      "log": "reports/pair-data-release-2026-12-12/regressions/133.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_map.mjs",
+      "exit_code": 0,
+      "seconds": 0.54,
+      "log": "reports/pair-data-release-2026-12-12/regressions/134.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_course_appearance.mjs",
+      "exit_code": 0,
+      "seconds": 0.6,
+      "log": "reports/pair-data-release-2026-12-12/regressions/135.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_shot_motion.mjs",
+      "exit_code": 0,
+      "seconds": 0.13,
+      "log": "reports/pair-data-release-2026-12-12/regressions/136.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_typing_layout.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/pair-data-release-2026-12-12/regressions/137.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_label_motion.mjs",
+      "exit_code": 0,
+      "seconds": 0.1,
+      "log": "reports/pair-data-release-2026-12-12/regressions/138.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_taps.mjs",
+      "exit_code": 0,
+      "seconds": 0.1,
+      "log": "reports/pair-data-release-2026-12-12/regressions/139.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_chip_range.mjs",
+      "exit_code": 0,
+      "seconds": 0.85,
+      "log": "reports/pair-data-release-2026-12-12/regressions/140.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_startup.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/pair-data-release-2026-12-12/regressions/141.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_new_discoveries.mjs",
+      "exit_code": 0,
+      "seconds": 0.77,
+      "log": "reports/pair-data-release-2026-12-12/regressions/142.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_course.mjs",
+      "exit_code": 0,
+      "seconds": 5.25,
+      "log": "reports/pair-data-release-2026-12-12/regressions/143.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_auto_finish.mjs",
+      "exit_code": 0,
+      "seconds": 2.67,
+      "log": "reports/pair-data-release-2026-12-12/regressions/144.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_short_second_leg_finish.mjs",
+      "exit_code": 0,
+      "seconds": 1.49,
+      "log": "reports/pair-data-release-2026-12-12/regressions/145.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_short_leg_recovery.mjs",
+      "exit_code": 0,
+      "seconds": 2.92,
+      "log": "reports/pair-data-release-2026-12-12/regressions/146.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_flag_contact_curve.mjs",
+      "exit_code": 0,
+      "seconds": 2.42,
+      "log": "reports/pair-data-release-2026-12-12/regressions/147.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_plural_rescue.mjs",
+      "exit_code": 0,
+      "seconds": 1.77,
+      "log": "reports/pair-data-release-2026-12-12/regressions/148.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_families.mjs",
+      "exit_code": 0,
+      "seconds": 1.0,
+      "log": "reports/pair-data-release-2026-12-12/regressions/149.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_waypoint.mjs",
+      "exit_code": 0,
+      "seconds": 1.39,
+      "log": "reports/pair-data-release-2026-12-12/regressions/150.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_waypoint_contact_geometry.mjs",
+      "exit_code": 0,
+      "seconds": 2.53,
+      "log": "reports/pair-data-release-2026-12-12/regressions/151.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_strong_dogleg_finish.mjs",
+      "exit_code": 0,
+      "seconds": 2.21,
+      "log": "reports/pair-data-release-2026-12-12/regressions/152.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_waypoint_assessment.mjs",
+      "exit_code": 0,
+      "seconds": 3.57,
+      "log": "reports/pair-data-release-2026-12-12/regressions/153.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_headwind.mjs",
+      "exit_code": 0,
+      "seconds": 2.4,
+      "log": "reports/pair-data-release-2026-12-12/regressions/154.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_word_model.mjs",
+      "exit_code": 0,
+      "seconds": 6.37,
+      "log": "reports/pair-data-release-2026-12-12/regressions/155.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_local_scaling.mjs",
+      "exit_code": 0,
+      "seconds": 7.77,
+      "log": "reports/pair-data-release-2026-12-12/regressions/156.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_daily_discoveries.mjs",
+      "exit_code": 0,
+      "seconds": 0.78,
+      "log": "reports/pair-data-release-2026-12-12/regressions/157.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_course_dialog.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/pair-data-release-2026-12-12/regressions/158.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_tour_course.mjs",
+      "exit_code": 0,
+      "seconds": 0.8,
+      "log": "reports/pair-data-release-2026-12-12/regressions/159.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_competitive_course.mjs",
+      "exit_code": 0,
+      "seconds": 0.15,
+      "log": "reports/pair-data-release-2026-12-12/regressions/160.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_semantic_analysis.mjs",
+      "exit_code": 0,
+      "seconds": 2.95,
+      "log": "reports/pair-data-release-2026-12-12/regressions/161.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_semantic_journey.mjs",
+      "exit_code": 0,
+      "seconds": 1.49,
+      "log": "reports/pair-data-release-2026-12-12/regressions/162.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 3.65,
+      "log": "reports/pair-data-release-2026-12-12/regressions/163.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.32,
+      "log": "reports/pair-data-release-2026-12-12/regressions/164.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.31,
+      "log": "reports/pair-data-release-2026-12-12/regressions/165.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_association.mjs",
+      "exit_code": 0,
+      "seconds": 6.16,
+      "log": "reports/pair-data-release-2026-12-12/regressions/166.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_association_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.34,
+      "log": "reports/pair-data-release-2026-12-12/regressions/167.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_association_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.37,
+      "log": "reports/pair-data-release-2026-12-12/regressions/168.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v4.mjs",
+      "exit_code": 0,
+      "seconds": 7.96,
+      "log": "reports/pair-data-release-2026-12-12/regressions/169.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v4_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.35,
+      "log": "reports/pair-data-release-2026-12-12/regressions/170.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v4_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.6,
+      "log": "reports/pair-data-release-2026-12-12/regressions/171.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v5.mjs",
+      "exit_code": 0,
+      "seconds": 9.47,
+      "log": "reports/pair-data-release-2026-12-12/regressions/172.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v5_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "reports/pair-data-release-2026-12-12/regressions/173.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cleverness_v5_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.69,
+      "log": "reports/pair-data-release-2026-12-12/regressions/174.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hole_solution_landscape.mjs",
+      "exit_code": 0,
+      "seconds": 7.94,
+      "log": "reports/pair-data-release-2026-12-12/regressions/175.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_semantic_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.28,
+      "log": "reports/pair-data-release-2026-12-12/regressions/176.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_rolling_course.mjs",
+      "exit_code": 0,
+      "seconds": 0.33,
+      "log": "reports/pair-data-release-2026-12-12/regressions/177.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_result_actions.mjs",
+      "exit_code": 0,
+      "seconds": 0.3,
+      "log": "reports/pair-data-release-2026-12-12/regressions/178.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_result_map_retry.mjs",
+      "exit_code": 0,
+      "seconds": 0.1,
+      "log": "reports/pair-data-release-2026-12-12/regressions/179.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_result_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/pair-data-release-2026-12-12/regressions/180.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_cubic_stretch.mjs",
+      "exit_code": 0,
+      "seconds": 0.31,
+      "log": "reports/pair-data-release-2026-12-12/regressions/181.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_durable_results.mjs",
+      "exit_code": 0,
+      "seconds": 0.29,
+      "log": "reports/pair-data-release-2026-12-12/regressions/182.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_completed_map_frame.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/pair-data-release-2026-12-12/regressions/183.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_result_map_camera.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/pair-data-release-2026-12-12/regressions/184.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_how_to_play.mjs",
+      "exit_code": 0,
+      "seconds": 0.75,
+      "log": "reports/pair-data-release-2026-12-12/regressions/185.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_overlay_presentation.mjs",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "log": "reports/pair-data-release-2026-12-12/regressions/186.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_bag_play.mjs",
+      "exit_code": 0,
+      "seconds": 0.31,
+      "log": "reports/pair-data-release-2026-12-12/regressions/187.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_stroke_play.mjs",
+      "exit_code": 0,
+      "seconds": 1.41,
+      "log": "reports/pair-data-release-2026-12-12/regressions/188.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_success_mode.mjs",
+      "exit_code": 0,
+      "seconds": 0.32,
+      "log": "reports/pair-data-release-2026-12-12/regressions/189.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_course_round.mjs",
+      "exit_code": 0,
+      "seconds": 0.15,
+      "log": "reports/pair-data-release-2026-12-12/regressions/190.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_practice_scorecard.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/pair-data-release-2026-12-12/regressions/191.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_attempt_ghosts.mjs",
+      "exit_code": 0,
+      "seconds": 0.16,
+      "log": "reports/pair-data-release-2026-12-12/regressions/192.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_play_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/pair-data-release-2026-12-12/regressions/193.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hubs.mjs",
+      "exit_code": 0,
+      "seconds": 1.76,
+      "log": "reports/pair-data-release-2026-12-12/regressions/194.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_hub_warning.mjs",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log": "reports/pair-data-release-2026-12-12/regressions/195.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_skill.mjs",
+      "exit_code": 0,
+      "seconds": 4.23,
+      "log": "reports/pair-data-release-2026-12-12/regressions/196.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_skill_connections.mjs",
+      "exit_code": 0,
+      "seconds": 0.33,
+      "log": "reports/pair-data-release-2026-12-12/regressions/197.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_specificity.mjs",
+      "exit_code": 0,
+      "seconds": 0.32,
+      "log": "reports/pair-data-release-2026-12-12/regressions/198.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_route_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.77,
+      "log": "reports/pair-data-release-2026-12-12/regressions/199.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_bridge_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 1.2,
+      "log": "reports/pair-data-release-2026-12-12/regressions/200.log",
+      "error_tail": ""
+    },
+    {
+      "command": "node tests/test_skill_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 0.13,
+      "log": "reports/pair-data-release-2026-12-12/regressions/201.log",
+      "error_tail": ""
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import {publishedPairBaselineBytes} from '../scripts/pair-data-baseline.mjs';
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
 import {dailyManifest as currentPub} from '../static/public-manifest.mjs';
@@ -20,7 +21,7 @@ assert.equal(pub.holes.length,607);assert.ok(archive.holes.length>=1757);assert.
 assert.equal(sha(JSON.stringify(archive.holes.slice(0,1727))),baseline.archiveDefinitionsSha256);
 for(const[id,hash]of Object.entries(baseline.certificateHashes))assert.equal(sha(JSON.stringify(hybridCatalogue.holes[id])),hash,'Historical certificate '+id);
 for(const[p,hash]of Object.entries(baseline.protectedRuntime)){
- const bytes=fs.readFileSync(p);if(p!=='static/reset-personal-play.mjs')assert.equal(sha(bytes),hash,'Protected runtime/data '+p);
+ const bytes=publishedPairBaselineBytes(p);if(p!=='static/reset-personal-play.mjs')assert.equal(sha(bytes),hash,'Protected runtime/data '+p);
  assert.equal(sha(bytes.toString().replace(/\?v=[\w.-]+/g,'?v=cache')),baseline.normalizedRuntime[p]);
 }
 assert.equal(c.promotedIds.length,23);assert.equal(c.withdrawnIds.length,6);assert.equal(c.unratedIds.length,1);

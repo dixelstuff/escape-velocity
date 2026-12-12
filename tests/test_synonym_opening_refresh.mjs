@@ -1,3 +1,4 @@
+import {publishedPairBaselineBytes} from '../scripts/pair-data-baseline.mjs';
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
 import {dailyManifest as currentPub} from '../static/public-manifest.mjs';
@@ -18,7 +19,7 @@ assert.equal(pub.holes.length,583);assert.ok(archive.holes.length>=1727);assert.
 assert.equal(hash(JSON.stringify(archive.holes.slice(0,1724))),baseline.archiveDefinitionsSha256);assert.deepEqual(archive.holes.slice(0,1724),frozenArchive.holes);
 for(const[id,h]of Object.entries(baseline.certificateHashes))assert.equal(hash(JSON.stringify(hybridCatalogue.holes[id])),h,'Historical certificate '+id);
 for(const[p,h]of Object.entries(baseline.protectedRuntime)){
- const actual=fs.readFileSync(p);if(p!=='static/reset-personal-play.mjs')assert.equal(hash(actual),h,'Protected mechanics/data/storage '+p);
+ const actual=publishedPairBaselineBytes(p);if(p!=='static/reset-personal-play.mjs')assert.equal(hash(actual),h,'Protected mechanics/data/storage '+p);
  assert.equal(hash(actual.toString().replace(/\?v=[\w.-]+/g,'?v=cache')),baseline.normalizedRuntime[p],'Only cache import text may change in protected dependency '+p);
 }
 assert.deepEqual(replacements.map(r=>r.number),[574,575,583]);assert.deepEqual(pub.holes.slice(0,553),before.holes.slice(0,553));

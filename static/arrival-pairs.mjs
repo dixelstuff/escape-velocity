@@ -1,27 +1,29 @@
 /** Versioned arrival permissions; older tables and saved boundaries remain frozen. */
 import {ARRIVAL_PAIR_DATA as legacy} from './arrival-pair-data.mjs?v=unified-pairs-v1';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=unified-pairs-v1';
-import {UNIFIED_PAIR_ID,unifiedArrivalGrade,PREVIOUS_UNIFIED_PAIR_ID} from './unified-pairs.mjs?v=pairs-refresh-v2';
+import {UNIFIED_PAIR_ID,unifiedArrivalGrade,PREVIOUS_UNIFIED_PAIR_ID,V2_UNIFIED_PAIR_ID,V3_UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=pairs-refresh-v3';
 export const LEGACY_ARRIVAL_VERSION=legacy.version;
 export const LEGACY_ARRIVAL_DATA_ID=legacy.id;
-export const ARRIVAL_VERSION='graded-recognised-arrival-v3';
+export const ARRIVAL_VERSION=({'unified-pairs-v1':'graded-recognised-arrival-v2','unified-pairs-v2':'graded-recognised-arrival-v3','unified-pairs-v3':'graded-recognised-arrival-v4'})[UNIFIED_PAIR_VERSION];
+export const V3_ARRIVAL_VERSION='graded-recognised-arrival-v3';
 export const PREVIOUS_ARRIVAL_VERSION='graded-recognised-arrival-v2';
 export const PREVIOUS_ARRIVAL_DATA_ID=PREVIOUS_UNIFIED_PAIR_ID;
 export const ARRIVAL_DATA_ID=UNIFIED_PAIR_ID;
 export const ARRIVAL_ALLOWANCE=.025;
-const membership=new Map(legacy.pairs),versions=[LEGACY_ARRIVAL_VERSION,PREVIOUS_ARRIVAL_VERSION,ARRIVAL_VERSION];
-export const arrivalPair=(a,b,version=ARRIVAL_VERSION)=>version===LEGACY_ARRIVAL_VERSION?membership.get([a,b].map(spellingIdentity).sort().join('|'))??null:unifiedArrivalGrade(a,b,version===PREVIOUS_ARRIVAL_VERSION?"unified-pairs-v1":"unified-pairs-v2");
+const membership=new Map(legacy.pairs),versions=['graded-recognised-arrival-v1','graded-recognised-arrival-v2','graded-recognised-arrival-v3','graded-recognised-arrival-v4'];
+export const arrivalPair=(a,b,version=ARRIVAL_VERSION)=>version===LEGACY_ARRIVAL_VERSION?membership.get([a,b].map(spellingIdentity).sort().join('|'))??null:unifiedArrivalGrade(a,b,version===PREVIOUS_ARRIVAL_VERSION?"unified-pairs-v1":version===V3_ARRIVAL_VERSION?"unified-pairs-v2":"unified-pairs-v3");
 export function arrivalSettings(value){
  if(value==null||value===false)return null;
- const data=value.version===LEGACY_ARRIVAL_VERSION?LEGACY_ARRIVAL_DATA_ID:value.version===ARRIVAL_VERSION?ARRIVAL_DATA_ID:value.version===PREVIOUS_ARRIVAL_VERSION?PREVIOUS_ARRIVAL_DATA_ID:null;
+ const data=({'graded-recognised-arrival-v1':LEGACY_ARRIVAL_DATA_ID,'graded-recognised-arrival-v2':PREVIOUS_ARRIVAL_DATA_ID,'graded-recognised-arrival-v3':V2_UNIFIED_PAIR_ID,'graded-recognised-arrival-v4':V3_UNIFIED_PAIR_ID})[value.version]??null;
  if(data===null||value.data!==data||value.allowance!==ARRIVAL_ALLOWANCE||!Number.isInteger(value.after)||value.after<0)throw Error('Unknown recognised-pair arrival rule/data.');
  const result={version:value.version,data,allowance:ARRIVAL_ALLOWANCE,after:value.after};
  if(value.previous!=null){const p=arrivalSettings(value.previous);if(versions.indexOf(p.version)>=versions.indexOf(value.version)||p.after>=value.after)throw Error('Invalid previous arrival rule.');result.previous=p;}
  return result;
 }
 export function newArrivalRule(after,previous=null){
- let old=arrivalSettings(previous);if(old?.version===ARRIVAL_VERSION&&old.after<=after)return old;
+ let old=arrivalSettings(previous);if(old&&versions.indexOf(old.version)>=versions.indexOf(ARRIVAL_VERSION)&&old.after<=after)return old;
  while(old&&old.after>=after)old=old.previous;
+ if(old&&versions.indexOf(old.version)>=versions.indexOf(ARRIVAL_VERSION))return old;
  return arrivalSettings({version:ARRIVAL_VERSION,data:ARRIVAL_DATA_ID,allowance:ARRIVAL_ALLOWANCE,after,...(old?{previous:old}:{})});
 }
 export function arrivalRuleForRetry(rule,through){let old=arrivalSettings(rule);while(old&&old.after>through)old=old.previous;return old??null;}

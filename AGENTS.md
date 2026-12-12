@@ -312,3 +312,27 @@ Source: /private/tmp/wg-forward-thirty-20261212.
 Evidence: reports/forward-opening-thirty-2026-12-12/README.md.
 Earlier batch reports/pointers are historical. Player storage and live mechanics,
 scorer, model and pair data are unchanged.
+
+## Pair-data-only update (12 December 2026)
+
+The current reviewed data release is `combined-swow-monotone-target-norm-v7`,
+with `unified-pairs-v3`, `frequency-phrases-v6`,
+`graded-recognised-arrival-v4` and `setup-earned-entry-v2`.
+Shared pair catalogue: `6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa`.
+It contains 50,292 basic recognised pairs, 8,358 numerical reviewed records,
+4,521 eligible grade-4/5 permissions and 6,623 positive existing-formula
+Cleverness weights. Setup-entry uses 7,777 eligible grade-2–5 records.
+Accepted source bindings cover BP77–BP84, 1,057 locks, 76 exclusions and 762
+older holds. Full raw evidence remains offline; unknowns are not promotions.
+Preserve the existing basic .130 contact allowance, outgoing taper up to .040,
+grade-4/5 .180 contact floor and .025 arrival shortfall, all setup-entry
+thresholds/66 penalty words, model coefficients, geometry and native scorer.
+All 607 public/admin holes and 1,787 archive definitions are unchanged.
+Complete-vocabulary certification preserves every retained arrival threshold.
+Older data tables/readers stay frozen; valid committed suffixes adopt the new
+versions. Restoring or freely selecting a retry does not adopt new rules.
+The existing scorer-version upgrade recalculates old scores when visited and
+preserves routes, strokes and backups. Emergency rollback must retain v7
+readers/tables; do not hard-revert to an engine that rejects newer saves.
+Build, exact diff, tests and compatible rollback evidence:
+`reports/pair-data-release-2026-12-12/README.md`.

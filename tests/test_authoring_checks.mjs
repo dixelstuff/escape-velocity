@@ -1,3 +1,4 @@
+import {CONTACT_ADJUSTMENT_VERSION} from '../static/contact-adjustments.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {Game,waypointLegAccess,restoreGame} from '../static/engine.mjs';
@@ -14,7 +15,7 @@ const fixtureOptions={existingTriples:[],colourChecks:false,directionChecks:fals
 // Independent oracle: direct Game construction and events, no validator involved.
 const money=settings('money'),mg=new Game(e,money.start,money.target,money.threshold,money),me=mg.submit('box');
 assert.equal(me.success,true);assert.equal(me.waypoint_reached,true);assert.equal(mg.won,false);
-assert.ok(me.required<(me.effective_contact??me.launch));assert.equal(mg.state().contact_adjustment.version,'frequency-phrases-v5');
+assert.ok(me.required<(me.effective_contact??me.launch));assert.equal(mg.state().contact_adjustment.version,CONTACT_ADJUSTMENT_VERSION);
 assert.equal(waypointLegAccess(e,money).allowed,true,'Faulty surrogate demonstrably misses this real direct shot');
 const access=mutation==='surrogate'?waypointLegAccess(e,money):fullGameLegAccess(e,money);
 assert.equal(access.allowed,false,'MONEY–BOX must be rejected from the actual Game event');

@@ -1,0 +1,51 @@
+[
+  {
+    "command": "node tests/test_fresh_top300_thirty.mjs",
+    "exit_code": 0,
+    "log": "reports/pair-data-release-2026-12-12/regressions/retry-0.log",
+    "seconds": 19.33,
+    "error_tail": ""
+  },
+  {
+    "command": "node tests/test_forward_opening_thirty.mjs",
+    "exit_code": 1,
+    "log": "reports/pair-data-release-2026-12-12/regressions/retry-1.log",
+    "seconds": 1.67,
+    "error_tail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: daily-2031-08-12 current receipt\n    at file:///private/tmp/word-golf-pair-data-release-20261212/tests/test_forward_opening_thirty.mjs:43:2\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+  },
+  {
+    "command": "node tests/test_synonym_opening_refresh.mjs",
+    "exit_code": 0,
+    "log": "reports/pair-data-release-2026-12-12/regressions/retry-2.log",
+    "seconds": 3.01,
+    "error_tail": ""
+  },
+  {
+    "command": "node tests/test_authoring_directions.mjs",
+    "exit_code": 1,
+    "log": "reports/pair-data-release-2026-12-12/regressions/retry-3.log",
+    "seconds": 0.36,
+    "error_tail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'graded-recognised-arrival-v4'\n- 'graded-recognised-arrival-v3'\n                              ^\n\n    at file:///private/tmp/word-golf-pair-data-release-20261212/tests/test_authoring_directions.mjs:5:249\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 'graded-recognised-arrival-v4',\n  expected: 'graded-recognised-arrival-v3',\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+  },
+  {
+    "command": "node tests/test_arrival_pairs.mjs",
+    "exit_code": 0,
+    "log": "reports/pair-data-release-2026-12-12/regressions/retry-4.log",
+    "seconds": 1.82,
+    "error_tail": ""
+  },
+  {
+    "command": "node tests/test_unified_removals.mjs",
+    "exit_code": 0,
+    "log": "reports/pair-data-release-2026-12-12/regressions/retry-5.log",
+    "seconds": 1.03,
+    "error_tail": ""
+  },
+  {
+    "command": "node tests/test_selection_cleanup.mjs",
+    "exit_code": 0,
+    "log": "reports/pair-data-release-2026-12-12/regressions/retry-6.log",
+    "seconds": 0.65,
+    "error_tail": ""
+  }
+]
