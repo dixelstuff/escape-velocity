@@ -1,0 +1,12 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 180000ms exceeded.
+    at finished (/Users/andrew/.codex/worktrees/gp-pair-data-20261213/escape-velocity/scripts/test-gp-pair-browser.mjs:7:42)
+    at /Users/andrew/.codex/worktrees/gp-pair-data-20261213/escape-velocity/scripts/test-gp-pair-browser.mjs:9:839 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v26.5.0

@@ -1,0 +1,45 @@
+{
+  "version": "gp-pair-data-source-bindings-v1",
+  "baseline_commit": "4e9626b4cdb875fe1957c5cee7a0cc47c8ef9a3f",
+  "files": {
+    "master.json": {
+      "source": "reports/storage-shed-user-adjudication-2026-12-13/master/catalogue.json",
+      "source_sha256": "31cc21579f87a1fe2a823e1b9fbc7683b462ad8387c9c3884a4f8e689a9bb51e",
+      "projection_sha256": "beddca90c277465d79aea4019289b3bb707287271cff2789580732ce518592c6"
+    },
+    "research.json": {
+      "source": "reports/storage-shed-user-adjudication-2026-12-13/catalogue-update.json",
+      "source_sha256": "bdfec840f58c2aeb94bcc3204e26cecc851bd4286298259801517274593ae960",
+      "projection_sha256": "7dde42377e3ca31d792ab91623d15bbb02572e2af7d4520e851b07346d8c88c9"
+    },
+    "locks.json": {
+      "source": "reports/pair-grading/editorial-locks.json",
+      "source_sha256": "062c8ae65b307e9266f9a8a8784b9136d7587668695e6c2e31ba9e0ea4b4f036",
+      "projection_sha256": "5ad8d94e8593563f4772ad3f2c5271ceb56a43e7834ab81249d0590ba9e9fdf6"
+    },
+    "holds.json": {
+      "source": "reports/pair-grading/pilot-pending-editorial-holds.json",
+      "source_sha256": "7366be6fb23b2a9a4b3c30ef5e2b723621e99104d9dac6b3c988b4d7897193c0",
+      "projection_sha256": "c77bd6181c14681edf8fb175bf85e915d1a32f292680609b5dc57e8f5c3716f1"
+    },
+    "membership-exclusions.json": {
+      "source": "reports/pair-grading/pair-membership-exclusions.json",
+      "source_sha256": "1de1c8366b2b656d7544da44c837749139590b06f47f8b088f963ffe61913b45",
+      "projection_sha256": "130c340b8be066a2eaa37a42bdcf58b9948a52e206c8ff7bcc93026347b21400"
+    },
+    "published-catalogue.json": {
+      "source": "published v7 catalogue",
+      "source_sha256": "fd884f459770264cc522bbb103730ab9d998fa51c379fcb2b5dceaa8cb136260",
+      "projection_sha256": "fd884f459770264cc522bbb103730ab9d998fa51c379fcb2b5dceaa8cb136260"
+    }
+  },
+  "counts": {
+    "master_records": 51503,
+    "research_source_rows": 8482,
+    "locks": 1108,
+    "holds": 762,
+    "membership_exclusions": 83
+  },
+  "no_raw_source_artifacts_in_candidate": true,
+  "recipe": "Unchanged v7 weight/eligibility recipe; exact diff must be confined to 58 user decisions."
+}

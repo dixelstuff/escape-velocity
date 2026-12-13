@@ -1,0 +1,421 @@
+{
+  "scope": "Only settled GP01/GP02 user decisions plus STORAGE\u2013SHED4. No other pilot evidence or compaction.",
+  "source_bindings": {
+    "reports/gp01-user-adjudications-2026-12-13/adjudications.json": "60413b99ab943d8d73612ee338316753ae02aa17fa1c28bceb9bf36ea70d58d8",
+    "reports/gp01-user-adjudications-2026-12-13/verification.json": "158633e84b804420f68de5dd4bbb0edd03b367ee2fde9ab45115b0022c52ada3",
+    "reports/gp02-user-adjudications-2026-12-13/adjudications.json": "0658cb716d846605b54a9e5908653f67f3f3091b98722412779ab277ab57133c",
+    "reports/gp02-user-adjudications-2026-12-13/verification.json": "cea70e603cd753857a85f387d248d3f7ebc1959e1cfcc7c18fbd664f6f08b64f",
+    "reports/gp02-final-high-approvals-2026-12-13/adjudications.json": "a6a44c04163a9842f2d3fed0b855ee4c10edad31a930b378255a272e7a104b2e",
+    "reports/gp02-final-high-approvals-2026-12-13/verification.json": "5e5a89bf90f8c94475906aaa516568931b218f9d3ce9db7d120e0cb3af04e5c5",
+    "reports/storage-shed-user-adjudication-2026-12-13/adjudications.json": "063a628845db8db0e6c51f9422d21f5240d2bf755de7381ba4a82cf2576fde3e",
+    "reports/storage-shed-user-adjudication-2026-12-13/verification.json": "11dcf348965b64abf2bbe67274fb1bca2bdab1ba20e7ab28cd5c1db5e2ed4082"
+  },
+  "decisions": {
+    "ache|ball": {
+      "pair_key": "ache|ball",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "acid|head": {
+      "pair_key": "acid|head",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "advance|patterned": {
+      "pair_key": "advance|patterned",
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "air|quality": {
+      "pair_key": "air|quality",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "alveolar|post": {
+      "pair_key": "alveolar|post",
+      "action": "set_grade",
+      "grade": 2,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "ampere|second": {
+      "pair_key": "ampere|second",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "anchor|mushroom": {
+      "pair_key": "anchor|mushroom",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "axle|dead": {
+      "pair_key": "axle|dead",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "backed|razor": {
+      "pair_key": "backed|razor",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "bang|disease": {
+      "pair_key": "bang|disease",
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "banker|draft": {
+      "pair_key": "banker|draft",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "beginner|false": {
+      "pair_key": "beginner|false",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "bell|stink": {
+      "pair_key": "bell|stink",
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "bin|grit": {
+      "pair_key": "bin|grit",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "board|draining": {
+      "pair_key": "board|draining",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "board|flannel": {
+      "pair_key": "board|flannel",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "bold|face": {
+      "pair_key": "bold|face",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "bond|government": {
+      "pair_key": "bond|government",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "book|commonplace": {
+      "pair_key": "book|commonplace",
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "box|collection": {
+      "pair_key": "box|collection",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "box|drinking": {
+      "pair_key": "box|drinking",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "box|elder": {
+      "pair_key": "box|elder",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "box|tuck": {
+      "pair_key": "box|tuck",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "brush|liner": {
+      "pair_key": "brush|liner",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "bumps|royal": {
+      "pair_key": "bumps|royal",
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "buoy|gong": {
+      "pair_key": "buoy|gong",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "buoy|nun": {
+      "pair_key": "buoy|nun",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "buying|power": {
+      "pair_key": "buying|power",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "flake|out": {
+      "pair_key": "flake|out",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "hot|list": {
+      "pair_key": "hot|list",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "pea|snap": {
+      "pair_key": "pea|snap",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp01-user-adjudications-2026-12-13"
+    },
+    "angel|food": {
+      "pair_key": "angel|food",
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "apples|road": {
+      "pair_key": "apples|road",
+      "action": "set_grade",
+      "grade": 2,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "bank|shot": {
+      "pair_key": "bank|shot",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "bee|mining": {
+      "pair_key": "bee|mining",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "cuticle|oil": {
+      "pair_key": "cuticle|oil",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "egg|good": {
+      "pair_key": "egg|good",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "fish|ladder": {
+      "pair_key": "fish|ladder",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "fish|poor": {
+      "pair_key": "fish|poor",
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "fish|story": {
+      "pair_key": "fish|story",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "gown|tea": {
+      "pair_key": "gown|tea",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "grade|separation": {
+      "pair_key": "grade|separation",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "period|safe": {
+      "pair_key": "period|safe",
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "sober|stone": {
+      "pair_key": "sober|stone",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp02-user-adjudications-2026-12-13"
+    },
+    "attack|dog": {
+      "pair_key": "attack|dog",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "deep|fry": {
+      "pair_key": "deep|fry",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "dog|pariah": {
+      "pair_key": "dog|pariah",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "dry|fly": {
+      "pair_key": "dry|fly",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "feeder|road": {
+      "pair_key": "feeder|road",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "fill|land": {
+      "pair_key": "fill|land",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "gas|noble": {
+      "pair_key": "gas|noble",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "gown|night": {
+      "pair_key": "gown|night",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "grace|say": {
+      "pair_key": "grace|say",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "kale|sea": {
+      "pair_key": "kale|sea",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "land|tenure": {
+      "pair_key": "land|tenure",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "race|space": {
+      "pair_key": "race|space",
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "restriction|site": {
+      "pair_key": "restriction|site",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "gp02-final-high-approvals-2026-12-13"
+    },
+    "shed|storage": {
+      "pair_key": "shed|storage",
+      "action": "set_grade",
+      "grade": 4,
+      "permanent_lock": true,
+      "source": "storage-shed-user-adjudication-2026-12-13"
+    }
+  }
+}

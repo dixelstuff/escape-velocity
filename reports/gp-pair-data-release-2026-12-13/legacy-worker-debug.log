@@ -1,0 +1,36 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
++   'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
++   'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
++   'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
++   'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
++   'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
++   'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED'
++ ]
+- []
+
+    at file:///Users/andrew/.codex/worktrees/gp-pair-data-20261213/escape-velocity/scripts/test-gp-pair-browser.mjs:9:1698 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
+    'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
+    'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
+    'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
+    'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
+    'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED',
+    'http://127.0.0.1:8913/model/vectors-27e03f67822a60c1.f16: net::ERR_ABORTED'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

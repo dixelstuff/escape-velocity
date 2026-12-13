@@ -1,28 +1,31 @@
-import {UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=pairs-refresh-v3';
+import {UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=gp-pairs-v8';
 /** Versioned setup-earned automatic finishing. Never changes a submitted shot. */
-import data from './dogleg-entry-data.mjs?v=pairs-refresh-v3';
+import data from './dogleg-entry-data.mjs?v=gp-pairs-v8';
 import previous from './dogleg-entry-data-v1.mjs?v=pairs-refresh-v3';
+import previousV2 from './dogleg-entry-data-v2.mjs?v=gp-pairs-v8';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=unified-pairs-v1';
-import {standardContactEligible} from './contact-adjustments.mjs?v=pairs-refresh-v3';
-export const DOGLEG_ENTRY_VERSION=UNIFIED_PAIR_VERSION==='unified-pairs-v3'?'setup-earned-entry-v2':'setup-earned-entry-v1';
+import {standardContactEligible} from './contact-adjustments.mjs?v=gp-pairs-v8';
+export const DOGLEG_ENTRY_VERSION=UNIFIED_PAIR_VERSION==='unified-pairs-v4'?'setup-earned-entry-v3':UNIFIED_PAIR_VERSION==='unified-pairs-v3'?'setup-earned-entry-v2':'setup-earned-entry-v1';
 export const PREVIOUS_DOGLEG_ENTRY_VERSION='setup-earned-entry-v1';
-export const DOGLEG_ENTRY_DATA_ID=DOGLEG_ENTRY_VERSION==='setup-earned-entry-v2'?data.id:previous.id;
+export const DOGLEG_ENTRY_DATA_ID=DOGLEG_ENTRY_VERSION==='setup-earned-entry-v3'?data.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v2'?previousV2.id:previous.id;
 export const DOGLEG_ENTRY_BASE=.34, DOGLEG_ENTRY_PENALTY=.50, DOGLEG_ENTRY_GRADE23=.38;
 export const DOGLEG_ENTRY_PENALTY_WORDS=Object.freeze([...data.words]);
-const words=new Set(data.words),pairs=new Map(data.pairs),previousPairs=new Map(previous.pairs);
+const words=new Set(data.words),pairs=new Map(data.pairs),previousPairs=new Map(previous.pairs),previousV2Pairs=new Map(previousV2.pairs);
+export const V2_DOGLEG_ENTRY_DATA_ID=previousV2.id;
+const entryRank=v=>({"setup-earned-entry-v1":1,"setup-earned-entry-v2":2,"setup-earned-entry-v3":3})[v];
 export const PREVIOUS_DOGLEG_ENTRY_DATA_ID=previous.id;
-if(data.version!=='setup-earned-entry-data-v2'||words.size!==66||words.has('form')||words.has('taken')||pairs.size!==data.pairs.length||data.pairs.some(([key,grade])=>key.split('|').length!==2||![2,3,4,5].includes(grade)))throw Error('Invalid dogleg-entry data.');
-export const doglegEntryGrade=(a,b,version=DOGLEG_ENTRY_VERSION)=>(version==='setup-earned-entry-v1'?previousPairs:pairs).get([a,b].map(spellingIdentity).sort().join('|'))??null;
+if(data.version!=='setup-earned-entry-data-v3'||words.size!==66||words.has('form')||words.has('taken')||pairs.size!==data.pairs.length||data.pairs.some(([key,grade])=>key.split('|').length!==2||![2,3,4,5].includes(grade)))throw Error('Invalid dogleg-entry data.');
+export const doglegEntryGrade=(a,b,version=DOGLEG_ENTRY_VERSION)=>(version==='setup-earned-entry-v1'?previousPairs:version==='setup-earned-entry-v2'?previousV2Pairs:pairs).get([a,b].map(spellingIdentity).sort().join('|'))??null;
 export const doglegEntryListed=(...values)=>values.some(w=>words.has(spellingIdentity(w)));
 export function doglegEntryEligible(s){return standardContactEligible(s)&&s.finish_mode==='range'&&!s.bunker_experiment&&(s.challenge?.par??5)===5&&(!s.challenge?.version||s.challenge.version==='stroke-play-v1')&&s.dogleg_finish_rule?.version==='hybrid-arrival-v2';}
 export function doglegEntrySettings(value){
  if(value==null||value===false)return null;
- const expected=value.version==='setup-earned-entry-v2'?data.id:value.version==='setup-earned-entry-v1'?previous.id:null;
+ const expected=value.version==='setup-earned-entry-v3'?data.id:value.version==='setup-earned-entry-v2'?previousV2.id:value.version==='setup-earned-entry-v1'?previous.id:null;
  if(!expected||value.data!==expected||!Number.isInteger(value.after)||value.after<0)throw Error('Unknown dogleg-entry rule/data.');
  const rule={version:value.version,data:expected,after:value.after};
- if(value.previous){const old=doglegEntrySettings(value.previous);if(value.version!=='setup-earned-entry-v2'||old.version!=='setup-earned-entry-v1'||old.after>=value.after)throw Error('Invalid previous dogleg-entry rule.');rule.previous=old;}return rule;
+ if(value.previous){const old=doglegEntrySettings(value.previous);if(entryRank(old.version)>=entryRank(value.version)||old.after>=value.after)throw Error('Invalid previous dogleg-entry rule.');rule.previous=old;}return rule;
 }
-export function newDoglegEntry(after,previous=null){let old=doglegEntrySettings(previous);const rank=v=>v==='setup-earned-entry-v2'?2:1;if(old&&rank(old.version)>=rank(DOGLEG_ENTRY_VERSION)&&old.after<=after)return old;while(old&&old.after>=after)old=old.previous;if(old&&rank(old.version)>=rank(DOGLEG_ENTRY_VERSION))return old;return doglegEntrySettings({version:DOGLEG_ENTRY_VERSION,data:DOGLEG_ENTRY_DATA_ID,after,...(old?{previous:old}:{})});}
+export function newDoglegEntry(after,previous=null){let old=doglegEntrySettings(previous);const rank=entryRank;if(old&&rank(old.version)>=rank(DOGLEG_ENTRY_VERSION)&&old.after<=after)return old;while(old&&old.after>=after)old=old.previous;if(old&&rank(old.version)>=rank(DOGLEG_ENTRY_VERSION))return old;return doglegEntrySettings({version:DOGLEG_ENTRY_VERSION,data:DOGLEG_ENTRY_DATA_ID,after,...(old?{previous:old}:{})});}
 export const activeDoglegEntryRule=(rule,through)=>!rule?null:through>=rule.after?rule:activeDoglegEntryRule(rule.previous,through);
 export function doglegEntryThreshold(entered,scoring,flag,existing,version=DOGLEG_ENTRY_VERSION){
  const listed=doglegEntryListed(entered,scoring),grade=doglegEntryGrade(entered,flag,version);

@@ -1,5 +1,5 @@
-import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=pairs-refresh-v3';
-import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=pairs-refresh-v3';
+import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=gp-pairs-v8';
+import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=gp-pairs-v8';
 import {research} from './hooks.mjs?v=unified-pairs-v1';
 import {infer} from './inference.mjs?v=unified-pairs-v1';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=unified-pairs-v1';

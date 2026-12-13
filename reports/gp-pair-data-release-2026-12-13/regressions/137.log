@@ -1,0 +1,6 @@
+Map scale passed: semantic order, departure boundary and arrival zone centred on the cup and actual green boundary at phone and desktop widths.
+Crowded label placement passed at phone and desktop widths: no missing words, overlapping labels, or covered balls.
+Curved map passed: radial distance invariance, fixed anchors, bounded close lies, concentric indicator geometry and short fade with no interior fill.
+Miss labels passed: upper/lower clustered misses spread outwards regardless of attempt order.
+MARS regression passed: nearby CAMERA / INSPIRE labels stay local at high and low pin/tee positions, during play and after completion.
+Stable labels passed: mobile/desktop redraws, active-ball changes, retries/ghosts, isolated collision avoidance and changed word anchors.

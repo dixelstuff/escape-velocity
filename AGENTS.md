@@ -361,3 +361,25 @@ Source: /private/tmp/wg-familiar-forward-thirty-20261213.
 Evidence: reports/familiar-forward-thirty-2026-12-13/README.md.
 The deployeda09cd815 v7 engine, model, score formula, pair data and storage
 behavior remain unchanged. Unrelated original research workspace is preserved.
+
+
+## Settled GP pair-data update (13 December 2026)
+
+The current pair-data release is `combined-swow-monotone-target-norm-v8`,
+`unified-pairs-v4`, contact `frequency-phrases-v7`, arrival
+`graded-recognised-arrival-v5` and `setup-earned-entry-v3`.
+Only the settled GP01/GP02 user decisions and STORAGE–SHED4 are added:
+51 numerical locks (49 newly graded records, two unchanged existing grades)
+and seven membership removals, including one formerly graded record.
+Current views contain50,285 basic pairs,8,406 numeric reviewed records,
+4,544 eligible grade4/5 pairs,6,652 positive existing-formula weights and7,825
+eligible setup-entry pairs. All1,754 zero-weight rows remain; no compaction.
+Existing grades/weights outside the58 decisions are exact. The1108 locks,
+83 exclusions,762 older holds,raw nulls and historical evidence are preserved.
+All630 public/admin holes,1817 archive definitions,thresholds,model/geometry,
+scoring formula,UI and persistence behavior remain unchanged. Old v7 and earlier
+saved-rule tables/readers are frozen; valid committed suffixes adopt current data.
+STORAGE–SHED's recorded GRAVEL→GRAIN→STORAGE witness uses its archived
+hole settings; it does not reintroduce that hole into the active selector.
+Full vocabulary certification, saved-game checks and compatible v7 rollback:
+`reports/gp-pair-data-release-2026-12-13/README.md`.

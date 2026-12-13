@@ -1,0 +1,124 @@
+{
+  "source_sha256": "07ab6572fbef3c3403d18d7d92614a53376b736acde9bae5e766a9092bf52e73",
+  "cohort": "timestamped_actual_submission_with_restored_saved_prefix",
+  "hole": [
+    "gravel",
+    "shed",
+    "slice"
+  ],
+  "prefix": [
+    "grain"
+  ],
+  "word": "storage",
+  "settings": {
+    "start": "gravel",
+    "target": "slice",
+    "threshold": 0.27,
+    "mode": "distance",
+    "rules": "golf-distance-v3",
+    "launch_min": 0.095,
+    "launch_max": 0.215,
+    "finish_mode": "range",
+    "waypoint": {
+      "word": "shed",
+      "threshold": 0.265,
+      "turn": "down"
+    },
+    "waypoint_auto_finish": true,
+    "plural_rescue": true,
+    "family_rescue": true,
+    "plural_tolerance": 0.025,
+    "allow_backtracking": false,
+    "continuous_play": true,
+    "contact_adjustment": {
+      "version": "frequency-phrases-v6",
+      "after": 0,
+      "data": "6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa"
+    },
+    "spelling_equivalence": "uk-us-v1",
+    "waypoint_rescue": {
+      "version": "fixed-destination-v1",
+      "after": 0
+    },
+    "dogleg_finish_rule": {
+      "version": "hybrid-arrival-v2",
+      "threshold": 0.4,
+      "after": 0
+    },
+    "second_leg_finish_span": 0.12,
+    "second_leg_finish_after": 0,
+    "flag_contact_curve": {
+      "version": "gentle-flag-contact-v1",
+      "after": 0
+    },
+    "pair_arrival": {
+      "version": "graded-recognised-arrival-v4",
+      "data": "6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa",
+      "allowance": 0.025,
+      "after": 0
+    },
+    "no_direct_completion": true,
+    "no_direct_completion_version": "no-direct-completion-v1",
+    "no_direct_completion_after": 0,
+    "short_leg_recovery": {
+      "version": "short-leg-finishing-recovery-v1",
+      "after": 0
+    },
+    "dogleg_entry": {
+      "version": "setup-earned-entry-v2",
+      "data": "153be490b990a90f19c9e1dcd1bd11b6091cc78dd46c880407927ddb272d4847",
+      "after": 0
+    },
+    "par": 5,
+    "success_mode": true,
+    "success_version": "stroke-play-v1",
+    "course_set": "fresh-top300-thirty-2026-12-11",
+    "course_number": 2,
+    "golden_paths": [],
+    "editorial_style": {
+      "experiment": "fresh-top300-thirty-2026-12-11",
+      "style": "familiar-random-broadened-freshness",
+      "position": 2
+    }
+  },
+  "baseline": {
+    "success": true,
+    "safe": true,
+    "waypoint": false,
+    "won": false,
+    "stage": 0,
+    "current": "storage",
+    "event": {
+      "word": "storage",
+      "origin": "grain",
+      "launch": 0.37806638641086465,
+      "destination": 0.25733601423780783,
+      "required": 0.15452152589072385,
+      "trip_fraction": 0.8293460490893655,
+      "boundary": true,
+      "success": true,
+      "inside": false,
+      "won": false,
+      "attempt": 2,
+      "hub_surcharge": 0,
+      "forward": true,
+      "connected": true,
+      "safe": true,
+      "outcome": "landed",
+      "backtrack": false,
+      "stage": 0,
+      "leg_target": "shed",
+      "leg_baseline": 0.12512666599286604,
+      "leg_threshold": 0.265
+    },
+    "route": [
+      "gravel",
+      "grain",
+      "storage"
+    ],
+    "automatic_shots": []
+  },
+  "raw_destination": 0.25733601423780783,
+  "threshold": 0.265,
+  "original_evidence_retained_offline": true
+}

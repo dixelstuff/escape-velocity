@@ -1,11 +1,13 @@
-import {RELEASE} from './combined-cleverness/release.mjs?v=pairs-refresh-v3';
+import {RELEASE} from './combined-cleverness/release.mjs?v=gp-pairs-v8';
 /** Generated views of a single frozen source. No linguistic evidence is loaded here. */
-import data from './unified-pair-data.mjs?v=pairs-refresh-v3';
+import data from './unified-pair-data.mjs?v=gp-pairs-v8';
 import previous from './unified-pair-data-v1.mjs?v=pairs-refresh-v2';
 import previousV2 from './unified-pair-data-v2.mjs?v=pairs-refresh-v3';
+import previousV3 from './unified-pair-data-v3.mjs?v=gp-pairs-v8';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=unified-pairs-v1';
-const selected=[data,previous,previousV2].find(d=>d.id===RELEASE.pair_catalogue_id);if(!selected)throw Error('Unknown released pair catalogue.');
-export const V3_UNIFIED_PAIR_ID=data.id;
+const selected=[data,previous,previousV2,previousV3].find(d=>d.id===RELEASE.pair_catalogue_id);if(!selected)throw Error('Unknown released pair catalogue.');
+export const V3_UNIFIED_PAIR_ID=previousV3.id;
+export const V4_UNIFIED_PAIR_ID=data.id;
 export const UNIFIED_PAIR_ID=selected.id;
 export const UNIFIED_PAIR_VERSION=selected.version;
 export const UNIFIED_PAIR_BINDING=Object.freeze({model:selected.model,vocabulary:selected.vocabulary,wordCount:selected.wordCount});
@@ -19,11 +21,11 @@ if(at!==bytes.length)throw Error('Invalid unified pair stream.');
 
 return {keys,grades,flags,arrivals:new Map(data.highPairs)};
 }
-const currentView=decode(data),previousView=decode(previous),previousV2View=decode(previousV2);
+const currentView=decode(data),previousView=decode(previous),previousV2View=decode(previousV2),previousV3View=decode(previousV3);
 export const V2_UNIFIED_PAIR_ID=previousV2.id;
 export const PREVIOUS_UNIFIED_PAIR_ID=previous.id;
 export const PREVIOUS_UNIFIED_PAIR_VERSION=previous.version;
-const viewFor=version=>{if(version===data.version)return currentView;if(version===previous.version)return previousView;if(version===previousV2.version)return previousV2View;throw Error("Unknown unified pair version.");};
+const viewFor=version=>{if(version===data.version)return currentView;if(version===previous.version)return previousView;if(version===previousV2.version)return previousV2View;if(version===previousV3.version)return previousV3View;throw Error("Unknown unified pair version.");};
 export function unifiedPair(a,b,index,version=selected.version){
   const {keys,grades,flags}=viewFor(version);
   const x=index?.get(spellingIdentity(a)),y=index?.get(spellingIdentity(b));if(x==null||y==null||x===y)return null;

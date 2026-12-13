@@ -8,6 +8,7 @@ import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/
 import {RELEASE as OLD} from '../static/combined-cleverness/release-v5.mjs';
 import {activeClevernessKey,matchesClevernessReport} from '../static/active-cleverness.mjs';
 import {scoreCandidate} from '../static/combined-cleverness/candidate.mjs';
+if(RELEASE.score_version==='combined-swow-monotone-target-norm-v8'){await import('./test_gp_pair_data_release.mjs');process.exit(0);}
 if(RELEASE.pair_release_report){await import('./test_pair_data_release.mjs');process.exit(0);}
 const R='reports/graded-pairs-refresh-2026-12-11',read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 const frozen=read(R+'/freeze.json');for(const[k,v]of Object.entries(frozen.files))assert.equal(sha(R+'/freeze/'+k),v.sha256,'Frozen evidence changed');
