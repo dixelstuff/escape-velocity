@@ -13,7 +13,7 @@ export function assertPairReleaseScope(path,expected,overlay,read){
   const normalize=b=>b.toString().replace(/\?v=[\w.-]+/g,'?v=cache');assert.equal(normalize(current),normalize(baseline),'Executable change beyond cache tokens '+path);
  }else if(row.mode==='selection-only')assert(SELECTION.has(path),'No pair data, engine or scorer mutation is a selection change');
  else if(row.mode==='workflow-additive'){
-  assert.equal(path,'.github/workflows/pages.yml');assert.deepEqual(overlay.addedWorkflowCommands,['node tests/test_familiar_forward_thirty.mjs','node tests/test_pair_selection_scope.mjs']);
+  assert.equal(path,'.github/workflows/pages.yml');assert(Array.isArray(overlay.addedWorkflowCommands)&&overlay.addedWorkflowCommands.length>0);assert.equal(new Set(overlay.addedWorkflowCommands).size,overlay.addedWorkflowCommands.length);for(const command of overlay.addedWorkflowCommands){assert.match(command,/^node tests\/test_[a-z0-9_]+\.mjs$/,'Only additive test commands are allowed');assert(!baseline.toString().includes('          '+command+'\n'),'An existing check cannot be declared new');}
   let text=current.toString();for(const command of overlay.addedWorkflowCommands){const line='          '+command+'\n';assert.equal(text.split(line).length,2);text=text.replace(line,'');}assert.equal(text,baseline.toString(),'Prior workflow checks must remain exact');
  }else assert.fail('Unsupported scope overlay mode');
 }

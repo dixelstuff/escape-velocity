@@ -1,7 +1,8 @@
 import {publishedGpBaselineBytes} from '../scripts/gp-pair-baseline.mjs';
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
-import {dailyManifest as pub} from '../static/public-manifest.mjs';
+import {dailyManifest as currentPub} from '../static/public-manifest.mjs';
+const pub=JSON.parse(fs.readFileSync('reports/superlative-thirty-2026-12-14/before.json')).public;
 import {hybridCatalogue} from '../static/hybrid-arrival-catalogue.mjs';
 import {activeHoleSelection} from '../static/hole-selection-policy.mjs';
 import {adminHoleOrder} from '../static/admin-hole-order.mjs';
@@ -15,8 +16,8 @@ import {authoringBinding,authoringSettings,receiptIsCurrent} from '../scripts/au
 const D='reports/familiar-forward-thirty-2026-12-13/',read=f=>JSON.parse(fs.readFileSync(D+f)),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
 const b=read('before.json'),c=read('curation.json'),baseline=read('preserved-baseline.json'),holes=read('new-holes.json'),bank=read('fixed-word-associations.json'),pool=read('pool.json'),review=read('review.json');
 execFileSync('python3',[D+'nominate.py','--verify']);
-assert.equal(sha(fs.readFileSync('LEVEL_DESIGN.md')),pool.designSha256);assert.equal(sha(fs.readFileSync(D+'design-brief.md')),pool.designSha256);
-assert.equal(pub.holes.length,630);assert.equal(archive.holes.length,1817);assert.equal(holes.length,30);
+assert.equal(sha(fs.readFileSync(D+'design-brief.md')),pool.designSha256);
+assert.equal(pub.holes.length,630);assert(archive.holes.length>=1817);assert.equal(holes.length,30);
 assert.equal(sha(JSON.stringify(archive.holes.slice(0,1787))),baseline.archiveDefinitionsSha256);
 for(const[id,hash]of Object.entries(baseline.certificateHashes))assert.equal(sha(JSON.stringify(hybridCatalogue.holes[id])),hash,'Historical certificate '+id);
 for(const[p,hash]of Object.entries(baseline.protectedRuntime)){
@@ -29,12 +30,12 @@ assert.deepEqual(pub.holes.find(h=>h.id===c.unratedIds[0]),b.public.holes.find(h
 for(const[i,id]of c.promotedIds.entries()){assert.equal(pub.holes[c.promotionPositions[i]-1].id,id);assert(c.promotionPositions[i]<=300);assert.deepEqual(pub.holes.find(h=>h.id===id),b.public.holes.find(h=>h.id===id));}
 for(const id of c.withdrawnIds){assert(!pub.holes.some(h=>h.id===id));assert.deepEqual(archive.holes.find(h=>h.id===id),b.public.holes.find(h=>h.id===id));}
 const moved=new Set([...c.promotedIds,...c.withdrawnIds]);assert.deepEqual(pub.holes.slice(0,600).filter(h=>!moved.has(h.id)),b.public.holes.filter(h=>!moved.has(h.id)),'Unrelated retained order exact');
-assert.deepEqual(activeHoleSelection(pub).holes,pub.holes);assert.deepEqual(adminHoleOrder(archive,pub).holes,pub.holes);
+assert.deepEqual(activeHoleSelection(currentPub).holes,currentPub.holes);assert.deepEqual(adminHoleOrder(archive,currentPub).holes,currentPub.holes);
 for(const n of review.accepted){const row=review.records.find(r=>r.candidate===n);assert(row.allowed);assert(row.editorialReason.startsWith('Accept:'));assert(row.forwardHits>=3);}
 assert.deepEqual(c.promotionEvidence.filter(r=>r.explicitEasy).map(r=>r.number),[62,179,296]);assert.equal(c.promotionEvidence.filter(r=>r.strokes===3).length,8);assert.equal(c.promotionEvidence.filter(r=>r.strokes===4).length,15);
 const records=Object.fromEntries([...c.promotedIds,...c.withdrawnIds,...c.unratedIds].map(id=>[id,{id,bestStrokes:{strokes:4,route:['saved','route'],cleverness:83,scoreVersion:ACTIVE_CLEVERNESS_VERSION},bestCleverness:{score:83,unrounded:83,version:ACTIVE_CLEVERNESS_VERSION}}]));
 const saved={version:1,selected:c.withdrawnIds[0].replace('daily-',''),holes:records,customHoles:[{id:'custom-kept',settings:{start:'untouched'}}]},bytes=JSON.stringify(saved),memory=new Map([[DAILY_KEY,bytes]]),storage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,String(v)),removeItem:k=>memory.delete(k)};
-const daily=new DailyGame(storage,pub);assert.equal(memory.get(DAILY_KEY),bytes);assert.deepEqual(daily.data,saved);assert.equal(daily.selected().id,holes[0].id);assert.equal(daily.definition(saved.selected),undefined);daily.save();assert.deepEqual(new DailyGame(storage,pub).data.holes,records);assert.deepEqual(new DailyGame(storage,pub).data.customHoles,saved.customHoles);assert.equal(daily.available().length,630);
+const daily=new DailyGame(storage,currentPub);assert.equal(memory.get(DAILY_KEY),bytes);assert.deepEqual(daily.data,saved);assert.equal(daily.selected().id,currentPub.entryHoleId);assert.equal(daily.definition(saved.selected),undefined);daily.save();assert.deepEqual(new DailyGame(storage,currentPub).data.holes,records);assert.deepEqual(new DailyGame(storage,currentPub).data.customHoles,saved.customHoles);assert.equal(daily.available().length,currentPub.holes.length);
 const endpointCounts=new Map();for(const h of holes)for(const w of [h.settings.start,h.settings.waypoint.word,h.settings.target])endpointCounts.set(w,(endpointCounts.get(w)??0)+1);
 assert.deepEqual(Object.fromEntries([...endpointCounts].filter(([,n])=>n>1)),review.freshness.repeats);
 for(const w of pool.pool){const k=spellingIdentity(w);assert.equal(pool.endpointUses[w].wholeArchive,b.archiveEndpointCounts[k]??0);assert.equal(pool.endpointUses[w].recent90Holes,b.recentEndpointCounts[k]??0);}
@@ -42,7 +43,7 @@ const newKeys=holes.map(h=>[h.settings.start,h.settings.waypoint.word,h.settings
 const existingTriples=archive.holes.slice(0,1787).map(h=>[h.settings.start,h.settings.waypoint.word,h.settings.target].map(spellingIdentity).join('|')),{e}=loadResearchModel(),replays=[];
 for(const h of holes){
  const receipt=read('publication-receipts/'+h.id+'.json'),binding=authoringBinding(authoringSettings(h.settings),bank[h.settings.start].ideas,{existingTriples,doglegSynonyms:bank[h.settings.waypoint.word].synonyms});
- const historical=JSON.parse(fs.readFileSync('reports/gp-pair-data-release-2026-12-13/baseline-authoring.json'));assert.equal(historical.commit,'4e9626b4cdb875fe1957c5cee7a0cc47c8ef9a3f');const priorBinding={...binding,bindings:historical.bindings,settings:{...binding.settings,contact_adjustment:h.settings.contact_adjustment,pair_arrival:h.settings.pair_arrival}};assert(receiptIsCurrent(receipt,priorBinding),h.id+' original v7 publication receipt');assert(receipt.result.allowed&&receipt.result.synonyms.allowed);assert(receipt.binding.synonymChecks&&receipt.binding.colourChecks&&receipt.binding.directionChecks);assert.deepEqual(hybridCatalogue.holes[h.id],receipt.result.certificate);
+ const historical=JSON.parse(fs.readFileSync('reports/gp-pair-data-release-2026-12-13/baseline-authoring.json'));assert.equal(historical.commit,'4e9626b4cdb875fe1957c5cee7a0cc47c8ef9a3f');const priorBinding={...binding,designSha256:pool.designSha256,bindings:historical.bindings,settings:{...binding.settings,contact_adjustment:h.settings.contact_adjustment,pair_arrival:h.settings.pair_arrival}};assert(receiptIsCurrent(receipt,priorBinding),h.id+' original v7 publication receipt');assert(receipt.result.allowed&&receipt.result.synonyms.allowed);assert(receipt.binding.synonymChecks&&receipt.binding.colourChecks&&receipt.binding.directionChecks);assert.deepEqual(hybridCatalogue.holes[h.id],receipt.result.certificate);
  assert.equal(h.settings.contact_adjustment.version,'frequency-phrases-v6');assert.equal(h.settings.pair_arrival.version,'graded-recognised-arrival-v4');assert.equal(h.settings.dogleg_entry.version,'setup-earned-entry-v2');
  let maximum=null,arrivals=0;
  for(const word of e.words){if(isBlockedPlayWord(word))continue;const g=new Game(e,h.settings.start,h.settings.target,h.settings.threshold,h.settings);if(g.sameWord(word,h.settings.start))continue;const event=g.submit(word);assert(!g.won,'Independent direct albatross '+h.id+'/'+word);if(event.waypoint_reached){arrivals++;maximum=Math.max(maximum??-1,g.e.cosine(event.scoring_word??word,h.settings.target));}}

@@ -1,0 +1,1154 @@
+{
+  "status": "assessment-evidence-only",
+  "source": {
+    "path": "data/play-exports/word-golf-play-2026-12-14T10-57-56-497Z.json",
+    "sha256": "37259ae945508a237cdfcb66fbd22177dda8680fdeeba58b9427fe49eb09f2eb",
+    "bytes": 5964785,
+    "exportedAt": "2026-12-14T10:57:56.436Z",
+    "batch": "b2de9eaa-a5ff-4805-9943-f96e374c6926"
+  },
+  "cases": [
+    {
+      "number": 604,
+      "words": [
+        "horn",
+        "snack",
+        "pull"
+      ],
+      "reason": "Weak-link plausibility: SHOE towards SNACK and OVEN towards PULL feel tenuous to the player. Legal contact/finishing is separate from semantic plausibility and originality.",
+      "savedRoute": {
+        "journeyId": "5919751c-def6-478b-8a75-72b18c0933fd",
+        "updatedAt": "2026-12-13T00:50:17.705Z",
+        "route": [
+          "horn",
+          "shoe",
+          "pastry",
+          "oven",
+          "pull"
+        ],
+        "strokes": 4,
+        "legSplit": [
+          2,
+          2
+        ],
+        "scoreVersion": "live-combined-cleverness-v8",
+        "score": 82,
+        "unroundedScore": 81.55428084606169,
+        "scoringRelease": "14d6fa23b76daa96db6943cbbb46007c3de53eb212f0ca053524b3bd6816c868",
+        "combined": {
+          "release_sha256": "14d6fa23b76daa96db6943cbbb46007c3de53eb212f0ca053524b3bd6816c868",
+          "candidate_id": "combined-swow-monotone-target-norm-v1-research-2026-12-06",
+          "native_scorer": "band-free-harmonic-v9-finishing-role82",
+          "anchors": {
+            "current": 72.85878477750887,
+            "ingenuity": 73.10378378509002,
+            "expressions": 73.10378378509002
+          },
+          "native_components": {
+            "semantic_ingenuity": 0.4784787421098663,
+            "strategic_effectiveness": 0.7493749999999999,
+            "route_elegance": 0.5329414591117954
+          },
+          "raw_ingenuity": {
+            "current": 0.5550353408474449,
+            "ingenuity": 0.5571452186351122,
+            "expressions": 0.5571452186351122
+          },
+          "expression_credible_elegance_increment": 0,
+          "mechanics_preserved": true
+        },
+        "strongestSequence": [
+          "shoe",
+          "pastry",
+          "oven"
+        ],
+        "savedRules": {
+          "contact_adjustment": {
+            "version": "frequency-phrases-v6",
+            "after": 0,
+            "data": "6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa"
+          },
+          "pair_arrival": {
+            "version": "graded-recognised-arrival-v4",
+            "data": "6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa",
+            "allowance": 0.025,
+            "after": 0
+          },
+          "dogleg_entry": {
+            "version": "setup-earned-entry-v2",
+            "data": "153be490b990a90f19c9e1dcd1bd11b6091cc78dd46c880407927ddb272d4847",
+            "after": 0
+          },
+          "dogleg_finish_rule": {
+            "version": "hybrid-arrival-v2",
+            "threshold": 0.4,
+            "after": 0
+          },
+          "short_leg_recovery": {
+            "version": "short-leg-finishing-recovery-v1",
+            "after": 0
+          },
+          "flag_contact_curve": {
+            "version": "gentle-flag-contact-v1",
+            "after": 0
+          }
+        },
+        "shotEvidence": [
+          {
+            "word": "shoe",
+            "origin": "horn",
+            "launch": 0.06555457163631218,
+            "destination": 0.21396085238666274,
+            "required": 0.06507620382124502,
+            "trip_fraction": 0.8339683651770418,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "snack",
+            "leg_baseline": -0.042406161890539806,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "pastry",
+            "origin": "shoe",
+            "launch": 0.19403996780056332,
+            "destination": 0.39224781096436345,
+            "required": 0.1030171295120883,
+            "trip_fraction": 0.1660316348229582,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "snack",
+            "leg_baseline": -0.042406161890539806,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v2",
+              "data": "153be490b990a90f19c9e1dcd1bd11b6091cc78dd46c880407927ddb272d4847",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v2\",\"data\":\"153be490b990a90f19c9e1dcd1bd11b6091cc78dd46c880407927ddb272d4847\",\"after\":0},\"horn\",\"pull\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"snack\",\"threshold\":0.265,\"turn\":\"down\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v6\",\"after\":0,\"data\":\"6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v4\",\"data\":\"6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"pastry\",\"pastry\",2]",
+              "setup_shots": 2,
+              "entered": "pastry",
+              "scoring_word": "pastry",
+              "flag": "pull",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "oven",
+            "origin": "pastry",
+            "launch": 0.41003278792413766,
+            "destination": 0.15724297891028982,
+            "required": 0.15698862389887341,
+            "trip_fraction": 0.516571865823945,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "pull",
+            "leg_baseline": 0.03675536006630864,
+            "leg_threshold": 0.27,
+            "finish_reason": "range",
+            "automatic_shot": {
+              "word": "pull",
+              "origin": "oven",
+              "automatic": true,
+              "outcome": "chip",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "range",
+              "required": 0.15705305914279746,
+              "trip_fraction": 0.483428134176055,
+              "hub_surcharge": 0.004041683041670877,
+              "launch": 0.15724297891028982,
+              "destination": 1
+            }
+          }
+        ]
+      },
+      "userNote": "My shoe horn route is one for cleverness as relationship between shoe and snack is tenuous as is the one between oven and pull (to lesser degree)"
+    },
+    {
+      "number": 605,
+      "words": [
+        "story",
+        "clap",
+        "turn"
+      ],
+      "reason": "Under-recognised sporting/home-stretch reading according to the player. CHEER\u2013HOME and HOME\u2013TURN are exact user-named pair proposals, not permission for grading or live assistance.",
+      "savedRoute": {
+        "journeyId": "aa7a00e3-572c-43f9-bec5-ea8e74784f73",
+        "updatedAt": "2026-12-13T01:03:29.684Z",
+        "route": [
+          "story",
+          "appreciate",
+          "cheer",
+          "home",
+          "turn"
+        ],
+        "strokes": 4,
+        "legSplit": [
+          2,
+          2
+        ],
+        "scoreVersion": "live-combined-cleverness-v7",
+        "score": 82,
+        "unroundedScore": 82.49338340646288,
+        "scoringRelease": "241102cc99c0c1cb51f9d2181797f6d4cac8152f33bd25ee11a60d1d76779eb8",
+        "combined": {
+          "release_sha256": "241102cc99c0c1cb51f9d2181797f6d4cac8152f33bd25ee11a60d1d76779eb8",
+          "candidate_id": "combined-swow-monotone-target-norm-v1-research-2026-12-06",
+          "native_scorer": "band-free-harmonic-v9-finishing-role82",
+          "anchors": {
+            "current": 85.90719416347521,
+            "ingenuity": 89.68777075974094,
+            "expressions": 89.68777075974094
+          },
+          "native_components": {
+            "semantic_ingenuity": 0.4737961091840513,
+            "strategic_effectiveness": 0.91,
+            "route_elegance": 0.6373891163379625
+          },
+          "raw_ingenuity": {
+            "current": 0.5496034866534995,
+            "ingenuity": 0.5925911482348538,
+            "expressions": 0.5925911482348538
+          },
+          "expression_credible_elegance_increment": 0,
+          "mechanics_preserved": true
+        },
+        "strongestSequence": [
+          "appreciate",
+          "cheer",
+          "home"
+        ],
+        "savedRules": {
+          "contact_adjustment": {
+            "version": "frequency-phrases-v6",
+            "after": 0,
+            "data": "6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa"
+          },
+          "pair_arrival": {
+            "version": "graded-recognised-arrival-v4",
+            "data": "6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa",
+            "allowance": 0.025,
+            "after": 0
+          },
+          "dogleg_entry": {
+            "version": "setup-earned-entry-v2",
+            "data": "153be490b990a90f19c9e1dcd1bd11b6091cc78dd46c880407927ddb272d4847",
+            "after": 0
+          },
+          "dogleg_finish_rule": {
+            "version": "hybrid-arrival-v2",
+            "threshold": 0.4,
+            "after": 0
+          },
+          "short_leg_recovery": {
+            "version": "short-leg-finishing-recovery-v1",
+            "after": 0
+          },
+          "flag_contact_curve": {
+            "version": "gentle-flag-contact-v1",
+            "after": 0
+          }
+        },
+        "shotEvidence": [
+          {
+            "word": "appreciate",
+            "origin": "story",
+            "launch": 0.2093370493976181,
+            "destination": 0.0870024940663825,
+            "required": 0.15619553812937814,
+            "trip_fraction": 0.47555897018459803,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.004128461707226392,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "clap",
+            "leg_baseline": -0.07440423386833572,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "cheer",
+            "origin": "appreciate",
+            "launch": 0.23231480429058138,
+            "destination": 0.3604784278504667,
+            "required": 0.16295372249127615,
+            "trip_fraction": 0.524441029815402,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0.0050207989134279304,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "clap",
+            "leg_baseline": -0.07440423386833572,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v2",
+              "data": "153be490b990a90f19c9e1dcd1bd11b6091cc78dd46c880407927ddb272d4847",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v2\",\"data\":\"153be490b990a90f19c9e1dcd1bd11b6091cc78dd46c880407927ddb272d4847\",\"after\":0},\"story\",\"turn\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"clap\",\"threshold\":0.265,\"turn\":\"up\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v6\",\"after\":0,\"data\":\"6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v4\",\"data\":\"6ee95a0e784131b0d4b973248ba08ad15742b49a465bbd7f67c2163f6863d2fa\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"cheer\",\"cheer\",2]",
+              "setup_shots": 2,
+              "entered": "cheer",
+              "scoring_word": "cheer",
+              "flag": "turn",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "home",
+            "origin": "cheer",
+            "launch": 0.24481283542627352,
+            "destination": 0.38184657793499355,
+            "required": 0.23685882352941176,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0.023058823529411767,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "turn",
+            "leg_baseline": 0.1941668623790065,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "turn",
+              "origin": "home",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.38184657793499355,
+              "destination": 0.999931347221537
+            }
+          }
+        ]
+      },
+      "userNote": "\u201cCheer home\u201d and \u201chome turn\u201d are ones for the pair thread as this was probably the most clever second leg but was under recognized"
+    },
+    {
+      "number": 612,
+      "words": [
+        "blanket",
+        "seed",
+        "gap"
+      ],
+      "reason": "Player expected a higher score. Preserve this exact feedback route, distinct from the best-score same-stroke COVER route.",
+      "savedRoute": {
+        "journeyId": "c2e44eff-5f6c-4b18-b135-7a51850296a8",
+        "updatedAt": "2026-12-13T04:20:40.134Z",
+        "route": [
+          "blanket",
+          "ground",
+          "grass",
+          "fence",
+          "gap"
+        ],
+        "strokes": 4,
+        "legSplit": [
+          2,
+          2
+        ],
+        "scoreVersion": "live-combined-cleverness-v8",
+        "score": 66,
+        "unroundedScore": 65.96720271327445,
+        "scoringRelease": "14d6fa23b76daa96db6943cbbb46007c3de53eb212f0ca053524b3bd6816c868",
+        "combined": {
+          "release_sha256": "14d6fa23b76daa96db6943cbbb46007c3de53eb212f0ca053524b3bd6816c868",
+          "candidate_id": "combined-swow-monotone-target-norm-v1-research-2026-12-06",
+          "native_scorer": "band-free-harmonic-v9-finishing-role82",
+          "anchors": {
+            "current": 62.78108577168875,
+            "ingenuity": 62.918565522376404,
+            "expressions": 62.918565522376404
+          },
+          "native_components": {
+            "semantic_ingenuity": 0.44121988698666564,
+            "strategic_effectiveness": 0.6325000000000001,
+            "route_elegance": 0.5244320248819937
+          },
+          "raw_ingenuity": {
+            "current": 0.5118150689045321,
+            "ingenuity": 0.5131947860338564,
+            "expressions": 0.5131947860338564
+          },
+          "expression_credible_elegance_increment": 0,
+          "mechanics_preserved": true
+        },
+        "strongestSequence": [
+          "grass",
+          "fence",
+          "gap"
+        ],
+        "savedRules": {
+          "contact_adjustment": {
+            "version": "frequency-phrases-v7",
+            "after": 0,
+            "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab"
+          },
+          "pair_arrival": {
+            "version": "graded-recognised-arrival-v5",
+            "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab",
+            "allowance": 0.025,
+            "after": 0
+          },
+          "dogleg_entry": {
+            "version": "setup-earned-entry-v3",
+            "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+            "after": 0
+          },
+          "dogleg_finish_rule": {
+            "version": "hybrid-arrival-v2",
+            "threshold": 0.4,
+            "after": 0
+          },
+          "short_leg_recovery": {
+            "version": "short-leg-finishing-recovery-v1",
+            "after": 0
+          },
+          "flag_contact_curve": {
+            "version": "gentle-flag-contact-v1",
+            "after": 0
+          }
+        },
+        "shotEvidence": [
+          {
+            "word": "ground",
+            "origin": "blanket",
+            "launch": 0.19395435893329704,
+            "destination": 0.15738021355809906,
+            "required": 0.1761697823998736,
+            "trip_fraction": 0.6028285517049475,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.008080356195279928,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "seed",
+            "leg_baseline": -0.005965566391751054,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "grass",
+            "origin": "ground",
+            "launch": 0.4539064446307748,
+            "destination": 0.3170782662145939,
+            "required": 0.14616808380898383,
+            "trip_fraction": 0.3971714482950524,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0.003507510013577554,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "seed",
+            "leg_baseline": -0.005965566391751054,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v3",
+              "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v3\",\"data\":\"070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35\",\"after\":0},\"blanket\",\"gap\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"seed\",\"threshold\":0.265,\"turn\":\"down\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v7\",\"after\":0,\"data\":\"89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v5\",\"data\":\"89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"grass\",\"grass\",2]",
+              "setup_shots": 2,
+              "entered": "grass",
+              "scoring_word": "grass",
+              "flag": "gap",
+              "direct_equivalent": true,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.4,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "fence",
+            "origin": "grass",
+            "launch": 0.30239049582814914,
+            "destination": 0.21017059563018847,
+            "required": 0.18080650912396054,
+            "trip_fraction": 0.7243477059424813,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "gap",
+            "leg_baseline": 0.052953359505409026,
+            "leg_threshold": 0.27,
+            "finish_reason": "range",
+            "automatic_shot": {
+              "word": "gap",
+              "origin": "fence",
+              "automatic": true,
+              "outcome": "chip",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "range",
+              "required": 0.12807827528690224,
+              "trip_fraction": 0.27565229405751873,
+              "hub_surcharge": 0,
+              "launch": 0.21017059563018847,
+              "destination": 1
+            }
+          }
+        ]
+      },
+      "userNote": "These are scoring a little lower than I expect."
+    }
+  ],
+  "additionalObservedFormSensitivity": {
+    "number": 625,
+    "routes": [
+      {
+        "journeyId": "06da424b-16ea-4b0a-a7d6-c24a9973bdc2",
+        "updatedAt": "2026-12-14T01:38:28.770Z",
+        "route": [
+          "thunder",
+          "clouds",
+          "planet",
+          "oceans",
+          "ship"
+        ],
+        "strokes": 4,
+        "legSplit": [
+          2,
+          2
+        ],
+        "scoreVersion": "live-combined-cleverness-v8",
+        "score": 79,
+        "unroundedScore": 78.9628188426125,
+        "scoringRelease": "14d6fa23b76daa96db6943cbbb46007c3de53eb212f0ca053524b3bd6816c868",
+        "combined": {
+          "release_sha256": "14d6fa23b76daa96db6943cbbb46007c3de53eb212f0ca053524b3bd6816c868",
+          "candidate_id": "combined-swow-monotone-target-norm-v1-research-2026-12-06",
+          "native_scorer": "band-free-harmonic-v9-finishing-role82",
+          "anchors": {
+            "current": 76.71446089694359,
+            "ingenuity": 83.61731053295972,
+            "expressions": 83.61731053295972
+          },
+          "native_components": {
+            "semantic_ingenuity": 0.40593202181446225,
+            "strategic_effectiveness": 0.91,
+            "route_elegance": 0.6744809658056649
+          },
+          "raw_ingenuity": {
+            "current": 0.4708811453047762,
+            "ingenuity": 0.5160696113871248,
+            "expressions": 0.5160696113871248
+          },
+          "expression_credible_elegance_increment": 0,
+          "mechanics_preserved": true
+        },
+        "strongestSequence": [
+          "thunder",
+          "clouds",
+          "planet"
+        ],
+        "savedRules": {
+          "contact_adjustment": {
+            "version": "frequency-phrases-v7",
+            "after": 0,
+            "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab"
+          },
+          "pair_arrival": {
+            "version": "graded-recognised-arrival-v5",
+            "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab",
+            "allowance": 0.025,
+            "after": 0
+          },
+          "dogleg_entry": {
+            "version": "setup-earned-entry-v3",
+            "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+            "after": 0
+          },
+          "dogleg_finish_rule": {
+            "version": "hybrid-arrival-v2",
+            "threshold": 0.4,
+            "after": 0
+          },
+          "short_leg_recovery": {
+            "version": "short-leg-finishing-recovery-v1",
+            "after": 0
+          },
+          "flag_contact_curve": {
+            "version": "gentle-flag-contact-v1",
+            "after": 0
+          }
+        },
+        "shotEvidence": [
+          {
+            "word": "clouds",
+            "origin": "thunder",
+            "launch": 0.34513348306563785,
+            "destination": 0.06491819142803479,
+            "required": 0.1320375440559429,
+            "trip_fraction": 0.30864620046619073,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "globe",
+            "leg_baseline": -0.02440581321297941,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "planet",
+            "origin": "clouds",
+            "launch": 0.22108897749421885,
+            "destination": 0.2949784772899875,
+            "required": 0.17796245594405713,
+            "trip_fraction": 0.6913537995338093,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "globe",
+            "leg_baseline": -0.02440581321297941,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_finish_deferred": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v3",
+              "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v3\",\"data\":\"070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35\",\"after\":0},\"thunder\",\"ship\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"globe\",\"threshold\":0.265,\"turn\":\"up\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v7\",\"after\":0,\"data\":\"89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v5\",\"data\":\"89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"planet\",\"planet\",2]",
+              "setup_shots": 2,
+              "entered": "planet",
+              "scoring_word": "planet",
+              "flag": "ship",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "oceans",
+            "origin": "planet",
+            "launch": 0.39492829485880065,
+            "destination": 0.20955365597455966,
+            "required": 0.1106967235905254,
+            "trip_fraction": 0.18147269658771173,
+            "boundary": false,
+            "success": true,
+            "inside": false,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0,
+            "forward": false,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "dogleg_finish_followup": true,
+            "stage": 1,
+            "leg_target": "ship",
+            "leg_baseline": 0.21883813718250167,
+            "leg_threshold": 0.27,
+            "finish_reason": "range",
+            "automatic_shot": {
+              "word": "ship",
+              "origin": "oceans",
+              "automatic": true,
+              "outcome": "chip",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "range",
+              "required": 0.15544634402544036,
+              "trip_fraction": 0.5037195335453364,
+              "hub_surcharge": 0,
+              "launch": 0.20955365597455966,
+              "destination": 1
+            }
+          }
+        ]
+      },
+      {
+        "journeyId": "7c46bbb2-7757-4692-b1fe-042aba1a70f3",
+        "updatedAt": "2026-12-14T01:38:38.902Z",
+        "route": [
+          "thunder",
+          "clouds",
+          "planet",
+          "ocean",
+          "ship"
+        ],
+        "strokes": 4,
+        "legSplit": [
+          2,
+          2
+        ],
+        "scoreVersion": "live-combined-cleverness-v8",
+        "score": 97,
+        "unroundedScore": 97.11015141439098,
+        "scoringRelease": "14d6fa23b76daa96db6943cbbb46007c3de53eb212f0ca053524b3bd6816c868",
+        "combined": {
+          "release_sha256": "14d6fa23b76daa96db6943cbbb46007c3de53eb212f0ca053524b3bd6816c868",
+          "candidate_id": "combined-swow-monotone-target-norm-v1-research-2026-12-06",
+          "native_scorer": "band-free-harmonic-v9-finishing-role82",
+          "anchors": {
+            "current": 82.66029351763748,
+            "ingenuity": 91.57040093460272,
+            "expressions": 91.57040093460272
+          },
+          "native_components": {
+            "semantic_ingenuity": 0.42218636619346245,
+            "strategic_effectiveness": 0.91,
+            "route_elegance": 0.720515845530689
+          },
+          "raw_ingenuity": {
+            "current": 0.4897361847844164,
+            "ingenuity": 0.5882864128446352,
+            "expressions": 0.5882864128446352
+          },
+          "expression_credible_elegance_increment": 0,
+          "mechanics_preserved": true
+        },
+        "strongestSequence": [
+          "planet",
+          "ocean",
+          "ship"
+        ],
+        "savedRules": {
+          "contact_adjustment": {
+            "version": "frequency-phrases-v7",
+            "after": 0,
+            "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab"
+          },
+          "pair_arrival": {
+            "version": "graded-recognised-arrival-v5",
+            "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab",
+            "allowance": 0.025,
+            "after": 0
+          },
+          "dogleg_entry": {
+            "version": "setup-earned-entry-v3",
+            "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+            "after": 0
+          },
+          "dogleg_finish_rule": {
+            "version": "hybrid-arrival-v2",
+            "threshold": 0.4,
+            "after": 0
+          },
+          "short_leg_recovery": {
+            "version": "short-leg-finishing-recovery-v1",
+            "after": 0
+          },
+          "flag_contact_curve": {
+            "version": "gentle-flag-contact-v1",
+            "after": 0
+          }
+        },
+        "shotEvidence": [
+          {
+            "word": "clouds",
+            "origin": "thunder",
+            "launch": 0.34513348306563785,
+            "destination": 0.06491819142803479,
+            "required": 0.1320375440559429,
+            "trip_fraction": 0.30864620046619073,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "globe",
+            "leg_baseline": -0.02440581321297941,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "planet",
+            "origin": "clouds",
+            "launch": 0.22108897749421885,
+            "destination": 0.2949784772899875,
+            "required": 0.17796245594405713,
+            "trip_fraction": 0.6913537995338093,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "globe",
+            "leg_baseline": -0.02440581321297941,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_finish_deferred": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v3",
+              "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v3\",\"data\":\"070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35\",\"after\":0},\"thunder\",\"ship\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"globe\",\"threshold\":0.265,\"turn\":\"up\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v7\",\"after\":0,\"data\":\"89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v5\",\"data\":\"89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"planet\",\"planet\",2]",
+              "setup_shots": 2,
+              "entered": "planet",
+              "scoring_word": "planet",
+              "flag": "ship",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "ocean",
+            "origin": "planet",
+            "launch": 0.38524459207746986,
+            "destination": 0.4694263166102246,
+            "required": 0.20975,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "dogleg_finish_followup": true,
+            "stage": 1,
+            "leg_target": "ship",
+            "leg_baseline": 0.21883813718250167,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "ship",
+              "origin": "ocean",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.4694263166102246,
+              "destination": 1
+            }
+          }
+        ]
+      },
+      {
+        "journeyId": "30000849-8181-4a55-b749-1ac6cd14f2e6",
+        "updatedAt": "2026-12-14T01:40:24.942Z",
+        "route": [
+          "thunder",
+          "cloud",
+          "planet",
+          "ocean",
+          "ship"
+        ],
+        "strokes": 4,
+        "legSplit": [
+          2,
+          2
+        ],
+        "scoreVersion": "live-combined-cleverness-v8",
+        "score": 98,
+        "unroundedScore": 98.30361004517876,
+        "scoringRelease": "14d6fa23b76daa96db6943cbbb46007c3de53eb212f0ca053524b3bd6816c868",
+        "combined": {
+          "release_sha256": "14d6fa23b76daa96db6943cbbb46007c3de53eb212f0ca053524b3bd6816c868",
+          "candidate_id": "combined-swow-monotone-target-norm-v1-research-2026-12-06",
+          "native_scorer": "band-free-harmonic-v9-finishing-role82",
+          "anchors": {
+            "current": 81.17577442666601,
+            "ingenuity": 90.83982170330357,
+            "expressions": 90.83982170330357
+          },
+          "native_components": {
+            "semantic_ingenuity": 0.42218636619346245,
+            "strategic_effectiveness": 0.8221818204257919,
+            "route_elegance": 0.7243899562611126
+          },
+          "raw_ingenuity": {
+            "current": 0.4897361847844164,
+            "ingenuity": 0.5882864128446352,
+            "expressions": 0.5882864128446352
+          },
+          "expression_credible_elegance_increment": 0,
+          "mechanics_preserved": true
+        },
+        "strongestSequence": [
+          "planet",
+          "ocean",
+          "ship"
+        ],
+        "savedRules": {
+          "contact_adjustment": {
+            "version": "frequency-phrases-v7",
+            "after": 0,
+            "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab"
+          },
+          "pair_arrival": {
+            "version": "graded-recognised-arrival-v5",
+            "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab",
+            "allowance": 0.025,
+            "after": 0
+          },
+          "dogleg_entry": {
+            "version": "setup-earned-entry-v3",
+            "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+            "after": 0
+          },
+          "dogleg_finish_rule": {
+            "version": "hybrid-arrival-v2",
+            "threshold": 0.4,
+            "after": 0
+          },
+          "short_leg_recovery": {
+            "version": "short-leg-finishing-recovery-v1",
+            "after": 0
+          },
+          "flag_contact_curve": {
+            "version": "gentle-flag-contact-v1",
+            "after": 0
+          }
+        },
+        "shotEvidence": [
+          {
+            "word": "cloud",
+            "origin": "thunder",
+            "launch": 0.263838014909922,
+            "destination": 0.1526941740668235,
+            "required": 0.1684332121308724,
+            "trip_fraction": 0.6119434344239366,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "globe",
+            "leg_baseline": -0.02440581321297941,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "planet",
+            "origin": "cloud",
+            "launch": 0.24410673468446475,
+            "destination": 0.2949784772899875,
+            "required": 0.1415667878691276,
+            "trip_fraction": 0.3880565655760634,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "globe",
+            "leg_baseline": -0.02440581321297941,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_finish_deferred": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v3",
+              "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v3\",\"data\":\"070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35\",\"after\":0},\"thunder\",\"ship\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"globe\",\"threshold\":0.265,\"turn\":\"up\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v7\",\"after\":0,\"data\":\"89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v5\",\"data\":\"89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"planet\",\"planet\",2]",
+              "setup_shots": 2,
+              "entered": "planet",
+              "scoring_word": "planet",
+              "flag": "ship",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "ocean",
+            "origin": "planet",
+            "launch": 0.38524459207746986,
+            "destination": 0.4694263166102246,
+            "required": 0.20975,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "dogleg_finish_followup": true,
+            "stage": 1,
+            "leg_target": "ship",
+            "leg_baseline": 0.21883813718250167,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "ship",
+              "origin": "ocean",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.4694263166102246,
+              "destination": 1
+            }
+          }
+        ]
+      }
+    ],
+    "interpretation": "Only OCEANS\u2192OCEAN changes79\u219297 under the samev8 release and four strokes; the additional CLOUDS\u2192CLOUD change gives98. Preserve actual mechanical evidence. This is a review case, not proof of a formula defect or permission to broaden stemming/rescue."
+  },
+  "actions": "No reanalysis, tuning, model/grade changes, control selection, grader dispatch or live update. V7 HOME route must retain its saved identity before any authorised comparison with v8."
+}

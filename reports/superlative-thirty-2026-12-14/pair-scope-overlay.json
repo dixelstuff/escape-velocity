@@ -1,0 +1,65 @@
+{
+  "version": "authorised-hole-selection-overlay-v1",
+  "baselineCommit": "b47c648df8c3aa45c429ceb03db69c23d435dec2",
+  "baselinePairRelease": "reports/gp-pair-data-release-2026-12-13",
+  "addedWorkflowCommands": [
+    "node tests/test_superlative_thirty.mjs"
+  ],
+  "files": {
+    "static/admin-hole-order.mjs": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/static/admin-hole-order.mjs",
+      "currentSha256": "4e0c09fc35c842ffd0222086dd1f81893a462141a1e4b662e0bfbf500259c04c",
+      "mode": "cache-imports-only"
+    },
+    "static/app.js": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/static/app.js",
+      "currentSha256": "0fc5f294350fa18d97903dcf6b4818e968667733b6506c36b7df1337dfdc2cca",
+      "mode": "cache-imports-only"
+    },
+    "static/daily-game.mjs": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/static/daily-game.mjs",
+      "currentSha256": "200ebe89e3dadae5f7a8c39427034b716f7315af64690c5b01c4fc2f42c01111",
+      "mode": "cache-imports-only"
+    },
+    "static/daily-ui.mjs": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/static/daily-ui.mjs",
+      "currentSha256": "d6de3113ac04bf35b93ee2bd9808ebaaf5629b933734a010f6f4c5ddd69efea7",
+      "mode": "cache-imports-only"
+    },
+    "static/hybrid-arrival-collection.mjs": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/static/hybrid-arrival-collection.mjs",
+      "currentSha256": "69ed6a983ec52fa1c5032ee548ecab77bff630952b8643bebded4437ef34136e",
+      "mode": "cache-imports-only"
+    },
+    "static/index.html": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/static/index.html",
+      "currentSha256": "8ef0c5db5e8817ddcf3eb84c7d62204092d02f62a034a69c1a42e580d0f68686",
+      "mode": "cache-imports-only"
+    },
+    "static/reset-personal-play.mjs": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/static/reset-personal-play.mjs",
+      "currentSha256": "a11fdc9d1c54bdd55a3fb0c99bc6067a4e88fe96fdcef72e5a37bc6702a3fab8",
+      "mode": "cache-imports-only"
+    },
+    ".github/workflows/pages.yml": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/.github/workflows/pages.yml",
+      "currentSha256": "5cadf5dc6e7f50a90dabe0f25ea06c4a76ad50c221f0f0bbfeb490a068f4fd69",
+      "mode": "workflow-additive"
+    },
+    "static/public-manifest.mjs": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/static/public-manifest.mjs",
+      "currentSha256": "a7d12a4cbde20eb9e366321a0a690097e1f3dcc47d72e4509a32a8ba4bc94af6",
+      "mode": "selection-only"
+    },
+    "static/daily-manifest.mjs": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/static/daily-manifest.mjs",
+      "currentSha256": "3de7a5c2bc2fe034d273d1e7cb13d17294f6f0249050923b85acbb8a488dd0b3",
+      "mode": "selection-only"
+    },
+    "static/hole-selection-policy.mjs": {
+      "baseline": "/private/tmp/wg-superlative-thirty-20261214/reports/superlative-thirty-2026-12-14/scope-baseline/static/hole-selection-policy.mjs",
+      "currentSha256": "93495934c5481bc4d6c60c7e33b93e456f07e7c25532f8b3d073b0e2a4d98526",
+      "mode": "selection-only"
+    }
+  }
+}

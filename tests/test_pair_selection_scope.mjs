@@ -14,3 +14,8 @@ const commands=['node tests/test_familiar_forward_thirty.mjs','node tests/test_p
 run('.github/workflows/pages.yml',added,{baseline:workflow,expected:sha(workflow),mode:'workflow-additive',commands});
 assert.throws(()=>run('.github/workflows/pages.yml',Buffer.from(added.toString().replace('          node retained-check.mjs\n','')),{baseline:workflow,expected:sha(workflow),mode:'workflow-additive',commands}),/Prior workflow/);
 console.log('Pair selection scope: exact frozen files and bound cache/selection overlays pass; engine/data edits, stale hashes, altered baselines, missing overlay and removed workflow checks all fail.');
+
+const newer=['node tests/test_superlative_thirty.mjs'];
+run('.github/workflows/pages.yml',Buffer.from(workflow.toString()+newer.map(c=>'          '+c+'\n').join('')),{baseline:workflow,expected:sha(workflow),mode:'workflow-additive',commands:newer});
+assert.throws(()=>run('.github/workflows/pages.yml',added,{baseline:workflow,expected:sha(workflow),mode:'workflow-additive',commands:['node scripts/remove-checks.mjs']}),/Only additive/);
+assert.throws(()=>run('.github/workflows/pages.yml',added,{baseline:workflow,expected:sha(workflow),mode:'workflow-additive',commands:['node tests/test_pair_selection_scope.mjs','node tests/test_pair_selection_scope.mjs']}));
