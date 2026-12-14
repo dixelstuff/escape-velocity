@@ -1,3 +1,4 @@
+import path from 'node:path';
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
 import {dailyManifest as pub} from '../static/public-manifest.mjs';
@@ -13,6 +14,11 @@ import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 import {authoringBinding,authoringSettings,receiptIsCurrent} from '../scripts/authoring-checks.mjs';
 const D='reports/superlative-thirty-2026-12-14/',read=f=>JSON.parse(fs.readFileSync(D+f)),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
 const b=read('before.json'),c=read('curation.json'),baseline=read('preserved-baseline.json'),holes=read('new-holes.json'),bank=read('fixed-word-associations.json'),pool=read('pool.json'),review=read('review.json');
+// Deployment paths must survive moving the checkout to a different machine.
+const pointer=JSON.parse(fs.readFileSync('reports/hole-certification/current.json'));
+assert.equal(pointer.certificationRoot,D+'audits');assert.equal(pointer.entryRoot,D+'audits');assert.equal(pointer.scopeOverlay,D+'pair-scope-overlay.json');
+const scopeOverlay=JSON.parse(fs.readFileSync(pointer.scopeOverlay));
+for(const row of Object.values(scopeOverlay.files)){assert(!path.isAbsolute(row.baseline),'Repository-relative frozen scope baseline');assert(fs.existsSync(row.baseline));}
 execFileSync('python3',[D+'nominate.py','--verify']);
 assert.equal(sha(fs.readFileSync('LEVEL_DESIGN.md')),pool.designSha256);
 assert.equal(sha(fs.readFileSync(D+'design-brief.md')),pool.designSha256);

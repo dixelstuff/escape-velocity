@@ -12,5 +12,11 @@
   "directAlbatrosses": 0,
   "previewContexts": 3,
   "realPlayerStorageUsed": false,
-  "scope": "24 promotions/top300; six withdrawals; new30 append625\u2013654; exact frozen v8 runtime/model/data/scoring preserved."
+  "scope": "24 promotions/top300; six withdrawals; new30 append625\u2013654; exact frozen v8 runtime/model/data/scoring preserved.",
+  "portabilityFix": {
+    "newCollectionRegressionRerun": "passed",
+    "relocatedCheckoutGate": "passed",
+    "absolutePathNegativeControl": "failed as expected",
+    "staticAndCertificateBytesUnchanged": true
+  }
 }

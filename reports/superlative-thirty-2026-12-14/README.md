@@ -81,3 +81,5 @@ publication, separately from this prepublication evidence.
 The supplied play export is consolidated privately in `data/play-exports/`.
 The prior review is at `../familiar-forward-thirty-2026-12-13/play-review-2026-12-14/`.
 Its comments/routes are assessment evidence, not additional generation instructions.
+
+The first Pages attempt (run49278493071) stopped before deployment because the certification pointer/scope overlay contained an absolute local checkout path. References are now repository-relative, and the collection regression enforces this. The complete new30 regression passed again. A separate relocated-checkout proof passed while the original checkout path was absent; restoring the original absolute-path defect failed with ENOENT as expected. No static, rule, data, certificate or design bytes changed for this repair. See `portability-verification.json`. All205 local checks had passed before the path repair; the changed collection check and release gate were then rerun successfully.

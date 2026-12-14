@@ -1,6 +1,6 @@
 from pathlib import Path
 import json,hashlib,subprocess
-D=Path(__file__).parent;sha=lambda b:hashlib.sha256(b).hexdigest();R=Path('reports/gp-pair-data-release-2026-12-13');scope=json.loads((R/'scope-check.json').read_text());expected={r['path']:r['sha256'] for r in scope['files']};expected.update(scope['protected_files'])
+D=Path(__file__).resolve().parent.relative_to(Path.cwd());sha=lambda b:hashlib.sha256(b).hexdigest();R=Path('reports/gp-pair-data-release-2026-12-13');scope=json.loads((R/'scope-check.json').read_text());expected={r['path']:r['sha256'] for r in scope['files']};expected.update(scope['protected_files'])
 cache={'static/admin-hole-order.mjs','static/app.js','static/daily-game.mjs','static/daily-ui.mjs','static/hybrid-arrival-collection.mjs','static/reset-personal-play.mjs','static/index.html'};selection={'static/public-manifest.mjs','static/daily-manifest.mjs','static/hole-selection-policy.mjs'};files={}
 for path,h in expected.items():
  current=Path(path).read_bytes()

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "originalCheckoutTemporarilyAbsent": true,
+  "sameCertificatesAndRuntimeBytes": true,
+  "rows": [
+    {
+      "case": "relocated-checkout-with-repository-relative-paths",
+      "exitCode": 0,
+      "seconds": 0.63
+    },
+    {
+      "case": "original-absolute-path-negative-control",
+      "exitCode": 1,
+      "missingOriginalCheckout": true,
+      "expectedFailure": true
+    }
+  ]
+}
