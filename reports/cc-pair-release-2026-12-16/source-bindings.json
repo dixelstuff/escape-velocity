@@ -1,0 +1,87 @@
+{
+  "baseline": "b32e0f442e0dc3d30f6af0761fbee394392989e8",
+  "files": {
+    "master.json": {
+      "projection_sha256": "0368fbb879e60fae513b0cc21d6aa47fa17f0ea66fd48710bcb7d98c1cea72ed"
+    },
+    "research.json": {
+      "projection_sha256": "0f72e8fa6eb59ab0433ed7028dc81eb2f8573d9081fb3a30ced23cb485a10841"
+    },
+    "locks.json": {
+      "projection_sha256": "33e7d0294aa330de9eee4457a572d961560445eaff5b8fc2d64cb7f9a783ef60"
+    },
+    "holds.json": {
+      "projection_sha256": "ec5731e87473ca071edea8923e48b52ddea8aee50d3c9d254ce7509bdbb1773d"
+    },
+    "membership-exclusions.json": {
+      "projection_sha256": "56363a7a1f0e6d0ac4fa85c42249f72f10e9b22a7f3cab1911a9089f8caa23f9"
+    },
+    "published-catalogue.json": {
+      "projection_sha256": "93e330a3a756c07029bbd4f1d53706c6f7ceff7007bd19827b068a18873229e2"
+    }
+  },
+  "master": {
+    "version": "master-pair-catalogue-pointer-v1",
+    "path": "reports/cc-full-owner-approval-2026-12-16/master/catalogue.json",
+    "sha256": "b74560d542232a3750e6ae79a083ca086a0fb9020b251217d8bcdfd7a9eefc0d",
+    "manifest": "reports/cc-full-owner-approval-2026-12-16/master/manifest.json",
+    "manifest_sha256": "4b6dd589432784d9a5c4d0c1ceb2fb49ed944a6b3708bf47892316c5ee8117f2",
+    "grading_backlog": "reports/cc-full-owner-approval-2026-12-16/master/grading-backlog.json",
+    "status": "offline_not_live"
+  },
+  "research": {
+    "version": "current-reviewed-pair-catalogue-v1",
+    "path": "reports/cc-full-owner-approval-2026-12-16/catalogue-update.json",
+    "sha256": "195bddac05403d5943d7725402dcbbdffec0a65bc8fdac6d5670d80ca87a3f97",
+    "reviewed_pairs": 8816,
+    "published_pairs": 6772,
+    "published_positive_pairs": 5209,
+    "reason": "264 explicit owner-approved fresh assessments;all prior decisions and actual live state preserved.",
+    "published_release_path": "reports/graded-pairs-app-update-2026-12-11/catalogue.json",
+    "published_score_version": "combined-swow-monotone-target-norm-v6",
+    "published_commit": "b03e97af0449dd6a9fd3d936ba1cb08116570723",
+    "published_catalogue_sha256": "8c1a157c92f0713fdab8361d24e7184b057d1ac92a89d148f73fb10e1f139257",
+    "published_release_sha256": "54ec5d4efcbf9efe869af58bfda5be99182feba8ba8d744b46709323e7613e61",
+    "research_reason_before_publication": "Andrew explicitly demoted the remaining seventeen high-grade BP06–BP09 review cases to3 and permanently locked them; prior fourteen keeps preserved. Six already-lower-grade cases remain pending. No live release.",
+    "published_at": "2026-12-11T00:43:23Z",
+    "research_reason_before_this_publication": "Andrew resolved all52 BP52–BP56 cases:48 locked grades and4 permanent membership exclusions;older holds including BLINK–AWAY3 preserved;original grades/evidence retained,no live release."
+  },
+  "adjudication_sources": {
+    "cc01-user-recognition-exclusions-2026-12-15": {
+      "adjudications_sha256": "1be17e3b203e28868b0e8a48c6b1463e3635923851f116522e5af10472f22ca8",
+      "verification_sha256": "14799836901b9ac3b8e901dc83bffacd6301151793fac5dd1bd50232ce7bbd57"
+    },
+    "cc01-02-user-adjudications-2026-12-15": {
+      "adjudications_sha256": "52bd6af769dfb1d7ad8c75e326f5f122118e5b452669685e442297831c68f6e1",
+      "verification_sha256": "df037f7823278c02115a8c5894e6ad62607a1857b95dcb10e8c7bef3cb7a477b"
+    },
+    "cc01-03-control-adjudications-2026-12-15": {
+      "adjudications_sha256": "76c8fcdd05fe7b2c393264039cd11186c04211def47ba4f0d19b9fb82b0b11f3",
+      "verification_sha256": "d567a1d6482fb941bb55c9d89e1d0726fe87cbf72ea6a6c01dc876a7008948c5"
+    },
+    "cc-recognition-controls-user-adjudications-2026-12-16": {
+      "adjudications_sha256": "a2e471509f1f96ac591200b665788d1a4db54b1c3d6321256b103dfce0b6c6d5",
+      "verification_sha256": "b00b2335b85f072c61dc9b50030396656e0930372aa9ceaf6200189f62fb4f66"
+    },
+    "cc07-user-adjudications-2026-12-16": {
+      "adjudications_sha256": "0844d870473f0fcc2e489577531f249b09f3509a26ab8f13af66ad391af06e59",
+      "verification_sha256": "576b87450a745b17e1a7505178546dfd4bad01e3e48fdc4ac5fa23cca6e47d7c"
+    },
+    "cc08-user-adjudications-2026-12-16": {
+      "adjudications_sha256": "3d90fb2d56b82aaa1c5817dcf8605e272a6fc0384e1b8e5ba745954cef0186f5",
+      "verification_sha256": "6293e98e9a03f141a4b2c3e0b4745ec6b590e9eff5490ebec2a104ec55c289e0"
+    }
+  },
+  "owner_only": true,
+  "full_owner_approval": {
+    "adjudications_sha256": "48aa3f415ff8dbfeb13e66498e1a1b704206feae347f580a3ab34ab228b68cbc",
+    "verification_sha256": "1b4faf1467a61fc905f885f3a5a653a2478464f2a51481564aafa9b44d0781c4",
+    "scope": "All CC01–CC08 approved work; prior264 explicitly approved, no other controls or ungraded additions."
+  },
+  "canonical_release_manifest": {
+    "path": "reports/cc-full-owner-approval-2026-12-16/release/manifest.json",
+    "sha256": "8ce5341899eb86f9f543dab0023b2e1ece8a898a8d4b2da05c91dfc45c0acaa0",
+    "owner_decisions_sha256": "749f6e574681cbbe8ca356241bfbee71b66c9c76de70aabc63e5694789e82b6f",
+    "identities": 361
+  }
+}

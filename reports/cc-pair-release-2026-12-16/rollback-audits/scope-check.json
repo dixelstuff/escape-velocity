@@ -1,0 +1,2532 @@
+{
+  "baseline": "b32e0f442e0dc3d30f6af0761fbee394392989e8",
+  "passed": true,
+  "workflow_holes_ui_style_model_vocabulary_unchanged": true,
+  "prior_live_tables_immutable": true,
+  "protected_files": {
+    ".github/workflows/pages.yml": "5cadf5dc6e7f50a90dabe0f25ea06c4a76ad50c221f0f0bbfeb490a068f4fd69",
+    "static/public-manifest.mjs": "a7d12a4cbde20eb9e366321a0a690097e1f3dcc47d72e4509a32a8ba4bc94af6",
+    "static/daily-manifest.mjs": "3de7a5c2bc2fe034d273d1e7cb13d17294f6f0249050923b85acbb8a488dd0b3",
+    "static/hole-selection-policy.mjs": "93495934c5481bc4d6c60c7e33b93e456f07e7c25532f8b3d073b0e2a4d98526",
+    "static/style.css": "c72f21e864e3187563609d22adc3b56a0fb9ebdc58b2c493133c3191c73fbf66",
+    "static/combined-cleverness/model.json": "147cf9de1c4fdbf27ef2a84d21f07d221d085a241a344f6fb3687f7e0086830e",
+    "static/model/config.json": "ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628",
+    "static/vocabulary-release.mjs": "6bbfc612fd6ec7dbe81769188ce051146ed195f2a9e4aa0f5927f1ada3f07e4e"
+  },
+  "files": [
+    {
+      "path": "static/active-cleverness.mjs",
+      "kind": "cache import only",
+      "sha256": "8588ddf2be5936611192fa157d0e940aea4a6512bcbad1dfd766c3430eb46874",
+      "baseline_sha256": "b3892321c28248fa890d68482e087a76b8f24afda729e28be2d0745f600a7772"
+    },
+    {
+      "path": "static/admin-hole-order.mjs",
+      "kind": "cache import only",
+      "sha256": "3baf17adcc9c52fe3b2635842c6c8dd8f2754e328456a5be6261053ec3ca0eb7",
+      "baseline_sha256": "4e0c09fc35c842ffd0222086dd1f81893a462141a1e4b662e0bfbf500259c04c"
+    },
+    {
+      "path": "static/app.js",
+      "kind": "cache import only",
+      "sha256": "fc28438a3ed3b8e783cbf22fafc96b6b05cdeddc999f9e0a57cdf281a2776639",
+      "baseline_sha256": "0fc5f294350fa18d97903dcf6b4818e968667733b6506c36b7df1337dfdc2cca"
+    },
+    {
+      "path": "static/arrival-pairs.mjs",
+      "kind": "pair data/version readers",
+      "sha256": "468e95b64bdbed26afbca0b844026afc2def220adb8d4d8f4e45b7c7556ab119",
+      "baseline_sha256": "988c479769e779cbb089cdeb41d993b0ec3e54bd5d66c9ac8a6b52e4b1d482cd"
+    },
+    {
+      "path": "static/assessment-worker.mjs",
+      "kind": "cache import only",
+      "sha256": "30bef464baa43b688f3a7f186bcf1de229628a24ff3728cf181d7dcbc97fa86a",
+      "baseline_sha256": "b2e91a2f58d3aec8adb3f76d310d963bae7d4b08dd284aed43e297c1ae1c2301"
+    },
+    {
+      "path": "static/assessment.mjs",
+      "kind": "cache import only",
+      "sha256": "f303dfdfa1a85c8caecdb6208d08863daec909c784c61a3d995629492d893698",
+      "baseline_sha256": "399475ccef22c19d53d314edec7e232045981f009e731a02e5842653d396b6b0"
+    },
+    {
+      "path": "static/association-core.mjs",
+      "kind": "cache import only",
+      "sha256": "3edf95050ad504121adc2c8f7847991a3a0fa3c8ec0e844e42c223763252f144",
+      "baseline_sha256": "b38b81b93b04cb5120a8c271b6df1f6000e91d9bdbc5ca1d5cb343f44af9bc7e"
+    },
+    {
+      "path": "static/association-key.mjs",
+      "kind": "cache import only",
+      "sha256": "341eee19dad773a6c3082cfb4d2e87b4c2572a4995478b36b0fcfdfd6a754511",
+      "baseline_sha256": "5db9732a8fadfa5ec3d1aa328808c72ccf70719f7c7947704ea7410120007158"
+    },
+    {
+      "path": "static/association-panel.mjs",
+      "kind": "cache import only",
+      "sha256": "244d12b8d70c25186fc1f3d53591191e82d48616c181fef5089bb74bae3234e4",
+      "baseline_sha256": "1bbab09507fbf340543f56c47e37719e1bd7aa2296592b639968af3f63314160"
+    },
+    {
+      "path": "static/association.mjs",
+      "kind": "cache import only",
+      "sha256": "e120cb3ff38b39a9ad89e77806233494ee696ce21d2af224a48415526e4e56a2",
+      "baseline_sha256": "69b2eb60e1b6ec5f5c7c8476c92a48d4f2c0f6281827d09e6554a3cb0997dc57"
+    },
+    {
+      "path": "static/best-route-card.mjs",
+      "kind": "cache import only",
+      "sha256": "5df96b18f7830e8beace39514a032de73b487b974fb3c4d85d0fae58ddc7eae3",
+      "baseline_sha256": "e6bf39305dea8d7424d613b9016deeb706b188fa46da9bb51695370cca3bd679"
+    },
+    {
+      "path": "static/best-route-selection.mjs",
+      "kind": "cache import only",
+      "sha256": "c21da52ccaef42d895ed6f0639beb7d4e6488f1928736a20dc34d978dfa4b094",
+      "baseline_sha256": "5836749571a1494b542f4c2b9f86bc57514146bf951b2c91e4a12b8eed94b09a"
+    },
+    {
+      "path": "static/cleverness-key.mjs",
+      "kind": "cache import only",
+      "sha256": "4ed2706bcabcedd8ad7ecaf29aa45cde7a3b7b21597c0d48fff3d606b1ef4dba",
+      "baseline_sha256": "05a070b8b26bf5c0093072244c6e25857c9fb3f74ce9ac08c7c50e841f9d7a71"
+    },
+    {
+      "path": "static/cleverness-live-score.mjs",
+      "kind": "cache import only",
+      "sha256": "1a8e28b6bdb684d917da3480bd2934d17e749a1a71dd17c239477f95768d21dd",
+      "baseline_sha256": "9b991c1019133922a287792a1d61243c42338c9548321c79d5cc4d2e35d489bb"
+    },
+    {
+      "path": "static/cleverness-panel.mjs",
+      "kind": "cache import only",
+      "sha256": "0635f00971bc1ae1dded64c75a186e8f72fcfd690cefb7db30c9ec69476be8fd",
+      "baseline_sha256": "3aa605b5ecbc9315d4054ea43cc5312ef0422c761577d66f700bec4c983ae92c"
+    },
+    {
+      "path": "static/cleverness-playtest-panel.mjs",
+      "kind": "cache import only",
+      "sha256": "fa7e93ff29829640a10d6c460f175e84823607bcba4beeffac49a3487a80e178",
+      "baseline_sha256": "daebbdab3545ecf9408acc8bf7528c30db2ca1a77e63486dcf40c79986a9d42f"
+    },
+    {
+      "path": "static/cleverness-storage-upgrade.mjs",
+      "kind": "cache import only",
+      "sha256": "ab5dd6cf37a849395a5a3f13e9f82da4691e5e7c14abef00a63abc20579783b6",
+      "baseline_sha256": "f1eebabc0133184c2a8bb5746763a58dc2a3677beeedf1d003944173a9c2ddd0"
+    },
+    {
+      "path": "static/cleverness-v4-key.mjs",
+      "kind": "cache import only",
+      "sha256": "c328033a398a94e72af472f1020f8515a62253e4c0dce14b456954c7c3bb429d",
+      "baseline_sha256": "48b881038fc39e35bf154ac6b41a79f85f044a6ed8fed27630ee297d728c6816"
+    },
+    {
+      "path": "static/cleverness-v4-panel.mjs",
+      "kind": "cache import only",
+      "sha256": "18f958defa7645f4527cc2e2f9aa1f42cd722b0e9140bb9804f9a08a20234219",
+      "baseline_sha256": "368a5b3e1186311301ebb605f6fb5f9d486f3f0f2356f82615884f4d28811200"
+    },
+    {
+      "path": "static/cleverness-v4.mjs",
+      "kind": "cache import only",
+      "sha256": "6bc3718e415a6ac0177ab11b47b76c240b846a6dcbc697d952b6b2c9f1854ce4",
+      "baseline_sha256": "b0a1732ccf02ec0a6b593a8b850229c417baeca373fe9cfbdcd078d72a6779b7"
+    },
+    {
+      "path": "static/cleverness-v5-key.mjs",
+      "kind": "cache import only",
+      "sha256": "ec2f27785896a20eecae34770ee7bd588c4dd32bb50409cda233499c12b9b968",
+      "baseline_sha256": "a8008c46f9f168fe1c4d1bc56b4ac31ad3f33367b07d45e82e97607ed7cbbc72"
+    },
+    {
+      "path": "static/cleverness-v5-panel.mjs",
+      "kind": "cache import only",
+      "sha256": "86d183877ccee2f507174d7067582fa1c8bf3822f348e2c196f395a57f09dbfa",
+      "baseline_sha256": "e8c7b0b719569c19689c80d995bf2e66c8b2e8b1bb1260f8dffdb13b6ce2d725"
+    },
+    {
+      "path": "static/cleverness-v5.mjs",
+      "kind": "cache import only",
+      "sha256": "3d2411c5b9e2a4bfc579399c9e56f68dddc706bb82f79b856ac694351df5bb63",
+      "baseline_sha256": "59a078184c67c1146122d057323382b2d4d0ad0a1a44598228cd3f72c034471a"
+    },
+    {
+      "path": "static/cleverness.mjs",
+      "kind": "cache import only",
+      "sha256": "5b87c5b71a268032b7dbc093f04429a302589f2921b12cbd314bd43d004f5a74",
+      "baseline_sha256": "0365c5273d1ccdc56e619b87b8c4d92f643710cf4f83ed317b1f1fa65276cab2"
+    },
+    {
+      "path": "static/combined-cleverness/candidate.mjs",
+      "kind": "cache import only",
+      "sha256": "f4515f336bcaeeeeacad8168f5b2ac43de0b4dad2a02c5c426e49ace3b899e56",
+      "baseline_sha256": "fca0c1b12fc285ccc36be6a96a194b4030f20349434f41eacd3899b9be946099"
+    },
+    {
+      "path": "static/combined-cleverness/index.mjs",
+      "kind": "cache import only",
+      "sha256": "5427838331face8f50c32c338b2766e1d54d63f2a2c5ea86b341485ad0815d95",
+      "baseline_sha256": "399f58ebd4f39f313870a35e7c4c4cba4c41847dac3a2060c7199b4665a57dec"
+    },
+    {
+      "path": "static/combined-cleverness/scorer/cleverness-live-score.mjs",
+      "kind": "cache import only",
+      "sha256": "6f8c80742eaf44c2e15c0d5990b961980bff079b10357e4a39a45c18e6a03f1b",
+      "baseline_sha256": "0607d56020174721802dd33d6fbc463c2c968816bf2fdcd89b83a68732dcc3d0"
+    },
+    {
+      "path": "static/combined-cleverness/scorer/dogleg-continuation.mjs",
+      "kind": "cache import only",
+      "sha256": "8d73db9a1793d135746026944527f81f1f0777434c20684fb8afa614bed65bb4",
+      "baseline_sha256": "9e930e7d8d9519194d8f3bf9c2267380ff519d38b29d74e44f6ca6c2fc4c06d2"
+    },
+    {
+      "path": "static/combined-cleverness/scorer/dogleg-strategy-bonus.mjs",
+      "kind": "cache import only",
+      "sha256": "5c4b681c9e5a2c2597e88c30e3a81a286c3c78bb6815a26ffa87a10e3e6af1bb",
+      "baseline_sha256": "27dddaae85601b1b3de18bbc9705ec0072ae357042d893111855cf57dba67302"
+    },
+    {
+      "path": "static/combined-cleverness/scorer/incoming-dogleg-credit.mjs",
+      "kind": "cache import only",
+      "sha256": "df56a8fd8da72c99af2bc665a36fa0df7bd7c1cd9b37d8df03d8e9168177c48b",
+      "baseline_sha256": "9208005fdcd2229cbb110566b97ecb4b673529b6a03b0d6e71b5d0de803aa33f"
+    },
+    {
+      "path": "static/combined-cleverness/scorer/vector-cleverness/index.mjs",
+      "kind": "cache import only",
+      "sha256": "62a0ee184ce33da557c16a31377b8fa6049a097952d576003a36ba166ad40787",
+      "baseline_sha256": "23ff47e954be8e62aabf437b025d3f2af1b8c62c2c16b2f25a53c63724064b5a"
+    },
+    {
+      "path": "static/contact-adjustments.mjs",
+      "kind": "pair data/version readers",
+      "sha256": "637a015465b1dda2bf3f042fcd0400fd4a4982ae9fdc6f3ba5e864aebfbbc0e6",
+      "baseline_sha256": "59c5bc712d2e7a8c2c12c8fc491ab8d4d48f0c4f04185e997f6c162ad2321136"
+    },
+    {
+      "path": "static/current-cleverness.mjs",
+      "kind": "cache import only",
+      "sha256": "7254971e344768a06000fe0ea87d16b3ca1adb98411ab921237b847f5d7fd050",
+      "baseline_sha256": "5b0b67829b8631eacedff18bdde30b6e99219bd7677a76739e6711a69b0ed81a"
+    },
+    {
+      "path": "static/daily-cleverness-panel.mjs",
+      "kind": "cache import only",
+      "sha256": "8677604120c75e25f1b0b45dc23db0ed70836309fc5673cdc53ff390178a7c1c",
+      "baseline_sha256": "79f288d0c43846ec4395e9b961a5a8617b42dae0d49f4808a91964f841837069"
+    },
+    {
+      "path": "static/daily-game.mjs",
+      "kind": "cache import only",
+      "sha256": "4d410e0c109d3569c88eadc9da1d99795b605f5c9b8c744657d7ce795b2d56a4",
+      "baseline_sha256": "200ebe89e3dadae5f7a8c39427034b716f7315af64690c5b01c4fc2f42c01111"
+    },
+    {
+      "path": "static/daily-ui.mjs",
+      "kind": "cache import only",
+      "sha256": "8337212f00e4f7ea1fa09b4504c7251f8d2f3368da32d0c16f9d317cb2abc801",
+      "baseline_sha256": "d6de3113ac04bf35b93ee2bd9808ebaaf5629b933734a010f6f4c5ddd69efea7"
+    },
+    {
+      "path": "static/dogleg-continuation.mjs",
+      "kind": "cache import only",
+      "sha256": "44ea2288608ab9ceb94303ebdc113d535ac601cb245c0d44811f56d3ab310190",
+      "baseline_sha256": "822e7af704ade725e5092052392e4d14aa6534fee03b047d322a0f24c3cd7ae9"
+    },
+    {
+      "path": "static/dogleg-entry-data.mjs",
+      "kind": "pair data/version readers",
+      "sha256": "f3427660af35b19185a2cfdd9a78d5a08789d5aefbd1eb70dbf05e66cbc6b914",
+      "baseline_sha256": "b5eed2b1e594e68f2eb9f9880526f54d9f13ddd4bc77d3b5f9dcc94c4efe57e6"
+    },
+    {
+      "path": "static/dogleg-entry.mjs",
+      "kind": "pair data/version readers",
+      "sha256": "5b310b7d6256704f05fd97e16d1361f1fd6ad4b198305bdd7d587047b798f837",
+      "baseline_sha256": "172d9ed622845db82c8fc99b24f8ae665838b987f2d173c0bc505033ff8419ec"
+    },
+    {
+      "path": "static/dogleg-strategy-bonus.mjs",
+      "kind": "cache import only",
+      "sha256": "37669240f43b3c7293c05ba3108e7ba8872f65d53fa35e448c7e06695a4047f0",
+      "baseline_sha256": "4bdf061f80be7b1648aa17b7eb12e7131e2b3f210980d1dd15465766873674cd"
+    },
+    {
+      "path": "static/engine.mjs",
+      "kind": "cache import only",
+      "sha256": "2a947cf47331b1c89d6225cb6a295d205aff4be00da9b91466d58d62a4282428",
+      "baseline_sha256": "fbbc8ec09d9987d9ae9c482e7930265c426fe2d29ad37a0103b0bea88bbf5932"
+    },
+    {
+      "path": "static/finishing-role.mjs",
+      "kind": "cache import only",
+      "sha256": "c2567df0c4c2b61afa7f7dc7a01ab0489af82fab4f45a356faa9f02f86612fb5",
+      "baseline_sha256": "926c3b99707c012584e7ec08104ece2521f048c4559ac356b1b6baf7401158ee"
+    },
+    {
+      "path": "static/flag-contact-curve.mjs",
+      "kind": "cache import only",
+      "sha256": "f1170c2fa0fbcf5efb8b93476fc90d5ba4ca1a066b8c727cfd227d48ecafe88c",
+      "baseline_sha256": "79f8086c2d606c9a7d43842d75b335140e46047eb7e2e8b7fb596a04cf111703"
+    },
+    {
+      "path": "static/flight-log.mjs",
+      "kind": "cache import only",
+      "sha256": "b902196cc9acf2ef74a1e103e4bd792e2bfb85d90e50ad8c6a43059a7f631cf8",
+      "baseline_sha256": "cf3fb802e7f0cea6f8a91aef8ec75f13f1c958eabe6d511fd5f6ad4bcb575b76"
+    },
+    {
+      "path": "static/hybrid-arrival-collection.mjs",
+      "kind": "cache import only",
+      "sha256": "cd3b2315037742f77a55b6c952a2b0b5b572c50d4f3ce4944a1fb58b85fe9da0",
+      "baseline_sha256": "69ed6a983ec52fa1c5032ee548ecab77bff630952b8643bebded4437ef34136e"
+    },
+    {
+      "path": "static/hybrid-arrival-evaluator.mjs",
+      "kind": "cache import only",
+      "sha256": "6fda04074380ed7ff1d209c3c805653a771e4cf1f5be15d564ca92034c077a28",
+      "baseline_sha256": "38202e260648d22154f87a9e57ce8e28f405de26d4ee2c0a557a7fc35900ec21"
+    },
+    {
+      "path": "static/hybrid-arrival-migration.mjs",
+      "kind": "cache import only",
+      "sha256": "4dc7b2239af3672035d41718cccb595706f175aef8796a48f024bd04c2175a8e",
+      "baseline_sha256": "abbfc184187800837bebab72023539df1ac13d4dd6cee4582dcf69e098f52214"
+    },
+    {
+      "path": "static/hybrid-arrival-policy.mjs",
+      "kind": "pair data/version readers",
+      "sha256": "6f559a66a857307d852a99b5a7d5c8312d6f690d80512b70a9334de188bdb99d",
+      "baseline_sha256": "6ac46a64ac7c8b099d44baf3ff58b7fc09076f17a629d26901e1751502cb96fd"
+    },
+    {
+      "path": "static/incoming-dogleg-credit.mjs",
+      "kind": "cache import only",
+      "sha256": "df56a8fd8da72c99af2bc665a36fa0df7bd7c1cd9b37d8df03d8e9168177c48b",
+      "baseline_sha256": "9208005fdcd2229cbb110566b97ecb4b673529b6a03b0d6e71b5d0de803aa33f"
+    },
+    {
+      "path": "static/index.html",
+      "kind": "cache import only",
+      "sha256": "c5ad6064a851ed6de011edd53edfc025a859308c541b13048722c86a0e27b26c",
+      "baseline_sha256": "8ef0c5db5e8817ddcf3eb84c7d62204092d02f62a034a69c1a42e580d0f68686"
+    },
+    {
+      "path": "static/new-best-finish.mjs",
+      "kind": "cache import only",
+      "sha256": "78290f046f82472fd3835fa97901022e9926e92b119725eb8ade3f7c28f79308",
+      "baseline_sha256": "c4a12f403d02b9434a758a26e6686e13c8fd018aa0832ea70b48fb564f37a9e1"
+    },
+    {
+      "path": "static/play-archive.mjs",
+      "kind": "cache import only",
+      "sha256": "9aa06110de25e29c16ad68b071190f8793d69f45f701edf2d23b1a68538d95cc",
+      "baseline_sha256": "abefdf4cf4811337101f03dda8bfbbceeb052f0c6a87b208551a2e984fc43ba2"
+    },
+    {
+      "path": "static/play-record-merge.mjs",
+      "kind": "cache import only",
+      "sha256": "df0c98055442a72c2b8fb9f034397ecc2ecf81a5fd1d1f99f16205989f5f46a8",
+      "baseline_sha256": "2b2ebf263c52cf2fc5c5b6a70c6f8e9f26cbb9117a3dd5ede7caae9ea61d2c37"
+    },
+    {
+      "path": "static/reset-personal-play.mjs",
+      "kind": "cache import only",
+      "sha256": "0729f87b2553c335ff5fba8676e42da54f401f8b81cf315fbc4842aa406dc040",
+      "baseline_sha256": "a11fdc9d1c54bdd55a3fb0c99bc6067a4e88fe96fdcef72e5a37bc6702a3fab8"
+    },
+    {
+      "path": "static/route-review.mjs",
+      "kind": "cache import only",
+      "sha256": "7308802f1165694a0eddbbebc23770ad1a06b968fb5e54a65e2f402589b039f8",
+      "baseline_sha256": "6b2caf7504e7df0baae52005140ad6ab82da0706bfe445c222ca3153c2068f05"
+    },
+    {
+      "path": "static/semantic-analysis.mjs",
+      "kind": "cache import only",
+      "sha256": "2b7b11eb60c934d5c1c41be38b8877354040c2a26d406343cfa1d5025fa1099f",
+      "baseline_sha256": "363d83c89bffeb98a0c21472bdb540bf316242e08a3a2114fed092d1d1aa5f31"
+    },
+    {
+      "path": "static/semantic-panel.mjs",
+      "kind": "cache import only",
+      "sha256": "11f862fe642d5aa0319e89b5fa508aa58fd54d29617a5110bcd5697cdf983d78",
+      "baseline_sha256": "30d12e74cdd66dda3e8b4d356efcb8176adcc8fbe7633088ccd540c301e6b4cc"
+    },
+    {
+      "path": "static/short-leg-recovery.mjs",
+      "kind": "cache import only",
+      "sha256": "1f65cad7d57cb1cdc428d691808430f1c0f49dcfd5c6dfe11bca6236ca4ef7f3",
+      "baseline_sha256": "66419e44dd04fa0b70f2f40d66c057bc773732bd65755f6b7929a6fe7d1ab2fd"
+    },
+    {
+      "path": "static/simulation-panel.mjs",
+      "kind": "cache import only",
+      "sha256": "c12e46fbd06e36b239f5aec6a7cdbc4a59c11f9ece8cc17a1f984aec85b3e179",
+      "baseline_sha256": "43868b79684592af7e2f7695fd8e7563f223abff0584b5d76bf6a8f440074da6"
+    },
+    {
+      "path": "static/skill.mjs",
+      "kind": "cache import only",
+      "sha256": "00d772278313f317f1f629647a0f6db1f897131d77a865ea5b69faa6f42402f6",
+      "baseline_sha256": "bff94170c969d90dcd87e283a76b205a6b3055e5e7debbcdb59be58fbff73df3"
+    },
+    {
+      "path": "static/unified-pair-data.mjs",
+      "kind": "pair data/version readers",
+      "sha256": "75b8c7fd079421e8875961b3bc5c45813a5c1368ba93398f96be465d0eb380a3",
+      "baseline_sha256": "f9e59ad7957946c4da6f342fd3889d6838892ac7bf7a06b955647102349b7a21"
+    },
+    {
+      "path": "static/unified-pairs.mjs",
+      "kind": "pair data/version readers",
+      "sha256": "16b9e232a400749ebda3ae8731986eb783f178380a66a01f03f269b819a1cf48",
+      "baseline_sha256": "46c9e88f9ccb91c33c8b6313268c829500e42a36632b133b316c558ddd7ed1fe"
+    },
+    {
+      "path": "static/vector-cleverness/association-core.mjs",
+      "kind": "cache import only",
+      "sha256": "be676b53cc39d2ef7a9503cf1bb84b0b7bd039a10dd8b5b23d4934916cacad34",
+      "baseline_sha256": "925204c5f985be075200617e56b84993f5b48bfe9f728650cdae85c2e35eafff"
+    },
+    {
+      "path": "static/vector-cleverness/cleverness-v4.mjs",
+      "kind": "cache import only",
+      "sha256": "a22cc46cc05740a48d65c4d1956c542cdfee7da8d3baa39572470d3621182b70",
+      "baseline_sha256": "a7686a1b7f30db0de1cb0f9af4cbc83aa241e36193dc5512bc8d8d61c7c5249d"
+    },
+    {
+      "path": "static/vector-cleverness/cleverness-v5.mjs",
+      "kind": "cache import only",
+      "sha256": "4c01737b252f1dc812f6e2dec3e26c87a4adb178f3ff31424f69e42024a62a38",
+      "baseline_sha256": "7d2496651cc46e93b657e2cd5dc824ca658316793e937da2d4e1e0988a1ac9b6"
+    },
+    {
+      "path": "static/vector-cleverness/cleverness.mjs",
+      "kind": "cache import only",
+      "sha256": "9566c65dd02597edec75e9ec2f746828acd786d335930d2241b4c72e2fa862ba",
+      "baseline_sha256": "cac5075a18e7c1d5b206dee3fff9546c8eecaa93286711ba79eb738ce05edf86"
+    },
+    {
+      "path": "static/vector-cleverness/evidence.mjs",
+      "kind": "cache import only",
+      "sha256": "143ffadb1c85d6e02f50f48771fc6fcd1cbd7970eeb4583b01fb6e42a2ce14d0",
+      "baseline_sha256": "71c2665ef9531382a1c0d750a376fe44d8dbcf58c90c7212e93f04272a468ed3"
+    },
+    {
+      "path": "static/vector-cleverness/index.mjs",
+      "kind": "cache import only",
+      "sha256": "883cfeacf7153c7b58a6ea57dbc0043c61f5e8f11ea43fa6e5ab4b89dbb896fa",
+      "baseline_sha256": "638c7c6ef7f54f8a6624fa7427ca9567dbe56a8f3167a0dad927b19d5df96981"
+    },
+    {
+      "path": "static/waypoint-assessment.mjs",
+      "kind": "cache import only",
+      "sha256": "d354210ab92c24fcfd87e6287429b80c1f2d9eb1d8b1be2106e2a3518ba2a00b",
+      "baseline_sha256": "e252d4bac9ec5e8cca5d0cd364ad5f06846395798611553cec588bdf2a57ff87"
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-001-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "20b1dd789aa3a7f6ca88ff7ce04597e44ce92d9704d5b5686fde39071c5dd96a",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-001-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5333e29ccb9a2247a8f7ad3b1fdeab5411eaa071adef50056d08e08ad3b8a42e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-004-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4a6cd4d14b2e2473f9a0db5f7dec021a717b27f0a9056a745d8240afcf9a6259",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-004-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "011ff6f5977357f80525c841171b4bdd11397b9165472cfd71fc6c187c7a0ba3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-006-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5b8695185efb0c1a3168eb2447608503568f86dc87a4c78cf240383d0dc54034",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-006-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "69491470ad5a75e84e74c7b968d299997b7cd350383029543141204394411236",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-009-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5850d712b65d3fe8c5eac8cd1a50036a51c135e1ce5352832089d27f480efe51",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-009-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f01121f9df9177422d8a1424c884219447f3cb4e8b531ccf056baea0a1f0cfc6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-010-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d467451715e6f8a75d0ddffa3485117e37c756057a2f83fe48ce16610e619bae",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-010-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "9d4b729d46801803531fb438a7e69132a5f1761b1e1edc80025351095b41d3d6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-012-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "7b73408cf9875e3d3506c3d3edb11ab4b9e4108cca367bc4a22bc6e330035515",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-012-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "58b551b7c6d60baeab40b9e0bbc9b4c2e18e943f88aaf181af3806fb89d705e3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-013-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a58efc80d99eb912769c7220bd5196e55aa1e7129d080d8d7524b7bf9d921f86",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-013-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "6d01c23183d8ee8ddde3e33abca57774718d0d39077846f637fdf916ba118e8e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-014-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "fede067d59b7b1f6c0bf51be5e7f00484ed7a61bbf26730ab8e53bfa8ea2c1b6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-014-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e88979648cfde9b1006e742764ac9a149cffcc02abcf376e968ae48cbbf64ba5",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-018-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "cc41916e73d421925e358938ef5a933510def0ec2dfe48fd7b2e9b602f7a515e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-018-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a943130cdd65a3c05376051b88092c18d7e05f0e7ef0125558628159944efdee",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-020-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "36c405b8e6ad56980adc268f476dc37546357b3da2b1bb871e86cfd7034412af",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-020-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ea1e450d240796e01925d7ef76b5b7bf2a14b00c1b26faf0fe0e9ceeee3e4813",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-024-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "71cd918547dd37db7b5dd113fadd5a7dccfc18bf23301867991d093a40b6cba6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-024-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "3b5f9abc35fc98f751c70ca52677ddb1502bdb522523e511dc382515e48ec518",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-030-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b38805332fca78c3565e14cb1ecd394bd51313812b69164325fa1757c1d5e1bf",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-030-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4c67a9fdf88116441594bfc3b8c7152f52b912b335afcd470e5b0acab7f0de52",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-033-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "58394c6491c5d9addae3f205bd5fe366fa59eca1394a30b558595aaccd79c45b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-033-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0a643b707a70766487e441717049ef7d55138082973a3fcdcc3b3b9958c14cfc",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-034-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ef7fd84451542ac00021289e36abd7b2bfd57e1784325f2bbe24179832bd3144",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-034-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "cc160f61e45f1678df05582432021f6a512f25a13065e768b15231accc159475",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-036-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "6987562e7732b286e45d0e80e7d53ef79622646a8b421a244dbe82f542f002dc",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-036-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "efd758c2864e223c182e577738e5bc7254a221685514915f2b6f3c0f3a9e6a46",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-037-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c5023b736c97da1456fea9cfb21fee0dbaa5ee4d4d6e68adaf7e5c9aeb6c9ba5",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-037-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1e6be472c7fe3b71f9a8970fa581d482a696d7a9d271e611bc359461927a1617",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-038-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4b9d4d3c8e8379f8ab1056dd1b1f872f32271f8a37e57621cd535b09d4fbcaa4",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-038-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c66ed08122a0c0ba01243941c83d0e78c1a0bc9fa533091c12bdec96d8961216",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-039-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b8bb5159fe87f17ee69b089b6e2ea3960cb73cf246a40f257e97eba23a0fa395",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-039-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "31c6687b66d9c311894235c7ad00fd4004388f334805d71db1bd7d0b60eeef95",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-043-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "6a466759547652950f50b6f16b65e2e79542ea15b14ef3e4e8b79e85bca9909d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-043-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "663cec3b8a19c525ea7dc424e405cf703217e601734bc9c3ba49dab5a7e8f18e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-048-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c7f96220fb0850eed81da3a504ce3799e076d378131962f1dd10ed8de5f080ee",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-048-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "83a8e91c758243bfafda43a60091e8af31d3b9d3adeaadd3af9c0d35f37367af",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-049-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2f5bd6d32279f7d496003a26e9ec3cb5c02c0f4696161371ca18d21ca9f39254",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-049-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "42fb01b84500d2cebc8bd421642e1a9113e3994b9b83a9e573afe62dfd710a71",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-051-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a75b016874ab4a25ebbad7a57286aeed63b9d4101df55e475965c5261d24a13c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-051-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "9701988d7678a89d4c7a7206b7ca2d6d6247914e662b25a0d3f0979ba39fe311",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-053-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "cb518ef3fceb7f045f282a8373703dec169b01b42dc6bc8212ed637ffa9c0dc8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-053-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a291ba44b10dc89a7a62231fd586c59de01f89e54ab84fe9afbc797d8ff9b8df",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-058-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "828929f574fb20ef0640a9a7c6ed90d4f16a5f9117a369e85aa2639dd9dc278b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-058-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f34a1d064042480db1f781f500e71a80f0ac4088de23ed381b39cadf7afbe1e2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-065-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e03ce84d558073198af72ceafa694004e710af5e3362885a1876de674e719403",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-065-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "90fcd5ece5f1754c844f72a652299a45a59167c59844719e83c343a6fba32ebc",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-069-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a67bb85f843420ed6dc840d29210896f028e24173de682c891fc914b64b8d153",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-069-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ce50ff51a76e3dd3e7830120c93b2a570a6741e7a7a1d84779d25d23490caaf3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-073-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5945833535648f541613a9e924da4b4828b1bcf9c5173cbf17a675c52424efdc",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-073-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f4b146340d4626d19ef822317f927e850fd4f4a8cd5be25200e3ea1f7e1d6d68",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-074-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ca52f65082909042bc9b71bed4bbe1b4ead5a0fe596a3f832b026a8ba72aec92",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-074-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ca4dda625a116e1fad726d0dd7bf0bcce5f60004bf5a9b5cb1a06e66a32530b0",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-076-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "551f38044d7b6fba6ec9b683ff5e7fde68bd645c50680667aac2572887ec135d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-076-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "db620abcfb08adde4792e907333967e92478daada2b5ecb6a8ac9b4afe0af21d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-078-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "187c5b39c479bf56b1a033742cb6b25189958425f9f3b490d836ed959fdfb6ab",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-078-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "aee4e65b8595e46409ebc487aa4833c537da32a5362226341a950615575182ae",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-079-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a3e3d7f6064911bc584231ae753ca03e7575c1613335eafeec1d2c2a91ea3657",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-079-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "178f0c98af5cb33ff6e062753c7bde33d4eb6e9214712aff600a80063c820454",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-081-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c13be84b6b12f72eeef4e1f91a96dc8dd588a6b5f9ce7c923fe98ed587469226",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-081-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d94df5bf1f5038c41e4b8e1c2a641a040dd31bfc67a723c926ed9004ab0af3a2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-090-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5c712c2b8a561b2a7ee6749ee7fcee1b0acbeba0ebf8ade843437cfa10c8c5f1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-090-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "20320dc153f661c05a8e8cbd9a8d964bf7c39bce5f764a616670f215a032742b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-091-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b2afd2741ae19fef40bd2dd9e6afd6229b064e9138a668cb8c4a8b843823fc58",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-091-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "fe51a4b5c3971e7708ff206fed03463066ed32059f6a4e0fea8a01c091fad9e5",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-094-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e03eb4c864f5eeb7afc9ac8e4ba5c1667d3b756ba57740ded2a413b5873c1f45",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-094-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a2b0f949289cced545ab4bfce08fb7da4d893f3ed3add63a025d3873a4427019",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-097-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2e45a12b872c14ecaef89df57121d1ba93b95820f743eb88acf2ec6858763901",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-097-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0ac0aa93b25a18fe5f72881e4ea47141f1ff6066b36f6f0657b68662300fbe87",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-098-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f829c63022d56ddf5a5a2320342a1176b5b75e222f3e3d80040f6b71fbcde5c7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-098-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "27a7843dd69be9b27f09a5feaaac56042672af6f6f33a63fb17269913abeb110",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-101-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a5331385e54d40448bf97acd26cc262270a6986d5184a561e753c6873587dd33",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-101-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d40ee08ba5e8b674d5b429cbd86a5fea791f59077f98862a448c0aaabca6349e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-102-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "39efbc84105c4ade8d461b530c3883b4f488231f3e50cd783021e3391204c71a",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-102-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ffcc7e3923d0f07cb03c25d782f79a67d7060a1e1dc8b1a53587c1b9d9765eaa",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-103-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "8cd52f0d5f6ae39941fe213b663f9b409bf1a42e0d758bc6a0401d87490255eb",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-103-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "70b39b02b935d1825ea1ea655aca3d1fbaf62f466342a5d1affa1744353b93cf",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-104-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2f4ff9357e22ff78261cbe6883ecd8fdd1886eb7a5980ae3065589885d12da55",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-104-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "68db26257a29570db4d5cd85edf4a48d6bb4804257bdf3e4bf274a9611be1fcb",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-110-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2e3a6d61d67a6aeb7ce391b8fbb807c731a0be2107f7f442230e7fb5c461cca1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-110-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "710d4fdab4d814e30915ceaab24c17151c8a09c3dd784e47a95aa4378fd543c2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-112-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "46f7e664e0b3839e2d979d9ad61e95854b58287185a5c1ff190bfac631e0da1f",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-112-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2090654a1dc683f76877356ab5c7076939e78055c64ea0899873cc19ba997c5c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-113-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "10d59e9ea4fc6cd9aff3241b0bcb5f8fddda6aa9f34d038e3875818052d7443d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-113-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "cf36487c6fc8b5fb3588bcfca87cf30f523b5924439af4f3696fa1537c502317",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-115-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "245dd3a19759d6bdd1c7832e1f15c61a99b7529a9236e029e3a8ce0770325258",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-115-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e716ef485cf06ba478550d52669662f81e4b0ccf143d1b9512f07654dd8cc6c2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-117-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "3c27636f6135f8d96a2de2ad1b7d12d941f914af28e3a9c6bdbc15881633565f",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-117-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1fe634a50fe7945fc0c87b66f29d581ab679bed8d321d12d273419c4abdc20e2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-122-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "3a84399e6bb1274966fef0012140c1b5b812b7c4a9ef0d95761cc91bc1b74c77",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-122-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1de173bba767dc4e9fa92cd2fc73c33b4af2d2f88f254cc5de3548413a3d8794",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-127-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "84b95fc0f86ba8fcfae4338cccbb581f63696e34e2150ed8dd87b3c1005463eb",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-127-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b338928a8422c761ec5fc913b2ef1ae51ec2bc3d3fcc4a78d55b238fdabbe889",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-128-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "3412e413bd29cb6b73dd6018e628d4b7fb0899fc218c0e5bdd08cbb68c7bf426",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-128-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f43a1348d4b8c26472be7823c34e39a894db7dc8b72ad4a04ed53acc1a63ce5b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-129-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "02c57ac55ae0e0c3f077551745d7c4413237277b46cc33c182102db49999f702",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-129-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "72be44bc8240fe5a9b014c0f93bbc5261a9871cadb46bd899712427a7eab07a8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-130-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4b0c4feb0d428418fb7834d9c27da8f06fb6ef86278db4bf29c88efe990138b3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-130-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "9ef1b8e5ab2c1ace31769508fd4f2c4da943199702c4f59d34ecab36344b3fcb",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-131-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0075248e98675e7df6cb021e00be31d41eb964915ac81606fcceda225d610fd3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-131-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "88b501548eeb936a6ec7ef59797b9c756f3f707a7065c992bdcfe9b6bc9f3bf5",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-132-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e8ac09f7a5ba4eaf92578cdf3ee6a1b5b43af8c80e8e1db747f745fcca00b724",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-132-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d4de5e29e52751e92d89a07f0590016e0d34051c01861e59e3c624b28e658f81",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-133-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "68c995560e6106c1fa1bbfaec657d0dea821cc0b70425cb71c8da8b9d9b814f7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-133-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "3489ae22a8c39473b480bcebaaed2753b82502a3c94096a355d2914a09b6c976",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-140-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "bf72bde97265432fb20b3a2cb157a47e5ca289c3711c7cacf38b38f58fdc395e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-140-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e83a2cc9597048a8187b575ab6865d9f09dbc5b50645513223163ecfeaa182db",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-141-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "3a8a3d78082a559a569fc9701b6ab59b1e6dc7ac4790ef0ecdf3d569c581e048",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-141-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "9f5c641179a29f1a506262cba0c64d1dcaec9fd209ac0d88865c0c1e8e660ef5",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-144-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "014eb471ec3c10b714044758388fc86bee816204226dd9a4e35686dd5380d74e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-144-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "338f2daa17ffb2fe16abeaa4dd507483ed6633dec3eeede714e5fbec3295de99",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-149-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "aa4522ff8339305869b66ac5ec887fb1b8125b47f0f1145427f808f78b1e75ec",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-149-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "eab94e5de3b95d36e43ca26cc937348005ca81643629be1fbe9abba0550efcd5",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-154-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e6363f2f963d317e7e885ba09f1a3834c622ab0a7d0be7d4a0fe7d5d24b8a096",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-154-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1244a6e8ff3b8093fc55ba312807792f698e448a5dba768b96a8f277209e32dc",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-156-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "96f3b6d91118a6fc925c143b3918a23c5bc1218b1b9a5b14da3f0dda912cfe9c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-156-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "cc5345f2df8e9a93cb9c7dcede49da1488f897a4c38b974815d1a24e504bf27b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-158-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "3037c0af1846c7d1e599d716414adc5c87babbf9a9d60b3b18439e1773492c97",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-158-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "3168c19bc9e409339b5a640ff1ded8f24648affa9e85f684112b537876d3f049",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-162-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "099b120bdc6b3415f7f94920620f8e4824eba0ef95f367c20a8f1d352bb28d5e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-162-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "079c867b171f03f4a64e2d22360f11d5ef36270bdf1db5338986169bd8c294d9",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-167-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f52547bf50fb590b715fb8447159b4ac6cf9c6af3ffbda882eb69b6ea8ff64c1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-167-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1978e5ad82406b996a71ac4481d1c3b1306217a38da40770e5be4db8c5717318",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-170-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c6b3544f3410bfda79db1aaa6b919de5a7046080f0ab3251038feb8b6f06c254",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-170-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "8e50d6204198095e4c58c683fb28c7732f47a4e89eb3e3f91d3474701dd60c8b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-171-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2ef0beac26f639593f12b532845bd86db95ad82baef0453190e732a95ac23978",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-171-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "de02987e0f2a88e7d6e28c11b8d3c821fe3687e6ac3f17b62b2a060736e79d91",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-173-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ee8a5fa2e1f152b7c4a322f1dc287f31a8fad89e48a59679a3b66400e6292ba2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-173-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ef86e29770ee12940bcf3b4d24803cb56e0a93ac54b3ae4e807cd8146eb1c86e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-175-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5d78a06ea980fa1d2f83516c302246b88a05b093423c28374518a728ab576500",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-175-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "8fc36d58bbb7bed76a565694e598a79a03012d34ff079529eb533b681e64c185",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-179-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5e8554d9d21bf7dcae9fe408d81f8bca44dacf75c5f27740922a25800cfb11f1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-179-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "af84005d0bf42b291776313b479cc768b6624fceff7ab137179ee68b86e29115",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-180-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "3cfe2f03950639c06ed5a84b7592a43c955ee9023b35fa5a034c6e4a5a7f85b5",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-180-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2597077ba9e07aeaaa5af493398782acc5f40dd991f7794aa73551074be733ca",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-182-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "755457f3b2599be578bced41df2263a0587d5c5d4ccb3e7cc55281cb4b048bd1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-182-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "21ecd463c19ec71ca208e076057d397bea95d4a39b51a99f79f8847457f05ed6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-183-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "dc61cef434b69b2702bacba0909da01ec6268a5f4693700b4bb531a94fc4f118",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-183-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "59f2ecf384dc7462df8a250928f7a0d301fe5b480c1ac20aaf49ae62388f79ff",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-184-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f6519b27de831c0aa91857b6cf36afaad1cd764f5e68f917cad3a51757e214d3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-184-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "948f634bf82412cec6c0eb109cfad2286fa3759037af66b6a284fa30ac816db4",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-185-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0c95c09c3f709e1f1468c83076799207dd8c868fd78779a1df24ebff9b0d28af",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-185-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "68bd5d2862eda37a9f5ecee223744052ed55d6f07a27a19543d2feb040c9ffdd",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-186-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5ae41bc58a5f9684f9c6914d30d4e89eaf85c3d332398daeedb322d4d73dc6a8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-186-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "50d7276357e3081668d8f92e466604bae1bacb60defda741781aa5bff6365afb",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-189-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1604134013efc1c685bb60c2df6721717031404b892f274a859dfc8ea29111df",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-189-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "bfbe5bfd02f8f66d32eec6d377b1654b71d4cb2dd78fbb8cdee28bdc7654aacd",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-193-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "bd02e4e586cc38471afe1255051811a293156495a71a82b2f4463a8a9cd810ea",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-193-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "98c5d3bd26bac1f4290087dfbf43bba75570a007d30d75188e7522d7aa7531cf",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-194-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a6d1c144600f8f695170e33e6c9b9e51a252a7b64d3741ae6342e4b7b9073022",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-194-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "627aab1df1c021d894db6de215f33f1c1ed14b0662aecf25cefae8a59a14d011",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-197-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "bf9a24a13915b71b00378780e2300ed8d3e1ff577068f65b1c8c61a2dd755646",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-197-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "adc2a5e99c5c50bb80536c8fb3e34611c8ab80f946d1f56294d6c1d0282401bc",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-201-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a375901a728156a50a989d47dec65981c5ffd16e2958cb628d73e175a4dafa67",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-201-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "53e48354dce59b7b8bd0a56e77458c10baf4dcdd7c9a62a1a5cb0a9965aa0f8d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-205-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "cad9c81214e1a146a6154a7eb28b5d8ad883f568ff1536bf714d9ced6a5430f6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-205-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "036510c93a4fb4a4c19f4f37264932a95013cb372eef292b997bb3e1750dc467",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-207-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d9b514c28125eeb40596edce4600a0ac8a71a981aa9a2755a1d4e8a76a1a8379",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-207-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b5e73d5413350ddd59beff37d90451e5d3e061710ececa6f2f98d825fb72b5de",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-208-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b8bdf10f4556dff7b34994c0feca681f6cc21d0cb05da2d248e490bd3834c887",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-208-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "87b0ff0596e7c4aaf83507b96c8233bb5acb659f9440a25762d578c759ecfa22",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-209-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "45a21c6baf1a9b93c0f09c589810079edb1ed4c61704300d49737eeae2fb89b8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-209-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "696688b2496259ff63aab0d87b0961cf437d3aaaa1a0e6207395008208fd899a",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-211-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "369c4f1a29de691f56d2dfacba831e0f42505c6702ca98465dde8cf32a67c9f9",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-211-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1d5d123c9aa3e4d8d30f1f015eb4cfa9dede317ba29d4dfd9fa5cb6f8940b99b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-212-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1c256a0b34a2d904589fdc0e8794355e62e1f38ef0b2e57e0c406d1147d1afb4",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-212-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d9b6e0dbcf865ae18e5a7023f5bd6e6e2201d42505b589351b350476e1120b60",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-217-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0c20afbbba7cd01a667b41cb7f53d201ed6876707a8ed0a8d40428f52fde9f06",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-217-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b3ae6760c0376d11ce1ed7a4eaf9f4e5a027a0cc62d06e9c8c53e709104776c8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-221-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a6442755e4dd426097447adef4e9eacffa14715cb288b06a5482db0db3168278",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-221-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0391f78192687c9958583c50485a797f06e3fde4b1d7f679c99347bcf6e42482",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-223-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5616c152150892dfcbf22a401b71de0d8d1b3caea0b9c61dd61726c9f6715bf8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-223-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d57f2d226c10bc7c2ad85f079f9cefbca73e013ffbca0ee26922e908855ca28b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-225-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "67cb7d2f1b9d59a3203c240e9b5f29edc7dabf37fd71c8accdf897c21203c602",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-225-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e1acc086b190095d7f7c48f8410121774337445e5085efc129b485c43eb9219d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-226-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1976078ea9d248c6c97b59b4d1204a61505355497fb89458ad782413d9f33a10",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-226-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0e5d20f79b75a6880d515134839a2c930806e13695e972b6896568133249ea85",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-229-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "545ec79a27a5cbb55a4bb12d74afff0b1b66fed9ec1eafd43ec077a56eb1d1ba",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-229-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a98cbecd16b535293f996910daeed9760e6e0f45aeb490b7286bb0a7c0fff205",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-230-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c56e8f6df2144315af1b5ccab70e881d6d132ac245bce7bbc94f504964e8a3de",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-230-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d83fec38941c5111c8af5b2fa58261269b93a6d360b49a98e96b3fc4574f44ba",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-233-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "26f4d9b23b464aacf17c602905a62071c24d0ed25afb4273dfc6d8af36a0baa7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-233-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d0e08f9f695f0e5d43b5607855cec0e1b9f711e0a0d0629b221d3a2c6c875cd2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-235-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1de751e72484f5d31eaa2552f8a85290437dcc2e0fb9b7ba813c672fbd8b2f51",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-235-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "61bfb87c228218d510cbd357e6c7d258716ccbbe1b36ff951f030f6f8db9e981",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-236-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d435297e587ebbe228313ac76d79a150e7a1edc50ab5b7b1cb0f23b2c7469a61",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-236-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2d5e78098bbfbbf007efa1a69bb34a7ed22c333c8fb2d18eb14c34908098b4e6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-237-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "24d7e6ed4e37033079823451b0606cdbf22be36e0a7d890dfe0ce9e1082017c6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-237-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "90f11d3a58cc63fa29115b2091273d9f7ce9571165249552e9e9b622123ea0dd",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-239-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4afa920b605de34655458fd661ac6e0dca70ce750e6855fcf25bdea86c77d709",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-239-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "86a3f9fc8e8723d664f7594b6aaf587c3281b635ef48c621efcb13d314f3cee6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-241-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a4bd1adfe081ba92892d730928bf7850f04c431ba651a7df4d0a36857c76824b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-241-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2cdd6454ad08107780a262e7dd84aab45f670d06bc7857453ae33e5ceb172b16",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-244-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "44f62428772012ed09a249e4aec04d25f7565e0d70bcc5c0cefa42ce04df92bf",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-244-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "fac463a1adcb65327dea60614e0476b6d7192dac2bd92b6034a14497444c43f9",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-248-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e7eceb097e2fff3d90a9d8c78523051f4b7ec1e80bfe5f4fcfbb8d954d08439c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-248-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4aa54ff1e0d2ffe6ce3f1d42b505973fb85e74c47ab8cbe2c99708cf0b6fd9d5",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-252-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "38a4697ad7255a2362bee83536bc8cace7631ed4cc0af76a44160217d352db0b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-252-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "21c6796c742e4f7f90feca2439b7844696fa4c1275f41c86e074a31ae3e760cb",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-253-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a57ea0c1374fdf2ce61da4b9aaa508638a489f4f155e96a27327eb1e0a6348c3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-253-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "82d337be381326526a2572c4b5bf35ed5a1b69711ee19ac0b0eb4fd2edfcf184",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-254-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "7e0ea4df29a5678928d3e44a1211a36eb7ec335df895dde050627e472c6dcfbf",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-254-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b729be9bb7a585a7a5f369991aed4b7dbad2bea684cd496715629d7e6b90d12b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-255-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "9b3e4eea734c8275100fea01a683334ed2cc35f67b209722fbc48bc76f91127c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-255-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "fcc880f61890899b740e6d7cfc6b1d65d69f8d3efee198cb27f2166943c7cac0",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-256-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "db8788e88119b77e7a3ed1536e8d2ff12065c59593f78dfc60e52f68082ce5e3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-256-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ef84d93f95c9aeb2354e274e4cc2263e8f04c138563a634bea47a38436b18f53",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-262-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "8c04c86425de0e379d7de4879e79abb41d01b6787570f310b5b2e170d4bf1bf3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-262-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "548673820b26dac8e4c350423d050694b1f081474dd178bdea4f0185c7a75fe7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-267-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "806e0decdd9061127592aa4678bdb1c725df55be6a6d57e4285d765e700c27c2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-267-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e7e24c91e4f49c2e809ce3d9155f28513e69f7185fd1cd944fa041d17777d0fe",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-272-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "039920d134084b6c562ed803fef171ce69915c32694060b4f1852d1d91f41236",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-272-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5596ed5041e19e9180e254252dbea304b1d81469044c7dfe70ff6ba23c782785",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-273-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "21ec528e5192e7ed1f70144eee0b940935379f5c917e5f1da80edbcf2c6c7ca2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-273-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "6d7119875eaa55d450890a613316f3012a3565a451e9d9b9b19bec590f83964e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-288-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5e53a426551833143f1e6d5107f7ac9f77b505675ce10ea94190896bdfd43789",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-288-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "de34de1ab77699fdb721cc1627ec62482b05d22d54b8957f77cf8cc99f7e44a1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-290-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "62e56768fe67ca20d89ec4e83eea44e7d2433d55f834bb2ba87a5750b15ed2d8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-290-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e5ae19590f33e7688e81d581d0d7e3a8f07b223ce4b85c67d0506f447a98574b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-296-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b6a462e000ef88bdeed55a7e7047abb7fb779af8ca94fac2cc579c5f1816f165",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-296-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0eef0ac306154c03244d49a1f4036a31a99e05dc63b0b114f6931393d0249517",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-297-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "295a9bf39f00bddd48eb69a070dfd1bd0266834a037b794729f0238a31ce3be4",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-297-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "56af3b9d50bbdcfc060ef7c5c78a667b7d8643776ed1b87c25287155eb2a286f",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-301-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5c676a7922f124f5ac26ac51fad3484d07fcd98efd8a88e6a021ca434d5af8fd",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-301-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "53463dc3d238dc2f2c968a400ddfd9421c287260bd35fcbf8815f943d5c8e6c8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-303-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "9f6b10bb041230e53b3bc53a704d1ddedfd178b6c5eadd9a5f38a5bf3cb12d22",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-303-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "86f36d319560579d22c08d18b4bb5ee80495a63898bd608800a408237fdffd82",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-307-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "65e271c97334110a9c47a913ce1fb8048cb352fdcfdd12d38e782175a03f4506",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-307-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "87181eff7e111fce990c2552a7a7d1690c491e5a55f94bbc8f34037df2ac4b4c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-319-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c8baba247775f832c1d7be646ef3f9ffafa59da207bb40a7a696b4ce2982535b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-319-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1e261f0eb16a07ced1341f6de4a689fc58c1338ad98cb1db51f6c2afc47d7d76",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-320-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "7d636eb7351b705da029708bd7b2a06e2c9bfe057e144c2543197083be440b9b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-320-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b6c9ca30d2933c5f4aae4e191a0ab24860d854d1c9395ab69e8027970a33c98b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-321-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "81ca931924d7d497c2d66db766e1ad7ffdc8d4559e3b5dee8bcb82bf78e6e6f8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-321-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "881a563f6f4d694b9a39aaaa89950eccc791fe3af252611b7d95c9cfdcc88ca7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-323-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "020f6d68cf16f4696aa939343e19210f718d88a565e3f9ec2b585955eee84aaf",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-323-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "cb205993180966c79ee0d519dd6efed4c330df1fc3608b7958317d8f056081d1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-328-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a53747ada4f9c8edf13e964312aa8e28684a98828e3f2158862415cb58793116",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-328-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ba838f3a18bb2ab08ead90616c3f88ae1c179b4f6e84b4d0d63a1f9dc6cd1799",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-330-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0ff0f5958ad34f68248d6ed39fa8fa133d467327b0fb3ca0a1d23187a4cd7b8d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-330-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2df4b5feecdbf44b9674eb112903946d3676f63bf7552b14ab3276185fe5f222",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-331-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5b2092f4bcc47ea26b2b1fbd05a8ee3c7955653f104ecf9a69b5a9f702202e66",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-331-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "8c16733809a10a3c7988269ba4c78f772135afd4017f866e98bc6bd2609b0b37",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-332-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "afdbbb62157abdd0975b11f0a10e10394ee47608295532b2ebfa263d3d3c238f",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-332-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "409cf0c8f56e237e13e60f660fbac9c98dd9e8f6ffefe81c6c6ece195e58ba41",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-335-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c3d77e6807cfccbceea66b608c2db17db3fc021b991f12a1b33ac940fce345f3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-335-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "97f940bda74266831c16e2f9e2c82cd62c06acbf9c532625a049fa82d83a8987",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-344-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "09a6a722a096fe3c121d5c39f748f8adac9312fdad2f2523e6b25bd4cab83cec",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-344-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2e5b123d29b5e596d33a456c32109ff795512982cd26af16c936f8cb22cfaf67",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-346-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1206f1e0882d91be7de61fa2d43fb53dd8cb4041968b7b98788348e86f882fe7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-346-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5b36d515a732813f6236b6e0ba5954903d482106b16e22cb6f826ea913861450",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-348-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "23e635e815068ace7593051d45d179758adfb2fd88d4f00f0d22b0c8737c4be1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-348-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "876e1ba0cad16e6177fc5df94562dbcd3b4cbf11064da4f55e04f6af74f7c11c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-349-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0ba1ab667c2750a70b8f2b693fc0110d65b7125999dbb7c00f4f0654af4eeb7c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-349-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e7d9a081f225f6f40547a25655f4a17c526a6d7de4b67ccb282e619e45d79dc0",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-350-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "bfad5586f5d00a3bb6faf8df7f866790a4061e0a919c8b0d27bd9defebef74f0",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-350-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "3c0715aa6af609622c838dc21694475d1ec5b2c89a0c74c03d225715192b2ba7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-353-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "dd630dc2c5b80daaf806ef1c0b42994d475d2645d8fbf8f09d1f58374a273e5b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-353-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "9d0d6a00c442a852796721f569de642abffde7c1aa765d37e8fb258340618f94",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-359-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "55202624e5325c6add6f5b019468c4d456a56bbb4fd16e9fe0b4007a43ceb017",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-359-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "17dd1263be7da1da18fcf2b52a7abda60fd32f344695293d58991e563d816adf",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-361-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "99763cdef29039ac1c6af09e7394e4fd0ce7ddca207f17bc1409b6bee5e3e9de",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-361-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "df1237e057188e4d6b5702b5b270bba1274d259a18ecd8917733867140b9fcc8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-362-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b81516ee40f545362414605c7b0d5b23f7b324fb5afd79478d787d26c6849612",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-362-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ae8138473ad3efbb62a00836fa1ad06bc5fcb77590b21d407443c1f79e046a47",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-367-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "59819cbb96cbf1b59ff9efb3f5b5745430ded246aea2e605c1e1229cd8b0233c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-367-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "bd52da2f887a861bf68592137056991b1533808534b55f14aea189461c18a30d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-368-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "900ed8ff4456738029144f60c7d56cf8e2bb565c831c5417a2c0af5d35530102",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-368-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "9d4b85152183b497f1edbaaf2ced45594a8cf7c1d57e21d2826ee7304a366782",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-373-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4cb5a88bc6c0415a7f456ba9f99548a1c6ed6d3d5687cadfae25669e7472e553",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-373-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d6a5d82dee47a2b7c198ba8eb2191b9dfc4e45ba72e0ab4cd84e104dd7f6e701",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-375-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "7dcf0b6cdf66d31cb5048bdfaa7358f1f2cd554e4075c426722c51a64661b37c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-375-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b56837b0093da521d02c5feda3cc5ccaf6c9d3c0ea2acda937376eb36d99d9c1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-382-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5fb8f2b6ab91ea7d8d57ab0d0617b974d67e4efacd4887a6031f6d25bf2b6ae8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-382-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f5a7194ae6da0eea2fc4e0b56248df8fa1d0ce38ba2f44bd858af23123d4582d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-385-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f27d148231638b5b8883993f3b31924f80063105bcf1c3a5ade1c171084f2602",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-385-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "72b31a0334baaeee442dcd1e18aef9621cfc61f69e6f7c86a5ea567549dcad09",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-388-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a38991a0b8a81d45b87495ba71421c8c7637639cf9b4320afeecb26285e2fafd",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-388-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "7947e1d7579288c582c19870be6c8196a2f0b861813dfd20a4ccbb3f3a4f7bf8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-391-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "6a94deae38e92ba859df409f27973fa60575a75fab63d59369b276487e06c3d8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-391-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5c6fb960155ce9541a69106ccf6d9c238d5948e085f569cdb6762f66cb3df405",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-395-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "65f889c5c03d12716c2329638b3417a4736105542b53923a79f8a1f3beeabc50",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-395-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4915ee766a87b7de6bb0c2e81ab5d323c1d0cef0715f301bc4e6d56f10b1b021",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-398-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c2a6869abcb0f99439cfc4c92a6291ba2d4029c0f6e8e5c1249de6d6d7001a90",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-398-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "0e1877f937e19c69a7b9036499aeab92b5589c0c95cb632ba1ac14e5a92458ab",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-406-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a8a5dd84607e713768b7c521a264e267872f15bd7e0c1552af53e08a647a5e3d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-406-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "326fabb17e8c7333e27d20bf5e85429477d0914e309c1f1b07658db6b5e4506d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-408-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c139ba907f7dbfc87c60acf7f6e36c2235899551a6553ef5a1ad54539ba4f536",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-408-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "78861f1e634a252fd0e2b263d8c63ca206eb473a2a4231b443a98ebaade07e7e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-409-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "eed57353a7ce23d445095484d8d7d6dc3ec2c486888598c2acdc747de99a70e7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-409-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4fa65dfea7f6d4497a5fad3604e00cf6eca9bfc49474ff00b8fefc15bd044455",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-413-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "ec3eea13afebd7c2fe21fce6cea7c51193ac2ce582e24fd8d7d2b6d080727443",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-413-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "c2141f600aae550fa0a37a9656af0e71842fbf5ed876c4354f80672ac1dd7796",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-414-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5802064b5553538c6c85bcedcbfd2f85267e48f7699984b5585d7376f25dcaeb",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-414-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "8ba6eb59960b4a19391b42b029e577044dd0764979017d796189f4400309c8bd",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-420-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "19abf1172b9046965436445c9774ec77322b42c0960171b47f137ad318b93f9b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-420-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "866d0d8a1a3c8757d96daefcad11d53ecf0cc436aecfb9218163598e53e9d26b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-422-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4e3f1df14647afef04056721c9af0b543c95ed7ea357e8752c721166154db9bb",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-422-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "fd6bf6b90ce0e056b456935e993e02b1032c301ca69be9cd9abc9f33a1609262",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-424-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "5cd11e816d90478f201400c5103412c592f0f4e13e5e4e2f78387ce026804359",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-424-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2702eb4c1b9e08689c51b7ed712730489dd34b2a391e9d31138e80cb4ed52494",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-431-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "6973c77715561037d8e4b2eb98f03c6a2a1cc6321e44c9b4356514ebfe5a0cb4",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-431-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "330b52eae9d282cd7038224780b3a81f65cf51c849bda9a9a2f55633b6ff0d2c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-434-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "bf6e995c9856d0338350f21cf189bc2f3c2baa74fcb2af8a3f071644c91978db",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-434-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "4c59d25b741b6db456d9d843142e060869b5201ce60b36f9bac0e6136f69636e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-440-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "75df2fa414d85db2d6d83e6b3dcfda679f6f18fe1e9338636d0a86eabf5d2aa6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-440-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a417e2346dd4daf71e44fef884bfc18d9ac2588723788fb791abf2bf37060b52",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-442-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "62da7cac517a904f47da0cef4a2c87c27e28a629cd2f23b94757c0bc8f3bfdd7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-442-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "001de17461ca18ba29ac303052ab3dbbaf3946d54a75dda190a7540f74a9ad02",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-445-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "882a50dbe41a3b909f5609ba5edef6d6f702e43c6bd743bdf771ec24aab14b55",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-445-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e47a265e1a4867eecf9259931ed996eee46fba87e39f446b8776b98bfd58b1a6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-450-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "da4c4eebde30cd47d726c74a1a8de20641ecc7dc4d5fe1e900ff400f0e043d3a",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-450-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "1d8fa3b3cd7057e06addebef965591d611a268e610a14124540cc80c5eb0e5db",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-453-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "dd7d7a922f22d824814fde3946e3ef47929c4c064717228b84e2b86a56673f7e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-453-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "7ad6583bb8f6fb729ac83ef0cbb94f067043a6b65f0f1a1ba9a1e3a40c224f54",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-458-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "120da32d60dea2243415d74ef5d6c973d504f1832233c211d4e67c2eb4de951c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-458-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "02c8ceefe9e6438fb598184b82864c967137f3078e35b5b21a41161d1d240db2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-460-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "7dc9a29f8fe1ab0ee99bd3634f6115c1cbdf5c6e1a88a0b2905695ab53c48455",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-460-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2187378d0637f20edb3700bda6bc4a9460d109de0e25ba75f5ba535e8a72822f",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-462-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "9be9f71c9890acfc46af5d633149747070ae50a4073253b88fbe8e97ef5d637f",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-462-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "8b40b2d1448b6eccb3a7195cb9098d7f9b0334362a2d87dde3720cd87eda31dd",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-465-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a2416bc9dc4cef7d89be2de878595d41181017e0571adc51ba2d42e5d449e593",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-465-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b01ad4f2438ff39349c5b12357cdd549f9113b5f041520f25509648147087a9f",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-472-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e070b4944c45736cb4386de366ece2ba72c7224ce3910a923f5613c82c06ba9e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-472-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f1e22acf43767e633afa78c2cdf2e51da57ed20d13ee7d9ed541edb2bda8d67f",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-474-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "6d5c8351c67e4f86520938f84e5bb5959b4aa0bcd3e84e36b567a7a91c95ef3e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-474-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "8b6301d6c3195f9ee89f3e3fe1ffcc52305b78d82caf356b73ad154f5311c04d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-475-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e276d6a2e2c227518c4de500e4176209e21e330b30ca3bad7a08dc0277f589e0",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-475-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f524bff3c6cfa49a3c6d1b5c6d799e092fb5ffdc8cab6ee8a9b12b2c79875b0d",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-476-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "bf23cc21ad4b4299025eb80acb18447990cc0b2331ed19404499527d733bc3a9",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-476-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "9bb50fe527d69a69b740e5d30a46a8e5b908c2308ce85ea77ac81f7c2887ed2b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-482-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "feef8a3cf39a0accbb62da657d7430aee9cc7c10dbc696d003747f53247e8b09",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-482-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e4823caaf32243c97e7247a5134584404d5d0899db540aa67780fccdb00cdfee",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-499-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "d6f1bd1192cedbdd730e491353e03a5aae0d09ae82044c01d53e407be2eee761",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-499-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "41cf43b854369381a9a2da45a63037bc982baebbea59137596120b08f1fcc499",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-502-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "a22657da4c153804535ed2b2bdf6ffc40561c25e8c7867ec505fcd381a61b15e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-502-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b756c28b99f2bd6c0a6b518fca1f1f0450b3c38451d0f4b3b2e18e320ffcc109",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-503-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "be3122b8a7d78a568a87f75b137ba4e6702a5266eb9d1c4ee45533173bd2e0dd",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-503-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "263801d6ea9998d358d6f96f9ec308d73483461d030ef722656d3484fe0fe5d9",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-504-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f3e6977e46334c9e75115a73aca331162b2ebe5ba63000a81d581ca886ecc982",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/chunk-504-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "e376772e97456b0dd8e2dbf5089d59d10f38bb1ae9eb9016601aaf7a25e9bbeb",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/manifest-unified-v9.json",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "7b5e8eabf249b91f5ddffed55adf050c4d36c21677e78fe3b95d2f839af2854e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/promotion-view-unified-v9.bin",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "2f659a7b13f98667bffc68dead1c7a337b2e04ffe4f0482306383a52b7e5182c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/data/promotion-view-unified-v9.bin.gz",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "818837f7b4a0d6454fd33965d8591565857fedd3bea624376f2a5d2150530c72",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/combined-cleverness/release-v8.mjs",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "eda5789f5a3b49a3f35d7ec0acd95c803124fe1409c0ae0534fbc3f1139e3947",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/dogleg-entry-data-v3.mjs",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "b5eed2b1e594e68f2eb9f9880526f54d9f13ddd4bc77d3b5f9dcc94c4efe57e6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "static/unified-pair-data-v4.mjs",
+      "kind": "versioned pair assets or frozen archive",
+      "sha256": "f9e59ad7957946c4da6f342fd3889d6838892ac7bf7a06b955647102349b7a21",
+      "baseline_sha256": null
+    }
+  ]
+}

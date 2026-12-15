@@ -1,0 +1,408 @@
+{
+  "note": "Historical recorded and explicitly modeled contexts remain separate. Full release must replay jointly; one-pair outcomes are references, not combined-release promises.",
+  "rows": [
+    {
+      "pair_key": "band|width",
+      "cohort": "unplayed_modeled_target_role_after_legal_forward_setup",
+      "word": "width",
+      "hole": [
+        "weight",
+        "sweep",
+        "band"
+      ],
+      "settings": {
+        "start": "weight",
+        "target": "band",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "sweep",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v7",
+          "after": 0,
+          "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab"
+        },
+        "par": 5,
+        "success_mode": true,
+        "success_version": "stroke-play-v1",
+        "course_set": "watched-bridges-thirty-2026-11-30",
+        "course_number": 1,
+        "second_leg_finish_span": 0.12,
+        "spelling_equivalence": "uk-us-v1",
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "golden_paths": [],
+        "editorial_style": {
+          "experiment": "watched-bridges-thirty-2026-11-30",
+          "style": "familiar-random-current-brief",
+          "position": 1
+        },
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v5",
+          "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v3",
+          "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        }
+      },
+      "prefix": [
+        "floor",
+        "sweep",
+        "tip"
+      ],
+      "expected_origin": "tip",
+      "expected_stage": 1,
+      "baseline": {
+        "success": true,
+        "safe": true,
+        "waypoint": false,
+        "won": false,
+        "stage": 1,
+        "current": "width",
+        "event": {
+          "word": "width",
+          "origin": "tip",
+          "launch": 0.18429804139668704,
+          "destination": 0.13268700830622038,
+          "required": 0.12484577354096806,
+          "trip_fraction": 0.24871477950806714,
+          "boundary": true,
+          "success": true,
+          "inside": false,
+          "won": false,
+          "attempt": 4,
+          "hub_surcharge": 0,
+          "forward": true,
+          "connected": true,
+          "safe": true,
+          "outcome": "landed",
+          "backtrack": false,
+          "stage": 1,
+          "leg_target": "band",
+          "leg_baseline": -0.002139167980203638,
+          "leg_threshold": 0.27
+        },
+        "route": [
+          "weight",
+          "floor",
+          "sweep",
+          "tip",
+          "width"
+        ],
+        "automatic_shots": []
+      },
+      "one_pair_awarded": {
+        "success": true,
+        "safe": true,
+        "waypoint": false,
+        "won": true,
+        "stage": 1,
+        "current": "band",
+        "event": {
+          "word": "width",
+          "origin": "tip",
+          "launch": 0.18429804139668704,
+          "destination": 0.13268700830622038,
+          "required": 0.10236629583518485,
+          "trip_fraction": 0.24871477950806714,
+          "boundary": true,
+          "success": true,
+          "inside": false,
+          "won": true,
+          "attempt": 4,
+          "hub_surcharge": 0,
+          "forward": true,
+          "connected": true,
+          "safe": true,
+          "outcome": "green",
+          "backtrack": false,
+          "pair_arrival": {
+            "version": "graded-recognised-arrival-v5",
+            "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab",
+            "allowance": 0.025,
+            "kind": "finish",
+            "word": "width",
+            "target": "band",
+            "grade": 5,
+            "raw": 0.13268700830622038,
+            "boundary": 0.15554828169553378,
+            "gap": 0.022861273389313402
+          },
+          "stage": 1,
+          "leg_target": "band",
+          "leg_baseline": -0.002139167980203638,
+          "leg_threshold": 0.27,
+          "finish_reason": "range",
+          "automatic_shot": {
+            "word": "band",
+            "origin": "width",
+            "automatic": true,
+            "outcome": "chip",
+            "attempt": 5,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "range",
+            "required": 0.15554828169553378,
+            "trip_fraction": 0.5045690141294481,
+            "hub_surcharge": 0,
+            "launch": 0.13268700830622038,
+            "destination": 1
+          }
+        },
+        "route": [
+          "weight",
+          "floor",
+          "sweep",
+          "tip",
+          "width",
+          "band"
+        ],
+        "automatic_shots": [
+          {
+            "word": "band",
+            "origin": "width",
+            "automatic": true,
+            "outcome": "chip",
+            "attempt": 5,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "range",
+            "required": 0.15554828169553378,
+            "trip_fraction": 0.5045690141294481,
+            "hub_surcharge": 0,
+            "launch": 0.13268700830622038,
+            "destination": 1
+          }
+        ]
+      },
+      "source_file_sha256": "5039591099304045a5edf2a2543d870a90a45edb28fa522ee10ff3c60aef8492"
+    },
+    {
+      "pair_key": "drop|snow",
+      "cohort": "actual_recorded_submission_replayed_under_current_rules",
+      "word": "snow",
+      "hole": [
+        "sock",
+        "drop",
+        "badge"
+      ],
+      "settings": {
+        "start": "sock",
+        "target": "badge",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "drop",
+          "threshold": 0.265,
+          "turn": "down"
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v7",
+          "after": 0,
+          "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "par": 5,
+        "success_mode": true,
+        "success_version": "stroke-play-v1",
+        "course_set": "family-discovery-thirty-2026-12-04",
+        "course_number": 10,
+        "golden_paths": [],
+        "editorial_style": {
+          "experiment": "family-discovery-thirty-2026-12-04",
+          "style": "familiar-random-current-brief",
+          "position": 10
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v5",
+          "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v3",
+          "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        }
+      },
+      "prefix": [
+        "wind"
+      ],
+      "expected_origin": "wind",
+      "expected_stage": 0,
+      "baseline": {
+        "success": true,
+        "safe": true,
+        "waypoint": false,
+        "won": false,
+        "stage": 0,
+        "current": "snow",
+        "event": {
+          "word": "snow",
+          "origin": "wind",
+          "launch": 0.4140645325114747,
+          "destination": 0.25755102369475935,
+          "required": 0.10707213363719008,
+          "trip_fraction": 0.1006011136432506,
+          "boundary": true,
+          "success": true,
+          "inside": false,
+          "won": false,
+          "attempt": 2,
+          "hub_surcharge": 0,
+          "forward": true,
+          "connected": true,
+          "safe": true,
+          "outcome": "landed",
+          "backtrack": false,
+          "stage": 0,
+          "leg_target": "drop",
+          "leg_baseline": 0.05857591952371877,
+          "leg_threshold": 0.265
+        },
+        "route": [
+          "sock",
+          "wind",
+          "snow"
+        ],
+        "automatic_shots": []
+      },
+      "one_pair_awarded": {
+        "success": true,
+        "safe": true,
+        "waypoint": true,
+        "won": false,
+        "stage": 1,
+        "current": "snow",
+        "event": {
+          "word": "snow",
+          "origin": "wind",
+          "launch": 0.4140645325114747,
+          "destination": 0.25755102369475935,
+          "required": 0.06707213363719008,
+          "trip_fraction": 0.1006011136432506,
+          "boundary": true,
+          "success": true,
+          "inside": true,
+          "won": false,
+          "attempt": 2,
+          "hub_surcharge": 0,
+          "forward": true,
+          "connected": true,
+          "safe": true,
+          "outcome": "waypoint",
+          "backtrack": false,
+          "pair_arrival": {
+            "version": "graded-recognised-arrival-v5",
+            "data": "89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab",
+            "allowance": 0.025,
+            "kind": "dogleg",
+            "word": "snow",
+            "target": "drop",
+            "grade": 5,
+            "raw": 0.25755102369475935,
+            "boundary": 0.265,
+            "gap": 0.007448976305240662
+          },
+          "stage": 0,
+          "leg_target": "drop",
+          "leg_baseline": 0.05857591952371877,
+          "leg_threshold": 0.265,
+          "waypoint_reached": true,
+          "dogleg_entry_finish": {
+            "version": "setup-earned-entry-v3",
+            "data": "070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35",
+            "after": 0,
+            "key": "[{\"version\":\"setup-earned-entry-v3\",\"data\":\"070fb42405feb1b1b1ee76f1c8f3d9879af52de8183714a26cf9e6d9f1cd9c35\",\"after\":0},\"sock\",\"badge\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"drop\",\"threshold\":0.265,\"turn\":\"down\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v7\",\"after\":0,\"data\":\"89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v5\",\"data\":\"89c366180dd9546f5ca2c612959f15f447b049a3ec4d6e74dd9637fe19b9f5ab\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"snow\",\"snow\",2]",
+            "setup_shots": 2,
+            "entered": "snow",
+            "scoring_word": "snow",
+            "flag": "badge",
+            "direct_equivalent": false,
+            "listed": false,
+            "grade": null,
+            "threshold": 0.34,
+            "existing_threshold": 0.4
+          }
+        },
+        "route": [
+          "sock",
+          "wind",
+          "snow"
+        ],
+        "automatic_shots": []
+      },
+      "source_file_sha256": "03f2c767c70b9887b705a3bfd6dd2e794c8d2c7191cf78018fa5ac82e494f3c5"
+    }
+  ]
+}

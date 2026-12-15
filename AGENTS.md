@@ -36,6 +36,8 @@ Current context: 6 December 2026. Prefer the executable live paths below over hi
 
 ## Live Cleverness
 
+Latest pair-only release candidate (16 December 2026) uses `combined-swow-monotone-target-norm-v9`, unified-pairs-v5, contact v8, arrival v6 and entry v4. It contains exactly the owner-approved CC01–CC08 scope (361 identities: 348 numerical decisions, 13 exclusions), including the 264 explicitly approved earlier cleared assessments. It adds 326 graded records, changes 15 grades and removes BECOME–FLAT relative to live v8. Runtime totals: 50,607 basic, 4,867 eligible high-tier, 8,731 reviewed and 6,652 positive weights; 2,079 zero weights are retained. No thresholds, formulas, hole definitions, model or vocabulary changes. v8 archives/readers are preserved; use the tested compatible fallback rather than resetting away newer readers. See `reports/cc-pair-release-2026-12-16/README.md` and its canonical manifest. Original calibration failures remain failures; grading is paused until fresh play data and new owner direction, with no CC09. Earlier historical totals below describe their original releases.
+
 Standard, default-vector dogleg holes now use **`combined-swow-monotone-target-norm-v5`**.
 `static/active-cleverness.mjs` owns application score/report identities and exact state keys;
 `static/combined-cleverness/release.mjs` binds the fixed model, catalogue and geometry hashes.

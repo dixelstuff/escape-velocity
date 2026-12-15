@@ -1,0 +1,222 @@
+{
+  "version": "exact_CC01_CC08_closed_compound_owner_release_manifest-v1",
+  "status": "offline_verified_scope_for_gameplay_release_thread_not_live",
+  "owner_authority": {
+    "path": "reports/cc-full-owner-approval-2026-12-16/adjudications.json",
+    "sha256": "48aa3f415ff8dbfeb13e66498e1a1b704206feae347f580a3ab34ab228b68cbc",
+    "statement": "Everything we’ve just done",
+    "clarified_scope": "All264 previously pending recognition-cleared grades plusprior explicit CC01–CC08 decisions;no extra records.",
+    "owner_time": "2026-12-16T07:25:57+11:00"
+  },
+  "release_thread": "01a2573f-bb88-7ea3-ad90-74ee2c2d5dea",
+  "handoff_via": "Dot",
+  "baseline": {
+    "status": "passed",
+    "checked_at_utc": "2026-12-15T20:31:12.986478+00:00",
+    "baseline_commit": "b32e0f442e0dc3d30f6af0761fbee394392989e8",
+    "frozen_source": "/private/tmp/wg-superlative-thirty-20261214",
+    "active_holes": 654,
+    "checks": [
+      {
+        "file": "engine.mjs",
+        "hosted_sha256": "fbbc8ec09d9987d9ae9c482e7930265c426fe2d29ad37a0103b0bea88bbf5932",
+        "frozen_sha256": "fbbc8ec09d9987d9ae9c482e7930265c426fe2d29ad37a0103b0bea88bbf5932",
+        "equal": true
+      },
+      {
+        "file": "unified-pairs.mjs",
+        "hosted_sha256": "46c9e88f9ccb91c33c8b6313268c829500e42a36632b133b316c558ddd7ed1fe",
+        "frozen_sha256": "46c9e88f9ccb91c33c8b6313268c829500e42a36632b133b316c558ddd7ed1fe",
+        "equal": true
+      },
+      {
+        "file": "unified-pair-data.mjs",
+        "hosted_sha256": "f9e59ad7957946c4da6f342fd3889d6838892ac7bf7a06b955647102349b7a21",
+        "frozen_sha256": "f9e59ad7957946c4da6f342fd3889d6838892ac7bf7a06b955647102349b7a21",
+        "equal": true
+      },
+      {
+        "file": "contact-adjustments.mjs",
+        "hosted_sha256": "59c5bc712d2e7a8c2c12c8fc491ab8d4d48f0c4f04185e997f6c162ad2321136",
+        "frozen_sha256": "59c5bc712d2e7a8c2c12c8fc491ab8d4d48f0c4f04185e997f6c162ad2321136",
+        "equal": true
+      },
+      {
+        "file": "dogleg-entry.mjs",
+        "hosted_sha256": "172d9ed622845db82c8fc99b24f8ae665838b987f2d173c0bc505033ff8419ec",
+        "frozen_sha256": "172d9ed622845db82c8fc99b24f8ae665838b987f2d173c0bc505033ff8419ec",
+        "equal": true
+      },
+      {
+        "file": "dogleg-entry-data.mjs",
+        "hosted_sha256": "b5eed2b1e594e68f2eb9f9880526f54d9f13ddd4bc77d3b5f9dcc94c4efe57e6",
+        "frozen_sha256": "b5eed2b1e594e68f2eb9f9880526f54d9f13ddd4bc77d3b5f9dcc94c4efe57e6",
+        "equal": true
+      },
+      {
+        "file": "public-manifest.mjs",
+        "hosted_sha256": "a7d12a4cbde20eb9e366321a0a690097e1f3dcc47d72e4509a32a8ba4bc94af6",
+        "frozen_sha256": "a7d12a4cbde20eb9e366321a0a690097e1f3dcc47d72e4509a32a8ba4bc94af6",
+        "equal": true
+      },
+      {
+        "file": "hybrid-arrival-catalogue.mjs",
+        "hosted_sha256": "69abf077a491757d28f5b5aa545c38067dc21540204a4bcddc9dc7e04a5bd681",
+        "frozen_sha256": "69abf077a491757d28f5b5aa545c38067dc21540204a4bcddc9dc7e04a5bd681",
+        "equal": true
+      }
+    ],
+    "no_source_or_live_mutation": true
+  },
+  "counts": {
+    "owner_identities": 361,
+    "numerical_decisions": 348,
+    "permanent_exclusions": 13,
+    "newly_approved": 264,
+    "newly_approved_grade_counts": {
+      "3": 1,
+      "4": 54,
+      "5": 209
+    },
+    "CC01_CC08_unique_fresh_assessments": 337,
+    "approved_fresh_expressions": 326,
+    "excluded_fresh_expressions": 11,
+    "existing_control_numeric_decisions": 22,
+    "excluded_existing_control_pairs": 1,
+    "ungraded_exclusion_pairs": 1,
+    "new_permanent_locks": 0,
+    "global_numerical_locks": 1192,
+    "global_membership_exclusions": 96,
+    "canonical_research_records": 8816,
+    "canonical_historical_keys": 9907,
+    "master_rows": 52660,
+    "awaiting_first_grade": 42616,
+    "older_holds": 762
+  },
+  "canonical_master": {
+    "version": "master-pair-catalogue-pointer-v1",
+    "path": "reports/cc-full-owner-approval-2026-12-16/master/catalogue.json",
+    "sha256": "b74560d542232a3750e6ae79a083ca086a0fb9020b251217d8bcdfd7a9eefc0d",
+    "manifest": "reports/cc-full-owner-approval-2026-12-16/master/manifest.json",
+    "manifest_sha256": "4b6dd589432784d9a5c4d0c1ceb2fb49ed944a6b3708bf47892316c5ee8117f2",
+    "grading_backlog": "reports/cc-full-owner-approval-2026-12-16/master/grading-backlog.json",
+    "status": "offline_not_live"
+  },
+  "canonical_research": {
+    "version": "current-reviewed-pair-catalogue-v1",
+    "path": "reports/cc-full-owner-approval-2026-12-16/catalogue-update.json",
+    "sha256": "195bddac05403d5943d7725402dcbbdffec0a65bc8fdac6d5670d80ca87a3f97",
+    "reviewed_pairs": 8816,
+    "published_pairs": 6772,
+    "published_positive_pairs": 5209,
+    "reason": "264 explicit owner-approved fresh assessments;all prior decisions and actual live state preserved.",
+    "published_release_path": "reports/graded-pairs-app-update-2026-12-11/catalogue.json",
+    "published_score_version": "combined-swow-monotone-target-norm-v6",
+    "published_commit": "b03e97af0449dd6a9fd3d936ba1cb08116570723",
+    "published_catalogue_sha256": "8c1a157c92f0713fdab8361d24e7184b057d1ac92a89d148f73fb10e1f139257",
+    "published_release_sha256": "54ec5d4efcbf9efe869af58bfda5be99182feba8ba8d744b46709323e7613e61",
+    "research_reason_before_publication": "Andrew explicitly demoted the remaining seventeen high-grade BP06–BP09 review cases to3 and permanently locked them; prior fourteen keeps preserved. Six already-lower-grade cases remain pending. No live release.",
+    "published_at": "2026-12-11T00:43:23Z",
+    "research_reason_before_this_publication": "Andrew resolved all52 BP52–BP56 cases:48 locked grades and4 permanent membership exclusions;older holds including BLINK–AWAY3 preserved;original grades/evidence retained,no live release."
+  },
+  "artifacts": {
+    "reports/cc-full-owner-approval-2026-12-16/release/owner-decisions.json": "749f6e574681cbbe8ca356241bfbee71b66c9c76de70aabc63e5694789e82b6f",
+    "reports/cc-full-owner-approval-2026-12-16/release/pair-thread-status.json": "5ccbb09b7dc2cdce4d55c0705fac75532c293482575873d5e4b67e56e2e6dd2c",
+    "reports/cc-full-owner-approval-2026-12-16/release/overlap-with-prior-owner-manifest.json": "69d15bb7f914c3df31b00923b1866ff297f792da236ac88446a5e7b91b6be07d",
+    "reports/cc-full-owner-approval-2026-12-16/release/source-bindings.json": "1186391800a7dcc02f110655d633f39461fc6bd185b2fd52876e573e8a8193f0",
+    "reports/cc-full-owner-approval-2026-12-16/release/identity-delta.json": "16ecf8b84b8a8f6e585902677e551cd174eb11bc15b9c8bde3b0ea7bc8c698d3"
+  },
+  "calibration_history": {
+    "CC01": {
+      "status": "passed",
+      "exact": 19,
+      "within_one": 20,
+      "frozen_sha256": "d9bb0dd93ff86a0bd23bb086f1c53e4cc51dab44c12f2135fe9ce106560cc812",
+      "not_relabelled_or_waived": true
+    },
+    "CC02": {
+      "status": "calibration_stop",
+      "exact": 17,
+      "within_one": 19,
+      "frozen_sha256": "3dec61527e3773f6c192d43946954290a2e34722a3815e62c8161684c0fd9d3b",
+      "not_relabelled_or_waived": true
+    },
+    "CC03": {
+      "status": "calibration_stop",
+      "exact": 15,
+      "within_one": 20,
+      "frozen_sha256": "7848c8f12c3e1e6807e5f510a474abe2f839069f79434998c2a20c7e2d8f2b82",
+      "not_relabelled_or_waived": true
+    },
+    "CC04": {
+      "status": "passed",
+      "exact": 18,
+      "within_one": 20,
+      "frozen_sha256": "76c7382c51e317fc9fbb76349a4fc2c3b7ccd5b3103c768bbd2b7195b1dd8db5",
+      "not_relabelled_or_waived": true
+    },
+    "CC05": {
+      "status": "passed",
+      "exact": 17,
+      "within_one": 20,
+      "frozen_sha256": "f3f2565490ac1fe5cba255b6cb8daa2442941297066cde064306ff2ce9dba4a8",
+      "not_relabelled_or_waived": true
+    },
+    "CC06": {
+      "status": "calibration_stop",
+      "exact": 15,
+      "within_one": 20,
+      "frozen_sha256": "5fb91979cff8083720040a572485a6f9cb0dd1a049fc3ea4f6fd2cff0dcd98f4",
+      "not_relabelled_or_waived": true
+    },
+    "CC07": {
+      "status": "passed",
+      "exact": 18,
+      "within_one": 20,
+      "frozen_sha256": "184489d8d3d14a1ec5b823bbb2c32d67cd23677985ba5d50efdc1e949c7e7399",
+      "not_relabelled_or_waived": true
+    },
+    "CC08": {
+      "status": "passed",
+      "exact": 18,
+      "within_one": 20,
+      "frozen_sha256": "7991ff8249eddfbbc37d4d724e1aa491668814e104f37fb63e0470516e7e902d",
+      "not_relabelled_or_waived": true
+    }
+  },
+  "recognition_notes": [
+    {
+      "pair_key": "bit|coin",
+      "explicit_owner_recognition": true,
+      "preserve_raw_name_caveat": true
+    },
+    {
+      "pair_key": "ground|under",
+      "explicit_owner_recognition": true,
+      "preserve_raw_regional_name_caveats": true
+    },
+    {
+      "pair_key": "bowl|food",
+      "owner_grade": 4,
+      "sense": "Australian agricultural-region expression;preserve adjudicated_interpretation andoriginal generic-container raw2 separately."
+    }
+  ],
+  "constraints": {
+    "replace_narrow_candidate": true,
+    "only_whitelisted_identity_changes": true,
+    "no_other_old_queue_source_only_or_control_overrides": true,
+    "rare_holds_and_explicit_exclusions_out_of_recognition": true,
+    "no_engine_holes_vocabulary_or_Cleverness_changes": true,
+    "no_new_scoring_weights_authorized": true,
+    "no_live_publication_by_pair_thread": true,
+    "no_CC09": true
+  },
+  "release_thread_checks_still_required": [
+    "Versioned frozen pair-data build using this exact whitelist,not entire source master",
+    "Joint native replays of combined approved set andexplicit exclusions",
+    "Current654-hole certification under unchanged engine andfrozen thresholds",
+    "Saved-v8/earlier rule compatibility androllback",
+    "Normal release workflow/regression/public-admin entry-point checks andserved asset verification"
+  ],
+  "no_combined_runtime_certification_or_live_population_improvement_claim": true
+}

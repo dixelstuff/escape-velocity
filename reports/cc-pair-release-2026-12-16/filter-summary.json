@@ -1,0 +1,126 @@
+{
+  "runtime_delta": {
+    "approved_identities": 361,
+    "numeric_decisions": 348,
+    "exclusions": 13,
+    "new_graded_records": 326,
+    "removed_graded_records": 1,
+    "existing_grade_changes": 15,
+    "new_basic": 323,
+    "removed_basic": 1,
+    "basic_pairs": 50607,
+    "graded_pairs": 8731,
+    "high_pairs": 4867,
+    "positive_weights": 6652,
+    "unapproved264_imported": 0,
+    "approved_prior264_imported": 264,
+    "unrelated_source_only_imports": 0
+  },
+  "high_tier_blocked_retained_records": 116,
+  "overlapping_high_tier_filter_reasons": {
+    "unresolved_review_flags": 49,
+    "unresolved_grade_hold": 96,
+    "name_or_unstated_word": 17
+  },
+  "zero_weight_records_retained": 2079,
+  "scoring_weight_changes": [
+    {
+      "key": "bubble|pack",
+      "before": 0.2857142857142857,
+      "after": 0.07142857142857142
+    },
+    {
+      "key": "down|wash",
+      "before": 0.8461538461538463,
+      "after": 0.42307692307692313
+    },
+    {
+      "key": "bowl|food",
+      "before": 0.10416666666666666,
+      "after": 0.41666666666666663
+    },
+    {
+      "key": "food|station",
+      "before": 0.20833333333333331,
+      "after": 0.10416666666666666
+    },
+    {
+      "key": "plastic|smile",
+      "before": 0.20833333333333331,
+      "after": 0.41666666666666663
+    },
+    {
+      "key": "lump|together",
+      "before": 0.8333333333333333,
+      "after": 0.41666666666666663
+    },
+    {
+      "key": "down|trace",
+      "before": 0.046875,
+      "after": 0
+    },
+    {
+      "key": "bus|conductor",
+      "before": 0.8333333333333333,
+      "after": 0.41666666666666663
+    },
+    {
+      "key": "case|sensitivity",
+      "before": 0.5714285714285714,
+      "after": 0.2857142857142857
+    },
+    {
+      "key": "green|salad",
+      "before": 0.8461538461538463,
+      "after": 0.42307692307692313
+    },
+    {
+      "key": "lunch|packed",
+      "before": 0.7142857142857142,
+      "after": 0.3571428571428571
+    },
+    {
+      "key": "bin|display",
+      "before": 0.21153846153846156,
+      "after": 0.10576923076923078
+    },
+    {
+      "key": "clock|grandmother",
+      "before": 0.41666666666666663,
+      "after": 0.20833333333333331
+    },
+    {
+      "key": "cliff|ice",
+      "before": 0.11666666666666664,
+      "after": 0.05833333333333332
+    },
+    {
+      "key": "monster|sea",
+      "before": 0.8461538461538463,
+      "after": 0.42307692307692313
+    }
+  ],
+  "new_records_with_invented_norms": 0,
+  "source_only_admissions": 0,
+  "unapproved_controls_imported": 0,
+  "note": "Filter counts overlap. Frozen pre-existing blocked records remain basic when previously eligible; no new permissions are inferred from research or raw evidence.",
+  "new_positive_norm_backed_records": [
+    {
+      "key": "jig|saw",
+      "weight": 0.8333333333333333,
+      "source_kind": "direct_human_norm",
+      "existing_human_evidence": 0.8333333333333333
+    },
+    {
+      "key": "floor|sea",
+      "weight": 0.8333333333333333,
+      "source_kind": "direct_human_norm",
+      "existing_human_evidence": 0.8333333333333333
+    }
+  ],
+  "records_losing_positive_weight": [
+    "become|flat",
+    "down|trace"
+  ],
+  "new_zero_weight_records": 324
+}

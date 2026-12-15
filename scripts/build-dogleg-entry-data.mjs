@@ -3,6 +3,7 @@ import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'no
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
 import {UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from '../static/unified-pairs.mjs';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
+if(RELEASE.score_version==='combined-swow-monotone-target-norm-v9'){await import('./build-cc-entry-pairs.mjs');process.exit(0);}
 if(RELEASE.score_version==='combined-swow-monotone-target-norm-v8'){await import('./build-gp-entry-pairs.mjs');process.exit(0);}
 if(RELEASE.pair_release_report){await import('./build-entry-pair-update.mjs');process.exit(0);}
 const R='reports/setup-earned-entry-release-2026-12-11',read=p=>JSON.parse(fs.readFileSync(p)),sha=b=>crypto.createHash('sha256').update(b).digest('hex');

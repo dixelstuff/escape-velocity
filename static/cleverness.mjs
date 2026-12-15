@@ -1,8 +1,8 @@
 /** Experimental explanations only. Never consulted by gameplay or ranking. */
-import {Game} from './engine.mjs?v=gp-pairs-v8';
-import {SemanticAnalyser,semanticRouteKey} from './semantic-analysis.mjs?v=gp-pairs-v8';
+import {Game} from './engine.mjs?v=cc-pairs-v9';
+import {SemanticAnalyser,semanticRouteKey} from './semantic-analysis.mjs?v=cc-pairs-v9';
 import {lexicalRelation} from './lexical-relations.mjs?v=unified-pairs-v1';
-import {clevernessKey,CLEVERNESS_VERSION} from './cleverness-key.mjs?v=gp-pairs-v8';
+import {clevernessKey,CLEVERNESS_VERSION} from './cleverness-key.mjs?v=cc-pairs-v9';
 export {clevernessKey,CLEVERNESS_VERSION};
 const positive=x=>Math.max(0,x),EPS=1e-12;
 const lexical=(a,b)=>a<b?-1:a>b?1:0;

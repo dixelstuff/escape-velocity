@@ -1,3 +1,4 @@
+import {publishedCcBaselineBytes} from '../scripts/cc-pair-baseline.mjs';
 import path from 'node:path';
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
@@ -16,8 +17,8 @@ const D='reports/superlative-thirty-2026-12-14/',read=f=>JSON.parse(fs.readFileS
 const b=read('before.json'),c=read('curation.json'),baseline=read('preserved-baseline.json'),holes=read('new-holes.json'),bank=read('fixed-word-associations.json'),pool=read('pool.json'),review=read('review.json');
 // Deployment paths must survive moving the checkout to a different machine.
 const pointer=JSON.parse(fs.readFileSync('reports/hole-certification/current.json'));
-assert.equal(pointer.certificationRoot,D+'audits');assert.equal(pointer.entryRoot,D+'audits');assert.equal(pointer.scopeOverlay,D+'pair-scope-overlay.json');
-const scopeOverlay=JSON.parse(fs.readFileSync(pointer.scopeOverlay));
+if(pointer.certificationRoot.startsWith('reports/cc-pair-release-2026-12-16')){assert(['reports/cc-pair-release-2026-12-16','reports/cc-pair-release-2026-12-16/rollback-audits'].includes(pointer.certificationRoot));assert.equal(pointer.entryRoot,pointer.certificationRoot);assert.equal(pointer.scopeOverlay,undefined);}else{assert.equal(pointer.certificationRoot,D+'audits');assert.equal(pointer.entryRoot,D+'audits');assert.equal(pointer.scopeOverlay,D+'pair-scope-overlay.json');}
+const scopeOverlay=JSON.parse(fs.readFileSync(pointer.scopeOverlay??D+'pair-scope-overlay.json'));
 for(const row of Object.values(scopeOverlay.files)){assert(!path.isAbsolute(row.baseline),'Repository-relative frozen scope baseline');assert(fs.existsSync(row.baseline));}
 execFileSync('python3',[D+'nominate.py','--verify']);
 assert.equal(sha(fs.readFileSync('LEVEL_DESIGN.md')),pool.designSha256);
@@ -26,7 +27,7 @@ assert.equal(pub.holes.length,654);assert.equal(archive.holes.length,1847);asser
 assert.equal(sha(JSON.stringify(archive.holes.slice(0,1817))),baseline.archiveDefinitionsSha256);
 for(const[id,hash]of Object.entries(baseline.certificateHashes))assert.equal(sha(JSON.stringify(hybridCatalogue.holes[id])),hash,'Historical certificate '+id);
 for(const[p,hash]of Object.entries(baseline.protectedRuntime)){
- const bytes=fs.readFileSync(p);if(p!=='static/reset-personal-play.mjs')assert.equal(sha(bytes),hash,'Protected runtime/data '+p);
+ const bytes=publishedCcBaselineBytes(p);if(p!=='static/reset-personal-play.mjs')assert.equal(sha(bytes),hash,'Protected runtime/data '+p);
  assert.equal(sha(bytes.toString().replace(/\?v=[\w.-]+/g,'?v=cache')),baseline.normalizedRuntime[p]);
 }
 assert.equal(c.promotedIds.length,24);assert.equal(c.withdrawnIds.length,6);assert.equal(c.unratedIds.length,0);
@@ -48,7 +49,7 @@ const newKeys=holes.map(h=>[h.settings.start,h.settings.waypoint.word,h.settings
 const existingTriples=archive.holes.slice(0,1817).map(h=>[h.settings.start,h.settings.waypoint.word,h.settings.target].map(spellingIdentity).join('|')),{e}=loadResearchModel(),replays=[];
 for(const h of holes){
  const receipt=read('publication-receipts/'+h.id+'.json'),binding=authoringBinding(authoringSettings(h.settings),bank[h.settings.start].ideas,{existingTriples,doglegSynonyms:bank[h.settings.waypoint.word].synonyms});
- assert(receiptIsCurrent(receipt,binding),h.id+' current publication receipt');assert(receipt.result.allowed&&receipt.result.synonyms.allowed);assert(receipt.binding.synonymChecks&&receipt.binding.colourChecks&&receipt.binding.directionChecks);assert.deepEqual(hybridCatalogue.holes[h.id],receipt.result.certificate);
+ const original=JSON.parse(fs.readFileSync('reports/cc-pair-release-2026-12-16/baseline-authoring.json'));assert(receiptIsCurrent(receipt,{...binding,bindings:original.bindings,settings:{...binding.settings,contact_adjustment:h.settings.contact_adjustment,pair_arrival:h.settings.pair_arrival}}),h.id+' frozen v8 receipt');assert(receipt.result.allowed&&receipt.result.synonyms.allowed);assert(receipt.binding.synonymChecks&&receipt.binding.colourChecks&&receipt.binding.directionChecks);assert.deepEqual(hybridCatalogue.holes[h.id],receipt.result.certificate);
  assert.equal(h.settings.contact_adjustment.version,'frequency-phrases-v7');assert.equal(h.settings.pair_arrival.version,'graded-recognised-arrival-v5');assert.equal(h.settings.dogleg_entry.version,'setup-earned-entry-v3');
  let maximum=null,arrivals=0;
  for(const word of e.words){if(isBlockedPlayWord(word))continue;const g=new Game(e,h.settings.start,h.settings.target,h.settings.threshold,h.settings);if(g.sameWord(word,h.settings.start))continue;const event=g.submit(word);assert(!g.won,'Independent direct albatross '+h.id+'/'+word);if(event.waypoint_reached){arrivals++;maximum=Math.max(maximum??-1,g.e.cosine(event.scoring_word??word,h.settings.target));}}

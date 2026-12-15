@@ -1,8 +1,8 @@
-import {ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=gp-pairs-v8';
+import {ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=cc-pairs-v9';
 /** Exhaustive local authoring check, also run in the admin assessment worker. */
-import {Game,waypointLegAccess} from './engine.mjs?v=gp-pairs-v8';
+import {Game,waypointLegAccess} from './engine.mjs?v=cc-pairs-v9';
 import {isBlockedPlayWord} from './playable-vocabulary.mjs?v=unified-pairs-v1';
-import {PAIR_HYBRID_POLICY_VERSION,HYBRID_POLICY_VERSION,HYBRID_REJECT,hybridRule,hybridTriple,hybridSettings,pairHybridSettings,hybridSettingsKey} from './hybrid-arrival-policy.mjs?v=gp-pairs-v8';
+import {PAIR_HYBRID_POLICY_VERSION,HYBRID_POLICY_VERSION,HYBRID_REJECT,hybridRule,hybridTriple,hybridSettings,pairHybridSettings,hybridSettingsKey} from './hybrid-arrival-policy.mjs?v=cc-pairs-v9';
 export {hybridSettings};
 export function evaluateHybridArrival(e,settings,{verify=true,legacy=false,accessCheck=waypointLegAccess}={}){
  const s=legacy?{...hybridSettings(settings),no_direct_completion:false,pair_arrival:null}:pairHybridSettings(settings),certificate={version:legacy?HYBRID_POLICY_VERSION:PAIR_HYBRID_POLICY_VERSION,...(legacy?{}:{arrival_version:ARRIVAL_VERSION,arrival_data:ARRIVAL_DATA_ID}),triple:hybridTriple(s),settingsKey:hybridSettingsKey(s),allowed:false,maximum:null,witness:null,arrivals:0};

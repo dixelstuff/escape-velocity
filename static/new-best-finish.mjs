@@ -1,4 +1,4 @@
-import {scoreVersionFor} from './active-cleverness.mjs?v=gp-pairs-v8';
+import {scoreVersionFor} from './active-cleverness.mjs?v=cc-pairs-v9';
 /** Compare against the best retained BEFORE this completion, never its updated copy.
  * An equal-stroke improvement waits for comparable unrounded Cleverness evidence.
  */
