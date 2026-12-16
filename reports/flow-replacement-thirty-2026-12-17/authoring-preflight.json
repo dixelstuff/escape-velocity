@@ -1,0 +1,72 @@
+[
+  {
+    "command": "node tests/test_authoring_synonyms.mjs",
+    "environment": {},
+    "expectedFailure": false,
+    "exitCode": 0,
+    "seconds": 2.06,
+    "log": "reports/flow-replacement-thirty-2026-12-17/preflight-logs/1.log"
+  },
+  {
+    "command": "node tests/test_authoring_directions.mjs",
+    "environment": {},
+    "expectedFailure": false,
+    "exitCode": 0,
+    "seconds": 1.27,
+    "log": "reports/flow-replacement-thirty-2026-12-17/preflight-logs/2.log"
+  },
+  {
+    "command": "node tests/test_authoring_colours.mjs",
+    "environment": {},
+    "expectedFailure": false,
+    "exitCode": 0,
+    "seconds": 0.5,
+    "log": "reports/flow-replacement-thirty-2026-12-17/preflight-logs/3.log"
+  },
+  {
+    "command": "node tests/test_authoring_direct_legs.mjs",
+    "environment": {},
+    "expectedFailure": false,
+    "exitCode": 0,
+    "seconds": 0.93,
+    "log": "reports/flow-replacement-thirty-2026-12-17/preflight-logs/4.log"
+  },
+  {
+    "command": "node tests/test_authoring_checks.mjs",
+    "environment": {},
+    "expectedFailure": false,
+    "exitCode": 0,
+    "seconds": 3.95,
+    "log": "reports/flow-replacement-thirty-2026-12-17/preflight-logs/5.log"
+  },
+  {
+    "command": "node tests/test_authoring_synonyms.mjs",
+    "environment": {
+      "AUTHORING_SYNONYM_MUTATION": "omit-screen"
+    },
+    "expectedFailure": true,
+    "exitCode": 1,
+    "seconds": 0.92,
+    "log": "reports/flow-replacement-thirty-2026-12-17/preflight-logs/6.log"
+  },
+  {
+    "command": "node tests/test_authoring_checks.mjs",
+    "environment": {
+      "AUTHORING_MUTATION": "surrogate"
+    },
+    "expectedFailure": true,
+    "exitCode": 1,
+    "seconds": 0.92,
+    "log": "reports/flow-replacement-thirty-2026-12-17/preflight-logs/7.log"
+  },
+  {
+    "command": "node tests/test_authoring_checks.mjs",
+    "environment": {
+      "AUTHORING_MUTATION": "omit-followup"
+    },
+    "expectedFailure": true,
+    "exitCode": 1,
+    "seconds": 1.48,
+    "log": "reports/flow-replacement-thirty-2026-12-17/preflight-logs/8.log"
+  }
+]

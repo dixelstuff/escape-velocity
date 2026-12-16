@@ -1,0 +1,77 @@
+{
+  "version": "authorised-hole-selection-overlay-v1",
+  "baselineCommit": "7cda9e82798f426d653f126ba77d5daf51c8b33b",
+  "baselinePairRelease": "reports/watched28-nr02-release-2026-12-16",
+  "addedWorkflowCommands": [
+    "node tests/test_visible_reading_thirty.mjs",
+    "node tests/test_flow_replacement_thirty.mjs"
+  ],
+  "files": {
+    "static/admin-hole-order.mjs": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/static/admin-hole-order.mjs",
+      "baselineSha256": "69dd74d61b6d646122ac08c60d20ce71bad32aa357273b3fd65eaa4f563f8549",
+      "currentSha256": "9fa2445b0be3fb0d8b3f1d215d3ca8d6130412e241ddaeb32f103ff083edc120",
+      "mode": "cache-imports-only"
+    },
+    "static/app.js": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/static/app.js",
+      "baselineSha256": "c929bffaad5cea8eae3b096a69a55090ed44bf50edab74e2c2fc404b1f80b7b7",
+      "currentSha256": "be91b79a4862e9d165eb47b4be5c3da89c36df8aef99cf79aae87ab7d81a066c",
+      "mode": "cache-imports-only"
+    },
+    "static/daily-game.mjs": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/static/daily-game.mjs",
+      "baselineSha256": "52396f6c968ed2e6184b9ce2d678197ac0f5a631fbb16efd8eb5adebdcd6c92c",
+      "currentSha256": "df216f488e678e29e174de94e40395dae1dfbdc07f8ffcc12ee280ce9897bd5b",
+      "mode": "cache-imports-only"
+    },
+    "static/daily-ui.mjs": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/static/daily-ui.mjs",
+      "baselineSha256": "cf4e7e8daabdd06bdf6006ccc37db0917702eccb68367076a6723cf3fbbe7c17",
+      "currentSha256": "16bdfdf696298ac4a4a67ea4baaa6194113897d21cb88510a8c46eef19b1a014",
+      "mode": "cache-imports-only"
+    },
+    "static/hybrid-arrival-collection.mjs": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/static/hybrid-arrival-collection.mjs",
+      "baselineSha256": "20615da12b567addbfd544051a427941de9a09a22b0fd522b20e7dd7e0ea0618",
+      "currentSha256": "cb8388a049a4dfcbcebf46e2d8da2b628f4dda6eeb0e8b3afbffb614c564a386",
+      "mode": "cache-imports-only"
+    },
+    "static/index.html": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/static/index.html",
+      "baselineSha256": "ee768393060c7a41389f4e349fe3063ccc49b3449debb7f793ccc8e3bf3dec94",
+      "currentSha256": "cf74e81c938720ba0a1be15e7355d3dce1a8bb32d6aeae75219e7fca516ddc8b",
+      "mode": "cache-imports-only"
+    },
+    "static/reset-personal-play.mjs": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/static/reset-personal-play.mjs",
+      "baselineSha256": "644ab8df0fdd000b3a80256e26db4f3eeeebc36b209967617f6b42de93c45a28",
+      "currentSha256": "a084d650c6d0d7d1f8be1e1b6343e8fb4505b39044f2b5746ea3c97be10a021c",
+      "mode": "cache-imports-only"
+    },
+    ".github/workflows/pages.yml": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/.github/workflows/pages.yml",
+      "baselineSha256": "21c07b637bd52464de91a1f3d5f389c233875d19cdd58e50fae6eb71f31d98a5",
+      "currentSha256": "19fed39ed34b79add4230843fe7e3bedbdd19aeaf196ab830076d7798605b4e4",
+      "mode": "workflow-additive"
+    },
+    "static/public-manifest.mjs": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/static/public-manifest.mjs",
+      "baselineSha256": "a7d12a4cbde20eb9e366321a0a690097e1f3dcc47d72e4509a32a8ba4bc94af6",
+      "currentSha256": "763d55c1e7905efa12c214d8ccfef5947481a38c910cc46840d5f2f6274eb9a0",
+      "mode": "selection-only"
+    },
+    "static/daily-manifest.mjs": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/static/daily-manifest.mjs",
+      "baselineSha256": "3de7a5c2bc2fe034d273d1e7cb13d17294f6f0249050923b85acbb8a488dd0b3",
+      "currentSha256": "f31759552c3918c3c7de50bdc91590b97fffb3a529674b185cebdcc0a73ea2f0",
+      "mode": "selection-only"
+    },
+    "static/hole-selection-policy.mjs": {
+      "baseline": "reports/visible-reading-thirty-2026-12-16/scope-baseline/static/hole-selection-policy.mjs",
+      "baselineSha256": "93495934c5481bc4d6c60c7e33b93e456f07e7c25532f8b3d073b0e2a4d98526",
+      "currentSha256": "34e43d177e8631b5a95cf596ecb936fa9e189d7b43dc94873d728a56b5a5ce7e",
+      "mode": "selection-only"
+    }
+  }
+}

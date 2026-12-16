@@ -106,6 +106,7 @@ The frozen native identity is **`band-free-harmonic-v9-finishing-role82`**, defi
 ## Hole selection and generation
 
 - **Read `LEVEL_DESIGN.md` from disk before every batch. It is the single editorial generation brief.** Do not reconstruct a second brief from chat history, favourite routes, historical reports or this reference. Explicit current user instructions take precedence; incorporate design changes into that file before generation.
+- The current shared nomination data is `authoring/word-pool.json`. `scripts/authoring-pool.mjs` prepares its active records and gentle freshness weights from an explicitly supplied complete current permanent archive, including withdrawn holes and spelling-equivalent counts. Preserve historical batch pools/receipts; do not silently inherit their superseded pool or weights. Reserve records remain revisitable nomination rests and playable words. This bank is editorial data, separate from the runtime vocabulary; `LEVEL_DESIGN.md` remains the sole editorial brief.
 - Follow its light random nomination and rejection process, and record the design-file hash, candidate pool/seed/order and rejection reasons. Do not tune triples to pass opening checks or engineer intended routes, landings or scores.
 - Post-play curation groups enjoyment ratings 1–3 for removal and 4–5 for retention/promotion; leave unrated holes for an explicit decision.
 - Follow the requested publishing order. Reviewed promotions go early in the app; append new playtest batches after all retained public holes, preserving their relative order. `static/public-manifest.mjs` is the curated view, `static/daily-manifest.mjs` the permanent archive and `static/admin-hole-order.mjs` the admin ordering. Preserve definitions, IDs and progress; public withdrawal alone does not retire a hole globally.
@@ -427,3 +428,19 @@ certification/setup-entry audits and30 independent Game enumerations are bound
 in reports/visible-reading-thirty-2026-12-16/. Use actual deployed source for
 future work; the original dirty research runtime remains untouched. No grading,
 new mechanic/scoring release or historical migration accompanies this collection.
+
+## Flow replacement thirty (17 December 2026)
+
+The user withdrew the entire prior #648–677 batch from active selection only.
+All 30 definitions, certificates, IDs and saved achievements remain intact in
+the permanent archive. The first 647 active holes keep exact order and settings.
+Thirty replacements using the current `LEVEL_DESIGN.md` and shared authoring
+bank append as #648–677, with new IDs `daily-2031-12-10` through
+`daily-2032-01-08`. There are 677 active holes and 1,907 archive definitions.
+
+Reports and current batch pointer: `reports/flow-replacement-thirty-2026-12-17/`.
+The revised brief prioritises usable breadth and ordinary room to change
+context while retaining all authoring checks. v11 mechanics, scorer, model,
+pair data and player storage behaviour are unchanged. No unrelated promotions
+or reordering accompany this replacement. Use the actual published source,
+not the older research runtime, for any future release.
