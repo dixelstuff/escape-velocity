@@ -3,6 +3,13 @@ import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'no
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
 import {UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from '../static/unified-pairs.mjs';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
+if(RELEASE.score_version==='combined-swow-monotone-target-norm-v11'){
+ const R=RELEASE.pair_release_report,oldText=fs.readFileSync('static/dogleg-entry-data-v5.mjs','utf8'),old=JSON.parse(oldText.slice(oldText.indexOf('export default ')+15).trim().replace(/;$/,'')),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+ const delta=JSON.parse(fs.readFileSync(R+'/accepted/accepted-pair-delta.json')),pairs=new Map(old.pairs);for(const r of delta.rows)pairs.set(r.pair_key,r.grade);
+ const payload={...old,version:'setup-earned-entry-data-v6',source:UNIFIED_PAIR_ID,pairs:[...pairs].sort((a,b)=>a[0].localeCompare(b[0])),bindings:{accepted_delta_sha256:sha(fs.readFileSync(R+'/accepted/accepted-pair-delta.json'))}};delete payload.id;
+ const text='// Generated exact NR02 entry permissions; old data/readers retained.\nexport default '+JSON.stringify({...payload,id:sha(JSON.stringify(payload))})+';\n';
+ if(process.argv.includes('--check'))assert.equal(fs.readFileSync('static/dogleg-entry-data.mjs','utf8'),text);else fs.writeFileSync('static/dogleg-entry-data.mjs',text);console.log('NR02 entry permissions checked; old version5 retained.');process.exit(0);
+}
 if(RELEASE.linguistic_policy){
  const R=RELEASE.pair_release_report,oldText=fs.readFileSync('static/dogleg-entry-data-v4.mjs','utf8'),old=JSON.parse(oldText.slice(oldText.indexOf('export default ')+15).trim().replace(/;$/,'')),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
  const payload={...old,version:'setup-earned-entry-data-v5',source:UNIFIED_PAIR_ID,pairs:JSON.parse(fs.readFileSync(R+'/prepared-pairs/proposed-entry-pairs.json')).pairs,bindings:{prepared_entry_sha256:sha(fs.readFileSync(R+'/prepared-pairs/proposed-entry-pairs.json'))}};delete payload.id;

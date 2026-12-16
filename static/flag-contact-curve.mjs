@@ -1,5 +1,5 @@
 /** Approved A: very gentle submitted-contact easing, never an arrival allowance. */
-import {standardContactEligible} from './contact-adjustments.mjs?v=joint-cleverness-v10';
+import {standardContactEligible} from './contact-adjustments.mjs?v=watched28-nr02-v11';
 export const FLAG_CONTACT_CURVE_VERSION='gentle-flag-contact-v1';
 export const FLAG_CONTACT_CURVE_ONSET=.65;
 export const FLAG_CONTACT_CURVE_RELIEF=.125;

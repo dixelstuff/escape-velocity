@@ -8,7 +8,7 @@ import subprocess
 import time
 
 root = Path.cwd()
-out = root/'reports/joint-cleverness-release-2026-12-16'
+out = root/'reports/watched28-nr02-release-2026-12-16'
 (out/'checks').mkdir(exist_ok=True)
 commands = re.findall(r'^\s+(node [^\n]+)$', (root/'.github/workflows/pages.yml').read_text(), re.M)
 def run(item):

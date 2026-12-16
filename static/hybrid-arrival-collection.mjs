@@ -1,6 +1,6 @@
-import {excludedFromHoleSelection} from './hole-selection-exclusions.mjs?v=unified-pairs-v1';
-import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=superlative-thirty-v1';
-import {HYBRID_POLICY_VERSION,PAIR_HYBRID_POLICY_VERSION,LEGACY_PAIR_HYBRID_POLICY_VERSION,hybridSettings,validHybridCertificate,validHybridRule} from './hybrid-arrival-policy.mjs?v=joint-cleverness-v10';
+import {excludedFromHoleSelection} from './hole-selection-exclusions.mjs?v=watched28-nr02-v11';
+import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=watched28-nr02-v11';
+import {HYBRID_POLICY_VERSION,PAIR_HYBRID_POLICY_VERSION,LEGACY_PAIR_HYBRID_POLICY_VERSION,hybridSettings,validHybridCertificate,validHybridRule} from './hybrid-arrival-policy.mjs?v=watched28-nr02-v11';
 export {hybridCatalogue};
 export function certifiedDefinition(h){
  const c=hybridCatalogue.holes[h.id];

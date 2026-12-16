@@ -1,0 +1,119 @@
+{
+  "status": "verified_offline_only_not_live",
+  "rows": [
+    {
+      "pair_key": "hot|pipe",
+      "action": "owner_accept_and_lock_grade",
+      "grade": 2,
+      "raw_assessment": {
+        "id": "NR02-001",
+        "interpretation": "A hot pipe is a pipe that is hot to the touch, an ordinary temperature description.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null,
+        "caveats": [
+          "generic"
+        ]
+      },
+      "accepted_interpretation": "A hot pipe is a pipe that is hot to the touch, an ordinary temperature description.",
+      "source": "reports/nr02-user-acceptance-2026-12-16/adjudications.json",
+      "source_sha256": "8857ba1378267230bc4250faafb57148d86d0c1ef6f7c9d4bac743dfd4815477",
+      "new_to_offline_master": true,
+      "policy": "Existing grade/role policy applies;do notinvent norms/weights orhigh-tier permissions fromacceptance alone."
+    },
+    {
+      "pair_key": "cold|pipe",
+      "action": "owner_accept_and_lock_grade",
+      "grade": 2,
+      "raw_assessment": {
+        "id": "NR02-009",
+        "interpretation": "A cold pipe is a pipe that feels cold, an ordinary description of its temperature.",
+        "connection_strength": 4,
+        "promotion_grade": 2,
+        "confidence": "high",
+        "relation_type": "generic_description",
+        "familiar_expression": null,
+        "caveats": [
+          "generic"
+        ]
+      },
+      "accepted_interpretation": "A cold pipe is a pipe that feels cold, an ordinary description of its temperature.",
+      "source": "reports/nr02-user-acceptance-2026-12-16/adjudications.json",
+      "source_sha256": "8857ba1378267230bc4250faafb57148d86d0c1ef6f7c9d4bac743dfd4815477",
+      "new_to_offline_master": true,
+      "policy": "Existing grade/role policy applies;do notinvent norms/weights orhigh-tier permissions fromacceptance alone."
+    },
+    {
+      "pair_key": "drink|soft",
+      "action": "owner_accept_and_lock_grade",
+      "grade": 5,
+      "raw_assessment": {
+        "id": "NR02-018",
+        "interpretation": "A soft drink is a nonalcoholic beverage, typically sweetened and carbonated.",
+        "connection_strength": 5,
+        "promotion_grade": 5,
+        "confidence": "high",
+        "relation_type": "specific_compound",
+        "familiar_expression": "soft drink",
+        "caveats": []
+      },
+      "accepted_interpretation": "A soft drink is a nonalcoholic beverage, typically sweetened and carbonated.",
+      "source": "reports/nr02-user-acceptance-2026-12-16/adjudications.json",
+      "source_sha256": "8857ba1378267230bc4250faafb57148d86d0c1ef6f7c9d4bac743dfd4815477",
+      "new_to_offline_master": false,
+      "policy": "Existing grade/role policy applies;do notinvent norms/weights orhigh-tier permissions fromacceptance alone."
+    },
+    {
+      "pair_key": "plastic|soft",
+      "action": "owner_accept_and_lock_grade",
+      "grade": 3,
+      "raw_assessment": {
+        "id": "NR02-002",
+        "interpretation": "In angling, a soft plastic is a flexible artificial lure, often shaped like a small prey animal.",
+        "connection_strength": 4,
+        "promotion_grade": 3,
+        "confidence": "medium",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "soft plastic",
+        "caveats": [
+          "specialist"
+        ]
+      },
+      "accepted_interpretation": "In angling, a soft plastic is a flexible artificial lure, often shaped like a small prey animal.",
+      "source": "reports/nr02-user-acceptance-2026-12-16/adjudications.json",
+      "source_sha256": "8857ba1378267230bc4250faafb57148d86d0c1ef6f7c9d4bac743dfd4815477",
+      "new_to_offline_master": true,
+      "policy": "Existing grade/role policy applies;do notinvent norms/weights orhigh-tier permissions fromacceptance alone."
+    },
+    {
+      "pair_key": "plastics|soft",
+      "action": "owner_accept_and_lock_grade",
+      "grade": 4,
+      "raw_assessment": {
+        "id": "NR02-014",
+        "interpretation": "In Australian recycling, soft plastics are flexible items such as bags, wrappers and film, recognised as a distinct collection category.",
+        "connection_strength": 5,
+        "promotion_grade": 4,
+        "confidence": "high",
+        "relation_type": "technical_or_named_expression",
+        "familiar_expression": "soft plastics",
+        "caveats": [
+          "regional"
+        ]
+      },
+      "accepted_interpretation": "In Australian recycling, soft plastics are flexible items such as bags, wrappers and film, recognised as a distinct collection category.",
+      "source": "reports/nr02-user-acceptance-2026-12-16/adjudications.json",
+      "source_sha256": "8857ba1378267230bc4250faafb57148d86d0c1ef6f7c9d4bac743dfd4815477",
+      "new_to_offline_master": true,
+      "policy": "Existing grade/role policy applies;do notinvent norms/weights orhigh-tier permissions fromacceptance alone."
+    }
+  ],
+  "exact_scope": 5,
+  "new_named_identities": 4,
+  "grades_locked": 5,
+  "no_extra_control_case_or_pair_admitted": true,
+  "no_singular_plural_transfer": true,
+  "live_release_not_performed_here": true
+}

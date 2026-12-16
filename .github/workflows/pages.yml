@@ -52,6 +52,7 @@ jobs:
           node tests/test_unified_removals.mjs
           node tests/test_combined_cleverness.mjs
           node tests/test_linguistic_cleverness.mjs
+          node tests/test_watched28_nr02.mjs
           node scripts/build-linguistic-cleverness-release.mjs --check
           node tests/test_reviewed_catalogue_497.mjs
           node tests/test_reviewed_catalogue_737.mjs

@@ -1,0 +1,12 @@
+┌─────────┬─────┬───────────┐
+│ (index) │ raw │ stretched │
+├─────────┼─────┼───────────┤
+│ 0       │ 40  │ 30.204    │
+│ 1       │ 50  │ 39.796    │
+│ 2       │ 60  │ 52.653    │
+│ 3       │ 70  │ 70        │
+│ 4       │ 80  │ 84.444    │
+│ 5       │ 90  │ 92.222    │
+│ 6       │ 95  │ 95.694    │
+└─────────┴─────┴───────────┘
+Cubic stretch passed: fixed endpoints/pivot, central slope 2, strict ranking, transformed ceiling, unchanged raw factors/bonus, 38 v4 controls, final-only rounding and idempotence.

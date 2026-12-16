@@ -1,4 +1,4 @@
-import {bunkerExperimentSettings,DEFAULT_BUNKER_THRESHOLD} from './semantic-bunker.mjs?v=unified-pairs-v1';
+import {bunkerExperimentSettings,DEFAULT_BUNKER_THRESHOLD} from './semantic-bunker.mjs?v=watched28-nr02-v11';
 
 /** Admin-only controls. Applying settings opens a separate, durable test hole. */
 export function mountBunkerPrototype({parent,getSource,getCurrent,onTest,onExample,examples=[],isBusy}){

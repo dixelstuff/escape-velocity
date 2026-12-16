@@ -1,5 +1,5 @@
 /** Browser-compatible policy and native-quality correction; no per-pair exceptions. */
-export const WATCHED_WORDS=Object.freeze('big large small long short high low red blue green yellow black white brown gray good bad happy sad'.split(' '));
+export const WATCHED_WORDS=Object.freeze('big large small long short high low red blue green yellow black white brown gray good bad happy sad great basic kind more simple nice full hard hot'.split(' '));
 const watched=new Set(WATCHED_WORDS),clip=x=>Math.max(0,Math.min(1,x));
 export function watchedOccurrences(state,{identity=x=>x,pairLookup}){
  if(typeof pairLookup!=='function')throw Error('Released pair membership provider required');

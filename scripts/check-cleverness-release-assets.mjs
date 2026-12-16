@@ -5,7 +5,7 @@ const base='static/combined-cleverness/',sha=bytes=>crypto.createHash('sha256').
 function bound(binding){const bytes=fs.readFileSync(base+binding.file);assert.equal(sha(bytes),binding.sha256,binding.file);return JSON.parse(bytes);}
 const m=bound(RELEASE.catalogue),model=bound(RELEASE.model),config=JSON.parse(fs.readFileSync('static/model/config.json')),words=JSON.parse(fs.readFileSync('static/model/'+config.words_file));
 if(RELEASE.linguistic_policy){
- assert.deepEqual(RELEASE.linguistic_policy,{version:'watched-generic-target-soft6-v1',generic_max:.08,target_soft_max:6});
+ assert.deepEqual(RELEASE.linguistic_policy,{version:'watched-generic-target-soft6-v2',generic_max:.08,target_soft_max:6});
  assert.ok(RELEASE.linguistic_code&&Object.keys(RELEASE.linguistic_code).length>=7);
  for(const[file,digest]of Object.entries(RELEASE.linguistic_code))assert.equal(sha(fs.readFileSync(base+file)),digest,'Linguistic source binding '+file);
  const unsigned={...RELEASE};delete unsigned.release_sha256;assert.equal(sha(JSON.stringify(unsigned)),RELEASE.release_sha256,'Exact release identity');

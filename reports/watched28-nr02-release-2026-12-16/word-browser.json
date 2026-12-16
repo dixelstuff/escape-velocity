@@ -1,0 +1,169 @@
+{
+  "base": "http://127.0.0.1:8927/",
+  "mobile_emulation": true,
+  "real_assessment_worker": true,
+  "words": [
+    "big",
+    "large",
+    "small",
+    "long",
+    "short",
+    "high",
+    "low",
+    "red",
+    "blue",
+    "green",
+    "yellow",
+    "black",
+    "white",
+    "brown",
+    "gray",
+    "good",
+    "bad",
+    "happy",
+    "sad",
+    "great",
+    "basic",
+    "kind",
+    "more",
+    "simple",
+    "nice",
+    "full",
+    "hard",
+    "hot"
+  ],
+  "rows": [
+    {
+      "id": "N0979",
+      "score": 73.94374659147304,
+      "version": "combined-swow-monotone-target-norm-v11",
+      "generic": {
+        "occurrences": [
+          {
+            "position": 1,
+            "word": "great",
+            "target": "pretend",
+            "leg": 1,
+            "recognised_pairs": [],
+            "protected": false
+          }
+        ],
+        "affected": true,
+        "unprotected_positions": [
+          1
+        ],
+        "strength": 0.08,
+        "old_term": -0.02281239418242587,
+        "new_term": -0.08,
+        "elegance_delta": -0.057187605817574094,
+        "score_delta": -2.6568927145050907,
+        "corrected_native_components": {
+          "semantic_ingenuity": 0.4520929178238379,
+          "strategic_effectiveness": 0.888984375,
+          "route_elegance": 0.5461676621076074
+        }
+      }
+    },
+    {
+      "id": "N0297",
+      "score": 84.49805764372503,
+      "version": "combined-swow-monotone-target-norm-v11",
+      "generic": {
+        "occurrences": [
+          {
+            "position": 2,
+            "word": "full",
+            "target": "bag",
+            "leg": 2,
+            "recognised_pairs": [],
+            "protected": false
+          }
+        ],
+        "affected": true,
+        "unprotected_positions": [
+          2
+        ],
+        "strength": 0.08,
+        "old_term": -0.04346909059849556,
+        "new_term": -0.08,
+        "elegance_delta": -0.036530909401504386,
+        "score_delta": -0.4935045937740625,
+        "corrected_native_components": {
+          "semantic_ingenuity": 0.5777914097767136,
+          "strategic_effectiveness": 0.8135044152465073,
+          "route_elegance": 0.6176830560532631
+        }
+      }
+    },
+    {
+      "id": "N0098",
+      "score": 87.57615861741539,
+      "version": "combined-swow-monotone-target-norm-v11",
+      "generic": {
+        "occurrences": [
+          {
+            "position": 1,
+            "word": "hard",
+            "target": "achievement",
+            "leg": 1,
+            "recognised_pairs": [],
+            "protected": false
+          }
+        ],
+        "affected": true,
+        "unprotected_positions": [
+          1
+        ],
+        "strength": 0.08,
+        "old_term": -0.033103708265475935,
+        "new_term": -0.08,
+        "elegance_delta": -0.04689629173452403,
+        "score_delta": -0.7319627583229789,
+        "corrected_native_components": {
+          "semantic_ingenuity": 0.5560384613552345,
+          "strategic_effectiveness": 0.7837500972019841,
+          "route_elegance": 0.6318897988889596
+        }
+      }
+    },
+    {
+      "id": "N0714",
+      "score": 84.8791345422982,
+      "version": "combined-swow-monotone-target-norm-v11",
+      "generic": {
+        "occurrences": [
+          {
+            "position": 1,
+            "word": "hot",
+            "target": "pipe",
+            "leg": 1,
+            "recognised_pairs": [
+              {
+                "role": "active_target",
+                "words": [
+                  "hot",
+                  "pipe"
+                ],
+                "grade": 2
+              }
+            ],
+            "protected": true
+          }
+        ],
+        "affected": false,
+        "unprotected_positions": [],
+        "strength": 0.08,
+        "old_term": 0,
+        "new_term": 0,
+        "elegance_delta": 0,
+        "score_delta": 0,
+        "corrected_native_components": {
+          "semantic_ingenuity": 0.5053236854410924,
+          "strategic_effectiveness": 0.7848213399423537,
+          "route_elegance": 0.7201902899097015
+        }
+      }
+    }
+  ],
+  "errors": []
+}

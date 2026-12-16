@@ -1,0 +1,33 @@
+{
+  "user_instruction": "Okay, let\u2019s go ahead and push the new words to the app and also update the app with the new pairs that were just accepted on the cleverness thread as well.",
+  "baseline_commit": "427242c06211fe337641034d2d789e34595bf934",
+  "watched_words_added": [
+    "great",
+    "basic",
+    "kind",
+    "more",
+    "simple",
+    "nice",
+    "full",
+    "hard",
+    "hot"
+  ],
+  "reviewed_words_excluded": [
+    "empty",
+    "soft",
+    "cold",
+    "new",
+    "old",
+    "different",
+    "little"
+  ],
+  "pair_grades": {
+    "hot|pipe": 2,
+    "cold|pipe": 2,
+    "drink|soft": 5,
+    "plastic|soft": 3,
+    "plastics|soft": 4
+  },
+  "supplied_endpoint_cosine_exemption": false,
+  "release_scope": "Exactly the reviewed watched-word expansion and five accepted NR02 pairs, usual grade/role policy and historical saved-rule compatibility."
+}

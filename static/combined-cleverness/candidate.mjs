@@ -1,11 +1,11 @@
-import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=linguistic-v1';
-import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=linguistic-v1';
-import {research} from './hooks.mjs?v=linguistic-v1';
-import {infer} from './inference.mjs?v=linguistic-v1';
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=linguistic-v1';
-import {pairCredibility} from './scorer/vector-cleverness/cleverness-v6.mjs?v=linguistic-v1';
-import {correctNativeAnchor} from './generic-word-policy.mjs?v=linguistic-v1';
-import {linearPredictor,boundedTargetHead} from './bounded-head.mjs?v=linguistic-v1';
+import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=watched28-nr02-v11';
+import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=watched28-nr02-v11';
+import {research} from './hooks.mjs?v=watched28-nr02-v11';
+import {infer} from './inference.mjs?v=watched28-nr02-v11';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=watched28-nr02-v11';
+import {pairCredibility} from './scorer/vector-cleverness/cleverness-v6.mjs?v=watched28-nr02-v11';
+import {correctNativeAnchor} from './generic-word-policy.mjs?v=watched28-nr02-v11';
+import {linearPredictor,boundedTargetHead} from './bounded-head.mjs?v=watched28-nr02-v11';
 const clip=x=>Math.max(0,Math.min(1,x)),mean=values=>values.reduce((a,b)=>a+b,0)/values.length;
 let queue=Promise.resolve();
 function oldHead(model,features,anchors,L,ceiling){
@@ -67,7 +67,7 @@ async function score(original,store,models,expressions,{plans,policy}={}){
  const anchors=Object.fromEntries(Object.entries(variants).map(([key,r])=>[key,r.band_free.unrounded_score])),L=base.band_free.applied_factor,ceiling=base.band_free.maximum_for_legs;
  let linguisticTreatment,reportedComponents=(targetVariant??variants.expressions).components;
  if(policy){
-  if(!plans||policy.version!=='watched-generic-target-soft6-v1'||policy.generic_max!==.08||policy.target_soft_max!==6)throw Error('Unknown combined linguistic policy');
+  if(!plans||!['watched-generic-target-soft6-v1','watched-generic-target-soft6-v2'].includes(policy.version)||policy.generic_max!==.08||policy.target_soft_max!==6)throw Error('Unknown combined linguistic policy');
   const originalAnchor=anchors.ingenuity,originalScore=scoreModels(models,features,anchors,L,ceiling).recommended;
   const corrected=correctNativeAnchor({native:original,rawIngenuity:raw.ingenuity,plan:plans.generic,strength:policy.generic_max,applyLive:applyLiveCleverness});anchors.ingenuity=corrected.anchor;
   const noTargetScore=scoreModels(models,features,anchors,L,ceiling).recommended,targetFeatures={...features,expression_raw_I_increment:(targetGenerated?.opportunity.raw_ingenuity??raw.expressions)-raw.ingenuity},baselineU=linearPredictor(models.recommended,features),candidateU=linearPredictor(models.recommended,targetFeatures);

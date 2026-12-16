@@ -1,17 +1,19 @@
-import {RELEASE} from './combined-cleverness/release.mjs?v=joint-cleverness-v10';
+import {RELEASE} from './combined-cleverness/release.mjs?v=watched28-nr02-v11';
 /** Generated views of a single frozen source. No linguistic evidence is loaded here. */
-import data from './unified-pair-data.mjs?v=joint-cleverness-v10';
-import previous from './unified-pair-data-v1.mjs?v=pairs-refresh-v2';
-import previousV2 from './unified-pair-data-v2.mjs?v=pairs-refresh-v3';
-import previousV3 from './unified-pair-data-v3.mjs?v=gp-pairs-v8';
-import {spellingIdentity} from './spelling-equivalence.mjs?v=unified-pairs-v1';
-import previousV4 from './unified-pair-data-v4.mjs?v=joint-cleverness-v10';
-import previousV5 from './unified-pair-data-v5.mjs?v=joint-cleverness-v10';
-const selected=[data,previous,previousV2,previousV3,previousV4,previousV5].find(d=>d.id===RELEASE.pair_catalogue_id);if(!selected)throw Error('Unknown released pair catalogue.');
+import data from './unified-pair-data.mjs?v=watched28-nr02-v11';
+import previous from './unified-pair-data-v1.mjs?v=watched28-nr02-v11';
+import previousV2 from './unified-pair-data-v2.mjs?v=watched28-nr02-v11';
+import previousV3 from './unified-pair-data-v3.mjs?v=watched28-nr02-v11';
+import {spellingIdentity} from './spelling-equivalence.mjs?v=watched28-nr02-v11';
+import previousV4 from './unified-pair-data-v4.mjs?v=watched28-nr02-v11';
+import previousV6 from './unified-pair-data-v6.mjs?v=watched28-nr02-v11';
+import previousV5 from './unified-pair-data-v5.mjs?v=watched28-nr02-v11';
+const selected=[data,previous,previousV2,previousV3,previousV4,previousV5,previousV6].find(d=>d.id===RELEASE.pair_catalogue_id);if(!selected)throw Error('Unknown released pair catalogue.');
 export const V3_UNIFIED_PAIR_ID=previousV3.id;
 export const V4_UNIFIED_PAIR_ID=previousV4.id;
 export const V5_UNIFIED_PAIR_ID=previousV5.id;
-export const V6_UNIFIED_PAIR_ID=data.id;
+export const V6_UNIFIED_PAIR_ID=previousV6.id;
+export const V7_UNIFIED_PAIR_ID=data.id;
 export const UNIFIED_PAIR_ID=selected.id;
 export const UNIFIED_PAIR_VERSION=selected.version;
 export const UNIFIED_PAIR_BINDING=Object.freeze({model:selected.model,vocabulary:selected.vocabulary,wordCount:selected.wordCount});
@@ -25,11 +27,11 @@ if(at!==bytes.length)throw Error('Invalid unified pair stream.');
 
 return {keys,grades,flags,arrivals:new Map(data.highPairs)};
 }
-const currentView=decode(data),previousView=decode(previous),previousV2View=decode(previousV2),previousV3View=decode(previousV3),previousV4View=decode(previousV4),previousV5View=decode(previousV5);
+const currentView=decode(data),previousView=decode(previous),previousV2View=decode(previousV2),previousV3View=decode(previousV3),previousV4View=decode(previousV4),previousV5View=decode(previousV5),previousV6View=decode(previousV6);
 export const V2_UNIFIED_PAIR_ID=previousV2.id;
 export const PREVIOUS_UNIFIED_PAIR_ID=previous.id;
 export const PREVIOUS_UNIFIED_PAIR_VERSION=previous.version;
-const viewFor=version=>{if(version===data.version)return currentView;if(version===previous.version)return previousView;if(version===previousV2.version)return previousV2View;if(version===previousV3.version)return previousV3View;if(version===previousV4.version)return previousV4View;if(version===previousV5.version)return previousV5View;throw Error("Unknown unified pair version.");};
+const viewFor=version=>{if(version===data.version)return currentView;if(version===previous.version)return previousView;if(version===previousV2.version)return previousV2View;if(version===previousV3.version)return previousV3View;if(version===previousV4.version)return previousV4View;if(version===previousV5.version)return previousV5View;if(version===previousV6.version)return previousV6View;throw Error("Unknown unified pair version.");};
 export function unifiedPair(a,b,index,version=selected.version){
   const {keys,grades,flags}=viewFor(version);
   const x=index?.get(spellingIdentity(a)),y=index?.get(spellingIdentity(b));if(x==null||y==null||x===y)return null;

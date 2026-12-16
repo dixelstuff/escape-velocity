@@ -4,7 +4,7 @@ from pathlib import Path
 import shlex
 import subprocess
 import time
-root=Path('reports/joint-cleverness-release-2026-12-16')
+root=Path('reports/watched28-nr02-release-2026-12-16')
 path=root/'regressions.json'
 report=json.loads(path.read_text())
 for row in report['results']:

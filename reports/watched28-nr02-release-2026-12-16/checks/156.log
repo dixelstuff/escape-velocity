@@ -1,0 +1,59 @@
+Waypoint trial: mandatory zone, target/baseline switch, no free shot, saved replay, full resets, 12 attempts, advisory par, stable mobile/desktop anchors, and three real routes passed.
+Waypoint browser client: final-leg chip boundary and finish check use restored leg state.
+Waypoint refinement: counted prefix retries, invalid retries, both dogleg directions, smaller green, front-only chip guide, and player routes passed.
+Waypoint retries: browser API and first-/third-shot prefixes preserve targets, count and replay.
+Greenside bunker recess passed in both orientations and viewports.
+All twelve remaining waypoint tests have a successful route through the mandatory zone and reproducible saves.
+Distinct dogleg geometry, two-segment centre trace, and masked rough paths passed.
+FREESTYLE regression passed: high opening cosine reaches and displays inside the waypoint.
+Cart path clearance passed for both doglegs, viewport widths and terrain phases.
+Unified green/sand collar and non-touching surfaces passed at both widths and directions.
+LAPS / HEALTH / SPIN: forward chip landing, matching flight preview, reused words and unused waypoint word passed.
+Waypoint auto-finish: correct final similarity, chip/putt choice, counted stroke, two-stroke albatross and historical replay passed.
+Repeated cross-leg words keep distinct anchors, label identities and retry prefixes on both viewports.
+Sponge regression passed: fixed destination membership, honest weak-hit ghosts, stable named dogleg, and no obstacle teleport on hidden backward shots.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: faded misses use the same versioned mapper as current lies
+    at file:///private/tmp/word-golf-watched28-nr02-release-20261216/tests/test_waypoint.mjs:353:8 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: "import {wordLieKey} from './word-lies.mjs?v=watched28-nr02-v11';\n" +
+    "import {waypointPosition} from './waypoint-map.mjs?v=watched28-nr02-v11';\n" +
+    "import {projectPoint} from './map.mjs?v=watched28-nr02-v11';\n" +
+    "import {usefulForwardMiss} from './play-feedback.mjs?v=watched28-nr02-v11';\n" +
+    '/** Compare only retries in this challenge, including a completed attempt replayed within the same challenge. */\n' +
+    'export function previousAttempts(journeys,state,activeId){\n' +
+    ' if(!state?.challenge)return [];\n' +
+    " const same=s=>s.challenge?.id===state.challenge.id&&s.challenge.version===state.challenge.version&&s.challenge.par===state.challenge.par&&s.challenge.attempt<state.challenge.attempt&&(s.challenge_failed||s.won)&&s.history.length&&(state.waypoint?s.waypoint?.word===state.waypoint.word&&s.final_target===state.final_target:['target','threshold'].every(k=>s[k]===state[k]))&&['start','word_model','mode','rules','finish_mode','launch_min','launch_max'].every(k=>s[k]===state[k])&&JSON.stringify(s.headwind??null)===JSON.stringify(state.headwind??null);\n" +
+    ' const seen=new Set();\n' +
+    ' return journeys.filter(j=>j.id!==activeId&&same(j.state)).sort((a,b)=>b.state.challenge.attempt-a.state.challenge.attempt||String(b.updatedAt).localeCompare(String(a.updatedAt))).filter(j=>{const n=j.state.challenge.attempt;if(seen.has(n))return false;seen.add(n);return true;}).slice(0,1).map(j=>({state:j.state}));\n' +
+    '}\n' +
+    '/** Retain the visible word anchors for faded labels and dots, without old travel lines. */\n' +
+    'export function previousWordLabels(state,d){\n' +
+    ' const latest=new Map();\n' +
+    ' for(const h of state.history.filter(h=>h.success||usefulForwardMiss(h,state)))if(!((h.word===state.start&&(h.stage??0)===0)||(h.word===state.target&&(h.stage??0)===(state.stage??0))))latest.set(wordLieKey(h.word,h,state),h);\n' +
+    " return [...latest.values()].map(h=>({key:wordLieKey(h.word,h,state),word:h.word,...(h.success&&!h.won&&(state.waypoint||state.challenge?.version==='stroke-play-v1')?{resumeThrough:h.attempt}:{}),pos:state.waypoint?waypointPosition(state,h.word,d,h):projectPoint(h.destination,state.baseline,state.threshold,d,.88*[-62,54,-104,97,-28,15][(h.attempt-1)%6])}));\n" +
+    '}\n' +
+    'export function showPreviousLabels(state,preview=null){return !preview&&!state?.history?.some(h=>!h.assumed)&&!state?.won;}\n' +
+    '\n' +
+    '/** A selected first-leg retry restores its objective, even over a remembered route. */\n' +
+    'export function waypointRetryDisplay(state,previousEntry,editing=false,retrying=false){\n' +
+    ' const firstLeg=!!state.waypoint&&state.stage===0;\n' +
+    ' return {showTarget:firstLeg,reference:firstLeg&&!!previousEntry&&!editing&&!retrying,occupied:!!previousEntry&&!retrying};\n' +
+    '}\n' +
+    '\n' +
+    '/** A played target remains a navigable lie, never a new-shot shortcut. */\n' +
+    'export function waypointTargetLie(state,source){\n' +
+    ' if(!state?.waypoint||state.stage!==0)return null;\n' +
+    ' const key=wordLieKey(state.waypoint.word,0,state);\n' +
+    ' return source?.history?.findLast(h=>h.success&&!h.automatic&&wordLieKey(h.word,h,state)===key)??null;\n' +
+    '}\n',
+  expected: /waypoint-map.mjs\?v=unified-pairs-v1/,
+  operator: 'match',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

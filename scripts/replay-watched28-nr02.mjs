@@ -1,0 +1,13 @@
+/** Offline development comparison: word-only frozen-pair scores, then final joint release. */
+import fs from 'node:fs';import assert from 'node:assert/strict';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';
+import {loadResearchModel} from './cleverness-research-utils.mjs';import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';import {RELEASE as OLD} from '../static/combined-cleverness/release-v10.mjs';
+const input=process.argv[2],out=process.argv[3];assert(input&&out,'Input and output paths required');const bytes=fs.readFileSync(input),inputs=JSON.parse(bytes),{e,config}=loadResearchModel(),options={modelSha:config.vector_sha256,fetcher:async u=>new Response(fs.readFileSync(fileURLToPath(u)))},before=new CombinedClevernessAnalyser(e,{...options,release:OLD}),after=new CombinedClevernessAnalyser(e,options),rows=[],failures=[];
+for(const [i,f]of inputs.rows.entries()){
+ try{const saved=JSON.stringify(f.state),b=await before.analyse(f.state),a=await after.analyse(f.state);assert.equal(JSON.stringify(f.state),saved);assert.deepEqual(a.reproducibility.input.state,b.reproducibility.input.state);assert.equal(a.band_free.applied_factor,b.band_free.applied_factor);assert.equal(a.band_free.maximum_for_legs,b.band_free.maximum_for_legs);assert.equal(a.components.strategic_effectiveness,b.components.strategic_effectiveness);
+  if(inputs.expected28[f.id]!=null)assert(Math.abs(b.unrounded_score-inputs.expected28[f.id])<1e-8,'Frozen 28-word old-pair parity');
+  rows.push({id:f.id,group:f.group,old_pair_word28:b.unrounded_score,final:a.unrounded_score,pair_delta:a.unrounded_score-b.unrounded_score,old_generic:b.combined.linguistic_treatment.generic,new_generic:a.combined.linguistic_treatment.generic});
+ }catch(error){failures.push({id:f.id,error:String(error),stack:error.stack});console.log('FAILED',f.id,error.message.split('\n')[0]);}
+ if((i+1)%20===0||i+1===inputs.rows.length)console.log('Joint replay',i+1,'/',inputs.rows.length,'failures',failures.length);
+}
+const summary={states:inputs.rows.length,passed:rows.length,failures,release:RELEASE.release_sha256,input_sha256:crypto.createHash('sha256').update(bytes).digest('hex'),pair_attributable_changes:rows.filter(r=>Math.abs(r.pair_delta)>1e-8).map(r=>({id:r.id,delta:r.pair_delta})),qualification:'Recorded development controls and previously reviewed word cases, not unseen validation. Both comparisons use the approved28 list; only pair data differs. Saved mechanics, inputs, stroke factor, native ceiling and strategy remain exact.'};
+fs.writeFileSync(out,JSON.stringify({summary,rows},null,2)+'\n');assert.equal(failures.length,0);console.log(JSON.stringify(summary,null,2));

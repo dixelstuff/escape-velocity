@@ -1,0 +1,3 @@
+Reset batch isolation passed: legacy migration, stale current/old-release tabs, current-only export source, refresh and failed-commit rollback.
+Personal export excludes unrelated saved custom definitions without deleting them.
+Quota regression passed: reset avoids doubling the source, normal writes release only recovery/retired data, and current play survives quota/non-quota errors.

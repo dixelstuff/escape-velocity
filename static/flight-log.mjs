@@ -1,13 +1,13 @@
-import {activeClevernessKey,reportVersionFor,scoreVersionFor} from './active-cleverness.mjs?v=joint-cleverness-v10';
-import {VOCABULARY_REFERENCE,EXPANDED_MODEL_SHA} from './vocabulary-release.mjs?v=unified-pairs-v1';
-import {mergeFlightRecords} from './play-record-merge.mjs?v=joint-cleverness-v10';
-import {mergeHoleFeedback} from './hole-feedback.mjs?v=unified-pairs-v1';
-import {playtestKey,compactPlaytestReport,PLAYTEST_VERSION} from './cleverness-playtest-data.mjs?v=pairs-refresh-v2';
-import {STROKE_PLAY,maximumStrokes,attemptLimit,challengeAttemptLimit} from './stroke-play.mjs?v=unified-pairs-v1';
-import { failedShotSummary } from './round-summary.mjs?v=unified-pairs-v1';
-import {successTitle,challengeFailure} from './success-mode.mjs?v=unified-pairs-v1';
-import { skillFeedbackKey, currentSkillFeedback, validSkillFeedback } from './skill-feedback.mjs?v=unified-pairs-v1';
-import { bridgeKey, puzzleKey, puzzleSettings, bridgeMetrics, validBridgeFeedback, bridgeComparison, bridgeFeedbackText } from './bridge-feedback.mjs?v=unified-pairs-v1';
+import {activeClevernessKey,reportVersionFor,scoreVersionFor} from './active-cleverness.mjs?v=watched28-nr02-v11';
+import {VOCABULARY_REFERENCE,EXPANDED_MODEL_SHA} from './vocabulary-release.mjs?v=watched28-nr02-v11';
+import {mergeFlightRecords} from './play-record-merge.mjs?v=watched28-nr02-v11';
+import {mergeHoleFeedback} from './hole-feedback.mjs?v=watched28-nr02-v11';
+import {playtestKey,compactPlaytestReport,PLAYTEST_VERSION} from './cleverness-playtest-data.mjs?v=watched28-nr02-v11';
+import {STROKE_PLAY,maximumStrokes,attemptLimit,challengeAttemptLimit} from './stroke-play.mjs?v=watched28-nr02-v11';
+import { failedShotSummary } from './round-summary.mjs?v=watched28-nr02-v11';
+import {successTitle,challengeFailure} from './success-mode.mjs?v=watched28-nr02-v11';
+import { skillFeedbackKey, currentSkillFeedback, validSkillFeedback } from './skill-feedback.mjs?v=watched28-nr02-v11';
+import { bridgeKey, puzzleKey, puzzleSettings, bridgeMetrics, validBridgeFeedback, bridgeComparison, bridgeFeedbackText } from './bridge-feedback.mjs?v=watched28-nr02-v11';
 /** Device-local playtest history. No guesses are sent to a server. */
 export const LOG_KEY = 'escape-velocity.flight-log.v1';
 export const RESET_BACKUP_KEY = 'escape-velocity.flight-log.reset-backup.v1';
@@ -48,7 +48,7 @@ export class FlightLog {
   async refreshClevernessScores(){
     const pending=this.data.journeys.filter(j=>j.state?.won&&['band-free-harmonic-v2-one-stroke','band-free-harmonic-v3-opportunity08-bonus2','band-free-harmonic-v4-relaxed-legs'].includes(j.cleverness_playtest?.band_free?.version));
     if(!pending.length)return 0;
-    let applyLiveCleverness;try{({applyLiveCleverness}=await import('./cleverness-live-score.mjs?v=joint-cleverness-v10'));}catch{return 0;}let updated=0;
+    let applyLiveCleverness;try{({applyLiveCleverness}=await import('./cleverness-live-score.mjs?v=watched28-nr02-v11'));}catch{return 0;}let updated=0;
     for(const j of pending){try{const report=applyLiveCleverness(j.cleverness_playtest);report.version=PLAYTEST_VERSION;report.key=playtestKey(j.state,j.model_sha);j.cleverness_playtest=compactPlaytestReport(report);updated++;}catch{/* Incomplete old evidence is recalculated by the worker when reopened. */}}
     if(updated)this.save();return updated;
   }

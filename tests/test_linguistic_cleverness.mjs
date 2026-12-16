@@ -21,7 +21,7 @@ assert(outputs.get('N1039').combined.linguistic_treatment.generic.score_delta<0,
 assert(outputs.get('N1126').combined.linguistic_treatment.target.delta>0,'Recognised target can add context credit');
 assert(outputs.get('N0567').unrounded_score>outputs.get('N0566').unrounded_score,'Reviewed SHORT route order');
 assert(outputs.get('N1381').unrounded_score>outputs.get('N1354').unrounded_score,'Reviewed LONG–DISTANCE route order');
-assert.equal(WATCHED_WORDS.length,19);
+assert.equal(WATCHED_WORDS.length,28);
 const repeated={route:['tee','small','landing','small','white'],waypoint:{word:'turn'},final_target:'white',history:[{word:'small'},{word:'landing',waypoint_reached:true},{word:'small'}],automatic_shots:[{word:'white'}]};
 const p=watchedOccurrences(repeated,{identity:spellingIdentity,pairLookup:(a,b)=>a==='small'&&b==='turn'?{basic:true,grade:3}:null});
 assert.deepEqual(p.occurrences.map(o=>[o.position,o.target,o.protected]),[[1,'turn',true],[3,'white',false]],'Separate occurrences and active target boundary');

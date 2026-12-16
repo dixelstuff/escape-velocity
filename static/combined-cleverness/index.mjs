@@ -1,12 +1,12 @@
-import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=linguistic-v1';
-import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=linguistic-v1';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=linguistic-v1';
-import {RELEASE} from './release.mjs?v=linguistic-v1';
-import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=linguistic-v1';
-import {SharedEvidenceStore} from './catalogue.mjs?v=linguistic-v1';
-import {scoreCandidate} from './candidate.mjs?v=linguistic-v1';
-import {linguisticPlans} from './linguistic-plans.mjs?v=linguistic-v1';
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=linguistic-v1';
+import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=watched28-nr02-v11';
+import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=watched28-nr02-v11';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=watched28-nr02-v11';
+import {RELEASE} from './release.mjs?v=watched28-nr02-v11';
+import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=watched28-nr02-v11';
+import {SharedEvidenceStore} from './catalogue.mjs?v=watched28-nr02-v11';
+import {scoreCandidate} from './candidate.mjs?v=watched28-nr02-v11';
+import {linguisticPlans} from './linguistic-plans.mjs?v=watched28-nr02-v11';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=watched28-nr02-v11';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */

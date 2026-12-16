@@ -1,15 +1,15 @@
-import {doglegAccessEvidence} from '../dogleg-strategy-bonus.mjs?v=joint-cleverness-v10';
-import {doglegContinuationEvidence} from '../dogleg-continuation.mjs?v=joint-cleverness-v10';
+import {doglegAccessEvidence} from '../dogleg-strategy-bonus.mjs?v=watched28-nr02-v11';
+import {doglegContinuationEvidence} from '../dogleg-continuation.mjs?v=watched28-nr02-v11';
 /** Maintained browser-only vector evidence adapter. No server or lexical queries. */
 /** Arbitrary completed-route evidence. Same operations as V6.4/V6.5 builders. */
-import {Game} from '../engine.mjs?v=joint-cleverness-v10';
-import {finishingRoleEvidence} from '../finishing-role.mjs?v=joint-cleverness-v10';
+import {Game} from '../engine.mjs?v=watched28-nr02-v11';
+import {finishingRoleEvidence} from '../finishing-role.mjs?v=watched28-nr02-v11';
 const wordnetPairEvidence=()=>({matches:[],phrase_matches:[],dictionary_semantic:[],morphology:null,source_scope:'Vectors only'}),wordnetCoverage={source:'Vectors only; lexical evidence excluded'};
-import {strategyStateKey} from './cleverness-v6.5.mjs?v=unified-pairs-v1';
+import {strategyStateKey} from './cleverness-v6.5.mjs?v=watched28-nr02-v11';
 function evidenceFor(state,diagnostics,e){const pairs=[];for(let i=0;i<diagnostics.route.length;i++)for(let j=i+1;j<Math.min(diagnostics.route.length,i+4);j++)pairs.push({from_position:i,to_position:j,from:diagnostics.route[i],to:diagnostics.route[j],cosine:e.cosine(diagnostics.route[i],diagnostics.route[j])});const d=diagnostics.dogleg_strategy;return {state,diagnostics,pairs,waypoint_pair:d?{from:diagnostics.route[d.position],to:d.waypoint,cosine:e.cosine(diagnostics.route[d.position],d.waypoint)}:null};}
-import {scoreV6} from './cleverness-v6.mjs?v=unified-pairs-v1';
-import {scoreV67} from './cleverness-v6.7.mjs?v=unified-pairs-v1';
-import {playtestKey,makePlaytestReport} from '../cleverness-playtest-data.mjs?v=pairs-refresh-v2';
+import {scoreV6} from './cleverness-v6.mjs?v=watched28-nr02-v11';
+import {scoreV67} from './cleverness-v6.7.mjs?v=watched28-nr02-v11';
+import {playtestKey,makePlaytestReport} from '../cleverness-playtest-data.mjs?v=watched28-nr02-v11';
 const clone=g=>Object.assign(Object.create(Object.getPrototypeOf(g)),g,{history:structuredClone(g.history),route:[...g.route],automatic_shots:structuredClone(g.automatic_shots)}),angular=c=>Math.acos(Math.max(-1,Math.min(1,c)));
 export function replayCompleted(e,s){
  if(!s?.won||!Array.isArray(s.history)||!s.history.length)throw Error('A successfully completed attempt is required.');

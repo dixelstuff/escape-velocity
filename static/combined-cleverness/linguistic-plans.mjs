@@ -1,7 +1,7 @@
 /** Actual-occurrence linguistic evidence, using already loaded native resources. */
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=linguistic-v1';
-import {unifiedPair} from '../unified-pairs.mjs?v=linguistic-v1';
-import {watchedOccurrences} from './generic-word-policy.mjs?v=linguistic-v1';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=watched28-nr02-v11';
+import {unifiedPair} from '../unified-pairs.mjs?v=watched28-nr02-v11';
+import {watchedOccurrences} from './generic-word-policy.mjs?v=watched28-nr02-v11';
 const key=(a,b)=>[a,b].map(spellingIdentity).sort().join('|'),clip=x=>Math.max(0,Math.min(1,x));
 export async function linguisticPlans(state,native,{expressions,index,contextFor,pairVersion}){
  const canonical=native.reproducibility.input.state,landing=native.reproducibility.evidence.position,roles=new Map(),route=canonical.route;

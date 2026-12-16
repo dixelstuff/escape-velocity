@@ -1,0 +1,1291 @@
+{
+  "total": 208,
+  "completed": 208,
+  "results": [
+    {
+      "command": "node tests/test_fresh_top300_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 19.367637082992587,
+      "log": "checks/000.log"
+    },
+    {
+      "command": "node tests/test_familiar_forward_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 19.511201124987565,
+      "log": "checks/002.log"
+    },
+    {
+      "command": "node tests/test_pair_selection_scope.mjs",
+      "exit_code": 0,
+      "seconds": 0.12432095897383988,
+      "log": "checks/004.log"
+    },
+    {
+      "command": "node tests/test_forward_opening_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 19.99756783299381,
+      "log": "checks/001.log"
+    },
+    {
+      "command": "node tests/test_authoring_synonyms.mjs",
+      "exit_code": 0,
+      "seconds": 1.9846982910530642,
+      "log": "checks/005.log"
+    },
+    {
+      "command": "node tests/test_authoring_directions.mjs",
+      "exit_code": 0,
+      "seconds": 1.2267130830441602,
+      "log": "checks/007.log"
+    },
+    {
+      "command": "node tests/test_synonym_opening_refresh.mjs",
+      "exit_code": 0,
+      "seconds": 3.017161208030302,
+      "log": "checks/006.log"
+    },
+    {
+      "command": "node tests/test_authoring_colours.mjs",
+      "exit_code": 0,
+      "seconds": 0.5339230409590527,
+      "log": "checks/008.log"
+    },
+    {
+      "command": "node tests/test_authoring_direct_legs.mjs",
+      "exit_code": 0,
+      "seconds": 0.9572589580202475,
+      "log": "checks/009.log"
+    },
+    {
+      "command": "node scripts/build-arrival-pairs.mjs --check",
+      "exit_code": 0,
+      "seconds": 0.14826629194431007,
+      "log": "checks/011.log"
+    },
+    {
+      "command": "node scripts/build-dogleg-entry-data.mjs --check",
+      "exit_code": 0,
+      "seconds": 0.32361099997069687,
+      "log": "checks/012.log"
+    },
+    {
+      "command": "node tests/test_setup_earned_entry.mjs",
+      "exit_code": 0,
+      "seconds": 2.889183667022735,
+      "log": "checks/013.log"
+    },
+    {
+      "command": "node tests/test_authoring_checks.mjs",
+      "exit_code": 0,
+      "seconds": 4.173639832995832,
+      "log": "checks/010.log"
+    },
+    {
+      "command": "node tests/test_pair_refresh_compatibility.mjs",
+      "exit_code": 0,
+      "seconds": 2.0385242920019664,
+      "log": "checks/014.log"
+    },
+    {
+      "command": "node tests/test_arrival_pairs.mjs",
+      "exit_code": 0,
+      "seconds": 1.822286750015337,
+      "log": "checks/015.log"
+    },
+    {
+      "command": "node tests/test_arrival_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 2.786079042009078,
+      "log": "checks/016-retry.log",
+      "previous_attempt": {
+        "command": "node tests/test_arrival_cleverness.mjs",
+        "exit_code": 1,
+        "seconds": 1.655930167005863,
+        "log": "checks/016.log"
+      }
+    },
+    {
+      "command": "node tests/test_hybrid_arrival.mjs",
+      "exit_code": 0,
+      "seconds": 1.9792359580169432,
+      "log": "checks/017.log"
+    },
+    {
+      "command": "node tests/test_hybrid_collection.mjs",
+      "exit_code": 0,
+      "seconds": 0.49552975001279265,
+      "log": "checks/019.log"
+    },
+    {
+      "command": "node tests/test_hybrid_migration.mjs",
+      "exit_code": 0,
+      "seconds": 1.6323629999533296,
+      "log": "checks/018.log"
+    },
+    {
+      "command": "node scripts/check-unified-pairs-release.mjs",
+      "exit_code": 0,
+      "seconds": 1.4572092919843271,
+      "log": "checks/020.log"
+    },
+    {
+      "command": "node tests/test_contact_pairs_v2.mjs",
+      "exit_code": 0,
+      "seconds": 2.768673916987609,
+      "log": "checks/022.log"
+    },
+    {
+      "command": "node tests/test_contact_adjustments.mjs",
+      "exit_code": 0,
+      "seconds": 3.579199417028576,
+      "log": "checks/021.log"
+    },
+    {
+      "command": "node tests/test_contact_pairs_v3.mjs",
+      "exit_code": 0,
+      "seconds": 1.7311329579679295,
+      "log": "checks/023.log"
+    },
+    {
+      "command": "node tests/test_superlative_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 19.946353084000293,
+      "log": "checks/003.log"
+    },
+    {
+      "command": "node tests/test_cleverness_revisit.mjs",
+      "exit_code": 0,
+      "seconds": 0.37689529196359217,
+      "log": "checks/026.log"
+    },
+    {
+      "command": "node tests/test_vocabulary_expansion.mjs",
+      "exit_code": 0,
+      "seconds": 7.112840542045888,
+      "log": "checks/024.log"
+    },
+    {
+      "command": "node tests/test_unified_removals.mjs",
+      "exit_code": 0,
+      "seconds": 1.0900959999999031,
+      "log": "checks/028.log"
+    },
+    {
+      "command": "node tests/test_combined_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 4.13722862501163,
+      "log": "checks/029-retry.log",
+      "previous_attempt": {
+        "command": "node tests/test_combined_cleverness.mjs",
+        "exit_code": 1,
+        "seconds": 1.8262386250426061,
+        "log": "checks/029.log"
+      }
+    },
+    {
+      "command": "node tests/test_finishing_role82.mjs",
+      "exit_code": 0,
+      "seconds": 10.143276708025951,
+      "log": "checks/025.log"
+    },
+    {
+      "command": "node tests/test_watched28_nr02.mjs",
+      "exit_code": 0,
+      "seconds": 2.07948541699443,
+      "log": "checks/031.log"
+    },
+    {
+      "command": "node scripts/build-linguistic-cleverness-release.mjs --check",
+      "exit_code": 0,
+      "seconds": 0.12530195899307728,
+      "log": "checks/032.log"
+    },
+    {
+      "command": "node tests/test_unified_pair_release.mjs",
+      "exit_code": 0,
+      "seconds": 18.09729833295569,
+      "log": "checks/027-retry.log",
+      "previous_attempt": {
+        "command": "node tests/test_unified_pair_release.mjs",
+        "exit_code": 1,
+        "seconds": 18.150194042013027,
+        "log": "checks/027.log"
+      }
+    },
+    {
+      "command": "node tests/test_linguistic_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 12.522721666959114,
+      "log": "checks/030.log"
+    },
+    {
+      "command": "node tests/test_reviewed_catalogue_497.mjs",
+      "exit_code": 0,
+      "seconds": 8.868413499963935,
+      "log": "checks/033.log"
+    },
+    {
+      "command": "node tests/test_cleverness_storage_upgrade.mjs",
+      "exit_code": 0,
+      "seconds": 0.13691754097817466,
+      "log": "checks/036.log"
+    },
+    {
+      "command": "node scripts/check-cleverness-release-assets.mjs",
+      "exit_code": 0,
+      "seconds": 0.4020479999599047,
+      "log": "checks/037.log"
+    },
+    {
+      "command": "node tests/test_reviewed_catalogue_737.mjs",
+      "exit_code": 0,
+      "seconds": 8.0282149160048,
+      "log": "checks/034.log"
+    },
+    {
+      "command": "node tests/test_live_opportunity08.mjs",
+      "exit_code": 0,
+      "seconds": 6.459930290991906,
+      "log": "checks/038.log"
+    },
+    {
+      "command": "node tests/test_best_route_selection.mjs",
+      "exit_code": 0,
+      "seconds": 0.3381385419634171,
+      "log": "checks/040.log"
+    },
+    {
+      "command": "node tests/test_interface_repairs.mjs",
+      "exit_code": 0,
+      "seconds": 0.434642750013154,
+      "log": "checks/041.log"
+    },
+    {
+      "command": "node tests/test_personal_play_storage.mjs",
+      "exit_code": 0,
+      "seconds": 0.35923162498511374,
+      "log": "checks/042.log"
+    },
+    {
+      "command": "node tests/test_play_archive.mjs",
+      "exit_code": 0,
+      "seconds": 0.35810091701569036,
+      "log": "checks/043.log"
+    },
+    {
+      "command": "node tests/test_shared_play_storage.mjs",
+      "exit_code": 0,
+      "seconds": 0.35785175004275516,
+      "log": "checks/044.log"
+    },
+    {
+      "command": "node tests/test_semantic_bunker.mjs",
+      "exit_code": 0,
+      "seconds": 0.47078354202676564,
+      "log": "checks/045.log"
+    },
+    {
+      "command": "node tests/test_bunker_examples.mjs",
+      "exit_code": 0,
+      "seconds": 0.9768765000044368,
+      "log": "checks/046.log"
+    },
+    {
+      "command": "node tests/test_one_stroke_bonus.mjs",
+      "exit_code": 0,
+      "seconds": 4.530449874990154,
+      "log": "checks/039.log"
+    },
+    {
+      "command": "node tests/test_personal_completed_ui.mjs",
+      "exit_code": 0,
+      "seconds": 0.3711284580058418,
+      "log": "checks/048.log"
+    },
+    {
+      "command": "node tests/test_bunker_hit_only.mjs",
+      "exit_code": 0,
+      "seconds": 1.711568291997537,
+      "log": "checks/047.log"
+    },
+    {
+      "command": "node tests/test_admin_ui_work.mjs",
+      "exit_code": 0,
+      "seconds": 0.4483564170077443,
+      "log": "checks/049.log"
+    },
+    {
+      "command": "node tests/test_personal_reset.mjs",
+      "exit_code": 0,
+      "seconds": 0.35702875000424683,
+      "log": "checks/051.log"
+    },
+    {
+      "command": "node tests/test_personal_daily.mjs",
+      "exit_code": 0,
+      "seconds": 0.5028598330100067,
+      "log": "checks/052.log"
+    },
+    {
+      "command": "node tests/test_selection_cleanup.mjs",
+      "exit_code": 0,
+      "seconds": 0.592038125032559,
+      "log": "checks/053.log"
+    },
+    {
+      "command": "node tests/test_hole_retirement.mjs",
+      "exit_code": 0,
+      "seconds": 0.47187212499557063,
+      "log": "checks/054.log"
+    },
+    {
+      "command": "node tests/test_semantic_warm.mjs",
+      "exit_code": 0,
+      "seconds": 2.265801499946974,
+      "log": "checks/050.log"
+    },
+    {
+      "command": "node tests/test_word_first_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.4857677499530837,
+      "log": "checks/055.log"
+    },
+    {
+      "command": "node tests/test_word_first_20.mjs",
+      "exit_code": 0,
+      "seconds": 0.9123476250097156,
+      "log": "checks/056.log"
+    },
+    {
+      "command": "node tests/test_word_landscape_30.mjs",
+      "exit_code": 0,
+      "seconds": 1.0748166249832138,
+      "log": "checks/057.log"
+    },
+    {
+      "command": "node tests/test_reviewed_catalogue_846.mjs",
+      "exit_code": 0,
+      "seconds": 15.91869883297477,
+      "log": "checks/035.log"
+    },
+    {
+      "command": "node tests/test_dogleg_choice_30.mjs",
+      "exit_code": 0,
+      "seconds": 3.4866027499665506,
+      "log": "checks/058.log"
+    },
+    {
+      "command": "node tests/test_simulation_pilot.mjs",
+      "exit_code": 0,
+      "seconds": 5.40380070899846,
+      "log": "checks/059.log"
+    },
+    {
+      "command": "node tests/test_open_landscapes_30.mjs",
+      "exit_code": 0,
+      "seconds": 5.486524874984752,
+      "log": "checks/060.log"
+    },
+    {
+      "command": "node tests/test_public_selection.mjs",
+      "exit_code": 0,
+      "seconds": 1.1142682920326479,
+      "log": "checks/063.log"
+    },
+    {
+      "command": "node tests/test_fresh_public_fifty.mjs",
+      "exit_code": 0,
+      "seconds": 1.6932390839792788,
+      "log": "checks/064.log"
+    },
+    {
+      "command": "node tests/test_discovery_public_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.094491875031963,
+      "log": "checks/065.log"
+    },
+    {
+      "command": "node tests/test_novel_public_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.068681208009366,
+      "log": "checks/066.log"
+    },
+    {
+      "command": "node tests/test_clear_public_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9377081249840558,
+      "log": "checks/067.log"
+    },
+    {
+      "command": "node tests/test_open_landscapes_30_v2.mjs",
+      "exit_code": 0,
+      "seconds": 8.815817082999274,
+      "log": "checks/061.log"
+    },
+    {
+      "command": "node tests/test_rich_associations_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9679037909954786,
+      "log": "checks/068.log"
+    },
+    {
+      "command": "node tests/test_everyday_contexts_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.0206336670089513,
+      "log": "checks/069.log"
+    },
+    {
+      "command": "node tests/test_grounded_exploration_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.0315736249904148,
+      "log": "checks/070.log"
+    },
+    {
+      "command": "node tests/test_light_exploration_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.9369967500097118,
+      "log": "checks/071.log"
+    },
+    {
+      "command": "node tests/test_specific_words_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9587396249989979,
+      "log": "checks/072.log"
+    },
+    {
+      "command": "node tests/test_concept_transitions_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9560527499997988,
+      "log": "checks/073.log"
+    },
+    {
+      "command": "node tests/test_discovery_replacement_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9781163329607807,
+      "log": "checks/074.log"
+    },
+    {
+      "command": "node tests/test_inviting_discovery_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.9481427500140853,
+      "log": "checks/075.log"
+    },
+    {
+      "command": "node tests/test_fresh_concepts_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.0410899580456316,
+      "log": "checks/076.log"
+    },
+    {
+      "command": "node tests/test_vivid_discovery_ten.mjs",
+      "exit_code": 0,
+      "seconds": 1.0021483330056071,
+      "log": "checks/077.log"
+    },
+    {
+      "command": "node tests/test_four_styles_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9721937910071574,
+      "log": "checks/078.log"
+    },
+    {
+      "command": "node tests/test_everyday_transitions_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9679904590011574,
+      "log": "checks/079.log"
+    },
+    {
+      "command": "node tests/test_landing_opportunities_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9701702500460669,
+      "log": "checks/080.log"
+    },
+    {
+      "command": "node tests/test_meaningful_discovery_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9803248340031132,
+      "log": "checks/081.log"
+    },
+    {
+      "command": "node tests/test_grounded_discoveries_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 0.9895253750146367,
+      "log": "checks/082.log"
+    },
+    {
+      "command": "node tests/test_landing_choice_ten.mjs",
+      "exit_code": 0,
+      "seconds": 0.965683665999677,
+      "log": "checks/083.log"
+    },
+    {
+      "command": "node tests/test_varied_contexts_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.060827541979961,
+      "log": "checks/084.log"
+    },
+    {
+      "command": "node tests/test_public_forty_and_new_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.0941951249842532,
+      "log": "checks/085.log"
+    },
+    {
+      "command": "node tests/test_random_replacement_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.0880257919779979,
+      "log": "checks/086.log"
+    },
+    {
+      "command": "node tests/test_familiar_replacement_nineteen.mjs",
+      "exit_code": 0,
+      "seconds": 1.1106739169918,
+      "log": "checks/087.log"
+    },
+    {
+      "command": "node tests/test_reviewed_ten_and_new_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.1077668750076555,
+      "log": "checks/088.log"
+    },
+    {
+      "command": "node tests/test_feedback_promotions_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.0711472500115633,
+      "log": "checks/089.log"
+    },
+    {
+      "command": "node tests/test_append_twenty_379.mjs",
+      "exit_code": 0,
+      "seconds": 1.144241707981564,
+      "log": "checks/090.log"
+    },
+    {
+      "command": "node tests/test_public_fifty.mjs",
+      "exit_code": 0,
+      "seconds": 18.34369950002292,
+      "log": "checks/062.log"
+    },
+    {
+      "command": "node tests/test_played_regression_twenty.mjs",
+      "exit_code": 0,
+      "seconds": 1.0965655829641037,
+      "log": "checks/091.log"
+    },
+    {
+      "command": "node tests/test_append_ten_414.mjs",
+      "exit_code": 0,
+      "seconds": 1.0706694159889594,
+      "log": "checks/092.log"
+    },
+    {
+      "command": "node tests/test_promotions_and_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.210154792002868,
+      "log": "checks/093.log"
+    },
+    {
+      "command": "node tests/test_top_seventy_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.2224320829845965,
+      "log": "checks/094.log"
+    },
+    {
+      "command": "node tests/test_top_hundred_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.2099919589818455,
+      "log": "checks/095.log"
+    },
+    {
+      "command": "node tests/test_top_one_twenty_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.2113264580257237,
+      "log": "checks/096.log"
+    },
+    {
+      "command": "node tests/test_inviting_access_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.1775560830137692,
+      "log": "checks/097.log"
+    },
+    {
+      "command": "node tests/test_familiar_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.1508772080414928,
+      "log": "checks/098.log"
+    },
+    {
+      "command": "node tests/test_top140_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.263622958038468,
+      "log": "checks/099.log"
+    },
+    {
+      "command": "node tests/test_top160_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.272388375014998,
+      "log": "checks/100.log"
+    },
+    {
+      "command": "node tests/test_partial_broad_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.447607500012964,
+      "log": "checks/102.log"
+    },
+    {
+      "command": "node tests/test_broad_access_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.300212082976941,
+      "log": "checks/101.log"
+    },
+    {
+      "command": "node tests/test_everyday_pool_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.3081230000243522,
+      "log": "checks/103.log"
+    },
+    {
+      "command": "node tests/test_watched_bridges_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.3486544999759644,
+      "log": "checks/104.log"
+    },
+    {
+      "command": "node tests/test_onward_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.3655264169792645,
+      "log": "checks/105.log"
+    },
+    {
+      "command": "node tests/test_broad_watch_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.4249568340019323,
+      "log": "checks/106.log"
+    },
+    {
+      "command": "node tests/test_hybrid_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.4563520830124617,
+      "log": "checks/107.log"
+    },
+    {
+      "command": "node tests/test_family_discovery_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.6455063330358826,
+      "log": "checks/108.log"
+    },
+    {
+      "command": "node tests/test_december_five_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.5721810000250116,
+      "log": "checks/109.log"
+    },
+    {
+      "command": "node tests/test_december_seven_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 15.293522124993615,
+      "log": "checks/110.log"
+    },
+    {
+      "command": "node tests/test_december_eight_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 15.196605667006224,
+      "log": "checks/111.log"
+    },
+    {
+      "command": "node tests/test_december_nine_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 20.130783584027085,
+      "log": "checks/113-retry.log",
+      "previous_attempt": {
+        "command": "node tests/test_december_nine_thirty.mjs",
+        "exit_code": 1,
+        "seconds": 1.7905748329940252,
+        "log": "checks/113.log"
+      }
+    },
+    {
+      "command": "node tests/test_december_eleven_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 16.8149682499934,
+      "log": "checks/114-retry.log",
+      "previous_attempt": {
+        "command": "node tests/test_december_eleven_thirty.mjs",
+        "exit_code": 1,
+        "seconds": 1.847699375008233,
+        "log": "checks/114.log"
+      }
+    },
+    {
+      "command": "node tests/test_completed_december_six_curation.mjs",
+      "exit_code": 0,
+      "seconds": 0.43177124997600913,
+      "log": "checks/116.log"
+    },
+    {
+      "command": "node tests/test_december_six_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 1.3880662079900503,
+      "log": "checks/115.log"
+    },
+    {
+      "command": "node tests/test_hole_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 0.36415933299576864,
+      "log": "checks/117.log"
+    },
+    {
+      "command": "node tests/test_new_best_finish.mjs",
+      "exit_code": 0,
+      "seconds": 0.11869812500663102,
+      "log": "checks/119.log"
+    },
+    {
+      "command": "node tests/test_hole_one_replacement.mjs",
+      "exit_code": 0,
+      "seconds": 1.0043251249589957,
+      "log": "checks/118.log"
+    },
+    {
+      "command": "node tests/test_tap_dogleg.mjs",
+      "exit_code": 0,
+      "seconds": 1.0862111669848673,
+      "log": "checks/120.log"
+    },
+    {
+      "command": "node tests/test_december_eight_second_thirty.mjs",
+      "exit_code": 0,
+      "seconds": 18.60907262499677,
+      "log": "checks/112.log"
+    },
+    {
+      "command": "node tests/test_dogleg_strategy_bonus.mjs",
+      "exit_code": 0,
+      "seconds": 0.8711172500043176,
+      "log": "checks/121.log"
+    },
+    {
+      "command": "node tests/test_playable_vocabulary.mjs",
+      "exit_code": 0,
+      "seconds": 1.5527830410283059,
+      "log": "checks/124.log"
+    },
+    {
+      "command": "node tests/test_spelling_equivalence.mjs",
+      "exit_code": 0,
+      "seconds": 0.9542215000255965,
+      "log": "checks/125.log"
+    },
+    {
+      "command": "node tests/test_dogleg_continuation.mjs",
+      "exit_code": 0,
+      "seconds": 18.29367512499448,
+      "log": "checks/122.log"
+    },
+    {
+      "command": "node tests/test_spelling_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 16.08056916599162,
+      "log": "checks/126.log"
+    },
+    {
+      "command": "node tests/test_future_daily_proposals.mjs",
+      "exit_code": 0,
+      "seconds": 0.8919594169710763,
+      "log": "checks/127.log"
+    },
+    {
+      "command": "node tests/test_fresh_daily_30.mjs",
+      "exit_code": 0,
+      "seconds": 0.9354464579955675,
+      "log": "checks/128.log"
+    },
+    {
+      "command": "node tests/test_fresh_daily_50.mjs",
+      "exit_code": 0,
+      "seconds": 0.9172543750028126,
+      "log": "checks/129.log"
+    },
+    {
+      "command": "node tests/test_personal_daily_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.12153008300811052,
+      "log": "checks/131.log"
+    },
+    {
+      "command": "node tests/test_band_free.mjs",
+      "exit_code": 0,
+      "seconds": 0.16226008301600814,
+      "log": "checks/132.log"
+    },
+    {
+      "command": "node tests/test_relaxed_leg_factors.mjs",
+      "exit_code": 0,
+      "seconds": 0.4633632090408355,
+      "log": "checks/133.log"
+    },
+    {
+      "command": "node tests/test_discovery_daily_50.mjs",
+      "exit_code": 0,
+      "seconds": 0.9282123749726452,
+      "log": "checks/130.log"
+    },
+    {
+      "command": "node tests/test_progressive.mjs",
+      "exit_code": 0,
+      "seconds": 3.3260785829625092,
+      "log": "checks/135.log"
+    },
+    {
+      "command": "node tests/test_progressive_recovery.mjs",
+      "exit_code": 0,
+      "seconds": 4.361925666977186,
+      "log": "checks/136.log"
+    },
+    {
+      "command": "node tests/test_browser.mjs",
+      "exit_code": 0,
+      "seconds": 1.0324945420143194,
+      "log": "checks/137.log"
+    },
+    {
+      "command": "node tests/test_round_summary.mjs",
+      "exit_code": 0,
+      "seconds": 0.37011250003706664,
+      "log": "checks/138.log"
+    },
+    {
+      "command": "node tests/test_log.mjs",
+      "exit_code": 0,
+      "seconds": 0.43133362499065697,
+      "log": "checks/139.log"
+    },
+    {
+      "command": "node tests/test_map.mjs",
+      "exit_code": 0,
+      "seconds": 0.5323977920343168,
+      "log": "checks/140.log"
+    },
+    {
+      "command": "node tests/test_course_appearance.mjs",
+      "exit_code": 0,
+      "seconds": 0.6229584160028026,
+      "log": "checks/141.log"
+    },
+    {
+      "command": "node tests/test_shot_motion.mjs",
+      "exit_code": 0,
+      "seconds": 0.1305970409885049,
+      "log": "checks/142.log"
+    },
+    {
+      "command": "node tests/test_typing_layout.mjs",
+      "exit_code": 0,
+      "seconds": 0.12807758303824812,
+      "log": "checks/143.log"
+    },
+    {
+      "command": "node tests/test_label_motion.mjs",
+      "exit_code": 0,
+      "seconds": 0.1093103340244852,
+      "log": "checks/144.log"
+    },
+    {
+      "command": "node tests/test_word_taps.mjs",
+      "exit_code": 0,
+      "seconds": 0.10837412503315136,
+      "log": "checks/145.log"
+    },
+    {
+      "command": "node tests/test_vector_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 11.572987125022337,
+      "log": "checks/134.log"
+    },
+    {
+      "command": "node tests/test_startup.mjs",
+      "exit_code": 0,
+      "seconds": 0.16727454197825864,
+      "log": "checks/147.log"
+    },
+    {
+      "command": "node tests/test_chip_range.mjs",
+      "exit_code": 0,
+      "seconds": 1.074378582998179,
+      "log": "checks/146.log"
+    },
+    {
+      "command": "node tests/test_new_discoveries.mjs",
+      "exit_code": 0,
+      "seconds": 0.8560404579620808,
+      "log": "checks/148.log"
+    },
+    {
+      "command": "node tests/test_auto_finish.mjs",
+      "exit_code": 0,
+      "seconds": 2.741436792013701,
+      "log": "checks/150.log"
+    },
+    {
+      "command": "node tests/test_short_second_leg_finish.mjs",
+      "exit_code": 0,
+      "seconds": 1.5899696670239791,
+      "log": "checks/151.log"
+    },
+    {
+      "command": "node tests/test_course.mjs",
+      "exit_code": 0,
+      "seconds": 5.559051125019323,
+      "log": "checks/149.log"
+    },
+    {
+      "command": "node tests/test_short_leg_recovery.mjs",
+      "exit_code": 0,
+      "seconds": 3.1776440420071594,
+      "log": "checks/152.log"
+    },
+    {
+      "command": "node tests/test_flag_contact_curve.mjs",
+      "exit_code": 0,
+      "seconds": 2.8445451669977047,
+      "log": "checks/153.log"
+    },
+    {
+      "command": "node tests/test_word_families.mjs",
+      "exit_code": 0,
+      "seconds": 1.131643750006333,
+      "log": "checks/155.log"
+    },
+    {
+      "command": "node tests/test_plural_rescue.mjs",
+      "exit_code": 0,
+      "seconds": 1.8603181669604965,
+      "log": "checks/154.log"
+    },
+    {
+      "command": "node tests/test_incoming_dogleg_credit.mjs",
+      "exit_code": 0,
+      "seconds": 44.36405499995453,
+      "log": "checks/123.log"
+    },
+    {
+      "command": "node tests/test_waypoint.mjs",
+      "exit_code": 0,
+      "seconds": 1.5192509169573896,
+      "log": "checks/156-retry.log",
+      "previous_attempt": {
+        "command": "node tests/test_waypoint.mjs",
+        "exit_code": 1,
+        "seconds": 1.7602294170064852,
+        "log": "checks/156.log"
+      }
+    },
+    {
+      "command": "node tests/test_waypoint_contact_geometry.mjs",
+      "exit_code": 0,
+      "seconds": 2.929612583015114,
+      "log": "checks/157.log"
+    },
+    {
+      "command": "node tests/test_strong_dogleg_finish.mjs",
+      "exit_code": 0,
+      "seconds": 2.7171060830005445,
+      "log": "checks/158.log"
+    },
+    {
+      "command": "node tests/test_waypoint_assessment.mjs",
+      "exit_code": 0,
+      "seconds": 4.461383499961812,
+      "log": "checks/159.log"
+    },
+    {
+      "command": "node tests/test_headwind.mjs",
+      "exit_code": 0,
+      "seconds": 3.2255053340340964,
+      "log": "checks/160.log"
+    },
+    {
+      "command": "node tests/test_daily_discoveries.mjs",
+      "exit_code": 0,
+      "seconds": 1.0056363330222666,
+      "log": "checks/163.log"
+    },
+    {
+      "command": "node tests/test_course_dialog.mjs",
+      "exit_code": 0,
+      "seconds": 0.12030374997993931,
+      "log": "checks/164.log"
+    },
+    {
+      "command": "node tests/test_tour_course.mjs",
+      "exit_code": 0,
+      "seconds": 0.9445618329918943,
+      "log": "checks/165.log"
+    },
+    {
+      "command": "node tests/test_competitive_course.mjs",
+      "exit_code": 0,
+      "seconds": 0.18948224995983765,
+      "log": "checks/166.log"
+    },
+    {
+      "command": "node tests/test_word_model.mjs",
+      "exit_code": 0,
+      "seconds": 7.600771417026408,
+      "log": "checks/161.log"
+    },
+    {
+      "command": "node tests/test_semantic_analysis.mjs",
+      "exit_code": 0,
+      "seconds": 3.57410249998793,
+      "log": "checks/167.log"
+    },
+    {
+      "command": "node tests/test_semantic_journey.mjs",
+      "exit_code": 0,
+      "seconds": 1.8395546249812469,
+      "log": "checks/168.log"
+    },
+    {
+      "command": "node tests/test_cleverness_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.40898733300855383,
+      "log": "checks/170.log"
+    },
+    {
+      "command": "node tests/test_local_scaling.mjs",
+      "exit_code": 0,
+      "seconds": 9.056831041001715,
+      "log": "checks/162.log"
+    },
+    {
+      "command": "node tests/test_cleverness_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.54884691699408,
+      "log": "checks/171.log"
+    },
+    {
+      "command": "node tests/test_cleverness.mjs",
+      "exit_code": 0,
+      "seconds": 4.083815040998161,
+      "log": "checks/169.log"
+    },
+    {
+      "command": "node tests/test_association_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.45486175001133233,
+      "log": "checks/173.log"
+    },
+    {
+      "command": "node tests/test_association_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.7372858750168234,
+      "log": "checks/174.log"
+    },
+    {
+      "command": "node tests/test_cleverness_v4_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.4375937500153668,
+      "log": "checks/176.log"
+    },
+    {
+      "command": "node tests/test_cleverness_v4_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.8028934589819983,
+      "log": "checks/177.log"
+    },
+    {
+      "command": "node tests/test_association.mjs",
+      "exit_code": 0,
+      "seconds": 7.1569082089699805,
+      "log": "checks/172.log"
+    },
+    {
+      "command": "node tests/test_cleverness_v5_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.4913434580084868,
+      "log": "checks/179.log"
+    },
+    {
+      "command": "node tests/test_cleverness_v5_worker.mjs",
+      "exit_code": 0,
+      "seconds": 1.8301369999535382,
+      "log": "checks/180.log"
+    },
+    {
+      "command": "node tests/test_cleverness_v4.mjs",
+      "exit_code": 0,
+      "seconds": 9.118393708020449,
+      "log": "checks/175.log"
+    },
+    {
+      "command": "node tests/test_semantic_panel.mjs",
+      "exit_code": 0,
+      "seconds": 0.4979693749919534,
+      "log": "checks/182.log"
+    },
+    {
+      "command": "node tests/test_rolling_course.mjs",
+      "exit_code": 0,
+      "seconds": 0.4439960829913616,
+      "log": "checks/183.log"
+    },
+    {
+      "command": "node tests/test_result_actions.mjs",
+      "exit_code": 0,
+      "seconds": 0.41004895797232166,
+      "log": "checks/184.log"
+    },
+    {
+      "command": "node tests/test_result_map_retry.mjs",
+      "exit_code": 0,
+      "seconds": 0.11664541700156406,
+      "log": "checks/185.log"
+    },
+    {
+      "command": "node tests/test_result_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.12289454095298424,
+      "log": "checks/186.log"
+    },
+    {
+      "command": "node tests/test_cubic_stretch.mjs",
+      "exit_code": 0,
+      "seconds": 0.4126712500001304,
+      "log": "checks/187.log"
+    },
+    {
+      "command": "node tests/test_durable_results.mjs",
+      "exit_code": 0,
+      "seconds": 0.38640129199484363,
+      "log": "checks/188.log"
+    },
+    {
+      "command": "node tests/test_completed_map_frame.mjs",
+      "exit_code": 0,
+      "seconds": 0.13579979102360085,
+      "log": "checks/189.log"
+    },
+    {
+      "command": "node tests/test_result_map_camera.mjs",
+      "exit_code": 0,
+      "seconds": 0.1208237920072861,
+      "log": "checks/190.log"
+    },
+    {
+      "command": "node tests/test_how_to_play.mjs",
+      "exit_code": 0,
+      "seconds": 0.8718040829990059,
+      "log": "checks/191.log"
+    },
+    {
+      "command": "node tests/test_overlay_presentation.mjs",
+      "exit_code": 0,
+      "seconds": 0.12824670801637694,
+      "log": "checks/192.log"
+    },
+    {
+      "command": "node tests/test_bag_play.mjs",
+      "exit_code": 0,
+      "seconds": 0.6313582910224795,
+      "log": "checks/193.log"
+    },
+    {
+      "command": "node tests/test_cleverness_v5.mjs",
+      "exit_code": 0,
+      "seconds": 10.868952708027791,
+      "log": "checks/178.log"
+    },
+    {
+      "command": "node tests/test_stroke_play.mjs",
+      "exit_code": 0,
+      "seconds": 1.5015269580180757,
+      "log": "checks/194.log"
+    },
+    {
+      "command": "node tests/test_course_round.mjs",
+      "exit_code": 0,
+      "seconds": 0.16809300001477823,
+      "log": "checks/196.log"
+    },
+    {
+      "command": "node tests/test_success_mode.mjs",
+      "exit_code": 0,
+      "seconds": 0.409049584006425,
+      "log": "checks/195.log"
+    },
+    {
+      "command": "node tests/test_practice_scorecard.mjs",
+      "exit_code": 0,
+      "seconds": 0.11696100002154708,
+      "log": "checks/197.log"
+    },
+    {
+      "command": "node tests/test_play_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 0.11289087502518669,
+      "log": "checks/199.log"
+    },
+    {
+      "command": "node tests/test_attempt_ghosts.mjs",
+      "exit_code": 0,
+      "seconds": 0.17066000000340864,
+      "log": "checks/198.log"
+    },
+    {
+      "command": "node tests/test_hub_warning.mjs",
+      "exit_code": 0,
+      "seconds": 0.10912133299279958,
+      "log": "checks/201.log"
+    },
+    {
+      "command": "node tests/test_hole_solution_landscape.mjs",
+      "exit_code": 0,
+      "seconds": 8.808508832997177,
+      "log": "checks/181.log"
+    },
+    {
+      "command": "node tests/test_hubs.mjs",
+      "exit_code": 0,
+      "seconds": 2.0728872919571586,
+      "log": "checks/200.log"
+    },
+    {
+      "command": "node tests/test_skill_connections.mjs",
+      "exit_code": 0,
+      "seconds": 0.4463515420211479,
+      "log": "checks/203.log"
+    },
+    {
+      "command": "node tests/test_specificity.mjs",
+      "exit_code": 0,
+      "seconds": 0.4406852090032771,
+      "log": "checks/204.log"
+    },
+    {
+      "command": "node tests/test_route_review.mjs",
+      "exit_code": 0,
+      "seconds": 0.9947223750059493,
+      "log": "checks/205.log"
+    },
+    {
+      "command": "node tests/test_skill_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 0.1452337090158835,
+      "log": "checks/207.log"
+    },
+    {
+      "command": "node tests/test_bridge_feedback.mjs",
+      "exit_code": 0,
+      "seconds": 1.4663154580048285,
+      "log": "checks/206.log"
+    },
+    {
+      "command": "node tests/test_skill.mjs",
+      "exit_code": 0,
+      "seconds": 4.462823709007353,
+      "log": "checks/202.log"
+    }
+  ],
+  "passed": true
+}

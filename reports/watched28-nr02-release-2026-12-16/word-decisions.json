@@ -1,0 +1,93 @@
+{
+  "decisions": [
+    {
+      "word": "full",
+      "decision": "approve_watched_word_trim",
+      "protection": "unchanged recognised-pair protection on incoming, active named target or immediate onward relation",
+      "raw_user_message": "Happy for full to be trimmed with the usual pair protection. Next.",
+      "scope": "word-level policy approval; no numerical pair grades, membership edits or per-route labels inferred",
+      "status": "approved_for_next_candidate_not_published"
+    },
+    {
+      "word": "empty",
+      "decision": "exclude_from_current_watched_word_expansion",
+      "raw_user_message": "All these empty seem clever and not a cheat so I’d remove empty from consideration.",
+      "rationale": "Andrew considers all ten reviewed EMPTY uses clever rather than generic shortcuts.",
+      "review_ids": [
+        "F021",
+        "F022",
+        "F023",
+        "F024",
+        "F025",
+        "F026",
+        "F027",
+        "F028",
+        "F029",
+        "F030"
+      ],
+      "scope": "Direct component feedback on all ten reviewed occurrences; no numerical pair grades, recognition changes or permanent editorial lock inferred.",
+      "status": "not_to_be_added_to_watched_list"
+    },
+    {
+      "word": "hard",
+      "decision": "approve_watched_word_trim",
+      "protection": "unchanged recognised-pair protection on incoming, active named target or immediate onward relation",
+      "raw_user_message": "I think hard can be trimmed with the usual pair exception. Next.",
+      "scope": "Word-level policy approval; no numerical pair grades, membership edits or per-route labels inferred.",
+      "status": "approved_for_next_candidate_not_published"
+    },
+    {
+      "word": "soft",
+      "decision": "exclude_from_current_watched_word_expansion",
+      "raw_user_message": "Soft can be removed from consideration as they seem clever for the most part. Soft drink and maybe soft plastic need referral for cleverness grading. Next.",
+      "rationale": "Andrew considers these SOFT uses clever for the most part.",
+      "scope": "Word-level exclusion; not a blanket per-route Keep label or numerical grade.",
+      "status": "not_to_be_added_to_watched_list",
+      "grading_referrals": [
+        {
+          "words": [
+            "soft",
+            "drink"
+          ],
+          "status": "requested_named_grading_referral",
+          "current_snapshot": "recognised but ungraded; no grade inferred"
+        },
+        {
+          "words": [
+            "soft",
+            "plastic"
+          ],
+          "status": "tentative_named_grading_referral",
+          "current_snapshot": "no recognised pair in current snapshot; no grade inferred"
+        }
+      ]
+    },
+    {
+      "word": "hot",
+      "decision": "approve_watched_word_trim",
+      "protection": "unchanged recognised-pair protection on incoming, active named target or immediate onward relation",
+      "raw_user_message": "Hot pipe might need referral for pairing but yes I think hot should be trimmed with usual pair exception. Next",
+      "scope": "Word-level policy approval; no numerical pair grades, membership edits or per-route labels inferred.",
+      "status": "approved_for_next_candidate_not_published",
+      "grading_referrals": [
+        {
+          "words": [
+            "hot",
+            "pipe"
+          ],
+          "status": "tentative_named_pair_referral",
+          "current_snapshot": "no recognised pair in fixed v10 snapshot; no grade inferred",
+          "review_id": "F068"
+        }
+      ]
+    },
+    {
+      "word": "cold",
+      "decision": "exclude_from_current_watched_word_expansion",
+      "raw_user_message": "Seems borderline this one. Could probably be removed from consideration",
+      "rationale": "Andrew considers the COLD review borderline and favours leaving it out.",
+      "scope": "Current expansion only; no permanent exclusion or blanket per-route Keep label inferred.",
+      "status": "not_to_be_added_to_watched_list"
+    }
+  ]
+}

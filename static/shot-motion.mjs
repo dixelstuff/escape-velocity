@@ -1,4 +1,4 @@
-import {greenContains} from './course-appearance.mjs?v=unified-pairs-v1';
+import {greenContains} from './course-appearance.mjs?v=watched28-nr02-v11';
 /** Presentation-only motion. Scoring and shot counts never depend on animation. */
 const ease=t=>t*t*(3-2*t);
 export function shotMotion(kind,a,b,time,{tee=false,landingFraction=.9}={}){
