@@ -1,0 +1,192 @@
+{
+  "status": "assessment-evidence-only-no-dispatch-or-grading-authority",
+  "source": {
+    "path": "data/play-exports/word-golf-play-2026-12-16T08-20-01-328Z.json",
+    "sha256": "a28a69a09f83bd92b2ae2810138e1bb9c7327061e2a60eca30b4c7e844fa4b43",
+    "bytes": 7018445,
+    "exportedAt": "2026-12-16T08:20:01.244Z",
+    "batch": "53be8405-2c4c-4be7-a907-ff99c60bcb73",
+    "originalAttachment": "/tmp/codex-remote-attachments/01a24ce2-0c34-7410-89dc-58bc65687505/57D72D29-4C9A-41C6-B3C2-6B971F3B8360/1-word-golf-play-2026-12-16T08-20-01-328Z.json"
+  },
+  "productionCommit": "7cda9e82798f426d653f126ba77d5daf51c8b33b",
+  "release": "bc886f78ffb481762db7e2775069fa1c63136e8d9f9f0bfc063db881bbf48496",
+  "cases": [
+    {
+      "number": 632,
+      "id": "daily-2031-10-18",
+      "words": [
+        "blade",
+        "club",
+        "chart"
+      ],
+      "kind": "route_calibration",
+      "userNote": "Not sure I deserved 95 but I’ll take it. Haha",
+      "finding": "95 remains current-v11 reproducible; evaluate whole-route generosity and first-leg BLADE–DARK/CLUB pivot. DARK–NIGHT is permanently2 and must not be regraded or reused as a control.",
+      "recordedRoutes": [
+        {
+          "journeyId": "1d943844-cb70-4243-9beb-a65699f00491",
+          "route": [
+            "blade",
+            "iron",
+            "golf",
+            "scores",
+            "chart"
+          ],
+          "savedVersion": "live-combined-cleverness-v11",
+          "savedScore": 77,
+          "currentV11": 77,
+          "currentUnrounded": 77.17427553907281
+        },
+        {
+          "journeyId": "f13895d4-0d91-4840-80a1-59a1a0d12360",
+          "route": [
+            "blade",
+            "dark",
+            "night",
+            "star",
+            "chart"
+          ],
+          "savedVersion": "live-combined-cleverness-v11",
+          "savedScore": 95,
+          "currentV11": 95,
+          "currentUnrounded": 94.69929310483667
+        }
+      ]
+    },
+    {
+      "number": 638,
+      "id": "daily-2031-10-24",
+      "words": [
+        "mirror",
+        "wild",
+        "school"
+      ],
+      "kind": "route_preference",
+      "userNote": "Weird kid was probably more clever but both were fun routes.",
+      "finding": "WEIRD–KID and PHOTOGRAPHY–WILDLIFE routes both round85 under identical v11 scoring. Aesthetic preference remains; no new pair-grade request is inferred.",
+      "recordedRoutes": [
+        {
+          "journeyId": "29f5530e-1c5d-4fb7-b082-5523da62c25a",
+          "route": [
+            "mirror",
+            "distorted",
+            "weird",
+            "boy",
+            "school"
+          ],
+          "savedVersion": "live-combined-cleverness-v11",
+          "savedScore": 84,
+          "currentV11": 84,
+          "currentUnrounded": 84.42545302951922
+        },
+        {
+          "journeyId": "8cf244d1-95af-4dd8-89d9-283c159c34b1",
+          "route": [
+            "mirror",
+            "distorted",
+            "weird",
+            "kid",
+            "school"
+          ],
+          "savedVersion": "live-combined-cleverness-v8",
+          "savedScore": 85,
+          "currentV11": 85,
+          "currentUnrounded": 85.01868124274942
+        },
+        {
+          "journeyId": "2aafc29a-2ea3-4725-a7b8-3fb887fa9d99",
+          "route": [
+            "mirror",
+            "photography",
+            "wildlife",
+            "grounds",
+            "school"
+          ],
+          "savedVersion": "live-combined-cleverness-v11",
+          "savedScore": 85,
+          "currentV11": 85,
+          "currentUnrounded": 85.07823974687632
+        }
+      ]
+    },
+    {
+      "number": 652,
+      "id": "daily-2031-11-07",
+      "words": [
+        "ladder",
+        "memory",
+        "bubble"
+      ],
+      "kind": "landing_and_finishing_role",
+      "userNote": "Example of where must have been close to second leg eagle with thought bubble but needed to change in order to optimize score.",
+      "finding": "THOUGHT landing cannot earn automatic finish:0.21459801379660348 versus0.34. Current route scores82 with REACH–THOUGHT–THINK versus86 with REACH–REMEMBER–THOUGHT; compare whole-route/role effects, not an asserted bug or invented pair grade.",
+      "recordedRoutes": [
+        {
+          "journeyId": "08e3e0bc-348e-457e-8bfd-6f269f352b3f",
+          "route": [
+            "ladder",
+            "safety",
+            "thought",
+            "idea",
+            "bubble"
+          ],
+          "savedVersion": "live-combined-cleverness-v11",
+          "savedScore": 78,
+          "currentV11": 78,
+          "currentUnrounded": 78.18705386946259
+        },
+        {
+          "journeyId": "bfbf92be-bb9a-4eaa-a438-05a997b8c38a",
+          "route": [
+            "ladder",
+            "reach",
+            "thought",
+            "think",
+            "bubble"
+          ],
+          "savedVersion": "live-combined-cleverness-v11",
+          "savedScore": 82,
+          "currentV11": 82,
+          "currentUnrounded": 82.13352670305562
+        },
+        {
+          "journeyId": "6bde6ed7-edc4-490c-968f-0b55c9fbfd95",
+          "route": [
+            "ladder",
+            "reach",
+            "thought",
+            "idea",
+            "bubble"
+          ],
+          "savedVersion": "live-combined-cleverness-v11",
+          "savedScore": 78,
+          "currentV11": 78,
+          "currentUnrounded": 78.1072263507462
+        },
+        {
+          "journeyId": "2c2ed126-d66f-4dcb-9b97-970b75252746",
+          "route": [
+            "ladder",
+            "reach",
+            "remember",
+            "thought",
+            "bubble"
+          ],
+          "savedVersion": "live-combined-cleverness-v11",
+          "savedScore": 86,
+          "currentV11": 86,
+          "currentUnrounded": 85.7501880191493
+        }
+      ]
+    }
+  ],
+  "separateExplainedCase": {
+    "number": 643,
+    "finding": "TIME–GREEN remains a vector-legal shot. Savedv9 score89 becomes88 under v11; its generic occurrence is unprotected. FOOD route92 is a different route, so its score difference is not attributed entirely to the release."
+  },
+  "settledPairs": [
+    "DARK–NIGHT2 locked; no reopening",
+    "SEA–SICK5 already accepted and released; no fresh review"
+  ],
+  "noNewGradeNormRecognitionMembershipOrMechanicsChanges": true
+}

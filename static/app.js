@@ -1,7 +1,7 @@
-import {activeHoleSelection,usesStandardSelection,hasActiveHoleSelection} from './hole-selection-policy.mjs?v=watched28-nr02-v11';
+import {activeHoleSelection,usesStandardSelection,hasActiveHoleSelection} from './hole-selection-policy.mjs?v=visible-reading-v1';
 import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=watched28-nr02-v11';
 import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=watched28-nr02-v11';
-import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=watched28-nr02-v11';
+import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=visible-reading-v1';
 import {HYBRID_POLICY_VERSION,hybridSettings,pairHybridSettings} from './hybrid-arrival-policy.mjs?v=watched28-nr02-v11';
 import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=watched28-nr02-v11';
 import {bunkerExamples} from './bunker-examples.mjs?v=watched28-nr02-v11';
@@ -19,10 +19,10 @@ import {animateLabelBody} from './label-motion.mjs?v=watched28-nr02-v11';
 import {openPlayArchive} from './play-archive.mjs?v=watched28-nr02-v11';
 import {featuredRoutes} from './best-route-selection.mjs?v=watched28-nr02-v11';
 import {PersonalPlayStorage,PERSONAL_BATCH_KEY,personalPlayExport} from './personal-play-storage.mjs?v=watched28-nr02-v11';
-import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=watched28-nr02-v11';
-import {DailyGame,golfResult} from './daily-game.mjs?v=watched28-nr02-v11';
+import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=visible-reading-v1';
+import {DailyGame,golfResult} from './daily-game.mjs?v=visible-reading-v1';
 import {isNewBestFinish} from './new-best-finish.mjs?v=watched28-nr02-v11';
-import {mountDailyUI} from './daily-ui.mjs?v=watched28-nr02-v11';
+import {mountDailyUI} from './daily-ui.mjs?v=visible-reading-v1';
 import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=watched28-nr02-v11';
 import {completedPlaytests} from './cleverness-playtest-data.mjs?v=watched28-nr02-v11';
 import {openCourseDialog} from './course-dialog.mjs?v=watched28-nr02-v11';
@@ -52,11 +52,11 @@ import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisp
 import {attemptNotice,usefulForwardMiss,entryNotice,shortSecondShot} from './play-feedback.mjs?v=watched28-nr02-v11';
 import {nearestWordTarget} from './word-taps.mjs?v=watched28-nr02-v11';
 const $=id=>document.getElementById(id);
-const publicCollection=activeHoleSelection(certifiedCollection((await import('./public-manifest.mjs?v=watched28-nr02-v11')).dailyManifest));
+const publicCollection=activeHoleSelection(certifiedCollection((await import('./public-manifest.mjs?v=visible-reading-v1')).dailyManifest));
 const customSelectionEnabled=!hasActiveHoleSelection(publicCollection);
 const rollingParams=new URLSearchParams(location.search),adminMode=rollingParams.get('admin')==='1',simpleDaily=usesStandardSelection(rollingParams,publicCollection),competitiveMode=!simpleDaily&&rollingParams.get('mode')==='competitive',tourMode=!simpleDaily&&(competitiveMode||rollingParams.get('mode')==='tour'),rollingMode=!simpleDaily&&(tourMode||rollingParams.get('mode')==='rolling');
 
-const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=watched28-nr02-v11')).adminHoleOrder((await import('./daily-manifest.mjs?v=watched28-nr02-v11')).dailyManifest,publicCollection):publicCollection;
+const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=visible-reading-v1')).adminHoleOrder((await import('./daily-manifest.mjs?v=visible-reading-v1')).dailyManifest,publicCollection):publicCollection;
 document.body.classList.toggle('admin-mode',adminMode);
 document.body.classList.toggle('personal-daily',simpleDaily);document.body.classList.toggle('developer-mode',!simpleDaily);
 const rollingTestDay=rollingParams.get('date'),rollingSimulation=rollingMode&&/^\d{4}-\d{2}-\d{2}$/.test(rollingTestDay??'')&&Number.isFinite(Date.parse(rollingTestDay+'T00:00:00Z'));
@@ -1440,7 +1440,7 @@ if(simpleDaily){
    for(const label of document.querySelectorAll('[data-current-word]'))label.textContent=state.current.toUpperCase();
    for(const label of document.querySelectorAll('[data-target-word]'))label.textContent=state.target.toUpperCase();
    map();dailyUI.render();await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
-   const archive=(await import('./daily-manifest.mjs?v=watched28-nr02-v11')).dailyManifest;
+   const archive=(await import('./daily-manifest.mjs?v=visible-reading-v1')).dailyManifest;
    await migrateHybridPlay(daily,flightLog,api,archive.holes.map(certifiedDefinition).filter(Boolean),{certifyCustom:async h=>{const c=await api('hybrid-legacy-eligibility',h.settings);return c.allowed?{...h,settings:{...hybridSettings(h.settings),dogleg_finish_rule:c.rule,hybrid_certificate:c}}:null;}});
    state=null;lock(false);$('status').textContent='';
   }

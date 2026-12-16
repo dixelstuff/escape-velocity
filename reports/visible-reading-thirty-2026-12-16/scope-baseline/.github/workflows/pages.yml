@@ -1,0 +1,271 @@
+name: Publish Escape Velocity
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check browser scoring against Python fixtures
+        run: |
+          node tests/test_fresh_top300_thirty.mjs
+          node tests/test_forward_opening_thirty.mjs
+          node tests/test_familiar_forward_thirty.mjs
+          node tests/test_superlative_thirty.mjs
+          node tests/test_pair_selection_scope.mjs
+          node tests/test_authoring_synonyms.mjs
+          node tests/test_synonym_opening_refresh.mjs
+          node tests/test_authoring_directions.mjs
+          node tests/test_authoring_colours.mjs
+          node tests/test_authoring_direct_legs.mjs
+          node tests/test_authoring_checks.mjs
+          node scripts/build-arrival-pairs.mjs --check
+          node scripts/build-dogleg-entry-data.mjs --check
+          node tests/test_setup_earned_entry.mjs
+          node tests/test_pair_refresh_compatibility.mjs
+          node tests/test_arrival_pairs.mjs
+          node tests/test_arrival_cleverness.mjs
+          node tests/test_hybrid_arrival.mjs
+          node tests/test_hybrid_migration.mjs
+          node tests/test_hybrid_collection.mjs
+          node scripts/check-unified-pairs-release.mjs
+          node tests/test_contact_adjustments.mjs
+          node tests/test_contact_pairs_v2.mjs
+          node tests/test_contact_pairs_v3.mjs
+          node tests/test_vocabulary_expansion.mjs
+          node tests/test_finishing_role82.mjs
+          node tests/test_cleverness_revisit.mjs
+          node tests/test_unified_pair_release.mjs
+          node tests/test_unified_removals.mjs
+          node tests/test_combined_cleverness.mjs
+          node tests/test_linguistic_cleverness.mjs
+          node tests/test_watched28_nr02.mjs
+          node scripts/build-linguistic-cleverness-release.mjs --check
+          node tests/test_reviewed_catalogue_497.mjs
+          node tests/test_reviewed_catalogue_737.mjs
+          node tests/test_reviewed_catalogue_846.mjs
+          node tests/test_cleverness_storage_upgrade.mjs
+          node scripts/check-cleverness-release-assets.mjs
+          node tests/test_live_opportunity08.mjs
+          node tests/test_one_stroke_bonus.mjs
+          node tests/test_best_route_selection.mjs
+          node tests/test_interface_repairs.mjs
+          node tests/test_personal_play_storage.mjs
+          node tests/test_play_archive.mjs
+          node tests/test_shared_play_storage.mjs
+          node tests/test_semantic_bunker.mjs
+          node tests/test_bunker_examples.mjs
+          node tests/test_bunker_hit_only.mjs
+          node tests/test_personal_completed_ui.mjs
+          node tests/test_admin_ui_work.mjs
+          node tests/test_semantic_warm.mjs
+          node tests/test_personal_reset.mjs
+          node tests/test_personal_daily.mjs
+          node tests/test_selection_cleanup.mjs
+          node tests/test_hole_retirement.mjs
+          node tests/test_word_first_review.mjs
+          node tests/test_word_first_20.mjs
+          node tests/test_word_landscape_30.mjs
+          node tests/test_dogleg_choice_30.mjs
+          node tests/test_simulation_pilot.mjs
+          node tests/test_open_landscapes_30.mjs
+          node tests/test_open_landscapes_30_v2.mjs
+          node tests/test_public_fifty.mjs
+          node tests/test_public_selection.mjs
+          node tests/test_fresh_public_fifty.mjs
+          node tests/test_discovery_public_twenty.mjs
+          node tests/test_novel_public_twenty.mjs
+          node tests/test_clear_public_twenty.mjs
+          node tests/test_rich_associations_thirty.mjs
+          node tests/test_everyday_contexts_thirty.mjs
+          node tests/test_grounded_exploration_thirty.mjs
+          node tests/test_light_exploration_ten.mjs
+          node tests/test_specific_words_twenty.mjs
+          node tests/test_concept_transitions_twenty.mjs
+          node tests/test_discovery_replacement_twenty.mjs
+          node tests/test_inviting_discovery_ten.mjs
+          node tests/test_fresh_concepts_twenty.mjs
+          node tests/test_vivid_discovery_ten.mjs
+          node tests/test_four_styles_twenty.mjs
+          node tests/test_everyday_transitions_twenty.mjs
+          node tests/test_landing_opportunities_twenty.mjs
+          node tests/test_meaningful_discovery_twenty.mjs
+          node tests/test_grounded_discoveries_thirty.mjs
+          node tests/test_landing_choice_ten.mjs
+          node tests/test_varied_contexts_twenty.mjs
+          node tests/test_public_forty_and_new_twenty.mjs
+          node tests/test_random_replacement_twenty.mjs
+          node tests/test_familiar_replacement_nineteen.mjs
+          node tests/test_reviewed_ten_and_new_twenty.mjs
+          node tests/test_feedback_promotions_twenty.mjs
+          node tests/test_append_twenty_379.mjs
+          node tests/test_played_regression_twenty.mjs
+          node tests/test_append_ten_414.mjs
+          node tests/test_promotions_and_thirty.mjs
+          node tests/test_top_seventy_thirty.mjs
+          node tests/test_top_hundred_thirty.mjs
+          node tests/test_top_one_twenty_thirty.mjs
+          node tests/test_inviting_access_thirty.mjs
+          node tests/test_familiar_discovery_thirty.mjs
+          node tests/test_top140_thirty.mjs
+          node tests/test_top160_thirty.mjs
+          node tests/test_broad_access_thirty.mjs
+          node tests/test_partial_broad_review.mjs
+          node tests/test_everyday_pool_thirty.mjs
+          node tests/test_watched_bridges_thirty.mjs
+          node tests/test_onward_discovery_thirty.mjs
+          node tests/test_broad_watch_thirty.mjs
+          node tests/test_hybrid_discovery_thirty.mjs
+          node tests/test_family_discovery_thirty.mjs
+          node tests/test_december_five_thirty.mjs
+          node tests/test_december_seven_thirty.mjs
+          node tests/test_december_eight_thirty.mjs
+          node tests/test_december_eight_second_thirty.mjs
+          node tests/test_december_nine_thirty.mjs
+          node tests/test_december_eleven_thirty.mjs
+          node tests/test_december_six_thirty.mjs
+          node tests/test_completed_december_six_curation.mjs
+          node tests/test_hole_feedback.mjs
+          node tests/test_hole_one_replacement.mjs
+          node tests/test_new_best_finish.mjs
+          node tests/test_tap_dogleg.mjs
+          node tests/test_dogleg_strategy_bonus.mjs
+          node tests/test_dogleg_continuation.mjs
+          node tests/test_incoming_dogleg_credit.mjs
+          node tests/test_playable_vocabulary.mjs
+          node tests/test_spelling_equivalence.mjs
+          node tests/test_spelling_cleverness.mjs
+          node tests/test_future_daily_proposals.mjs
+          node tests/test_fresh_daily_30.mjs
+          node tests/test_fresh_daily_50.mjs
+          node tests/test_discovery_daily_50.mjs
+          node tests/test_personal_daily_panel.mjs
+          node tests/test_band_free.mjs
+          node tests/test_relaxed_leg_factors.mjs
+          node tests/test_vector_cleverness.mjs
+          node tests/test_progressive.mjs
+          node tests/test_progressive_recovery.mjs
+          node tests/test_browser.mjs
+          node tests/test_round_summary.mjs
+          node tests/test_log.mjs
+          node tests/test_map.mjs
+          node tests/test_course_appearance.mjs
+          node tests/test_shot_motion.mjs
+          node tests/test_typing_layout.mjs
+          node tests/test_label_motion.mjs
+          node tests/test_word_taps.mjs
+          node tests/test_chip_range.mjs
+          node tests/test_startup.mjs
+          node tests/test_new_discoveries.mjs
+          node tests/test_course.mjs
+          node tests/test_auto_finish.mjs
+          node tests/test_short_second_leg_finish.mjs
+          node tests/test_short_leg_recovery.mjs
+          node tests/test_flag_contact_curve.mjs
+          node tests/test_plural_rescue.mjs
+          node tests/test_word_families.mjs
+          node tests/test_waypoint.mjs
+          node tests/test_waypoint_contact_geometry.mjs
+          node tests/test_strong_dogleg_finish.mjs
+          node tests/test_waypoint_assessment.mjs
+          node tests/test_headwind.mjs
+          node tests/test_word_model.mjs
+          node tests/test_local_scaling.mjs
+          node tests/test_daily_discoveries.mjs
+          node tests/test_course_dialog.mjs
+          node tests/test_tour_course.mjs
+          node tests/test_competitive_course.mjs
+          node tests/test_semantic_analysis.mjs
+          node tests/test_semantic_journey.mjs
+          node tests/test_cleverness.mjs
+          node tests/test_cleverness_panel.mjs
+          node tests/test_cleverness_worker.mjs
+          node tests/test_association.mjs
+          node tests/test_association_panel.mjs
+          node tests/test_association_worker.mjs
+          node tests/test_cleverness_v4.mjs
+          node tests/test_cleverness_v4_panel.mjs
+          node tests/test_cleverness_v4_worker.mjs
+          node tests/test_cleverness_v5.mjs
+          node tests/test_cleverness_v5_panel.mjs
+          node tests/test_cleverness_v5_worker.mjs
+          node tests/test_hole_solution_landscape.mjs
+          node tests/test_semantic_panel.mjs
+          node tests/test_rolling_course.mjs
+          node tests/test_result_actions.mjs
+          node tests/test_result_map_retry.mjs
+          node tests/test_result_review.mjs
+          node tests/test_cubic_stretch.mjs
+          node tests/test_durable_results.mjs
+          node tests/test_completed_map_frame.mjs
+          node tests/test_result_map_camera.mjs
+          node tests/test_how_to_play.mjs
+          node tests/test_overlay_presentation.mjs
+          node tests/test_bag_play.mjs
+          node tests/test_stroke_play.mjs
+          node tests/test_success_mode.mjs
+          node tests/test_course_round.mjs
+          node tests/test_practice_scorecard.mjs
+          node tests/test_attempt_ghosts.mjs
+          node tests/test_play_feedback.mjs
+          node tests/test_hubs.mjs
+          node tests/test_hub_warning.mjs
+          node tests/test_skill.mjs
+          node tests/test_skill_connections.mjs
+          node tests/test_specificity.mjs
+          node tests/test_route_review.mjs
+          node tests/test_bridge_feedback.mjs
+          node tests/test_skill_feedback.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: static
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Deploy Pages from verified artifact
+        id: deployment
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const repository = { owner: context.repo.owner, repo: context.repo.repo };
+            const name = 'github-pages-${{ github.run_id }}-${{ github.run_attempt }}';
+            let artifact;
+            for (let attempt = 0; attempt < 12; attempt++) {
+              const { data } = await github.rest.actions.listWorkflowRunArtifacts({
+                ...repository, run_id: context.runId, per_page: 100
+              });
+              artifact = data.artifacts.find(item => item.name === name && !item.expired);
+              if (artifact) break;
+              await new Promise(resolve => setTimeout(resolve, 5000));
+            }
+            if (!artifact) throw new Error('Uploaded Pages artifact is unavailable');
+            const { data: deployment } = await github.request('POST /repos/{owner}/{repo}/pages/deployments', {
+              ...repository, artifact_id: artifact.id,
+              pages_build_version: context.sha, oidc_token: await core.getIDToken()
+            });
+            core.setOutput('page_url', deployment.page_url);
+            const deploymentId = deployment.id || deployment.status_url?.split('/').pop() || context.sha;
+            for (let attempt = 0; attempt < 60; attempt++) {
+              await new Promise(resolve => setTimeout(resolve, 5000));
+              const { data } = await github.request('GET /repos/{owner}/{repo}/pages/deployments/{deploymentId}', {
+                ...repository, deploymentId
+              });
+              core.info('Pages deployment: ' + data.status);
+              if (data.status === 'succeed') return;
+              if (['failed', 'failure', 'cancelled', 'canceled', 'deployment_failed'].includes(data.status)) {
+                throw new Error('Pages deployment failed: ' + data.status);
+              }
+            }
+            throw new Error('Pages deployment did not complete within five minutes');

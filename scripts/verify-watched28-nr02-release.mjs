@@ -1,3 +1,6 @@
+import {assertPairReleaseScope} from './pair-selection-scope.mjs';
+import {dailyManifest as publicManifest} from '../static/public-manifest.mjs';
+import {certifiedCollection} from '../static/hybrid-arrival-collection.mjs';
 /** Exact owner-approved delta, retained historical views and complete current certificates. */
 import fs from 'node:fs';import assert from 'node:assert/strict';import crypto from 'node:crypto';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
@@ -10,6 +13,7 @@ import {DOGLEG_ENTRY_VERSION,doglegEntryGrade} from '../static/dogleg-entry.mjs'
 import entry from '../static/dogleg-entry-data.mjs';import oldEntry from '../static/dogleg-entry-data-v5.mjs';
 import {loadResearchModel} from './cleverness-research-utils.mjs';
 const R=RELEASE.pair_release_report,read=p=>JSON.parse(fs.readFileSync(p)),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),hash=p=>sha(fs.readFileSync(p));
+const pointer=fs.existsSync('reports/hole-certification/current.json')?read('reports/hole-certification/current.json'):null,overlay=pointer?.scopeOverlay?read(pointer.scopeOverlay):null,certRoot=overlay?pointer.certificationRoot:R,entryRoot=overlay?pointer.entryRoot:R,activeCount=certifiedCollection(publicManifest).holes.length;
 assert.equal(RELEASE.score_version,'combined-swow-monotone-target-norm-v11');assert.equal(RELEASE.report_version,'live-combined-cleverness-v11');
 assert.equal(UNIFIED_PAIR_VERSION,'unified-pairs-v7');assert.equal(CONTACT_ADJUSTMENT_VERSION,'frequency-phrases-v10');assert.equal(ARRIVAL_VERSION,'graded-recognised-arrival-v8');assert.equal(DOGLEG_ENTRY_VERSION,'setup-earned-entry-v6');
 assert.equal(UNIFIED_PAIR_ID,RELEASE.pair_catalogue_id);assert.equal(V6_UNIFIED_PAIR_ID,OLD.pair_catalogue_id);assert.deepEqual(RELEASE.model,OLD.model);assert.deepEqual(RELEASE.geometry,OLD.geometry);assert.equal(RELEASE.native_version,OLD.native_version);
@@ -35,8 +39,8 @@ const ep=new Map(oldEntry.pairs);for(const [k,g]of Object.entries(expected))ep.s
 for(const [p,h]of Object.entries(read(R+'/source-bindings.json')))assert.equal(hash(p),h,'Accepted source changed '+p);
 const build=read(R+'/build.json');assert.deepEqual(build.release,RELEASE);assert.equal(build.id,UNIFIED_PAIR_ID);assert.equal(build.data_module_sha256,hash('static/unified-pair-data.mjs'));assert.equal(build.scoring_catalogue_sha256,hash(R+'/catalogue.json'));
 for(const name of ['certification.json','certification-archive.json']){
- const c=read(R+'/'+name);assert.equal(c.status,'passed');assert.equal(c.partial,false);assert.equal(c.conflicts.length,0);assert.equal(c.endpoint_changes.length,0);assert.equal(c.holes,name==='certification.json'?654:0);assert.equal(c.total_enumerated,c.holes*38128);for(const[p,h]of Object.entries(c.bindings))assert.equal(hash(p),h,'Stale certificate '+p);
+ const c=read(certRoot+'/'+name);assert.equal(c.status,'passed');assert.equal(c.partial,false);assert.equal(c.conflicts.length,0);assert.equal(c.endpoint_changes.length,0);assert.equal(c.holes,name==='certification.json'?activeCount:0);assert.equal(c.total_enumerated,c.holes*38128);for(const[p,h]of Object.entries(c.bindings))assert.equal(hash(p),h,'Stale certificate '+p);
 }
-const audit=read(R+'/complete-audit.json');assert.equal(audit.status,'passed');assert.equal(audit.entryData,entry.id);assert.equal(audit.activeHoles,654);assert.equal(audit.totalWordsConsidered,654*38128);assert.equal(audit.directAlbatrosses,0);assert(audit.allSavedMThresholdsPreserved);assert.equal(audit.historical.errors.length,0);for(const[p,h]of Object.entries(audit.bindings))assert.equal(hash(p),h,'Stale audit '+p);
-const scope=read(R+'/scope-check.json');assert(scope.passed);for(const r of scope.files)assert.equal(hash(r.path),r.sha256,'Unreviewed static change '+r.path);
-console.log('Watched28/NR02 gate passed: exact 9-word/5-pair scope, unchanged model/geometry/native formulas, retained versions and all 654-hole certificates.');
+const audit=read(entryRoot+'/complete-audit.json');assert.equal(audit.status,'passed');assert.equal(audit.entryData,entry.id);assert.equal(audit.activeHoles,activeCount);assert.equal(audit.totalWordsConsidered,activeCount*38128);assert.equal(audit.directAlbatrosses,0);assert(audit.allSavedMThresholdsPreserved);assert.equal(audit.historical.errors.length,0);for(const[p,h]of Object.entries(audit.bindings))assert.equal(hash(p),h,'Stale audit '+p);
+const scope=read(R+'/scope-check.json');assert(scope.passed);for(const r of scope.files)assertPairReleaseScope(r.path,r.sha256,overlay,p=>fs.readFileSync(p));
+console.log('Watched28/NR02 gate passed: exact 9-word/5-pair scope, unchanged model/geometry/native formulas, retained versions and complete current-collection certificates.');
