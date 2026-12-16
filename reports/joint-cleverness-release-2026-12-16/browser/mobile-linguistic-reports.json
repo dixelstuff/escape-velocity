@@ -1,0 +1,164 @@
+[
+  {
+    "id": "N0795",
+    "score": 83.33582029859542,
+    "version": "combined-swow-monotone-target-norm-v10",
+    "treatment": {
+      "version": "watched-generic-target-soft6-v1",
+      "original_score": 83.33582029859542,
+      "original_anchor": 88.62273569096627,
+      "corrected_anchor": 88.62273569096627,
+      "generic": {
+        "occurrences": [
+          {
+            "position": 3,
+            "word": "small",
+            "target": "scale",
+            "leg": 2,
+            "recognised_pairs": [
+              {
+                "role": "active_target",
+                "words": [
+                  "small",
+                  "scale"
+                ],
+                "grade": 4
+              },
+              {
+                "role": "onward",
+                "words": [
+                  "small",
+                  "scale"
+                ],
+                "grade": 4
+              }
+            ],
+            "protected": true
+          }
+        ],
+        "affected": false,
+        "unprotected_positions": [],
+        "strength": 0.08,
+        "old_term": -0.033818481854766144,
+        "new_term": -0.033818481854766144,
+        "elegance_delta": 0,
+        "score_delta": 0,
+        "corrected_native_components": {
+          "semantic_ingenuity": 0.5434195305429929,
+          "strategic_effectiveness": 0.734504747851811,
+          "route_elegance": 0.7006981626480847
+        }
+      },
+      "target": {
+        "opportunities": [],
+        "raw_ingenuity": 0.6303666554298717,
+        "baseline_predictor": -0.5883273298206317,
+        "candidate_predictor": -0.5883273298206317,
+        "score": 83.33582029859542,
+        "delta": 0,
+        "original_predictor_increment": 0,
+        "bounded_predictor_increment": 0,
+        "max_new_points": 6,
+        "saturated": false
+      },
+      "retained_learned_evidence": true
+    }
+  },
+  {
+    "id": "N1065",
+    "score": 74.10665227804077,
+    "version": "combined-swow-monotone-target-norm-v10",
+    "treatment": {
+      "version": "watched-generic-target-soft6-v1",
+      "original_score": 78.57437203307383,
+      "original_anchor": 75.47435035931474,
+      "corrected_anchor": 71.00663060428168,
+      "generic": {
+        "occurrences": [
+          {
+            "position": 3,
+            "word": "white",
+            "target": "milky",
+            "leg": 2,
+            "recognised_pairs": [],
+            "protected": false
+          }
+        ],
+        "affected": true,
+        "unprotected_positions": [
+          3
+        ],
+        "strength": 0.08,
+        "old_term": 0,
+        "new_term": -0.08,
+        "elegance_delta": -0.07999999999999996,
+        "score_delta": -4.467719755033059,
+        "corrected_native_components": {
+          "semantic_ingenuity": 0.4714480006683093,
+          "strategic_effectiveness": 0.7625,
+          "route_elegance": 0.503890633420946
+        }
+      },
+      "target": {
+        "opportunities": [],
+        "raw_ingenuity": 0.5468796807752387,
+        "baseline_predictor": 0.3205478071086943,
+        "candidate_predictor": 0.3205478071086943,
+        "score": 74.10665227804077,
+        "delta": 0,
+        "original_predictor_increment": 0,
+        "bounded_predictor_increment": 0,
+        "max_new_points": 6,
+        "saturated": false
+      },
+      "retained_learned_evidence": true
+    }
+  },
+  {
+    "id": "N1126",
+    "score": 88.42246150594646,
+    "version": "combined-swow-monotone-target-norm-v10",
+    "treatment": {
+      "version": "watched-generic-target-soft6-v1",
+      "original_score": 82.70316414676302,
+      "original_anchor": 84.96906394346489,
+      "corrected_anchor": 84.96906394346489,
+      "generic": {
+        "occurrences": [],
+        "affected": false,
+        "unprotected_positions": [],
+        "strength": 0.08,
+        "old_term": -0.00012266776404344602,
+        "new_term": -0.00012266776404344602,
+        "elegance_delta": 0,
+        "score_delta": 0,
+        "corrected_native_components": {
+          "semantic_ingenuity": 0.4666000561202971,
+          "strategic_effectiveness": 0.778810982237235,
+          "route_elegance": 0.6963255491018081
+        }
+      },
+      "target": {
+        "opportunities": [
+          {
+            "position": 1,
+            "word": "roll",
+            "target": "toilet",
+            "grade": 5,
+            "weight": 0.8333333333333333
+          }
+        ],
+        "raw_ingenuity": 0.5856160994248647,
+        "baseline_predictor": -0.2305919443360108,
+        "candidate_predictor": 0.9317058785805055,
+        "score": 88.42246150594646,
+        "delta": 5.719297359183443,
+        "original_predictor_increment": 1.1622978229165162,
+        "bounded_predictor_increment": 0.5907346832278428,
+        "max_new_points": 6,
+        "saturated": true
+      },
+      "retained_learned_evidence": true
+    }
+  }
+]

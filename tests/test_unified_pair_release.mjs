@@ -8,6 +8,7 @@ import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/
 import {RELEASE as OLD} from '../static/combined-cleverness/release-v5.mjs';
 import {activeClevernessKey,matchesClevernessReport} from '../static/active-cleverness.mjs';
 import {scoreCandidate} from '../static/combined-cleverness/candidate.mjs';
+if(RELEASE.linguistic_policy){await import('./test_joint_pair_data_release.mjs');process.exit(0);}
 if(RELEASE.score_version==='combined-swow-monotone-target-norm-v9'){await import('./test_cc_pair_data_release.mjs');process.exit(0);}
 if(RELEASE.score_version==='combined-swow-monotone-target-norm-v8'){await import('./test_gp_pair_data_release.mjs');process.exit(0);}
 if(RELEASE.pair_release_report){await import('./test_pair_data_release.mjs');process.exit(0);}

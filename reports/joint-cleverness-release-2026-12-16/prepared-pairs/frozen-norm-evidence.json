@@ -1,0 +1,46 @@
+{
+  "baseline": "6d2d797278af00af7367d11f7ab1e22c312322c82f3bd67d0bdf4bc2cbd3ea80",
+  "manifest": {
+    "file": "data/manifest-unified-v9.json",
+    "sha256": "7b5e8eabf249b91f5ddffed55adf050c4d36c21677e78fe3b95d2f839af2854e"
+  },
+  "all_four_without_direct_exact_pair_human_norm": true,
+  "rows": [
+    {
+      "key": "anniversary|happy",
+      "evidence": null,
+      "new_human_weight": 0
+    },
+    {
+      "key": "hour|long",
+      "evidence": {
+        "swow": {
+          "r1": 5,
+          "r123": 10,
+          "secondary": 5,
+          "p1": 0.050505050505050504,
+          "p123": 0.03508771929824561
+        }
+      },
+      "new_human_weight": 0
+    },
+    {
+      "key": "big|swing",
+      "evidence": null,
+      "new_human_weight": 0
+    },
+    {
+      "key": "condition|good",
+      "evidence": {
+        "swow": {
+          "r1": 4,
+          "r123": 9,
+          "secondary": 5,
+          "p1": 0.041666666666666664,
+          "p123": 0.03345724907063197
+        }
+      },
+      "new_human_weight": 0
+    }
+  ]
+}

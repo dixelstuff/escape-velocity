@@ -9,6 +9,7 @@ import {isRetiredHole} from '../static/hole-retirement.mjs';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
 if(fs.existsSync('reports/cc-pair-release-2026-12-16/rollback-activation.json')){await import('./verify-cc-pair-rollback.mjs');process.exit(0);}
 if(fs.existsSync('reports/gp-pair-data-release-2026-12-13/rollback-activation.json')){await import('./verify-gp-pair-rollback.mjs');process.exit(0);}
+if(RELEASE.linguistic_policy){await import('./verify-joint-cleverness-release.mjs');process.exit(0);}
 if(RELEASE.pair_release_report){await import('./verify-pair-data-release.mjs');process.exit(0);}
 const R='reports/graded-pairs-refresh-2026-12-11',read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 const pointer=fs.existsSync('reports/hole-certification/current.json')?read('reports/hole-certification/current.json'):null,certRoot=pointer?.certificationRoot??R,entryRoot=pointer?.entryRoot??'reports/setup-earned-entry-release-2026-12-11';

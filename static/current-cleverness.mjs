@@ -1,4 +1,4 @@
-import {scoreVersionFor} from './active-cleverness.mjs?v=cc-pairs-v9';
+import {scoreVersionFor} from './active-cleverness.mjs?v=joint-cleverness-v10';
 export const currentScore=b=>(b?.scoreVersion??b?.version)===scoreVersionFor(b?.state);
 export const needsClevernessRefresh=b=>!!b?.clevernessNeedsRefresh||!currentScore(b);
 export const hasCurrentCleverness=h=>currentScore(h?.bestStrokes)&&Number.isFinite(h.bestStrokes.cleverness);

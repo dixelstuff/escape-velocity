@@ -1,10 +1,12 @@
-import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=cc-pairs-v9';
-import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=unified-pairs-v1';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=cc-pairs-v9';
-import {RELEASE} from './release.mjs?v=cc-pairs-v9';
-import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=unified-pairs-v1';
-import {SharedEvidenceStore} from './catalogue.mjs?v=unified-pairs-v1';
-import {scoreCandidate} from './candidate.mjs?v=cc-pairs-v9';
+import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=linguistic-v1';
+import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=linguistic-v1';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=linguistic-v1';
+import {RELEASE} from './release.mjs?v=linguistic-v1';
+import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=linguistic-v1';
+import {SharedEvidenceStore} from './catalogue.mjs?v=linguistic-v1';
+import {scoreCandidate} from './candidate.mjs?v=linguistic-v1';
+import {linguisticPlans} from './linguistic-plans.mjs?v=linguistic-v1';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=linguistic-v1';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */
@@ -23,10 +25,20 @@ export class CombinedClevernessAnalyser{
   })().catch(e=>{this.loading=null;throw e;});return this.loading;
  }
  warm(state){return this.native.warm(state);}
+ async linguistic(state,native,resources){
+  if(!this.release.linguistic_policy)return undefined;
+  const reference=this.native.referenceFor(state)??this.native,v4=reference.v5.v4,emb=v4.semantic.e,resolve=w=>emb.index.has(spellingIdentity(w))?spellingIdentity(w):w;
+  return linguisticPlans(state,native,{expressions:resources.expressions,index:resources.store.index,pairVersion:this.release.pair_version,contextFor:async(ball,played,target)=>{
+   ball=resolve(ball);played=resolve(played);target=resolve(target);
+   const profile=(await v4.store.forWords(emb,[played])).get(played),context=v4.contextTriple(ball,played,target,profile),s=context.scales.find(s=>s.k===200);
+   const l=s.incoming.mass,r=s.outgoing.mass,balance=l+r?2*Math.min(l,r)/(l+r):0,reliability=Math.max(0,Math.min(1,Math.min(l,r)/2));
+   return {incomingCosine:emb.cosine(ball,played),targetCosine:emb.cosine(played,target),ballTargetCosine:emb.cosine(ball,target),targetContrast:Math.max(0,Math.min(1,balance*reliability*(s.exclusive_cluster_difference??0)))};
+  }});
+ }
  async analyse(state){
   if(!usesCombinedCleverness(state))throw Error('Unsupported combined Cleverness rules.');
   const key=reportKey(state,this.modelSha,this.release);if(this.cache.has(key))return this.cache.get(key);
-  const task=(async()=>{const native=await this.native.analyse(state),{model,store,expressions}=await this.resources(),result=await scoreCandidate(native,store,{recommended:model},expressions);return makeCombinedReport(state,native,result,this.release);})();
+  const task=(async()=>{const native=await this.native.analyse(state),resources=await this.resources(),{model,store,expressions}=resources,plans=await this.linguistic(state,native,resources),result=await scoreCandidate(native,store,{recommended:model},expressions,{plans,policy:this.release.linguistic_policy});return makeCombinedReport(state,native,result,this.release);})();
   this.cache.set(key,task);try{const report=await task;while(this.cache.size>12)this.cache.delete(this.cache.keys().next().value);return report;}catch(e){this.cache.delete(key);throw e;}
  }
 }
@@ -35,6 +47,6 @@ export function makeCombinedReport(state,native,result,RELEASE=undefined){
  RELEASE??=CURRENT_RELEASE;
  const value=result.scores.recommended;if(!Number.isFinite(value)||value<0||value>result.ceiling+1e-9||!result.mechanics_preserved)throw Error('Invalid combined Cleverness output.');
  return {...native,version:RELEASE.report_version,key:reportKey(state,native.model_sha,RELEASE),primary_scorer:RELEASE.score_version,primary_score:Math.round(value),formula_version:RELEASE.score_version,scorer_version:RELEASE.score_version,evidence_mode:'vectors-associations-reviewed-expressions',components:result.combined_components,opportunity:result.combined_opportunity,strongest_stage:result.selection.strongest_stage,strongest_sequence:result.selection.strongest_sequence,score:Math.round(value),unrounded_score:value,
-  combined:{release_sha256:RELEASE.release_sha256,candidate_id:RELEASE.candidate_id,native_scorer:RELEASE.native_version,anchors:result.anchors,native_components:native.components,raw_ingenuity:result.raw_I,expression_credible_elegance_increment:result.expression_credible_E_increment,mechanics_preserved:true},
+  combined:{release_sha256:RELEASE.release_sha256,candidate_id:RELEASE.candidate_id,native_scorer:RELEASE.native_version,anchors:result.anchors,native_components:native.components,raw_ingenuity:result.raw_I,expression_credible_elegance_increment:result.expression_credible_E_increment,mechanics_preserved:true,...(result.linguistic_treatment?{linguistic_treatment:result.linguistic_treatment}:{})},
   band_free:{version:RELEASE.score_version,score:Math.round(value),unrounded_score:value,applied_factor:result.leg_factor,maximum_for_legs:result.ceiling,legs:native.band_free.legs,formula:'Fixed combined model within ±10 × leg factor of revised-ingenuity anchor, bounded by native leg ceiling.'}};
 }

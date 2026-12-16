@@ -1,0 +1,113 @@
+{
+  "version": "nr01-and-ten-removals-offline-bundle-whitelist-v1",
+  "authority": "Andrew 16 Dec 2026 11:08 AEDT: prepare these four grades and ten removals for a later combined app update; no deployment authority",
+  "baseline": "e3f0b8558d258d374d9f45ff25fd8b482da9333e",
+  "publish": false,
+  "merge": false,
+  "push": false,
+  "new_permanent_locks": 0,
+  "decisions": {
+    "anniversary|happy": {
+      "action": "set_grade",
+      "grade": 5,
+      "permanent_lock": false,
+      "source_batch": "NR01",
+      "interpretation": "“Happy anniversary!” is the standard greeting used to congratulate someone on an anniversary.",
+      "caveats": [],
+      "future_runtime_admission_in_this_bundle_only": true
+    },
+    "hour|long": {
+      "action": "set_grade",
+      "grade": 3,
+      "permanent_lock": false,
+      "source_batch": "NR01R",
+      "interpretation": "Hour-long is a conventional compound adjective meaning lasting one hour, formed on a common pattern for describing duration.",
+      "caveats": [
+        "generic"
+      ],
+      "future_runtime_admission_in_this_bundle_only": true
+    },
+    "big|swing": {
+      "action": "set_grade",
+      "grade": 2,
+      "permanent_lock": false,
+      "source_batch": "NR01",
+      "interpretation": "A big swing is a substantial shift, as in public opinion. “Big” describes the magnitude of the change.",
+      "caveats": [
+        "generic"
+      ],
+      "future_runtime_admission_in_this_bundle_only": true
+    },
+    "condition|good": {
+      "action": "set_grade",
+      "grade": 2,
+      "permanent_lock": false,
+      "source_batch": "NR01",
+      "interpretation": "Something in good condition is well preserved or in working order. This is a familiar, broadly applicable assessment of its state.",
+      "caveats": [
+        "generic"
+      ],
+      "future_runtime_admission_in_this_bundle_only": true
+    },
+    "bad|off": {
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "numerical_removal_grade_assigned": false
+    },
+    "large|pot": {
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "numerical_removal_grade_assigned": false
+    },
+    "green|white": {
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "numerical_removal_grade_assigned": false
+    },
+    "house|red": {
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "numerical_removal_grade_assigned": false
+    },
+    "heat|red": {
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "numerical_removal_grade_assigned": false
+    },
+    "milk|white": {
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "numerical_removal_grade_assigned": false
+    },
+    "fire|red": {
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "numerical_removal_grade_assigned": false
+    },
+    "large|medium": {
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "numerical_removal_grade_assigned": false
+    },
+    "big|sleep": {
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "numerical_removal_grade_assigned": false
+    },
+    "red|ring": {
+      "action": "remove_membership",
+      "grade": null,
+      "permanent_lock": false,
+      "numerical_removal_grade_assigned": false
+    }
+  }
+}

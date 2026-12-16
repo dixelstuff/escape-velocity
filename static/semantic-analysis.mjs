@@ -1,5 +1,5 @@
 /** Completed-route semantic experiments. Never used by shots, strokes or ranks. */
-import {Game} from './engine.mjs?v=cc-pairs-v9';
+import {Game} from './engine.mjs?v=joint-cleverness-v10';
 import {withWordModel} from './word-model.mjs?v=unified-pairs-v1';
 import {withHeadwind} from './headwind.mjs?v=unified-pairs-v1';
 import {analyseJourney} from './semantic-journey.mjs?v=unified-pairs-v1';

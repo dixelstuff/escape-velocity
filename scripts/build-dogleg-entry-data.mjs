@@ -3,6 +3,12 @@ import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'no
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
 import {UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from '../static/unified-pairs.mjs';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
+if(RELEASE.linguistic_policy){
+ const R=RELEASE.pair_release_report,oldText=fs.readFileSync('static/dogleg-entry-data-v4.mjs','utf8'),old=JSON.parse(oldText.slice(oldText.indexOf('export default ')+15).trim().replace(/;$/,'')),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+ const payload={...old,version:'setup-earned-entry-data-v5',source:UNIFIED_PAIR_ID,pairs:JSON.parse(fs.readFileSync(R+'/prepared-pairs/proposed-entry-pairs.json')).pairs,bindings:{prepared_entry_sha256:sha(fs.readFileSync(R+'/prepared-pairs/proposed-entry-pairs.json'))}};delete payload.id;
+ const text='// Generated from prepared NR01 entry permissions; old readers and numeric settings retained.\nexport default '+JSON.stringify({...payload,id:sha(JSON.stringify(payload))})+';\n';
+ if(process.argv.includes('--check'))assert.equal(fs.readFileSync('static/dogleg-entry-data.mjs','utf8'),text);else fs.writeFileSync('static/dogleg-entry-data.mjs',text);console.log('Joint entry permissions checked; old version4 retained.');process.exit(0);
+}
 if(RELEASE.score_version==='combined-swow-monotone-target-norm-v9'){await import('./build-cc-entry-pairs.mjs');process.exit(0);}
 if(RELEASE.score_version==='combined-swow-monotone-target-norm-v8'){await import('./build-gp-entry-pairs.mjs');process.exit(0);}
 if(RELEASE.pair_release_report){await import('./build-entry-pair-update.mjs');process.exit(0);}

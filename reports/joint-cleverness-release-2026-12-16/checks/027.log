@@ -1,0 +1,19 @@
+node:fs:697
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open 'reports/joint-cleverness-release-2026-12-16/lock-grades.json'
+    at Object.openSync (node:fs:697:18)
+    at Object.readFileSync (node:fs:543:35)
+    at read (file:///private/tmp/word-golf-cleverness-joint-release-20261216/tests/test_pair_data_release.mjs:4:59)
+    at file:///private/tmp/word-golf-cleverness-joint-release-20261216/tests/test_pair_data_release.mjs:4:237
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async file:///private/tmp/word-golf-cleverness-joint-release-20261216/tests/test_unified_pair_release.mjs:13:33 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'reports/joint-cleverness-release-2026-12-16/lock-grades.json'
+}
+
+Node.js v26.5.0

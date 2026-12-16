@@ -1,7 +1,17 @@
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=unified-pairs-v1';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=linguistic-v1';
+import {targetMoment} from './target-moment.mjs?v=linguistic-v1';
 let mode='baseline',roles=new Map(),expressions={},roleContext={};const clip=x=>Math.max(0,Math.min(1,x)),selectionAudit=[];
 const assert={ok(value,message){if(!value)throw Error(message??'Candidate invariant');}};
 function stageBundle(stages,c,p,ranked,peak,support,weights,original){
+ if(mode==='expressions')for(const plan of roleContext.targetPlans??[]){
+  const stage=stages[plan.stage],word=stage?.word_evidence.find(w=>w.position===plan.occurrence.position);
+  assert.ok(word,'Target context must belong to its actual native occurrence');
+  const pair=roleContext.pairCredibility;
+  const incoming=pair({from:plan.ball,to:plan.played,cosine:plan.incomingCosine,from_position:plan.occurrence.position-1,to_position:plan.occurrence.position},c);
+  const target=pair({from:plan.played,to:plan.target,cosine:plan.targetCosine},c);
+  const moment=targetMoment({word,occurrence:plan.occurrence,incomingCredibility:incoming.value,targetVectorCredibility:target.value,ballTargetCosine:plan.ballTargetCosine,targetContrast:plan.targetContrast,config:c,variant:'existing_expression_weight'});
+  if(moment&&!stage.candidates.some(m=>m.id===moment.id))stage.candidates.push(moment);
+ }
  const saved=mode;mode='baseline';let best;try{best=original();}finally{mode=saved;}
  const overlaps=(a,b)=>a.from_edge<=b.to_edge&&b.from_edge<=a.to_edge;
  const greedy=best.raw_ingenuity;let bestChoice=null,visited=0;
