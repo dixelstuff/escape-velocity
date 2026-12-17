@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {prepareAuthoringPool} from '../../scripts/authoring-pool.mjs';
+import {dailyManifest} from '../../static/daily-manifest.mjs';
+import {dailyManifest as published} from '../../static/public-manifest.mjs';
+
+const folder=new URL('./',import.meta.url);
+const save=(name,data)=>fs.writeFileSync(new URL(name,folder),JSON.stringify(data,null,2)+'\n',{flag:'wx'});
+const checks=JSON.parse(fs.readFileSync(new URL('authoring-preflight.json',folder)));
+assert(checks.length===8&&checks.every(row=>row.exitCode===row.expectedCode));
+assert.equal(dailyManifest.holes.length,1937);
+assert.equal(published.holes.length,677);
+const pool=prepareAuthoringPool(dailyManifest.holes);
+assert(!pool.pool.includes('ramble'));
+assert.equal(pool.pool.length,1036);
+save('pool.json',pool);

@@ -459,3 +459,13 @@ The current batch and verification records are under
 usable breadth at tee and dogleg and allows narrower flags when earlier choices
 give players room to approach them. Authoring checks and the published v11
 engine, model, scoring, storage and reviewed-pair rules carry forward.
+
+## Top 400 mix and thirty new playtests (18 December 2026)
+
+The selection has 702 active holes. Twenty-five reviewed keeps are spread
+across #11–394 using observed difficulty. The five withdrawn holes retain
+their archive definitions, certificates, IDs and progress. Thirty new holes
+append at #673–702 using the current `LEVEL_DESIGN.md`. RAMBLE is excluded
+from future authoring in every endpoint position. Current batch and release
+evidence are under `reports/top400-thirty-2026-12-18/`. The existing mechanics,
+Cleverness, historical definitions and storage behavior carry forward.
