@@ -1,12 +1,15 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';import {fileURLToPath} from 'node:url';
 import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
+import {RELEASE as V12} from '../static/combined-cleverness/release-v12.mjs';
+import {scoreCandidate} from '../static/combined-cleverness/candidate.mjs';
 import {scoreVersionFor,matchesClevernessReport,activeClevernessKey,usesCombinedCleverness} from '../static/active-cleverness.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 import {BAND_FREE_VERSION} from '../static/cleverness-score-config.mjs';
 import {DailyGame,DAILY_KEY} from '../static/daily-game.mjs';import {FlightLog} from '../static/flight-log.mjs';
 import {mergeDailyRecords,mergeFlightRecords} from '../static/play-record-merge.mjs';
 const fixtures=JSON.parse(fs.readFileSync('tests/combined-cleverness-fixtures.json')),{e,config}=loadResearchModel(),fetcher=async url=>new Response(fs.readFileSync(fileURLToPath(url))),analyser=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher});
-for(const f of fixtures){const before=JSON.stringify(f.state),r=await analyser.analyse(f.state);assert.equal(JSON.stringify(f.state),before);assert.ok(matchesClevernessReport(f.state,r));assert.equal(r.primary_score,r.band_free.score);assert.equal(r.score,r.primary_score);assert.ok(Math.abs(r.band_free.unrounded_score-f.expected_score)<1e-8);assert.equal(r.combined.mechanics_preserved,true);assert.equal(r.components.strategic_effectiveness,r.combined.native_components.strategic_effectiveness);assert.deepEqual(r.reproducibility.input.state.dogleg_finish_rule,f.state.dogleg_finish_rule);assert.equal((await analyser.analyse(f.state)),r);}
+const archived=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher,release:V12});
+for(const f of fixtures){const before=JSON.stringify(f.state),r=await analyser.analyse(f.state),previous=await archived.analyse(f.state);assert.ok(Math.abs(previous.unrounded_score-f.expected_v12_score)<1e-8);assert.notEqual(previous.key,r.key);assert.equal(matchesClevernessReport(f.state,previous),false);assert.deepEqual(previous.reproducibility.input.state,r.reproducibility.input.state);assert.deepEqual(previous.leg_efficiency,r.leg_efficiency);assert.deepEqual(previous.combined.anchors,r.combined.anchors);assert.equal(JSON.stringify(f.state),before);assert.ok(matchesClevernessReport(f.state,r));assert.equal(r.primary_score,r.band_free.score);assert.equal(r.score,r.primary_score);assert.ok(Math.abs(r.band_free.unrounded_score-f.expected_score)<1e-8);assert.equal(r.combined.mechanics_preserved,true);assert.equal(r.components.strategic_effectiveness,r.combined.native_components.strategic_effectiveness);assert.deepEqual(r.reproducibility.input.state.dogleg_finish_rule,f.state.dogleg_finish_rule);assert.equal((await analyser.analyse(f.state)),r);}
 assert.equal(BAND_FREE_VERSION,'band-free-harmonic-v9-finishing-role82','Native kernel identity remains frozen');assert.notEqual(RELEASE.score_version,BAND_FREE_VERSION);
 for(const extra of [{waypoint:null},{headwind:{version:'test'}},{word_model:'alternate'},{semantic_bunker:{word:'test'}},{bunker_experiment:{}},{rules:'golf-fixed-v3'}]){const s={...fixtures[0].state,...extra};assert.equal(usesCombinedCleverness(s),false);assert.equal(scoreVersionFor(s),BAND_FREE_VERSION);}
 // Failed lazy assets must produce an error and a working retry, never a v9 score labelled as combined.
@@ -21,4 +24,23 @@ const stale={...structuredClone(log.active),cleverness_playtest:{route:s.route,b
 const changedRules=structuredClone(log.active);changedRules.state.dogleg_finish_rule.threshold+=.001;delete changedRules.cleverness_playtest;const wrongRuleMerge=mergeFlightRecords({version:1,journeys:[structuredClone(log.active)]},{version:1,journeys:[changedRules]});assert.equal(wrongRuleMerge.journeys[0].cleverness_playtest,undefined,'A combined report for the same words but different saved threshold cannot leak across merges');
 // The fixed head cannot penalise stronger role-owned expression evidence with everything else fixed.
 const {model}=await analyser.resources(),{infer}=await import('../static/combined-cleverness/inference.mjs');for(const name of model.monotone_features){const i=model.feature_names.indexOf(name);assert.ok(i>=0&&model.coefficients[i]>=0);const f=Object.fromEntries(model.feature_names.map((n,j)=>[n,model.center[j]]));let previous=-Infinity;for(let v=0;v<=1;v+=.1){f[name]=v;const value=infer(model,f,70,1,100);assert.ok(value>=previous-1e-12);previous=value;}}
+// Set a recognised edge to a singleton in the fixture so its protection is exercised.
+const {store,expressions}=await analyser.resources();
+const native=await analyser.native.analyse(fixtures[0].state);
+const withProtectedSingleton=Object.create(store);
+withProtectedSingleton.pairFeatures=async (a,b,...rest)=>{
+ const features=await store.pairFeatures(a,b,...rest);
+ if(a==='coat'&&b==='hook')features.swow_r123_participant_fraction=0.01;
+ return features;
+};
+const frozen=await scoreCandidate(native,withProtectedSingleton,{recommended:model},expressions);
+const tapered=await scoreCandidate(native,withProtectedSingleton,{recommended:model},expressions,{
+ pairVersion:RELEASE.pair_version,singletonPresence:RELEASE.swow_singleton_presence
+});
+assert.equal(frozen.features.swow_r123_observed_mean,1);
+assert.equal(tapered.features.swow_r123_observed_mean,0.625,'Only three of the four one-response pairs are unrecognised');
+assert.equal(tapered.features.swow_r123_observed_min,0.5);
+assert.deepEqual(Object.keys(frozen.features).filter(name=>frozen.features[name]!==tapered.features[name]),
+ ['swow_r123_observed_mean','swow_r123_observed_min']);
+assert(tapered.scores.recommended<frozen.scores.recommended);
 console.log('Combined Cleverness passed: exact production scores, saved mechanical rules, native/combined isolation, lazy failure/retry, monotone expression evidence, lower-score revisit migration, durable results and stale-tab merge protection.');

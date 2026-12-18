@@ -1,0 +1,434 @@
+{
+  "partial": {
+    "start": "author",
+    "current": "writing",
+    "target": "feather",
+    "threshold": 0.27,
+    "mode": "distance",
+    "rules": "golf-distance-v3",
+    "launch_min": 0.095,
+    "launch_max": 0.215,
+    "baseline": 0.04458943417557748,
+    "progress": 0.04458943417557748,
+    "attempts": 1,
+    "route": [
+      "author",
+      "writing"
+    ],
+    "history": [
+      {
+        "word": "writing",
+        "origin": "author",
+        "launch": 0.5314711987302871,
+        "destination": 0.3052016654928593,
+        "required": 0.23662450980392155,
+        "trip_fraction": 1,
+        "boundary": true,
+        "success": true,
+        "inside": true,
+        "won": false,
+        "attempt": 1,
+        "hub_surcharge": 0.02127450980392157,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "waypoint",
+        "backtrack": false,
+        "stage": 0,
+        "leg_target": "practice",
+        "leg_baseline": 0.12310428777345805,
+        "leg_threshold": 0.265,
+        "waypoint_reached": true
+      }
+    ],
+    "won": false,
+    "spelling_equivalence": "uk-us-v1",
+    "pair_arrival": {
+      "version": "graded-recognised-arrival-v9",
+      "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+      "allowance": 0.025,
+      "after": 0
+    },
+    "short_leg_recovery": {
+      "version": "short-leg-finishing-recovery-v1",
+      "after": 0
+    },
+    "flag_contact_curve": {
+      "version": "gentle-flag-contact-v1",
+      "after": 0
+    },
+    "dogleg_entry": {
+      "version": "setup-earned-entry-v7",
+      "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+      "after": 0
+    },
+    "breadth_eligibility": {
+      "version": "authored-breadth-v1",
+      "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+      "after": 0
+    },
+    "no_direct_completion": true,
+    "no_direct_completion_version": "no-direct-completion-v1",
+    "no_direct_completion_after": 0,
+    "contact_adjustment": {
+      "version": "frequency-phrases-v12",
+      "after": 0,
+      "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+    },
+    "waypoint": {
+      "word": "practice",
+      "threshold": 0.265,
+      "turn": "down"
+    },
+    "final_target": "feather",
+    "final_threshold": 0.27,
+    "stage": 1,
+    "leg_start": "writing",
+    "waypoint_rescue": {
+      "version": "fixed-destination-v1",
+      "after": 0
+    },
+    "dogleg_finish_rule": {
+      "version": "hybrid-arrival-v2",
+      "threshold": 0.4,
+      "after": 0
+    },
+    "second_leg_finish_span": 0.12,
+    "second_leg_finish_after": 0,
+    "waypoint_auto_finish": true,
+    "plural_rescue": true,
+    "family_rescue": true,
+    "continuous_play": true,
+    "plural_tolerance": 0.025,
+    "allow_backtracking": false,
+    "finish_mode": "range",
+    "challenge": {
+      "version": "stroke-play-v1",
+      "par": 5,
+      "attempt": 1,
+      "id": "daily-2032-03-16",
+      "unlimited": true
+    },
+    "challenge_failed": false,
+    "automatic_shots": [],
+    "best_progress": 0.04458943417557748,
+    "backward_allowance": 0.01
+  },
+  "white": {
+    "start": "author",
+    "current": "writing",
+    "target": "feather",
+    "threshold": 0.27,
+    "mode": "distance",
+    "rules": "golf-distance-v3",
+    "launch_min": 0.095,
+    "launch_max": 0.215,
+    "baseline": 0.04458943417557748,
+    "progress": 0.04458943417557748,
+    "attempts": 2,
+    "route": [
+      "author",
+      "writing"
+    ],
+    "history": [
+      {
+        "word": "writing",
+        "origin": "author",
+        "launch": 0.5314711987302871,
+        "destination": 0.3052016654928593,
+        "required": 0.23662450980392155,
+        "trip_fraction": 1,
+        "boundary": true,
+        "success": true,
+        "inside": true,
+        "won": false,
+        "attempt": 1,
+        "hub_surcharge": 0.02127450980392157,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "waypoint",
+        "backtrack": false,
+        "stage": 0,
+        "leg_target": "practice",
+        "leg_baseline": 0.12310428777345805,
+        "leg_threshold": 0.265,
+        "waypoint_reached": true
+      },
+      {
+        "word": "white",
+        "origin": "writing",
+        "launch": 0.17830094931582607,
+        "destination": 0.21279893875725975,
+        "required": 0.1818417029506943,
+        "trip_fraction": 0.7462361134956935,
+        "boundary": true,
+        "success": false,
+        "inside": false,
+        "won": false,
+        "attempt": 2,
+        "hub_surcharge": 0.011847100896811687,
+        "forward": true,
+        "connected": false,
+        "safe": true,
+        "outcome": "miss",
+        "backtrack": false,
+        "stage": 1,
+        "leg_target": "feather",
+        "leg_baseline": 0.04458943417557748,
+        "leg_threshold": 0.27
+      }
+    ],
+    "won": false,
+    "spelling_equivalence": "uk-us-v1",
+    "pair_arrival": {
+      "version": "graded-recognised-arrival-v9",
+      "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+      "allowance": 0.025,
+      "after": 0
+    },
+    "short_leg_recovery": {
+      "version": "short-leg-finishing-recovery-v1",
+      "after": 0
+    },
+    "flag_contact_curve": {
+      "version": "gentle-flag-contact-v1",
+      "after": 0
+    },
+    "dogleg_entry": {
+      "version": "setup-earned-entry-v7",
+      "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+      "after": 0
+    },
+    "breadth_eligibility": {
+      "version": "authored-breadth-v1",
+      "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+      "after": 0
+    },
+    "no_direct_completion": true,
+    "no_direct_completion_version": "no-direct-completion-v1",
+    "no_direct_completion_after": 0,
+    "contact_adjustment": {
+      "version": "frequency-phrases-v12",
+      "after": 0,
+      "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+    },
+    "waypoint": {
+      "word": "practice",
+      "threshold": 0.265,
+      "turn": "down"
+    },
+    "final_target": "feather",
+    "final_threshold": 0.27,
+    "stage": 1,
+    "leg_start": "writing",
+    "waypoint_rescue": {
+      "version": "fixed-destination-v1",
+      "after": 0
+    },
+    "dogleg_finish_rule": {
+      "version": "hybrid-arrival-v2",
+      "threshold": 0.4,
+      "after": 0
+    },
+    "second_leg_finish_span": 0.12,
+    "second_leg_finish_after": 0,
+    "waypoint_auto_finish": true,
+    "plural_rescue": true,
+    "family_rescue": true,
+    "continuous_play": true,
+    "plural_tolerance": 0.025,
+    "allow_backtracking": false,
+    "finish_mode": "range",
+    "challenge": {
+      "version": "stroke-play-v1",
+      "par": 5,
+      "attempt": 1,
+      "id": "daily-2032-03-16",
+      "unlimited": true
+    },
+    "challenge_failed": true,
+    "automatic_shots": [],
+    "best_progress": 0.04458943417557748,
+    "backward_allowance": 0.01
+  },
+  "paper": {
+    "start": "author",
+    "current": "feather",
+    "target": "feather",
+    "threshold": 0.27,
+    "mode": "distance",
+    "rules": "golf-distance-v3",
+    "launch_min": 0.095,
+    "launch_max": 0.215,
+    "baseline": 0.04458943417557748,
+    "progress": 1,
+    "attempts": 3,
+    "route": [
+      "author",
+      "writing",
+      "paper",
+      "feather"
+    ],
+    "history": [
+      {
+        "word": "writing",
+        "origin": "author",
+        "launch": 0.5314711987302871,
+        "destination": 0.3052016654928593,
+        "required": 0.23662450980392155,
+        "trip_fraction": 1,
+        "boundary": true,
+        "success": true,
+        "inside": true,
+        "won": false,
+        "attempt": 1,
+        "hub_surcharge": 0.02127450980392157,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "waypoint",
+        "backtrack": false,
+        "assumed": true,
+        "stage": 0,
+        "leg_target": "practice",
+        "leg_baseline": 0.12310428777345805,
+        "leg_threshold": 0.265,
+        "waypoint_reached": true
+      },
+      {
+        "word": "paper",
+        "origin": "writing",
+        "launch": 0.3982540056858852,
+        "destination": 0.20006261762773647,
+        "required": 0.05764296811137054,
+        "trip_fraction": 0.6897333445019637,
+        "boundary": true,
+        "success": true,
+        "inside": false,
+        "won": true,
+        "attempt": 2,
+        "hub_surcharge": 0.010120966938664372,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "green",
+        "backtrack": false,
+        "stage": 1,
+        "leg_target": "feather",
+        "leg_baseline": 0.04458943417557748,
+        "leg_threshold": 0.27,
+        "finish_reason": "range",
+        "automatic_shot": {
+          "word": "feather",
+          "origin": "paper",
+          "automatic": true,
+          "outcome": "chip",
+          "attempt": 3,
+          "success": true,
+          "inside": true,
+          "won": true,
+          "finish_reason": "range",
+          "required": 0.13232448894365031,
+          "trip_fraction": 0.31026665549803634,
+          "hub_surcharge": 0.00009249028388593963,
+          "launch": 0.20006261762773647,
+          "destination": 1
+        }
+      }
+    ],
+    "won": true,
+    "spelling_equivalence": "uk-us-v1",
+    "pair_arrival": {
+      "version": "graded-recognised-arrival-v9",
+      "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+      "allowance": 0.025,
+      "after": 0
+    },
+    "short_leg_recovery": {
+      "version": "short-leg-finishing-recovery-v1",
+      "after": 0
+    },
+    "flag_contact_curve": {
+      "version": "gentle-flag-contact-v1",
+      "after": 0
+    },
+    "dogleg_entry": {
+      "version": "setup-earned-entry-v7",
+      "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+      "after": 0
+    },
+    "breadth_eligibility": {
+      "version": "authored-breadth-v1",
+      "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+      "after": 0
+    },
+    "no_direct_completion": true,
+    "no_direct_completion_version": "no-direct-completion-v1",
+    "no_direct_completion_after": 0,
+    "contact_adjustment": {
+      "version": "frequency-phrases-v12",
+      "after": 0,
+      "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+    },
+    "resumed_from": {
+      "attempt": 1,
+      "through": 1
+    },
+    "waypoint": {
+      "word": "practice",
+      "threshold": 0.265,
+      "turn": "down"
+    },
+    "final_target": "feather",
+    "final_threshold": 0.27,
+    "stage": 1,
+    "leg_start": "writing",
+    "waypoint_rescue": {
+      "version": "fixed-destination-v1",
+      "after": 0
+    },
+    "dogleg_finish_rule": {
+      "version": "hybrid-arrival-v2",
+      "threshold": 0.4,
+      "after": 0
+    },
+    "second_leg_finish_span": 0.12,
+    "second_leg_finish_after": 0,
+    "waypoint_auto_finish": true,
+    "plural_rescue": true,
+    "family_rescue": true,
+    "continuous_play": true,
+    "plural_tolerance": 0.025,
+    "allow_backtracking": false,
+    "finish_mode": "range",
+    "challenge": {
+      "version": "stroke-play-v1",
+      "par": 5,
+      "attempt": 2,
+      "id": "daily-2032-03-16",
+      "unlimited": true
+    },
+    "challenge_failed": false,
+    "automatic_shots": [
+      {
+        "word": "feather",
+        "origin": "paper",
+        "automatic": true,
+        "outcome": "chip",
+        "attempt": 3,
+        "success": true,
+        "inside": true,
+        "won": true,
+        "finish_reason": "range",
+        "required": 0.13232448894365031,
+        "trip_fraction": 0.31026665549803634,
+        "hub_surcharge": 0.00009249028388593963,
+        "launch": 0.20006261762773647,
+        "destination": 1
+      }
+    ],
+    "best_progress": 0.20006261762773647,
+    "backward_allowance": 0.01
+  }
+}

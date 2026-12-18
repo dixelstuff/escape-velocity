@@ -4,6 +4,10 @@ import fs from 'node:fs';import zlib from 'node:zlib';import crypto from 'node:c
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
 const base='static/combined-cleverness/',sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
 function bound(binding){const bytes=fs.readFileSync(base+binding.file);assert.equal(sha(bytes),binding.sha256,binding.file);return JSON.parse(bytes);}
+if(RELEASE.score_version==='combined-swow-monotone-target-norm-v13'){
+ assert.equal(RELEASE.swow_singleton_presence,0.5);
+ assert.equal(RELEASE.outgoing_contact_rule,'frequency-phrases-v12');
+}
 const m=bound(RELEASE.catalogue),model=bound(RELEASE.model),config=JSON.parse(fs.readFileSync('static/model/config.json')),words=JSON.parse(fs.readFileSync('static/model/'+config.words_file));
 if(RELEASE.linguistic_policy){
  assert.deepEqual(RELEASE.linguistic_policy,{version:'watched-generic-target-soft6-v2',generic_max:.08,target_soft_max:6});

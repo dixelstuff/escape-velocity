@@ -1,4 +1,4 @@
-import {bunkerExperimentSettings,DEFAULT_BUNKER_THRESHOLD} from './semantic-bunker.mjs?v=cc12-watched28-nr02-v11';
+import {bunkerExperimentSettings,DEFAULT_BUNKER_THRESHOLD} from './semantic-bunker.mjs?v=wg19-combined-v13';
 
 /** Admin-only controls. Applying settings opens a separate, durable test hole. */
 export function mountBunkerPrototype({parent,getSource,getCurrent,onTest,onExample,examples=[],isBusy}){

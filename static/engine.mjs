@@ -1,23 +1,25 @@
-import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,clearsBreadthDogleg,newBreadthEligibility} from './breadth-eligibility.mjs?v=cc12-dogleg-aim-v1';
-import {doglegEntrySettings,newDoglegEntry,doglegEntryEligible,doglegEntryThreshold,activeDoglegEntryRule,DOGLEG_ENTRY_VERSION,DOGLEG_ENTRY_DATA_ID} from './dogleg-entry.mjs?v=cc12-watched28-nr02-v11';
-import {arrivalSettings,newArrivalRule,arrivalEvidence,arrivalRuleForRetry,activeArrivalRule,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=cc12-watched28-nr02-v11';
-import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,shortLegRecoveryEvidence} from './short-leg-recovery.mjs?v=cc12-watched28-nr02-v11';
-import {flagContactCurveSettings,newFlagContactCurve,flagContactCurveEligible,flagContactReduction} from './flag-contact-curve.mjs?v=cc12-watched28-nr02-v11';
-import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from './vocabulary-release.mjs?v=cc12-watched28-nr02-v11';
-import {bunkerSettings,bunkerCatch,bunkerActive} from './semantic-bunker.mjs?v=cc12-watched28-nr02-v11';
-import {checkLiveVocabulary,isBlockedPlayWord} from './playable-vocabulary.mjs?v=cc12-watched28-nr02-v11';
-import {SPELLING_EQUIVALENCE,spellingResolver} from './spelling-equivalence.mjs?v=cc12-watched28-nr02-v11';
-import {familyVariants} from './word-families.mjs?v=cc12-watched28-nr02-v11';
-import {STROKE_PLAY,maximumStrokes,retryPrefix} from './stroke-play.mjs?v=cc12-watched28-nr02-v11';
-import {progressiveModel} from './progressive-model.mjs?v=cc12-watched28-nr02-v11';
-import {withHeadwind,headwindSettings} from './headwind.mjs?v=cc12-watched28-nr02-v11';
-import { chipRange } from './chip-range.mjs?v=cc12-watched28-nr02-v11';
-import { endpointHubs } from './hub-warning.mjs?v=cc12-watched28-nr02-v11';
-import {withWordModel} from './word-model.mjs?v=cc12-watched28-nr02-v11';
-import {localScalingModel} from './local-scaling.mjs?v=cc12-watched28-nr02-v11';
-import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=cc12-watched28-nr02-v11';
-import {successSettings,parUnreachable,challengeFailure} from './success-mode.mjs?v=cc12-watched28-nr02-v11';
-import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=cc12-watched28-nr02-v11';
+import {RELEASE} from './combined-cleverness/release.mjs?v=wg19-combined-v13';
+import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,clearsBreadthDogleg,newBreadthEligibility} from './breadth-eligibility.mjs?v=wg19-combined-v13';
+import {doglegEntrySettings,newDoglegEntry,doglegEntryEligible,doglegEntryThreshold,activeDoglegEntryRule,DOGLEG_ENTRY_VERSION,DOGLEG_ENTRY_DATA_ID} from './dogleg-entry.mjs?v=wg19-combined-v13';
+import {arrivalSettings,newArrivalRule,arrivalEvidence,arrivalRuleForRetry,activeArrivalRule,arrivalPair,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=wg19-combined-v13';
+import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,shortLegRecoveryEvidence} from './short-leg-recovery.mjs?v=wg19-combined-v13';
+import {flagContactCurveSettings,newFlagContactCurve,flagContactCurveEligible,flagContactReduction} from './flag-contact-curve.mjs?v=wg19-combined-v13';
+import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from './vocabulary-release.mjs?v=wg19-combined-v13';
+import {bunkerSettings,bunkerCatch,bunkerActive} from './semantic-bunker.mjs?v=wg19-combined-v13';
+import {checkLiveVocabulary,isBlockedPlayWord} from './playable-vocabulary.mjs?v=wg19-combined-v13';
+import {SPELLING_EQUIVALENCE,spellingIdentity,spellingResolver} from './spelling-equivalence.mjs?v=wg19-combined-v13';
+import {familyVariants} from './word-families.mjs?v=wg19-combined-v13';
+import {STROKE_PLAY,maximumStrokes,retryPrefix} from './stroke-play.mjs?v=wg19-combined-v13';
+import {progressiveModel} from './progressive-model.mjs?v=wg19-combined-v13';
+import {withHeadwind,headwindSettings} from './headwind.mjs?v=wg19-combined-v13';
+import { chipRange } from './chip-range.mjs?v=wg19-combined-v13';
+import { endpointHubs } from './hub-warning.mjs?v=wg19-combined-v13';
+import {withWordModel} from './word-model.mjs?v=wg19-combined-v13';
+import {localScalingModel} from './local-scaling.mjs?v=wg19-combined-v13';
+import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=wg19-combined-v13';
+import {successSettings,parUnreachable,challengeFailure} from './success-mode.mjs?v=wg19-combined-v13';
+import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,OUTGOING_CONTACT_BASE_VERSION,OUTGOING_CONTACT_VERSION,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=wg19-combined-v13';
+import {REACH_PROFILES} from './breadth-profiles-v1.mjs?v=wg19-combined-v13';
 /** GloVe cosine scoring, independent of the map and animations. */
 export class Embeddings {
   constructor(words, vectors, dimensions = 300, hubs = null) {
@@ -143,7 +145,17 @@ export class Game {
   }
   rescueCandidate(word,candidate){const n=this.e.referenceVocabulary;return !n||this.e.index.get(word)>=n||this.e.index.get(candidate)<n;}
   sameWord(a,b){return this.e.resolveSpelling?this.e.resolveSpelling(a)===this.e.resolveSpelling(b):a===b;}
-  contactTerms(word){return contactAdjustmentTerms(this.e,this.current,word,this.target,7,activeContactVersion(this.contact_adjustment,this.history.length)??undefined,this);}
+  contactTerms(word){
+    const through=this.history.length,version=activeContactVersion(this.contact_adjustment,through);
+    const terms=contactAdjustmentTerms(this.e,this.current,word,this.target,7,version??undefined,this);
+    if(version!==OUTGOING_CONTACT_VERSION||!terms.outgoing||!doglegEntryEligible(this))return terms;
+    const cutoff=REACH_PROFILES[spellingIdentity(word)]?.[this.stage===0?'dogleg':'flag'];
+    if(!Number.isFinite(cutoff)||this.e.cosine(word,this.target)>cutoff+1e-7)return terms;
+    const arrival=activeArrivalRule(this.pair_arrival,through);
+    if(arrival&&arrivalPair(word,this.target,arrival.version)>=4)return terms;
+    const outgoing=terms.outgoing*.75;
+    return {...terms,outgoing,net:terms.net-terms.outgoing+outgoing};
+  }
   requirement(origin,word,current=this.e.cosine(origin,this.target),destination=this.e.cosine(word,this.target)) {
     const launch=launchRequirement(current,destination,this.baseline,this.threshold,this.launch_min,this.launch_max,
       ['distance-v3','golf-distance-v1','golf-distance-v2','golf-distance-v3'].includes(this.rules));
@@ -195,11 +207,15 @@ export class Game {
    * Full vocabulary is required: another entered form may share its scoring lie. */
   entryDirectOptions(){
     const through=this.history.length-1;
+    let contact=rebaseRule(activeSavedRule(this.contact_adjustment,through));
+    // Entry rewards keep their certified direct-access benchmark. The contact cut
+    // must not make a previously direct-accessible landing eligible for a reward.
+    if(contact?.version===OUTGOING_CONTACT_VERSION)contact={...contact,version:OUTGOING_CONTACT_BASE_VERSION};
     return {rules:this.rules,mode:this.mode,finish_mode:this.finish_mode,waypoint:{...this.waypoint},
       launch_min:this.launch_min,launch_max:this.launch_max,plural_rescue:this.plural_rescue,family_rescue:this.family_rescue,plural_tolerance:this.plural_tolerance,
       spelling_equivalence:this.spelling_equivalence,allow_backtracking:false,continuous_play:true,waypoint_auto_finish:false,
       waypoint_rescue:this.waypoint_rescue&&through>=this.waypoint_rescue.after?{...this.waypoint_rescue,after:0}:null,
-      contact_adjustment:rebaseRule(activeSavedRule(this.contact_adjustment,through)),pair_arrival:rebaseRule(activeArrivalRule(this.pair_arrival,through)),
+      contact_adjustment:contact,pair_arrival:rebaseRule(activeArrivalRule(this.pair_arrival,through)),
       no_direct_completion:true,no_direct_completion_after:0,dogleg_finish_rule:{...this.dogleg_finish_rule,after:0},dogleg_entry:null,history:[]};
   }
   directArrivalIdentities(options=this.entryDirectOptions()){
@@ -545,6 +561,9 @@ export function canPlayDogleg(game) {
   } catch { return false; }
 }
 
+function liveContactVersion(state){
+  return RELEASE.outgoing_contact_rule===OUTGOING_CONTACT_VERSION&&doglegEntryEligible(state)?OUTGOING_CONTACT_VERSION:CONTACT_ADJUSTMENT_VERSION;
+}
 function needsArrivalRule(state,through){
   return standardContactEligible(state)&&(state.pair_arrival?.version!==ARRIVAL_VERSION||state.pair_arrival?.data!==ARRIVAL_DATA_ID||through<state.pair_arrival.after);
 }
@@ -620,17 +639,17 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     await loader?.whenComplete();
     const model=await ensureModel((body.state??body).word_model);
     if(typeof Worker==='undefined'){
-      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=cc12-authored-breadth-v1')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
-      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=cc12-authored-breadth-v1')).assessWaypointHole(model,body);
-      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=cc12-authored-breadth-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=cc12-authored-breadth-v1')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=cc12-authored-breadth-v1')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=cc12-authored-breadth-v1')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
-      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=cc12-authored-breadth-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=cc12-authored-breadth-v1')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=cc12-authored-breadth-v1')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
-      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=cc12-authored-breadth-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=cc12-authored-breadth-v1')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
-      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=cc12-authored-breadth-v1')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
-      if(operation==='skill')return new (await import('./skill.mjs?v=cc12-authored-breadth-v1')).SkillAnalyser(model).analyse(body.state);
-      return (await import('./assessment.mjs?v=cc12-authored-breadth-v1')).assessHole(model,body);
+      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=wg19-combined-v13')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
+      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=wg19-combined-v13')).assessWaypointHole(model,body);
+      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg19-combined-v13')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=wg19-combined-v13')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=wg19-combined-v13')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=wg19-combined-v13')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
+      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg19-combined-v13')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=wg19-combined-v13')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=wg19-combined-v13')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
+      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg19-combined-v13')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=wg19-combined-v13')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
+      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg19-combined-v13')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
+      if(operation==='skill')return new (await import('./skill.mjs?v=wg19-combined-v13')).SkillAnalyser(model).analyse(body.state);
+      return (await import('./assessment.mjs?v=wg19-combined-v13')).assessHole(model,body);
     }
     if(!worker){
-      worker=new Worker(new URL('./assessment-worker.mjs?v=cc12-authored-breadth-v1',import.meta.url),{type:'module'});
+      worker=new Worker(new URL('./assessment-worker.mjs?v=wg19-combined-v13',import.meta.url),{type:'module'});
       worker.onmessage=({data})=>{const p=pending.get(data.id);if(!p)return;pending.delete(data.id);data.error?p.reject(Error(data.error)):p.resolve(data.result);};
       worker.onerror=()=>{for(const p of pending.values())p.reject(Error('Hole assessment could not load. You can still choose a hole.'));pending.clear();worker.terminate();worker=null;workerModels.clear();};
 
@@ -666,7 +685,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     if(path==='display'){const saved=body.state;game=null;return {state:structuredClone(saved)};}
     if(path==='breadth')return endpointHubs(embeddings,body);
     await ensureModel((body.state??body).word_model);
-    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=cc12-authored-breadth-v1')).reviewRoute(embeddings,body.state);}
+    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=wg19-combined-v13')).reviewRoute(embeddings,body.state);}
     if(path==='hybrid-eligibility'||path==='hybrid-legacy-eligibility')return assess(body,path);
     if(path==='assess'||path==='assess-waypoint'||path==='skill'||path==='semantic-analysis'||path==='cleverness-analysis'||path==='association-analysis'||path==='cleverness-v4'||path==='cleverness-v5'||path==='cleverness-vector'||path==='cleverness-warm')return assess(body,path);
     if(!['assess','skill'].includes(path))await prepare(path==='submit'?{...game?.state(),word:body.word}:body);
@@ -688,7 +707,8 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     if (path === 'new') {
       if(body.validate_waypoint){const validation=waypointLegAccess(embeddings,body);if(!validation.allowed)throw Error(validation.message+' Choose a less directly connected pair.');}
       const settings={...body,...(body.waypoint?{dogleg_finish_rule:body.dogleg_finish_rule??{version:DOGLEG_FINISH_RULE,after:0}}:{})};
-      if(standardContactEligible({...settings,rules:settings.rules??'golf-distance-v3'})){settings.contact_adjustment=newContactRule(0);settings.pair_arrival=newArrivalRule(0);settings.no_direct_completion=true;settings.no_direct_completion_after=0;}
+      const eligibility={...settings,rules:settings.rules??'golf-distance-v3'};
+      if(standardContactEligible(eligibility)){settings.contact_adjustment=newContactRule(0,null,liveContactVersion(eligibility));settings.pair_arrival=newArrivalRule(0);settings.no_direct_completion=true;settings.no_direct_completion_after=0;}
       if(shortLegRecoveryEligible({...settings,rules:settings.rules??'golf-distance-v3'}))settings.short_leg_recovery=newShortLegRecovery(0);
       if(flagContactCurveEligible({...settings,rules:settings.rules??'golf-distance-v3'}))settings.flag_contact_curve=newFlagContactCurve(0);
       if(doglegEntryEligible(settings))settings.dogleg_entry=newDoglegEntry(0);
@@ -725,7 +745,8 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       if (!game) throw Error('Start a new hole first.');
       // Adopt the correction on the next new shot, without replaying old shots
       // differently or changing the live game on an invalid input.
-      const adoptContact=standardContactEligible(game)&&game.contact_adjustment?.version!==CONTACT_ADJUSTMENT_VERSION;
+      const contactVersion=liveContactVersion(game);
+      const adoptContact=standardContactEligible(game)&&(game.contact_adjustment?.version!==contactVersion||game.history.length<game.contact_adjustment.after);
       const adoptArrival=needsArrivalRule(game,game.history.length);
       const adoptDirect=standardContactEligible(game)&&(game.challenge?.par??5)===5&&(!game.no_direct_completion||game.history.length<game.no_direct_completion_after);
       const adoptRecovery=shortLegRecoveryEligible(game)&&(!game.short_leg_recovery||game.history.length<game.short_leg_recovery.after);
@@ -737,7 +758,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       const candidate=isolate?Object.assign(Object.create(Game.prototype),game,{...(game.semantic_bunker&&game.bunker_hit_only_after==null?{bunker_hit_only_after:game.history.length}:{}),history:game.history.slice(),route:game.route.slice(),automatic_shots:game.automatic_shots.slice(),dogleg_finish_rule:game.dogleg_finish_rule??{version:DOGLEG_FINISH_RULE,after:game.history.length},...(game.stage===0&&!game.waypoint_rescue?{waypoint_rescue:{version:WAYPOINT_RESCUE_GEOMETRY,after:game.history.length}}:{})}):game;
       if(adoptArrival)candidate.pair_arrival=newArrivalRule(game.history.length,game.pair_arrival);
       if(adoptDirect){candidate.no_direct_completion=true;candidate.no_direct_completion_after=game.history.length;}
-      if(adoptContact)candidate.contact_adjustment=newContactRule(game.history.length,game.contact_adjustment);
+      if(adoptContact)candidate.contact_adjustment=newContactRule(game.history.length,game.contact_adjustment,contactVersion);
       if(adoptRecovery)candidate.short_leg_recovery=newShortLegRecovery(game.history.length);
       if(adoptCurve)candidate.flag_contact_curve=newFlagContactCurve(game.history.length);
       if(adoptEntry)candidate.dogleg_entry=newDoglegEntry(game.history.length,game.dogleg_entry);

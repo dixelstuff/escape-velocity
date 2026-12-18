@@ -1,14 +1,14 @@
-import {RELEASE} from './combined-cleverness/release.mjs?v=cc12-watched28-nr02-v11';
+import {RELEASE} from './combined-cleverness/release.mjs?v=wg19-combined-v13';
 /** Generated views of a single frozen source. No linguistic evidence is loaded here. */
-import data from './unified-pair-data.mjs?v=cc12-watched28-nr02-v11';
-import previous from './unified-pair-data-v1.mjs?v=cc12-watched28-nr02-v11';
-import previousV2 from './unified-pair-data-v2.mjs?v=cc12-watched28-nr02-v11';
-import previousV3 from './unified-pair-data-v3.mjs?v=cc12-watched28-nr02-v11';
-import {spellingIdentity} from './spelling-equivalence.mjs?v=cc12-watched28-nr02-v11';
-import previousV4 from './unified-pair-data-v4.mjs?v=cc12-watched28-nr02-v11';
-import previousV6 from './unified-pair-data-v6.mjs?v=cc12-watched28-nr02-v11';
-import previousV5 from './unified-pair-data-v5.mjs?v=cc12-watched28-nr02-v11';
-import previousV7 from './unified-pair-data-v7.mjs?v=cc12-cc09-11-v12';
+import data from './unified-pair-data.mjs?v=wg19-combined-v13';
+import previous from './unified-pair-data-v1.mjs?v=wg19-combined-v13';
+import previousV2 from './unified-pair-data-v2.mjs?v=wg19-combined-v13';
+import previousV3 from './unified-pair-data-v3.mjs?v=wg19-combined-v13';
+import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
+import previousV4 from './unified-pair-data-v4.mjs?v=wg19-combined-v13';
+import previousV6 from './unified-pair-data-v6.mjs?v=wg19-combined-v13';
+import previousV5 from './unified-pair-data-v5.mjs?v=wg19-combined-v13';
+import previousV7 from './unified-pair-data-v7.mjs?v=wg19-combined-v13';
 const selected=[data,previous,previousV2,previousV3,previousV4,previousV5,previousV6,previousV7].find(d=>d.id===RELEASE.pair_catalogue_id);if(!selected)throw Error('Unknown released pair catalogue.');
 export const V3_UNIFIED_PAIR_ID=previousV3.id;
 export const V4_UNIFIED_PAIR_ID=previousV4.id;

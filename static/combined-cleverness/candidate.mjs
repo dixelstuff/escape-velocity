@@ -1,11 +1,12 @@
-import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=cc12-authored-breadth-v1';
-import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=cc12-authored-breadth-v1';
-import {research} from './hooks.mjs?v=cc12-watched28-nr02-v11';
-import {infer} from './inference.mjs?v=cc12-watched28-nr02-v11';
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=cc12-watched28-nr02-v11';
-import {pairCredibility} from './scorer/vector-cleverness/cleverness-v6.mjs?v=cc12-watched28-nr02-v11';
-import {correctNativeAnchor} from './generic-word-policy.mjs?v=cc12-watched28-nr02-v11';
-import {linearPredictor,boundedTargetHead} from './bounded-head.mjs?v=cc12-watched28-nr02-v11';
+import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=wg19-combined-v13';
+import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=wg19-combined-v13';
+import {research} from './hooks.mjs?v=wg19-combined-v13';
+import {infer} from './inference.mjs?v=wg19-combined-v13';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
+import {unifiedPair} from '../unified-pairs.mjs?v=wg19-combined-v13';
+import {pairCredibility} from './scorer/vector-cleverness/cleverness-v6.mjs?v=wg19-combined-v13';
+import {correctNativeAnchor} from './generic-word-policy.mjs?v=wg19-combined-v13';
+import {linearPredictor,boundedTargetHead} from './bounded-head.mjs?v=wg19-combined-v13';
 const clip=x=>Math.max(0,Math.min(1,x)),mean=values=>values.reduce((a,b)=>a+b,0)/values.length;
 let queue=Promise.resolve();
 function oldHead(model,features,anchors,L,ceiling){
@@ -24,7 +25,7 @@ export function scoreModels(models,features,anchors,L,ceiling){
 export function scoreCandidate(report,store,models,expressions,options={}){
  const work=queue.then(()=>score(report,store,models,expressions,options));queue=work.catch(()=>{});return work;
 }
-async function score(original,store,models,expressions,{plans,policy}={}){
+async function score(original,store,models,expressions,{plans,policy,pairVersion,singletonPresence}={}){
  if(original.primary_scorer!=='band-free-harmonic-v9-finishing-role82'||!original.reproducibility?.input||!original.reproducibility?.evidence)throw Error('Complete current native evidence required');
  const before=JSON.stringify(original),started=performance.now(),base=applyLiveCleverness(original),roles=new Map();
  if(base.primary_scorer!==original.primary_scorer)throw Error('Native mechanical evidence is incomplete');
@@ -57,7 +58,14 @@ async function score(original,store,models,expressions,{plans,policy}={}){
  }finally{research.set('baseline',new Map(),{});}
  const componentsMs=performance.now()-started,featureStart=performance.now(),edges=[];
  for(let i=0;i<original.diagnostics.coherence.pairs.length;i++){
-  const p=original.diagnostics.coherence.pairs[i],features=await store.pairFeatures(original.route[i],original.route[i+1],p.cosine,p.value),removed=original.diagnostics.coherence.charged_removal_positions;
+  const pair=original.diagnostics.coherence.pairs[i],from=original.route[i],to=original.route[i+1];
+  const features=await store.pairFeatures(from,to,pair.cosine,pair.value);
+  // The R123 participant fraction is the observed count divided by 100.
+  if(singletonPresence!==undefined&&features.swow_r123_participant_fraction===0.01){
+   const recognised=unifiedPair(from,to,store.index,pairVersion);
+   if(!recognised?.basic&&!recognised?.high)features.swow_r123_observed=singletonPresence;
+  }
+  const removed=original.diagnostics.coherence.charged_removal_positions;
   edges.push({features,removal:removed.some(position=>position===i||position===i+1)});
  }
  if(!edges.length)throw Error('No played edges');const features={};

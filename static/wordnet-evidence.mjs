@@ -1,5 +1,5 @@
-import data from './wordnet-evidence-data.mjs?v=cc12-watched28-nr02-v11';
-import {lexicalRelation} from './lexical-relations.mjs?v=cc12-watched28-nr02-v11';
+import data from './wordnet-evidence-data.mjs?v=wg19-combined-v13';
+import {lexicalRelation} from './lexical-relations.mjs?v=wg19-combined-v13';
 const wordIds=new Map(data.words.map((w,i)=>[w,i]));
 function lookup(a,b){
  const left=wordIds.get(a),right=wordIds.get(b);if(left===undefined||right===undefined)return [];

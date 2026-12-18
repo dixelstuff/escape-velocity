@@ -1,9 +1,9 @@
-import {ARRIVAL_ALLOWANCE} from './arrival-pairs.mjs?v=cc12-watched28-nr02-v11';
-import {bindContactModel} from './contact-adjustments.mjs?v=cc12-watched28-nr02-v11';
-import {doglegEntryEligible} from './dogleg-entry.mjs?v=cc12-watched28-nr02-v11';
-import {spellingIdentity} from './spelling-equivalence.mjs?v=cc12-watched28-nr02-v11';
-import {unifiedPair} from './unified-pairs.mjs?v=cc12-watched28-nr02-v11';
-import {PROFILE_ID, REACH_PROFILES} from './breadth-profiles-v1.mjs?v=cc12-authored-breadth-v1';
+import {ARRIVAL_ALLOWANCE} from './arrival-pairs.mjs?v=wg19-combined-v13';
+import {bindContactModel} from './contact-adjustments.mjs?v=wg19-combined-v13';
+import {doglegEntryEligible} from './dogleg-entry.mjs?v=wg19-combined-v13';
+import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
+import {unifiedPair} from './unified-pairs.mjs?v=wg19-combined-v13';
+import {PROFILE_ID, REACH_PROFILES} from './breadth-profiles-v1.mjs?v=wg19-combined-v13';
 
 export const BREADTH_ELIGIBILITY_VERSION = 'authored-breadth-v1';
 export const breadthEligibilityEligible = doglegEntryEligible;

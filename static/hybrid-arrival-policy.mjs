@@ -1,6 +1,6 @@
-import {newFlagContactCurve} from './flag-contact-curve.mjs?v=cc12-watched28-nr02-v11';
-import {newArrivalRule,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=cc12-watched28-nr02-v11';
-import {newContactRule} from './contact-adjustments.mjs?v=cc12-watched28-nr02-v11';
+import {newFlagContactCurve} from './flag-contact-curve.mjs?v=wg19-combined-v13';
+import {newArrivalRule,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=wg19-combined-v13';
+import {newContactRule} from './contact-adjustments.mjs?v=wg19-combined-v13';
 /** Fixed per-hole arrival finishing. Historical strong-arrival-v1 stays intact. */
 export const HYBRID_ARRIVAL_VERSION='hybrid-arrival-v2';
 export const HYBRID_POLICY_VERSION='hybrid-arrival-policy-v1';

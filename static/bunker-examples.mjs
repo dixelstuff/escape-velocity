@@ -1,4 +1,4 @@
-import {bunkerExperimentSettings} from './semantic-bunker.mjs?v=cc12-watched28-nr02-v11';
+import {bunkerExperimentSettings} from './semantic-bunker.mjs?v=wg19-combined-v13';
 /** Hand-picked opt-in examples. Neither original definitions nor public order change. */
 export const BUNKER_EXAMPLE_WORDS=Object.freeze([
  {tee:'spare',dogleg:'dream',flag:'tension',bunker:'sleep'},

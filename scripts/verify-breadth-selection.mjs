@@ -42,6 +42,13 @@ if(fs.existsSync(actualFile)){
   const text=fs.readFileSync(actualFile,'utf8').trim().split('\n').at(-1);
   assert.deepEqual(JSON.parse(text),saved.result,'Live breadth replay disagrees with recorded evidence');
 }
+if (saved.outgoingResult) {
+  assert.equal(saved.outgoingResult.holes,count);
+  assert.equal(saved.outgoingResult.words,count*wordCount);
+  assert(saved.outgoingResult.lostHits>=saved.result.lostHits);
+  const file=path.join(dir,'live-outgoing.log');
+  if(fs.existsSync(file)) assert.deepEqual(JSON.parse(fs.readFileSync(file,'utf8').trim().split('\n').at(-1)),saved.outgoingResult);
+}
 assert.equal(saved.result.holes,count);
 assert.equal(saved.result.words,count*wordCount);
 assert(saved.result.lostArrivals>0&&saved.result.lostHits>0);

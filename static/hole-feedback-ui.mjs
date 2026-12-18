@@ -1,4 +1,4 @@
-import {saveHoleFeedback} from './hole-feedback.mjs?v=cc12-watched28-nr02-v11';
+import {saveHoleFeedback} from './hole-feedback.mjs?v=wg19-combined-v13';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const choices={enjoyment:[['1','1 · Low'],['2','2'],['3','3'],['4','4'],['5','5 · High']],opening:[['too_obvious','Too obvious'],['about_right','About right'],['too_hard','Too hard']],transitions:[['forced','Forced'],['ordinary','Ordinary'],['satisfying','Satisfying']]};
 export function mountHoleFeedback(node,log){

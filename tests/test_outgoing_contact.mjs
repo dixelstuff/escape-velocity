@@ -1,0 +1,99 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
+import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
+import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
+import {newContactRule,OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
+import {newDoglegEntry} from '../static/dogleg-entry.mjs';
+import {createBrowserClient,Game,restoreGame} from '../static/engine.mjs';
+import {pairHybridSettings} from '../static/hybrid-arrival-policy.mjs';
+import {dailyManifest} from '../static/public-manifest.mjs';
+import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
+import {activeClevernessKey} from '../static/active-cleverness.mjs';
+
+const {e,config}=loadResearchModel();
+const rule=(after=0,previous=null)=>newContactRule(after,previous,OUTGOING_CONTACT_VERSION);
+function settings(number){
+  const {id,settings:definition}=dailyManifest.holes[number-1];
+  return {...pairHybridSettings(definition),dogleg_finish_rule:definition.dogleg_finish_rule,
+    short_leg_recovery:newShortLegRecovery(0),dogleg_entry:newDoglegEntry(0),breadth_eligibility:newBreadthEligibility(0),
+    challenge:{version:'stroke-play-v1',id,par:5,attempt:1,unlimited:true}};
+}
+function opener(number,updated){
+  const s=settings(number);
+  return new Game(e,s.start,s.target,s.threshold,updated?{...s,contact_adjustment:rule()}:s);
+}
+function prefix(game,words){
+  for(const word of words)assert.ok(game.submit(word).success,word);
+  return game;
+}
+function compare(number,words,word,wanted,stage){
+  const before=prefix(opener(number,false),words),after=prefix(opener(number,true),words);
+  const oldShot=before.submit(word),newShot=after.submit(word);
+  assert.ok(oldShot.success,word);
+  assert.equal(newShot.success,wanted,word);
+  assert.equal(newShot.destination,oldShot.destination,word);
+  if(wanted){
+    if(stage==='setup')assert.ok(newShot.required>oldShot.required,word);
+    else assert.equal(newShot.required,oldShot.required,word);
+    assert.equal(newShot.won,oldShot.won,word);
+    assert.equal(newShot.waypoint_reached,oldShot.waypoint_reached,word);
+  }
+  if(stage==='dogleg')assert.ok(oldShot.waypoint_reached&&!newShot.waypoint_reached);
+  if(stage==='finish')assert.ok(oldShot.won&&!newShot.won);
+  return {before,after};
+}
+const white=compare(705,['writing'],'white',false,'finish');
+assert.deepEqual(prefix(opener(705,true),['writing']).entryDirectOptions(),
+  prefix(opener(705,false),['writing']).entryDirectOptions(), 'The contact cut cannot relax the entry proof');
+compare(62,[],'time',false,'dogleg');
+compare(221,['shed'],'hand',false);
+compare(522,['musical','highlight'],'half',false);
+compare(217,[],'show',true,'setup');
+compare(597,['curve'],'out',true,'setup');
+compare(161,['look','designer'],'home',true);
+compare(139,['screen','plot'],'plain',true);
+compare(375,['results'],'birth',true);
+compare(427,[],'set',true);
+
+for(const g of [white.before,white.after])assert.deepEqual(restoreGame(e,g.state()).state(),g.state());
+const old=prefix(opener(705,false),['writing']).state(),saved=white.before.state();
+assert.ok(saved.won);
+const fileFetch=async url=>new Response(fs.readFileSync(new URL(url)));
+const originalFetch=globalThis.fetch,originalCaches=globalThis.caches;
+globalThis.fetch=fileFetch;globalThis.caches=undefined;
+try{
+  const client=await createBrowserClient({progressive:false});
+  const fresh=(await client.request('new',settings(705))).state;
+  assert.deepEqual(fresh.contact_adjustment,rule());
+  assert.deepEqual((await client.request('restore',{state:saved})).state,saved);
+  assert.deepEqual((await client.request('restore',{state:old})).state,old);
+  assert.deepEqual(client.retryNow(old,1,2).state.contact_adjustment,old.contact_adjustment);
+  assert.deepEqual(client.restoreRetry(old).state,old);
+  await assert.rejects(client.request('submit',{word:'actually'}),/Word not allowed/);
+  const result=await client.request('submit',{word:'white'});
+  assert.equal(result.event.success,false);
+  assert.deepEqual(result.state.history[0],old.history[0]);
+  assert.deepEqual(result.state.contact_adjustment,rule(1,old.contact_adjustment));
+  assert.deepEqual(restoreGame(e,result.state).state(),result.state);
+  assert.equal(client.retryNow(result.state,0,3).state.contact_adjustment,undefined);
+  const next=await client.request('submit',{word:'writing'});
+  assert.deepEqual(next.state.contact_adjustment,rule());
+}finally{
+  globalThis.fetch=originalFetch;globalThis.caches=originalCaches;
+}
+
+// A mixed rule boundary remains valid when the independent scoring worker
+// replays the route, and an unchanged old score keeps its existing identity.
+const mixed=restoreGame(e,old);
+mixed.contact_adjustment=rule(1,old.contact_adjustment);
+const current=prefix(mixed,['paper']).state();
+assert.ok(current.won);
+const analyser=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher:fileFetch});
+for(const [state,route] of [[saved,['author','writing','white','feather']],[current,['author','writing','paper','feather']]]){
+  const report=await analyser.analyse(state);
+  assert.deepEqual(report.route,route);
+  assert.equal(report.key,activeClevernessKey(state,config.vector_sha256));
+  assert.equal(report.scorer_version,RELEASE.score_version);
+}
+console.log('Outgoing contact passed: exact gate changes, distance, graded and directional protection, save boundaries, retry and Cleverness replay.');

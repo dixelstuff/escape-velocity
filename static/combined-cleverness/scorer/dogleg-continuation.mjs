@@ -1,6 +1,6 @@
 /** Route-local finishing evidence and bounded component adjustment; no word search. */
-import {Game} from '../../engine.mjs?v=cc12-authored-breadth-v1';
-import {DEFAULT_CONFIG} from './vector-cleverness/cleverness-v6.mjs?v=cc12-watched28-nr02-v11';
+import {Game} from '../../engine.mjs?v=wg19-combined-v13';
+import {DEFAULT_CONFIG} from './vector-cleverness/cleverness-v6.mjs?v=wg19-combined-v13';
 export const CONTINUATION_VERSION='dogleg-continuation-v1';
 const clip=x=>Math.max(0,Math.min(1,x));
 const outcome=g=>({completed:g.won,strokes:g.history.length+g.automatic_shots.length,route:[...g.route],landing:g.history.find(h=>h.waypoint_reached)?.word??null});

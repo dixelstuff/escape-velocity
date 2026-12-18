@@ -1,8 +1,8 @@
 /** Completed-route semantic experiments. Never used by shots, strokes or ranks. */
-import {Game} from './engine.mjs?v=cc12-authored-breadth-v1';
-import {withWordModel} from './word-model.mjs?v=cc12-watched28-nr02-v11';
-import {withHeadwind} from './headwind.mjs?v=cc12-watched28-nr02-v11';
-import {analyseJourney} from './semantic-journey.mjs?v=cc12-watched28-nr02-v11';
+import {Game} from './engine.mjs?v=wg19-combined-v13';
+import {withWordModel} from './word-model.mjs?v=wg19-combined-v13';
+import {withHeadwind} from './headwind.mjs?v=wg19-combined-v13';
+import {analyseJourney} from './semantic-journey.mjs?v=wg19-combined-v13';
 export const SEMANTIC_VERSION='bridge-journey-v2';
 export const NEIGHBOUR_COUNT=100;
 const EPS=1e-12;

@@ -1,4 +1,4 @@
-import {currentBestCleverness} from './current-cleverness.mjs?v=cc12-authored-breadth-v1';
+import {currentBestCleverness} from './current-cleverness.mjs?v=wg19-combined-v13';
 /** Presentation of independent stroke/Cleverness bests without duplicate routes. */
 export function featuredRoutes(hole){
  if(!hole?.bestStrokes)return [];

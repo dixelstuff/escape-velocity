@@ -1,12 +1,12 @@
-import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=cc12-authored-breadth-v1';
-import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=cc12-watched28-nr02-v11';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=cc12-authored-breadth-v1';
-import {RELEASE} from './release.mjs?v=cc12-watched28-nr02-v11';
-import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=cc12-watched28-nr02-v11';
-import {SharedEvidenceStore} from './catalogue.mjs?v=cc12-watched28-nr02-v11';
-import {scoreCandidate} from './candidate.mjs?v=cc12-authored-breadth-v1';
-import {linguisticPlans} from './linguistic-plans.mjs?v=cc12-watched28-nr02-v11';
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=cc12-watched28-nr02-v11';
+import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=wg19-combined-v13';
+import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=wg19-combined-v13';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=wg19-combined-v13';
+import {RELEASE} from './release.mjs?v=wg19-combined-v13';
+import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=wg19-combined-v13';
+import {SharedEvidenceStore} from './catalogue.mjs?v=wg19-combined-v13';
+import {scoreCandidate} from './candidate.mjs?v=wg19-combined-v13';
+import {linguisticPlans} from './linguistic-plans.mjs?v=wg19-combined-v13';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */
@@ -38,7 +38,7 @@ export class CombinedClevernessAnalyser{
  async analyse(state){
   if(!usesCombinedCleverness(state))throw Error('Unsupported combined Cleverness rules.');
   const key=reportKey(state,this.modelSha,this.release);if(this.cache.has(key))return this.cache.get(key);
-  const task=(async()=>{const native=await this.native.analyse(state),resources=await this.resources(),{model,store,expressions}=resources,plans=await this.linguistic(state,native,resources),result=await scoreCandidate(native,store,{recommended:model},expressions,{plans,policy:this.release.linguistic_policy});return makeCombinedReport(state,native,result,this.release);})();
+  const task=(async()=>{const native=await this.native.analyse(state),resources=await this.resources(),{model,store,expressions}=resources,plans=await this.linguistic(state,native,resources),result=await scoreCandidate(native,store,{recommended:model},expressions,{plans,policy:this.release.linguistic_policy,pairVersion:this.release.pair_version,singletonPresence:this.release.swow_singleton_presence});return makeCombinedReport(state,native,result,this.release);})();
   this.cache.set(key,task);try{const report=await task;while(this.cache.size>12)this.cache.delete(this.cache.keys().next().value);return report;}catch(e){this.cache.delete(key);throw e;}
  }
 }

@@ -1,5 +1,6 @@
 /** Exhaustive opening-shot check against the current approved rules. */
 import assert from 'node:assert/strict';
+import {newContactRule,OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
 import {Game} from '../static/engine.mjs';
 import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
 import {newDoglegEntry} from '../static/dogleg-entry.mjs';
@@ -10,6 +11,7 @@ import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
 import {loadResearchModel} from './cleverness-research-utils.mjs';
 
 const {e} = loadResearchModel();
+const outgoing = process.argv.includes('--outgoing-contact');
 const rule = newBreadthEligibility(0);
 const collection = certifiedCollection(dailyManifest);
 assert.equal(collection.holes.length, dailyManifest.holes.length);
@@ -22,7 +24,8 @@ for (const hole of collection.holes) {
     dogleg_entry:newDoglegEntry(0), no_direct_completion:false,
     challenge:{version:'stroke-play-v1', id:hole.id, par:5, attempt:1, unlimited:true}};
   const before = new Game(e,s.start,s.target,s.threshold,s);
-  const after = new Game(e,s.start,s.target,s.threshold,{...s,breadth_eligibility:rule});
+  const after = new Game(e,s.start,s.target,s.threshold,{...s,breadth_eligibility:rule,
+    ...(outgoing ? {contact_adjustment:newContactRule(0,null,OUTGOING_CONTACT_VERSION)} : {})});
   let maximum = null;
   for (const [i,word] of e.words.entries()) {
     inspected.words++;

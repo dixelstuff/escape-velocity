@@ -1,0 +1,44 @@
+{
+  "exportSnapshots": 64,
+  "verifiedSavedAttempts": 7228,
+  "verifiedSavedFinishes": 935,
+  "submittedShots": 8626,
+  "archivedCurrentRoutes": 809,
+  "comparableFreshRoutes": 784,
+  "retainedFreshRoutes": 783,
+  "losses": [
+    {
+      "hole": 705,
+      "route": [
+        "author",
+        "writing",
+        "white",
+        "feather"
+      ],
+      "last": {
+        "word": "white",
+        "origin": "writing",
+        "launch": 0.17830094931582607,
+        "destination": 0.21279893875725975,
+        "required": 0.1818417029506943,
+        "trip_fraction": 0.7462361134956935,
+        "boundary": true,
+        "success": false,
+        "inside": false,
+        "won": false,
+        "attempt": 2,
+        "hub_surcharge": 0.011847100896811687,
+        "forward": true,
+        "connected": false,
+        "safe": true,
+        "outcome": "miss",
+        "backtrack": false,
+        "stage": 1,
+        "leg_target": "feather",
+        "leg_baseline": 0.04458943417557748,
+        "leg_threshold": 0.27
+      }
+    }
+  ],
+  "modelledWitnessesMatched": 68
+}

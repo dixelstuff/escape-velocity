@@ -55,6 +55,7 @@ jobs:
           node scripts/verify-setup-entry-release.mjs --out "$RUNNER_TEMP/selection-certification"
           set -o pipefail
           node scripts/certify-authored-breadth.mjs | tee "$RUNNER_TEMP/selection-certification/live-breadth.log"
+          node scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"
           node tests/test_top450_thirty.mjs "$RUNNER_TEMP/selection-certification"
       - name: Check browser scoring against Python fixtures
         run: |
@@ -80,6 +81,7 @@ jobs:
           node tests/test_hybrid_migration.mjs
           node tests/test_hybrid_collection.mjs
           node tests/test_contact_adjustments.mjs
+          node tests/test_outgoing_contact.mjs
           node tests/test_contact_pairs_v2.mjs
           node tests/test_contact_pairs_v3.mjs
           node tests/test_vocabulary_expansion.mjs
