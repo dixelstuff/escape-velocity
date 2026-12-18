@@ -33,17 +33,43 @@ function recognisedPair(a, b, index) {
   return pair?.basic || pair?.high;
 }
 
-/** Check eligibility after native contact, rescue and geometry have picked the shot. */
-export function applyBreadthEligibility(game, word, shot) {
+function activeBreadth(game, word, through) {
   const rule = game.breadth_eligibility;
-  if (!rule || game.history.length < rule.after || !shot.success || game.sameWord(word, game.target)) return shot;
-
-  const {e, current, target, threshold, stage} = game;
-  const weight = Math.max(0, (e.hub(word) - BREADTH_FLOOR) / 0.2);
+  if (!rule || through < rule.after || game.sameWord(word, game.target)) return null;
+  const weight = Math.max(0, (game.e.hub(word) - BREADTH_FLOOR) / 0.2);
   const name = spellingIdentity(word);
   const profile = Object.hasOwn(REACH_PROFILES, name) ? REACH_PROFILES[name] : null;
-  if (weight === 0 && !profile) return shot;
-  const index = bindContactModel(e);
+  return weight > 0 || profile ? {weight, profile, index: bindContactModel(game.e)} : null;
+}
+
+function reachPressure(weight, median, enteredLink, increment) {
+  const extra = Number.isFinite(median) && enteredLink <= median + EPSILON ? increment : 0;
+  return BASE_CAP * weight + extra;
+}
+
+function clearDoglegMargin(game, word, destination, {weight, profile, index}) {
+  const {e, target, threshold} = game;
+  if (recognisedPair(word, target, index)) return true;
+  const enteredLink = e.cosine(word, target);
+  const pressure = reachPressure(weight, profile?.dogleg, enteredLink, 0.005);
+  // Direct geometric arrivals take half the pressure.
+  const margin = enteredLink + EPSILON >= threshold ? pressure * 0.5 : pressure;
+  return pressure === 0 || destination + EPSILON >= threshold + margin;
+}
+
+/** The same dogleg margin for a landed shot and its map projection. */
+export function clearsBreadthDogleg(game, word, destination, through) {
+  const context = activeBreadth(game, word, through);
+  return !context || clearDoglegMargin(game, word, destination, context);
+}
+
+/** Check eligibility after native contact, rescue and geometry have picked the shot. */
+export function applyBreadthEligibility(game, word, shot) {
+  if (!shot.success) return shot;
+  const context = activeBreadth(game, word, game.history.length);
+  if (!context) return shot;
+  const {e, current, target, threshold, stage} = game;
+  const {weight, profile, index} = context;
 
   if (weight > 0 && shot.forward && !recognisedPair(current, word, index)) {
     // The extra scrutiny fades out as the raw connection approaches the
@@ -59,29 +85,18 @@ export function applyBreadthEligibility(game, word, shot) {
     shot = {...shot, required};
   }
 
-  const isDogleg = stage === 0;
-  const checksArrival = isDogleg && shot.inside;
-  const checksFinish = stage === 1 && shot.won && !shot.inside && !shot.backward_finish_rescue;
-  if ((!checksArrival && !checksFinish) || recognisedPair(word, target, index)) return shot;
-
-  const enteredLink = e.cosine(word, target);
-  const median = isDogleg ? profile?.dogleg : profile?.flag;
-  const extra = Number.isFinite(median) && enteredLink <= median + EPSILON
-    ? (isDogleg ? 0.005 : profile.flagExtra)
-    : 0;
-  const pressure = BASE_CAP * weight + extra;
-  if (pressure === 0) return shot;
   const outcome = shot.backtrack ? 'backtrack' : shot.forward ? 'landed' : 'recovery';
-
-  if (checksArrival) {
-    // Direct geometric arrivals only take half the pressure. Recognised target
-    // pairs already kept their full native treatment above.
-    const arrivalPressure = enteredLink + EPSILON >= threshold ? pressure * 0.5 : pressure;
-    return shot.destination + EPSILON < threshold + arrivalPressure
+  if (stage === 0) {
+    return shot.inside && !clearDoglegMargin(game, word, shot.destination, context)
       ? {...shot, inside: false, won: false, outcome}
       : shot;
   }
 
+  const checksFinish = stage === 1 && shot.won && !shot.inside && !shot.backward_finish_rescue;
+  if (!checksFinish || recognisedPair(word, target, index)) return shot;
+  const enteredLink = e.cosine(word, target);
+  const pressure = reachPressure(weight, profile?.flag, enteredLink, profile?.flagExtra);
+  if (pressure === 0) return shot;
   const native = game.finishRequirement(shot.scoring_word ?? word, shot.destination, false).required;
   const needed = Math.min(threshold, native + pressure);
   const enteredCredit = Math.min(shot.destination, enteredLink + ARRIVAL_ALLOWANCE);

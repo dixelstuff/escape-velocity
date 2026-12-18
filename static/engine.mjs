@@ -1,4 +1,4 @@
-import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,newBreadthEligibility} from './breadth-eligibility.mjs?v=authored-breadth-v1';
+import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,clearsBreadthDogleg,newBreadthEligibility} from './breadth-eligibility.mjs?v=dogleg-aim-v1';
 import {doglegEntrySettings,newDoglegEntry,doglegEntryEligible,doglegEntryThreshold,activeDoglegEntryRule,DOGLEG_ENTRY_VERSION,DOGLEG_ENTRY_DATA_ID} from './dogleg-entry.mjs?v=watched28-nr02-v11';
 import {arrivalSettings,newArrivalRule,arrivalEvidence,arrivalRuleForRetry,activeArrivalRule,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=watched28-nr02-v11';
 import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,shortLegRecoveryEvidence} from './short-leg-recovery.mjs?v=watched28-nr02-v11';
@@ -237,11 +237,16 @@ export class Game {
   isDoglegEntryWord(word){const last=this.history.at(-1);return !!last?.waypoint_reached&&(this.sameWord(word,this.current)||this.sameWord(word,last.scoring_word));}
   deferredDoglegFollowup(){return this.stage===1&&this.doglegFinishActive()&&!!this.history.at(-1)?.dogleg_finish_deferred;}
   directCompletionBlocked(entry){return !!this.no_direct_completion&&!!this.waypoint&&this.stage===1&&entry&&this.history.length-1>=this.no_direct_completion_after&&this.route.length===2;}
-  pairArrivalEvidence(word,kind,atDoglegEntry=false){
+  pairArrivalEvidence(word,kind,atDoglegEntry=false,through=this.history.length){
     if(kind==='finish'&&(this.stage!==1||atDoglegEntry||this.finish_mode!=='range'||this.sameWord(word,this.start)))return null;
     if(kind==='dogleg'&&this.stage!==0)return null;
     const raw=this.e.cosine(word,this.target),boundary=kind==='dogleg'?this.threshold:Math.min(this.threshold,this.finishRequirement(word,raw,false).required);
-    return arrivalEvidence(this.pair_arrival,this.history.length,word,this.target,raw,boundary,kind);
+    return arrivalEvidence(this.pair_arrival,through,word,this.target,raw,boundary,kind);
+  }
+  /** Where a first-leg word would land if contact succeeded. */
+  doglegAimInside(word,destination,through){
+    const inside=destination+1e-7>=this.threshold||!!this.pairArrivalEvidence(word,'dogleg',false,through);
+    return inside&&clearsBreadthDogleg(this,word,destination,through);
   }
   finishesFrom(word,destination=this.e.cosine(word,this.target),atDoglegEntry=undefined) {
     const entry=atDoglegEntry??this.isDoglegEntryWord(word);
@@ -266,9 +271,9 @@ export class Game {
     return required-destination;
   }
   /** Existing near-zone word-form allowance, resolved without the incoming lie. */
-  waypointDestination(word) {
+  waypointDestination(word,through=this.history.length) {
     const destination=this.e.cosine(word,this.target);
-    if(!(this.waypoint&&this.stage===0&&this.waypoint_rescue?.version===WAYPOINT_RESCUE_GEOMETRY&&this.history.length>=this.waypoint_rescue.after)||destination+1e-7>=this.threshold)return {destination};
+    if(!(this.waypoint&&this.stage===0&&this.waypoint_rescue?.version===WAYPOINT_RESCUE_GEOMETRY&&through>=this.waypoint_rescue.after)||destination+1e-7>=this.threshold)return {destination};
     const semanticWord=this.e.resolveSpelling?.(word)??word;
     const plurals=new Set([semanticWord+'s',semanticWord+'es',...(semanticWord.endsWith('s')?[semanticWord.slice(0,-1)]:[]),...(semanticWord.endsWith('es')?[semanticWord.slice(0,-2)]:[])]);
     const groups=[...(this.plural_rescue&&this.threshold-destination<=this.plural_tolerance+1e-7?[plurals]:[]),...(this.family_rescue&&this.threshold-destination<=.025+1e-7?[familyVariants(semanticWord)]:[])];
@@ -540,6 +545,13 @@ export function canPlayDogleg(game) {
   } catch { return false; }
 }
 
+function needsArrivalRule(state,through){
+  return standardContactEligible(state)&&(state.pair_arrival?.version!==ARRIVAL_VERSION||state.pair_arrival?.data!==ARRIVAL_DATA_ID||through<state.pair_arrival.after);
+}
+function needsBreadthRule(state,through){
+  return breadthEligibilityEligible(state)&&(!state.breadth_eligibility||through<state.breadth_eligibility.after);
+}
+
 export async function createBrowserClient({progressive=true,onProgress}={}) {
   const config=await loadFile('./model/config.json',false,'no-cache');
   const [words,hubBuffer]=await Promise.all([loadFile('./model/'+config.words_file),loadFile('./model/'+config.hub_file,true)]);
@@ -627,7 +639,29 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     if(!workerModels.has(profile)){worker.postMessage({init:true,profile,modelSha:config.vector_sha256,words,vectors:model.vectors,dimensions:config.dimensions,hubs,localScaling:model.localScaling});workerModels.add(profile);}
     return new Promise((resolve,reject)=>{const id=++sequence;pending.set(id,{resolve,reject});worker.postMessage({id,body,operation});});
   }
-  return { config,retryNow,restoreRetry, prefetch(word){return prepare(word);},startBackground(){return loader?.startBackground()??Promise.resolve();},canPlayDogleg(state){return canPlayDogleg(probe(state));},canFinish(state){return probe(state).finishesFrom(state.current,state.progress);},chipRange(state){return chipRange(probe(state));}, async request(path, body) {
+  // View-only projection. Keep the shot and saved scorecard untouched.
+  function doglegProjection(saved,event,next=false){
+    if(!standardContactEligible(saved)||event.bunker||event.automatic||(!next&&event.success))return;
+    if((event.stage??(event.leg_target===saved.final_target?1:0))!==0||!Number.isFinite(event.destination))return;
+    const through=next?saved.history.length:event.attempt-1;
+    if(!Number.isInteger(through)||through<0)return;
+    const e=saved.spelling_equivalence?spellingResolver(embeddings).model:embeddings;
+    const target=saved.waypoint.word,threshold=next?saved.waypoint.threshold??.265:event.leg_threshold??saved.waypoint.threshold??.265;
+    const projection=Object.assign(Object.create(Game.prototype),saved,{e,target,threshold,stage:0});
+    if(next){
+      if(needsArrivalRule(saved,through))projection.pair_arrival=newArrivalRule(through,saved.pair_arrival);
+      if(needsBreadthRule(saved,through))projection.breadth_eligibility=newBreadthEligibility(through);
+      projection.waypoint_rescue??={version:WAYPOINT_RESCUE_GEOMETRY,after:through};
+    }
+    try{
+      const destination=next?projection.waypointDestination(event.word,through).destination:event.destination;
+      return {destination,inside:projection.doglegAimInside(event.word,destination,through)};
+    }catch(error){
+      if(error.message==='This word is still loading. Try again.')return null;
+      throw error;
+    }
+  }
+  return { config,retryNow,restoreRetry,doglegProjection, prefetch(word){return prepare(word);},startBackground(){return loader?.startBackground()??Promise.resolve();},canPlayDogleg(state){return canPlayDogleg(probe(state));},canFinish(state){return probe(state).finishesFrom(state.current,state.progress);},chipRange(state){return chipRange(probe(state));}, async request(path, body) {
     checkLiveVocabulary(path,body);
     if(path==='display'){const saved=body.state;game=null;return {state:structuredClone(saved)};}
     if(path==='breadth')return endpointHubs(embeddings,body);
@@ -692,12 +726,12 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       // Adopt the correction on the next new shot, without replaying old shots
       // differently or changing the live game on an invalid input.
       const adoptContact=standardContactEligible(game)&&game.contact_adjustment?.version!==CONTACT_ADJUSTMENT_VERSION;
-      const adoptArrival=standardContactEligible(game)&&(game.pair_arrival?.version!==ARRIVAL_VERSION||game.pair_arrival?.data!==ARRIVAL_DATA_ID||game.history.length<game.pair_arrival.after);
+      const adoptArrival=needsArrivalRule(game,game.history.length);
       const adoptDirect=standardContactEligible(game)&&(game.challenge?.par??5)===5&&(!game.no_direct_completion||game.history.length<game.no_direct_completion_after);
       const adoptRecovery=shortLegRecoveryEligible(game)&&(!game.short_leg_recovery||game.history.length<game.short_leg_recovery.after);
       const adoptEntry=doglegEntryEligible(game)&&(game.dogleg_entry?.version!==DOGLEG_ENTRY_VERSION||game.dogleg_entry?.data!==DOGLEG_ENTRY_DATA_ID||game.history.length<game.dogleg_entry.after);
       const adoptCurve=flagContactCurveEligible(game)&&(!game.flag_contact_curve||game.history.length<game.flag_contact_curve.after);
-      const adoptBreadth=breadthEligibilityEligible(game)&&(!game.breadth_eligibility||game.history.length<game.breadth_eligibility.after);
+      const adoptBreadth=needsBreadthRule(game,game.history.length);
       const adopt=adoptBreadth||adoptEntry||adoptCurve||adoptRecovery||adoptArrival||adoptDirect||adoptContact||game.waypoint&&(!game.dogleg_finish_rule||game.stage===0&&!game.waypoint_rescue||game.semantic_bunker&&game.bunker_hit_only_after==null);
       const isolate=adopt||!!game.dogleg_entry&&game.stage===0;
       const candidate=isolate?Object.assign(Object.create(Game.prototype),game,{...(game.semantic_bunker&&game.bunker_hit_only_after==null?{bunker_hit_only_after:game.history.length}:{}),history:game.history.slice(),route:game.route.slice(),automatic_shots:game.automatic_shots.slice(),dogleg_finish_rule:game.dogleg_finish_rule??{version:DOGLEG_FINISH_RULE,after:game.history.length},...(game.stage===0&&!game.waypoint_rescue?{waypoint_rescue:{version:WAYPOINT_RESCUE_GEOMETRY,after:game.history.length}}:{})}):game;

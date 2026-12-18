@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {Game, restoreGame} from '../static/engine.mjs';
+import {readFileSync} from 'node:fs';
+import {createBrowserClient, Game, restoreGame} from '../static/engine.mjs';
 import {activeClevernessKey} from '../static/active-cleverness.mjs';
+import {previousWordLabels} from '../static/attempt-ghosts.mjs';
 import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
 import {PROFILE_ID, REACH_PROFILES} from '../static/breadth-profiles-v1.mjs';
 import {newArrivalRule} from '../static/arrival-pairs.mjs';
@@ -106,4 +108,51 @@ assert.deepEqual(deferred.history, oldSave.history);
 assert.notEqual(activeClevernessKey(deferred,config.vector_sha256), activeClevernessKey(oldSave,config.vector_sha256));
 assert.deepEqual(restoreGame(e,deferred).state(), deferred);
 assert.throws(() => start('2030-08-12', [], {...rule,data:'unknown'}), /Unknown breadth eligibility rule/);
-console.log('Breadth eligibility checks passed.');
+// A miss and a hit from a better lie should mark the same spot. Exercise
+// both breadth denying entry (#31) and a recognised pair permitting it (#2).
+const fetchBefore = globalThis.fetch;
+globalThis.fetch = async url => new Response(readFileSync(new URL(url)));
+try {
+  const client = await createBrowserClient({progressive:false});
+  for (const [number,setup,word,inside] of [
+    [31,'lane','point',false],
+    [2,'good','period',true],
+  ]) {
+    const hole=dailyManifest.holes[number-1];
+    const opened = await client.request('new', {
+      ...hole.settings, challenge:{version:'stroke-play-v1', id:hole.id, par:5, attempt:1, unlimited:true},
+    });
+    const missed = await client.request('submit',{word});
+    assert.equal(missed.event.success,false,word);
+    assert.equal(missed.event.inside,!inside,'The historical event retains its original flag');
+    const aim = client.doglegProjection(missed.state,missed.event);
+    assert.equal(aim.inside,inside);
+    assert.deepEqual(client.doglegProjection(opened.state,missed.event),aim,'The same projection is available for the preview');
+    const restored = await client.request('restore',{state:missed.state});
+    assert.deepEqual(restored.state,missed.state);
+    const retry = client.retryNow(restored.state,0,2);
+    assert.equal((await client.request('submit',{word:setup})).event.success,true);
+    const landed = await client.request('submit',{word});
+    assert.equal(landed.event.success,true);
+    assert.equal(Boolean(landed.event.waypoint_reached),inside);
+    assert.equal(landed.event.destination,missed.event.destination);
+    for (const narrow of [false,true]) {
+      const d = waypointLayout(mapLayout(narrow),opened.state);
+      const correct = waypointPosition(landed.state,word,d,landed.event);
+      assert.deepEqual(waypointPosition(missed.state,word,d,missed.event,aim),correct);
+      const ghosts=previousWordLabels(missed.state,d,shot=>client.doglegProjection(retry.state,shot,true));
+      assert.deepEqual(ghosts.find(label=>label.word===word)?.pos,correct);
+      if(word==='point'){
+        const historical=start('2031-06-12',['lane']);
+        assert.equal(historical.submit('point').waypoint_reached,true);
+        const historicalState=historical.state();
+        const historicalGhosts=previousWordLabels(historicalState,d,shot=>client.doglegProjection(retry.state,shot,true));
+        assert.ok(!historicalGhosts.some(label=>label.word==='point'),
+          'An older arrival cannot put a conflicting ghost on the current map');
+      }
+    }
+  }
+} finally {
+  globalThis.fetch=fetchBefore;
+}
+console.log('Breadth eligibility and stable miss markers passed.');

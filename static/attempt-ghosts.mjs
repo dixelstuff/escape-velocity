@@ -1,5 +1,5 @@
 import {wordLieKey} from './word-lies.mjs?v=watched28-nr02-v11';
-import {waypointPosition} from './waypoint-map.mjs?v=dogleg-zone-labels-v1';
+import {waypointPosition} from './waypoint-map.mjs?v=dogleg-aim-v1';
 import {projectPoint} from './map.mjs?v=dogleg-zone-labels-v1';
 import {usefulForwardMiss} from './play-feedback.mjs?v=watched28-nr02-v11';
 /** Compare only retries in this challenge, including a completed attempt replayed within the same challenge. */
@@ -10,10 +10,19 @@ export function previousAttempts(journeys,state,activeId){
  return journeys.filter(j=>j.id!==activeId&&same(j.state)).sort((a,b)=>b.state.challenge.attempt-a.state.challenge.attempt||String(b.updatedAt).localeCompare(String(a.updatedAt))).filter(j=>{const n=j.state.challenge.attempt;if(seen.has(n))return false;seen.add(n);return true;}).slice(0,1).map(j=>({state:j.state}));
 }
 /** Retain the visible word anchors for faded labels and dots, without old travel lines. */
-export function previousWordLabels(state,d){
+export function previousWordLabels(state,d,project){
  const latest=new Map();
  for(const h of state.history.filter(h=>h.success||usefulForwardMiss(h,state)))if(!((h.word===state.start&&(h.stage??0)===0)||(h.word===state.target&&(h.stage??0)===(state.stage??0))))latest.set(wordLieKey(h.word,h,state),h);
- return [...latest.values()].map(h=>({key:wordLieKey(h.word,h,state),word:h.word,...(h.success&&!h.won&&(state.waypoint||state.challenge?.version==='stroke-play-v1')?{resumeThrough:h.attempt}:{}),pos:state.waypoint?waypointPosition(state,h.word,d,h):projectPoint(h.destination,state.baseline,state.threshold,d,.88*[-62,54,-104,97,-28,15][(h.attempt-1)%6])}));
+ const labels=[];
+ for(const h of latest.values()){
+  const aim=project?.(h);
+  if(aim===null)continue;
+  // A saved landing keeps its recorded position. Omit its ghost if the current
+  // rules would draw it elsewhere on this map.
+  if(h.success&&aim&&(aim.inside!==!!h.waypoint_reached||Math.abs(aim.destination-h.destination)>1e-7))continue;
+  labels.push({key:wordLieKey(h.word,h,state),word:h.word,...(h.success&&!h.won&&(state.waypoint||state.challenge?.version==='stroke-play-v1')?{resumeThrough:h.attempt}:{}),pos:state.waypoint?waypointPosition(state,h.word,d,h,aim):projectPoint(h.destination,state.baseline,state.threshold,d,.88*[-62,54,-104,97,-28,15][(h.attempt-1)%6])});
+ }
+ return labels;
 }
 export function showPreviousLabels(state,preview=null){return !preview&&!state?.history?.some(h=>!h.assumed)&&!state?.won;}
 

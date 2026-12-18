@@ -56,13 +56,13 @@ export function waypointBoundaryPosition(point,d,inside){
  return point;
 }
 /** Store each shot in its own leg, so switching target does not move earlier labels. */
-export function waypointPosition(state,word,d,event=null){
+export function waypointPosition(state,word,d,event=null,aim){
  const a=waypointAnchors(d),semanticWord=stateSpelling(state,word),same=(a,b)=>stateSpelling(state,a)===stateSpelling(state,b);
  const h=event??state.history.findLast(h=>h.word===word&&h.success)??state.history.findLast(h=>h.word===word);
  const stage=h?.stage??(h?.leg_target===state.final_target?1:0);
  const legThreshold=h?.leg_threshold??(stage===0?state.waypoint.threshold:state.threshold)??state.threshold;
- // The engine may keep a successful shot outside even when its cosine crosses the line.
- const inside=!!h&&(h.waypoint_reached||(h.inside??h.destination+1e-7>=legThreshold));
+ const destination=aim?.destination??h?.destination;
+ const inside=!!h&&(aim?.inside??(h.waypoint_reached||(h.inside??destination+1e-7>=legThreshold)));
  if(same(word,state.start)&&stage!==1)return a.tee;
  if(same(word,state.final_target)&&(!h||stage===1||h.won))return a.flag;
  // The named dogleg is a fixed landmark; playing it must not move its marker.
@@ -72,14 +72,14 @@ export function waypointPosition(state,word,d,event=null){
  // without treating it as a successful arrival or advancing the game stage.
  if(stage===0&&inside){
   const rx=d.width*.065,ry=40,dx=(a.bend.x-a.tee.x)/rx,dy=(a.bend.y-a.tee.y)/ry,len=Math.hypot(dx,dy),ux=dx/len,uy=dy/len;
-  const depth=Math.sqrt(Math.max(0,Math.min(1,(h.destination-legThreshold)/(1-legThreshold)))),forward=.62*(2*depth-1),side=.18*Math.sin(appearanceUnit(semanticWord,':waypoint-lie')*Math.PI*2+h.destination*5);
+  const depth=Math.sqrt(Math.max(0,Math.min(1,(destination-legThreshold)/(1-legThreshold)))),forward=.62*(2*depth-1),side=.18*Math.sin(appearanceUnit(semanticWord,':waypoint-lie')*Math.PI*2+destination*5);
   return waypointBoundaryPosition({x:a.bend.x+rx*(forward*ux-side*uy),y:a.bend.y+ry*(forward*uy+side*ux)},d,true);
  }
  const entry=state.history.find(h=>h.waypoint_reached);
  const start=stage===1&&entry?waypointPosition({...state,history:state.history.slice(0,state.history.indexOf(entry)+1)},entry.word,d,entry):a.tee;
  const goal=stage===1?a.flag:a.bend;
  const threshold=h.leg_threshold??state.threshold,baseline=h.leg_baseline??state.baseline;
- const normalFraction=mapFraction(h.destination,stage===1?finalLegMapBaseline(baseline,threshold):baseline,threshold,.88);
+ const normalFraction=mapFraction(destination,stage===1?finalLegMapBaseline(baseline,threshold):baseline,threshold,.88);
  // The exceptional follow-up still has a visible hit/landing, then the normal
  // separate automatic finish. Recorded semantics and scoring remain untouched.
  const assistedFinish=stage===1&&h.success&&h.pair_arrival?.kind==='finish'&&h.automatic_shot;

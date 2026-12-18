@@ -6,7 +6,7 @@ import {HYBRID_POLICY_VERSION,hybridSettings,pairHybridSettings} from './hybrid-
 import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=watched28-nr02-v11';
 import {bunkerExamples} from './bunker-examples.mjs?v=watched28-nr02-v11';
 import {mountBunkerPrototype} from './bunker-prototype.mjs?v=watched28-nr02-v11';
-import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=dogleg-zone-labels-v1';
+import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=dogleg-aim-v1';
 import {SPELLING_EQUIVALENCE,stateSpelling} from './spelling-equivalence.mjs?v=watched28-nr02-v11';
 import {createResultMapCamera} from './result-map-camera.mjs?v=watched28-nr02-v11';
 import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=authored-breadth-v1';
@@ -35,20 +35,20 @@ import {holeAttemptLog,remainingHoleAttempts} from './hole-attempt-log.mjs?v=wat
 import {wordLieKey,currentLieKey} from './word-lies.mjs?v=watched28-nr02-v11';
 import {collectSavedHoles} from './saved-holes.mjs?v=watched28-nr02-v11';
 import {STROKE_PLAY,attemptLimit as baseAttemptLimit,maximumStrokes,isStrokePlay,exhausted,retryLieThrough,returnsToOriginalLie} from './stroke-play.mjs?v=watched28-nr02-v11';
-import {waypointLayout,waypointLake,waypointAnchors,waypointPosition,waypointLandscape,waypointGreen,waypointZone,waypointLabelObstacle,waypointChipGuide} from './waypoint-map.mjs?v=dogleg-zone-labels-v1';
+import {waypointLayout,waypointLake,waypointAnchors,waypointPosition,waypointLandscape,waypointGreen,waypointZone,waypointLabelObstacle,waypointChipGuide} from './waypoint-map.mjs?v=dogleg-aim-v1';
 import {CourseRounds,bestAttempt,postedAttempt,attemptResult,roundTotal,scoreText,resultText} from './course-round.mjs?v=watched28-nr02-v11';
 import {typingCourseWidth,typingCourseFit,stableTypingViewport,shouldReturnHoleHeader,keyboardLayoutVisible,keyboardRestingHeight} from './typing-layout.mjs?v=watched28-nr02-v11';
 import {courseSurrounds,courseTrees,par3PathArt,courseBunkers,courseLake,courseArtDefs,approachLandscape,courseContinuation} from './course-art.mjs?v=watched28-nr02-v11';
 import { pinPlacement, greenPath, greenContains, courseStyle, lakeGeometry } from './course-appearance.mjs?v=watched28-nr02-v11';
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=watched28-nr02-v11';
 import { hubWarningText } from './hub-warning.mjs?v=watched28-nr02-v11';
-import { createBrowserClient } from './engine.mjs?v=authored-breadth-v1';
+import { createBrowserClient } from './engine.mjs?v=dogleg-aim-v1';
 import { mapLayout, par3CentreTrace, projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=dogleg-zone-labels-v1';
 import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=watched28-nr02-v11';
 import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=authored-breadth-v1';
 import {mountHoleFeedback} from './hole-feedback-ui.mjs?v=watched28-nr02-v11';
 import { bridgeKey, openingGreenShots } from './bridge-feedback.mjs?v=watched28-nr02-v11';
-import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=dogleg-zone-labels-v1';
+import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=dogleg-aim-v1';
 import {attemptNotice,usefulForwardMiss,entryNotice,shortSecondShot} from './play-feedback.mjs?v=watched28-nr02-v11';
 import {nearestWordTarget} from './word-taps.mjs?v=watched28-nr02-v11';
 const $=id=>document.getElementById(id);
@@ -377,7 +377,7 @@ function dimensions(){const seed=state?.bunker_experiment?.source_id??(state?.ch
 const COURSE_HEIGHT=430,TEE_MARKER_OFFSET=78;
 const x=similarity=>projectX(similarity,state.baseline,state.threshold,dimensions());
 function goldenLanding(a,b,d){let lo=0,hi=1;for(let i=0;i<32;i++){const t=(lo+hi)/2;if(greenContains({x:a.x+(b.x-a.x)*t,y:a.y+(b.y-a.y)*t},d))hi=t;else lo=t;}const fraction=hi+(1-hi)*.22;return {fraction,x:a.x+(b.x-a.x)*fraction,y:a.y+(b.y-a.y)*fraction};}
-function position(word,event=null){const landed=event??state.history.findLast(e=>e.word===word);if(landed?.bunker)return semanticBunkerPosition(dimensions(),landed.stage??0);if(landed?.golden_holed){const d=dimensions();return goldenLanding(position(landed.origin),{x:d.right,y:d.holeY},d);}if(state.waypoint)return waypointPosition(state,word,dimensions(),event);if(word===state.start)return {x:dimensions().left,y:dimensions().teeY};if(word===state.target)return {x:dimensions().right,y:dimensions().holeY};const h=event??state.history.findLast(e=>e.word===word);return projectPoint(h.destination,state.baseline,state.threshold,dimensions(),.88*[-62,54,-104,97,-28,15][(h.attempt-1)%6]);}
+function position(word,event=null,aimState=state){const landed=event??state.history.findLast(e=>e.word===word);if(landed?.bunker)return semanticBunkerPosition(dimensions(),landed.stage??0);if(landed?.golden_holed){const d=dimensions();return goldenLanding(position(landed.origin),{x:d.right,y:d.holeY},d);}if(state.waypoint)return waypointPosition(state,word,dimensions(),event,event?client.doglegProjection(aimState,event):undefined);if(word===state.start)return {x:dimensions().left,y:dimensions().teeY};if(word===state.target)return {x:dimensions().right,y:dimensions().holeY};const h=event??state.history.findLast(e=>e.word===word);return projectPoint(h.destination,state.baseline,state.threshold,dimensions(),.88*[-62,54,-104,97,-28,15][(h.attempt-1)%6]);}
 // Word positions are ground anchors; lift the teed ball above its shadow.
 // A proposed shot must not relocate the current ball or its label-clearance obstacle.
 function ballPosition(word,event=null){const matching=event?.word===word?event:null,p=position(word,matching),landed=matching??state.history.findLast(h=>h.success&&h.word===word);return {...p,y:p.y-(word===state.start&&landed?.stage!==1?16*(dimensions().artScale??1):0)};}
@@ -546,7 +546,19 @@ if(typeof ResizeObserver!=='undefined'){
  const observer=new ResizeObserver(syncControlTrees);
  for(const node of document.querySelectorAll('#map,#toggle-bag,#show-best-route'))observer.observe(node);
 }
-function map(preview=null){
+const preparingGhosts=new WeakSet();
+function previousGhostProjection(saved,shot){
+ const aim=client.doglegProjection(state,shot,true);
+ if(aim===null&&!preparingGhosts.has(saved)){
+  const scene=state;
+  preparingGhosts.add(saved);
+  void client.prefetch(saved).then(()=>{
+   if(state===scene&&!busy)map();
+  }).catch(()=>{}).finally(()=>preparingGhosts.delete(saved));
+ }
+ return aim;
+}
+function map(preview=null,aimState=state){
  const d=dimensions(),previousLabels=captureWordLabels(d);$('map').setAttribute('viewBox',`0 0 ${d.width} ${COURSE_HEIGHT}`);
  const zone=d.zoneLeft,lake=state.waypoint?waypointLake(d,d.style):lakeGeometry(d,d.style),scale=d.artScale??1,teeOffset=state.waypoint?44:d.par3?64:TEE_MARKER_OFFSET;
  const retry=preview?null:retrySource(),reference=retryPreview?.source.state??(retry?.referenceBest?retry.state:null),previousEntry=(retry?.state??reference)?.history.find(h=>h.waypoint_reached),waypointDisplay=waypointRetryDisplay(state,previousEntry,document.activeElement===$('word'),!!retryPreview);$('retry-guidance').hidden=true;
@@ -561,7 +573,7 @@ function map(preview=null){
 
  const previousNodes=new Map();
  if(!retry?.referenceBest&&!flightLog.active?.previous_labels_dismissed&&showPreviousLabels(state,preview))for(const attempt of previousAttempts(flightLog.data.journeys,state,flightLog.active?.id)){
-  for(const label of previousWordLabels(attempt.state,d))previousNodes.set(label.key,{...label,previous:true,failed:true});
+  for(const label of previousWordLabels(attempt.state,d,shot=>previousGhostProjection(attempt.state,shot)))previousNodes.set(label.key,{...label,previous:true,failed:true});
  }
  for(const h of [...visibleAttempts(state).filter(h=>h.success||usefulForwardMiss(h,state)),...(state.automatic_shots??[])]){const origin=state.history.findLast(e=>e.success&&e.word===h.origin&&e.attempt<h.attempt),a=position(h.origin,origin),b=position(h.word,h);svg+=`<path data-shot-path="${h.attempt}" d="${h.golden_holed?shotTrail('golden',a,{x:d.right,y:d.holeY},{tee:h.origin===state.start,landingFraction:goldenLanding(a,{x:d.right,y:d.holeY},d).fraction}):h.automatic&&automaticFinishMotion(a,d)==='putt'?`M ${a.x},${a.y} L ${b.x},${b.y}`:path(a,b)}" fill="none" stroke="${h.success?'#7d9f73':'#b7bfb1'}" stroke-width="1.4" ${h.success?'':'stroke-dasharray="3 5"'} opacity=".6"/>`;}
  const wordKey=(word,eventOrStage=0)=>wordLieKey(word,eventOrStage,state);
@@ -575,7 +587,7 @@ function map(preview=null){
  }
  if(!state.waypoint||state.stage!==0||waypointDisplay.showTarget)nodes.set(targetKey,{key:targetKey,word:state.target,pos:position(state.target,state.waypoint&&state.stage===1?{stage:1}:null),...(waypointDisplay.reference?{waypointReference:true}:{})});
  if(state.waypoint){nodes.set(finalKey,{key:finalKey,word:state.final_target,pos:position(state.final_target,{stage:1})});if(!nodes.has(waypointKey)&&((state.stage===0&&!previousEntry)||state.won))nodes.set(waypointKey,{key:waypointKey,word:state.waypoint.word,pos:waypointAnchors(d).bend,...(state.won?{waypointReference:true}:{})});}
- if(preview&&(preview.success||usefulForwardMiss(preview,state))){const key=wordKey(preview.word,preview),old=nodes.get(key);if(old)old.preview=true;else nodes.set(key,{key,word:preview.word,pos:position(preview.word,preview),preview:true});}
+ if(preview&&(preview.success||usefulForwardMiss(preview,state))){const key=wordKey(preview.word,preview),old=nodes.get(key);if(old)old.preview=true;else nodes.set(key,{key,word:preview.word,pos:position(preview.word,preview,aimState),preview:true});}
  for(const [key,node] of previousNodes){if(!nodes.has(key))nodes.set(key,node);else if(retry&&node.resumeThrough!==undefined)nodes.get(key).resumeThrough=node.resumeThrough;}
  const targetLie=waypointTargetLie(state,reference??retry?.state);if(targetLie&&nodes.has(waypointKey))nodes.get(waypointKey).resumeThrough=targetLie.attempt;
  if(state.won){const last=state.history.at(-1);if(last?.success&&stateSpelling(state,last.word)===stateSpelling(state,state.final_target??state.target)){const flag=nodes.get(finalKey);if(flag)flag.word=last.word;}}
@@ -1061,7 +1073,7 @@ async function submit(word){
  commitRetry();delete flightLog.active.auto_retry;const event=data.event;bunkerPrototype?.hit(event);if(event.success)prepareRouteAnalysis(data.state);flightLog.record(word,data.state,event);if(data.state.challenge_failed){delete flightLog.active.notice_dismissed;flightLog.save();}selectedLogId=flightLog.data.activeId;await fadePreviousLabels();
  if(tourMode&&inCourse()){rounds.record(data.state,flightLog.active.id,rounds.hole.arrivalFraction??.9);rollingUI.refreshQualification();}
  // Keep the old state visible until the proposal and flight have played out.
- if(event.outcome||event.forward!==false){map(event);$('status').textContent=`Playing ${event.word.toUpperCase()}…`;
+ if(event.outcome||event.forward!==false){map(event,data.state);$('status').textContent=`Playing ${event.word.toUpperCase()}…`;
  await delay(reduced?150:350);await animate(event.outcome==='water'?{...event,outcome:'miss'}:event);}
  if(event.waypoint_reached){$('status').textContent=`${data.state.waypoint.word.toUpperCase()} reached. Next target: ${data.state.final_target.toUpperCase()}.`;const zone=$('waypoint-zone');if(zone&&!reduced)await zone.animate([{opacity:1},{opacity:0}],{duration:900,fill:'forwards'}).finished.catch(()=>{});else await delay(500);resetBridgeView();}
  if(event.automatic_shot){
