@@ -1,5 +1,5 @@
 import {stateSpelling} from './spelling-equivalence.mjs?v=watched28-nr02-v11';
-import {mapFraction} from './map.mjs?v=watched28-nr02-v11';
+import {mapFraction} from './map.mjs?v=dogleg-zone-labels-v1';
 import {appearanceUnit,greenPoints,greenPath,greenContains,bunkerPath,bunkerPoints,lakeGeometry,shoreY} from './course-appearance.mjs?v=watched28-nr02-v11';
 import {courseLake,courseBunkers} from './course-art.mjs?v=watched28-nr02-v11';
 /** Longer holes use a smaller visual scale; semantic distances and text sizes stay unchanged. */
@@ -171,10 +171,20 @@ export function waypointLandscape(state,d,style={phase:0}){
 
  return `<rect x="${-pad}" width="${w+2*pad}" height="430" fill="#c4d3a7"/><defs><mask id="waypoint-dry-rough"><rect x="${-pad}" width="${w+2*pad}" height="430" fill="white"/><path d="${outline}" transform="${transform}" fill="black"/><path d="${lake.path}" transform="${transform}" fill="black" stroke="black" stroke-width="22"/></mask><clipPath id="waypoint-fairway"><path d="${outline}" transform="${transform}"/></clipPath></defs><rect x="${-pad}" width="${w+2*pad}" height="430" fill="url(#fairway-mown)" clip-path="url(#waypoint-fairway)"/><g mask="url(#waypoint-dry-rough)" aria-hidden="true"><path d="${outerPath}" transform="${transform}" fill="none" stroke="#b3bd96" stroke-width="13"/><path d="${outerPath}" transform="${transform}" fill="none" stroke="#ddd8bb" stroke-width="8"/></g><g transform="${transform}"><path d="${lake.path}" fill="#c4d3a7" stroke="#c4d3a7" stroke-width="30"/>${courseLake(lakeD,lakeStyle,lake)}${courseBunkers(d,sandStyle)}</g><path id="dogleg-centreline" d="${guide}" fill="none" stroke="#a1b78e" stroke-width="1.2" stroke-dasharray="3 8"/>`;
 }
+function waypointZoneGeometry(d) {
+ const {bend}=waypointAnchors(d);
+ return {cx:bend.x,cy:bend.y,rx:d.width*.065,ry:40};
+}
+/** A label attached to an exterior lie must also clear the shaded region. */
+export function waypointLabelObstacle(d,point) {
+ const {cx,cy,rx,ry}=waypointZoneGeometry(d);
+ if(Math.hypot((point.x-cx)/rx,(point.y-cy)/ry)<1)return undefined;
+ return {x:cx-rx,y:cy-ry,width:2*rx,height:2*ry,rotation:d.style?.rotation??0};
+}
 export function waypointZone(state,d,occupied=false){
  if(state.stage!==0||occupied)return '';
- const {bend}=waypointAnchors(d);
- return `<g id="waypoint-zone"><ellipse cx="${bend.x}" cy="${bend.y}" rx="${d.width*.065}" ry="40" fill="#a9c981" fill-opacity=".5" stroke="#77985c" stroke-width="1.5" stroke-dasharray="5 5"/></g>`;
+ const {cx,cy,rx,ry}=waypointZoneGeometry(d);
+ return `<g id="waypoint-zone"><ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#a9c981" fill-opacity=".5" stroke="#77985c" stroke-width="1.5" stroke-dasharray="5 5"/></g>`;
 }
 export function waypointChipGuide(state,d,range){
  if(state.stage===0||!range)return '';

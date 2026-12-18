@@ -11,8 +11,8 @@ import {newFlagContactCurve} from '../static/flag-contact-curve.mjs';
 import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
 import {unifiedPair} from '../static/unified-pairs.mjs';
 import {dailyManifest} from '../static/public-manifest.mjs';
-import {mapLayout} from '../static/map.mjs';
-import {waypointAnchors, waypointLayout, waypointPosition} from '../static/waypoint-map.mjs';
+import {layoutLabels, mapLayout} from '../static/map.mjs';
+import {waypointAnchors, waypointLabelObstacle, waypointLayout, waypointPosition} from '../static/waypoint-map.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 
 const {e, config} = loadResearchModel();
@@ -79,6 +79,14 @@ for (const narrow of [false, true]) {
     'WORK and its ball must be outside the DEGREE area');
   assert.deepEqual(waypointPosition(tee, 'work', d, work), pos, 'The preview and finished shot share a lie');
   assert.deepEqual(waypointPosition(restoredWork, 'work', d), pos, 'Restoring the shot keeps it outside');
+  const avoid = waypointLabelObstacle(d, pos);
+  assert.equal(waypointLabelObstacle(d, bend), undefined, 'Inside lies can still use labels in the area');
+  const label = {word:'work',...pos,width:60,height:19,avoid};
+  const previous = new Map([['work',{x:bend.x-35,y:bend.y-12,width:70,height:25,anchorX:pos.x,anchorY:pos.y}]]);
+  const box = layoutLabels([label],[],d.width,430,previous).labels.get('work');
+  assert.ok(box.x+box.width<=avoid.x||box.x>=avoid.x+avoid.width||
+    box.y+box.height<=avoid.y||box.y>=avoid.y+avoid.height,
+    'The label packer moves even an existing label outside the shaded area');
 }
 const index = bindContactModel(e);
 assert.equal(unifiedPair('can','fuel',index), null);

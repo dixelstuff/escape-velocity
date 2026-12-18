@@ -73,6 +73,13 @@ export function layoutLabels(labels, obstacles, width, minimumHeight=360, previo
   const placed=[],result=new Map();let height=minimumHeight;
   const overlaps=(a,b)=>a.x<b.x+b.width+3&&a.x+a.width+3>b.x&&a.y<b.y+b.height+3&&a.y+a.height+3>b.y;
   const ordered=[...labels].sort((a,b)=>Number(!!a.optional)-Number(!!b.optional)||(b.priority||0)-(a.priority||0));
+  const blockers=(label,w,h)=>{
+    const extra=label.avoid;
+    if(!extra)return [...obstacles,...placed];
+    // Counter-rotating the label can move a corner by this much in map coordinates.
+    const pad=Math.abs(Math.sin((extra.rotation??0)*Math.PI/360))*Math.hypot(w,h);
+    return [...obstacles,...placed,{x:extra.x-pad,y:extra.y-pad,width:extra.width+2*pad,height:extra.height+2*pad}];
+  };
   const remember=(label,box)=>{
     placed.push(box);const {cost,...geometry}=box;result.set(label.word,{...geometry,textX:box.x+box.width/2,textY:box.y+box.height/2,anchorX:label.x,anchorY:label.y});
   };
@@ -80,7 +87,7 @@ export function layoutLabels(labels, obstacles, width, minimumHeight=360, previo
     const old=previous.get(label.word),w=Math.min(width-16,label.width+10),h=label.height+6;
     if(!old||Math.abs(old.anchorX-label.x)>.25||Math.abs(old.anchorY-label.y)>.25||Math.abs(old.width-w)>.25||Math.abs(old.height-h)>.25)return false;
     const box={x:old.x,y:old.y,width:w,height:h};
-    if(box.x<8||box.x+w>width-8||box.y<24||box.y+h>minimumHeight-10||[...obstacles,...placed].some(other=>overlaps(box,other)))return false;
+    if(box.x<8||box.x+w>width-8||box.y<24||box.y+h>minimumHeight-10||blockers(label,w,h).some(other=>overlaps(box,other)))return false;
     remember(label,box);return true;
   };
   // Reserve existing readable labels before fitting new ones. Changing a label's
@@ -95,13 +102,13 @@ export function layoutLabels(labels, obstacles, width, minimumHeight=360, previo
     const cluster=[label,...peers].sort((a,b)=>a.y-b.y||a.x-b.x||String(a.word).localeCompare(String(b.word)));
     const preferAbove=label.preferAbove??(peers.length&&cluster.indexOf(label)<cluster.length/2);
     const preferredTop=preferAbove?above:below;
-    const blocked=[...obstacles,...placed];
+    const blocked=blockers(label,w,h);
     const rows=[preferredTop,preferAbove?below:above,label.y-h/2,
       ...blocked.flatMap(o=>[o.y-h-4,o.y+o.height+4])];
     for(let y=24;y+h<=minimumHeight-10;y+=h+7)rows.push(y);
     for(const y of rows.filter(y=>y>=24&&y+h<=minimumHeight-10)) {
       for(const desiredX of [label.x-w/2,label.x-radius-5-w,label.x+radius+5,
-        ...[...obstacles,...placed].flatMap(o=>[o.x-w-4,o.x+o.width+4]),
+        ...blocked.flatMap(o=>[o.x-w-4,o.x+o.width+4]),
         ...[-28,28,-64,64,-112,112,-180,180].map(shift=>label.x-w/2+shift)]) {
         const x=Math.max(8,Math.min(width-w-8,desiredX));
         const dx=Math.max(x-label.x,0,label.x-x-w),dy=Math.max(y-label.y,0,label.y-y-h);
@@ -110,7 +117,7 @@ export function layoutLabels(labels, obstacles, width, minimumHeight=360, previo
       }
     }
     candidates.sort((a,b)=>a.cost-b.cost);
-    let box=candidates.find(box=>![...obstacles,...placed].some(other=>overlaps(box,other)));
+    let box=candidates.find(box=>!blocked.some(other=>overlaps(box,other)));
     if(!box&&label.optional)continue;
     if(!box){box={x:Math.max(8,Math.min(width-w-8,label.x-w/2)),y:height+8,width:w,height:h};height=box.y+h+12;}
     remember(label,box);

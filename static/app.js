@@ -6,7 +6,7 @@ import {HYBRID_POLICY_VERSION,hybridSettings,pairHybridSettings} from './hybrid-
 import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=watched28-nr02-v11';
 import {bunkerExamples} from './bunker-examples.mjs?v=watched28-nr02-v11';
 import {mountBunkerPrototype} from './bunker-prototype.mjs?v=watched28-nr02-v11';
-import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=dogleg-zone-v1';
+import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=dogleg-zone-labels-v1';
 import {SPELLING_EQUIVALENCE,stateSpelling} from './spelling-equivalence.mjs?v=watched28-nr02-v11';
 import {createResultMapCamera} from './result-map-camera.mjs?v=watched28-nr02-v11';
 import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=authored-breadth-v1';
@@ -35,7 +35,7 @@ import {holeAttemptLog,remainingHoleAttempts} from './hole-attempt-log.mjs?v=wat
 import {wordLieKey,currentLieKey} from './word-lies.mjs?v=watched28-nr02-v11';
 import {collectSavedHoles} from './saved-holes.mjs?v=watched28-nr02-v11';
 import {STROKE_PLAY,attemptLimit as baseAttemptLimit,maximumStrokes,isStrokePlay,exhausted,retryLieThrough,returnsToOriginalLie} from './stroke-play.mjs?v=watched28-nr02-v11';
-import {waypointLayout,waypointLake,waypointAnchors,waypointPosition,waypointLandscape,waypointGreen,waypointZone,waypointChipGuide} from './waypoint-map.mjs?v=dogleg-zone-v1';
+import {waypointLayout,waypointLake,waypointAnchors,waypointPosition,waypointLandscape,waypointGreen,waypointZone,waypointLabelObstacle,waypointChipGuide} from './waypoint-map.mjs?v=dogleg-zone-labels-v1';
 import {CourseRounds,bestAttempt,postedAttempt,attemptResult,roundTotal,scoreText,resultText} from './course-round.mjs?v=watched28-nr02-v11';
 import {typingCourseWidth,typingCourseFit,stableTypingViewport,shouldReturnHoleHeader,keyboardLayoutVisible,keyboardRestingHeight} from './typing-layout.mjs?v=watched28-nr02-v11';
 import {courseSurrounds,courseTrees,par3PathArt,courseBunkers,courseLake,courseArtDefs,approachLandscape,courseContinuation} from './course-art.mjs?v=watched28-nr02-v11';
@@ -43,12 +43,12 @@ import { pinPlacement, greenPath, greenContains, courseStyle, lakeGeometry } fro
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=watched28-nr02-v11';
 import { hubWarningText } from './hub-warning.mjs?v=watched28-nr02-v11';
 import { createBrowserClient } from './engine.mjs?v=authored-breadth-v1';
-import { mapLayout, par3CentreTrace, projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=watched28-nr02-v11';
+import { mapLayout, par3CentreTrace, projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=dogleg-zone-labels-v1';
 import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=watched28-nr02-v11';
 import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=authored-breadth-v1';
 import {mountHoleFeedback} from './hole-feedback-ui.mjs?v=watched28-nr02-v11';
 import { bridgeKey, openingGreenShots } from './bridge-feedback.mjs?v=watched28-nr02-v11';
-import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=dogleg-zone-v1';
+import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=dogleg-zone-labels-v1';
 import {attemptNotice,usefulForwardMiss,entryNotice,shortSecondShot} from './play-feedback.mjs?v=watched28-nr02-v11';
 import {nearestWordTarget} from './word-taps.mjs?v=watched28-nr02-v11';
 const $=id=>document.getElementById(id);
@@ -595,7 +595,7 @@ function map(preview=null){
  const needsBallSpace=p=>p.key!==finalKey&&(p.key===currentKey||state.waypoint&&p.key===waypointKey||preview?.success&&p.key===wordKey(preview.word,preview));
  const obstacles=planets.filter(p=>!p.previous&&!p.waypointReference).map(p=>{if(needsBallSpace(p)||p.resumeThrough!==undefined){const b=p.key===currentKey?ballPosition(p.word,preview):{x:p.pos.x,y:p.pos.y-(p.key===teeKey?16*scale:0)};return {x:b.x-17,y:b.y-17,width:34,height:40};}const radius=p.key===targetKey?10:8;return {x:p.pos.x-radius,y:p.pos.y-radius,width:2*radius,height:2*radius};});
  obstacles.push(...lake.obstacles,{x:d.right-3,y:d.holeY-51,width:33,height:52},...[-teeOffset,teeOffset].map(offset=>({x:d.left-7,y:d.teeY+offset-7,width:14,height:16})));
- const measured=textNodes.map((node,i)=>{const p=planets[i],box=node.getBBox();return {word:p.key,optional:!!p.previous,failed:!!p.failed,...p.pos,...(state.waypoint&&(d.waypointTurn==='up'?p.pos.y<215:p.pos.y>215)?{preferAbove:d.waypointTurn==='down'}:{}),radius:(needsBallSpace(p)?16:p.key===finalKey?10:6)*scale,gap:needsBallSpace(p)?(p.key===teeKey?8:12):5,width:box.width,height:box.height,priority:p.previous?-1:p.key===teeKey?5:p.key===currentKey?4:p.key===targetKey?3:p.failed?0:1};});
+ const measured=textNodes.map((node,i)=>{const p=planets[i],box=node.getBBox();return {word:p.key,optional:!!p.previous,failed:!!p.failed,...p.pos,avoid:waypointArt?waypointLabelObstacle(d,p.pos):undefined,...(state.waypoint&&(d.waypointTurn==='up'?p.pos.y<215:p.pos.y>215)?{preferAbove:d.waypointTurn==='down'}:{}),radius:(needsBallSpace(p)?16:p.key===finalKey?10:6)*scale,gap:needsBallSpace(p)?(p.key===teeKey?8:12):5,width:box.width,height:box.height,priority:p.previous?-1:p.key===teeKey?5:p.key===currentKey?4:p.key===targetKey?3:p.failed?0:1};});
  if(labelLayoutKey!==appearanceKey){labelLayoutKey=appearanceKey;labelLayout=new Map();}
  const layout=layoutLabels(measured,obstacles,d.width,COURSE_HEIGHT,labelLayout);
  labelLayout=layout.labels;
