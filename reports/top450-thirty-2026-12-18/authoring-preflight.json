@@ -1,0 +1,89 @@
+[
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_synonyms.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_directions.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_colours.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_direct_legs.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_checks.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_synonyms.mjs"
+    ],
+    "environment": {
+      "AUTHORING_SYNONYM_MUTATION": "omit-screen"
+    },
+    "expectedCode": 1,
+    "exitCode": 1
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_checks.mjs"
+    ],
+    "environment": {
+      "AUTHORING_MUTATION": "surrogate"
+    },
+    "expectedCode": 1,
+    "exitCode": 1
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_checks.mjs"
+    ],
+    "environment": {
+      "AUTHORING_MUTATION": "omit-followup"
+    },
+    "expectedCode": 1,
+    "exitCode": 1
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_breadth_eligibility.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0
+  }
+]

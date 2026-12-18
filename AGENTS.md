@@ -471,3 +471,13 @@ append at #673–702 using the current `LEVEL_DESIGN.md`. RAMBLE is excluded
 from future authoring in every endpoint position. Current batch and release
 evidence are under `reports/top400-thirty-2026-12-18/`. The existing mechanics,
 Cleverness, historical definitions and storage behavior carry forward.
+
+## Top 450 mix and thirty new playtests (18 December 2026)
+
+The active selection has 727 holes. Twenty-five reviewed keeps are spread
+through #13–447. Five withdrawals preserve archive definitions and saved IDs.
+Thirty new playtests append at #698–727 from the current `LEVEL_DESIGN.md`.
+The shared authoring pool contains 1,063 words after 28 reviewed additions and
+the removal of CARVE from nomination. Authoring receipts include both the
+original screens and an exhaustive replay under the deployed breadth rule.
+See `reports/top450-thirty-2026-12-18/` for the current batch and release proof.

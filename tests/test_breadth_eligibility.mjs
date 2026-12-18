@@ -109,16 +109,17 @@ assert.notEqual(activeClevernessKey(deferred,config.vector_sha256), activeClever
 assert.deepEqual(restoreGame(e,deferred).state(), deferred);
 assert.throws(() => start('2030-08-12', [], {...rule,data:'unknown'}), /Unknown breadth eligibility rule/);
 // A miss and a hit from a better lie should mark the same spot. Exercise
-// both breadth denying entry (#31) and a recognised pair permitting it (#2).
+// both breadth denying entry and a recognised pair permitting it.
 const fetchBefore = globalThis.fetch;
 globalThis.fetch = async url => new Response(readFileSync(new URL(url)));
 try {
   const client = await createBrowserClient({progressive:false});
-  for (const [number,setup,word,inside] of [
-    [31,'lane','point',false],
-    [2,'good','period',true],
+  for (const [id,setup,word,inside] of [
+    ['daily-2031-06-12','lane','point',false],
+    ['daily-2029-01-12','good','period',true],
   ]) {
-    const hole=dailyManifest.holes[number-1];
+    const hole=dailyManifest.holes.find(item=>item.id===id);
+    assert(hole,id);
     const opened = await client.request('new', {
       ...hole.settings, challenge:{version:'stroke-play-v1', id:hole.id, par:5, attempt:1, unlimited:true},
     });

@@ -35,13 +35,27 @@ jobs:
           node scripts/check-unified-pairs-release.mjs
           node tests/test_december_nine_thirty.mjs
           node tests/test_december_eleven_thirty.mjs
-      - name: Certify the current engine, including the approved breadth rules
+      - name: Check out the published breadth engine for its frozen scope checks
+        uses: actions/checkout@v4
+        with:
+          ref: fa9e088547831f57c6b4ec8a04bae7e0e904ff15
+          path: .published-breadth-engine
+          persist-credentials: false
+      - name: Verify the frozen breadth release against its original baseline
+        working-directory: .published-breadth-engine
         run: |
           node scripts/certify-watched28-nr02.mjs --out "$RUNNER_TEMP/breadth-certification"
           node scripts/certify-watched28-nr02.mjs --archive-only --out "$RUNNER_TEMP/breadth-certification"
           node scripts/verify-setup-entry-release.mjs --out "$RUNNER_TEMP/breadth-certification"
-          node scripts/verify-authored-breadth-publication.mjs .published-breadth-baseline "$RUNNER_TEMP/breadth-certification"
-          node scripts/certify-authored-breadth.mjs
+          node scripts/verify-authored-breadth-publication.mjs ../.published-breadth-baseline "$RUNNER_TEMP/breadth-certification"
+      - name: Certify the current collection under both saved rule sets
+        run: |
+          node scripts/certify-watched28-nr02.mjs --out "$RUNNER_TEMP/selection-certification"
+          node scripts/certify-watched28-nr02.mjs --archive-only --out "$RUNNER_TEMP/selection-certification"
+          node scripts/verify-setup-entry-release.mjs --out "$RUNNER_TEMP/selection-certification"
+          set -o pipefail
+          node scripts/certify-authored-breadth.mjs | tee "$RUNNER_TEMP/selection-certification/live-breadth.log"
+          node tests/test_top450_thirty.mjs "$RUNNER_TEMP/selection-certification"
       - name: Check browser scoring against Python fixtures
         run: |
           node tests/test_fresh_top300_thirty.mjs

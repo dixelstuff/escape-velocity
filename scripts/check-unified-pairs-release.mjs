@@ -9,6 +9,7 @@ import {isRetiredHole} from '../static/hole-retirement.mjs';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
 if(fs.existsSync('reports/cc-pair-release-2026-12-16/rollback-activation.json')){await import('./verify-cc-pair-rollback.mjs');process.exit(0);}
 if(fs.existsSync('reports/gp-pair-data-release-2026-12-13/rollback-activation.json')){await import('./verify-gp-pair-rollback.mjs');process.exit(0);}
+if(fs.existsSync('reports/hole-certification/current.json')&&JSON.parse(fs.readFileSync('reports/hole-certification/current.json')).mode==='breadth-selection-v1'){await import('./verify-breadth-selection.mjs');process.exit(0);}
 if(RELEASE.score_version==='combined-swow-monotone-target-norm-v11'){await import('./verify-watched28-nr02-release.mjs');process.exit(0);}
 if(RELEASE.linguistic_policy){await import('./verify-joint-cleverness-release.mjs');process.exit(0);}
 if(RELEASE.pair_release_report){await import('./verify-pair-data-release.mjs');process.exit(0);}

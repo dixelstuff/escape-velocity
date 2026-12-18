@@ -1,7 +1,8 @@
 {
   "version": 1,
-  "certificationRoot": "reports/top400-thirty-2026-12-18/audits",
-  "entryRoot": "reports/top400-thirty-2026-12-18/audits",
-  "scopeOverlay": "reports/top400-thirty-2026-12-18/pair-scope-overlay.json",
-  "reason": "User-approved top 400 mix, five withdrawals from selection and thirty appended holes."
+  "mode": "breadth-selection-v1",
+  "certificationRoot": "reports/top450-thirty-2026-12-18/audits",
+  "runtimeScope": "reports/top450-thirty-2026-12-18/runtime-scope.json",
+  "breadthProof": "reports/top450-thirty-2026-12-18/breadth-proof.json",
+  "reason": "Reviewed top 450 mix and thirty appended holes. Reproduced under legacy and active breadth rules."
 }
