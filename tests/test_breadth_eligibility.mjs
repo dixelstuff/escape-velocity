@@ -1,0 +1,79 @@
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {Game, restoreGame} from '../static/engine.mjs';
+import {activeClevernessKey} from '../static/active-cleverness.mjs';
+import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
+import {PROFILE_ID, REACH_PROFILES} from '../static/breadth-profiles-v1.mjs';
+import {newArrivalRule} from '../static/arrival-pairs.mjs';
+import {bindContactModel, newContactRule} from '../static/contact-adjustments.mjs';
+import {newDoglegEntry} from '../static/dogleg-entry.mjs';
+import {newFlagContactCurve} from '../static/flag-contact-curve.mjs';
+import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
+import {unifiedPair} from '../static/unified-pairs.mjs';
+import {dailyManifest} from '../static/public-manifest.mjs';
+import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
+
+const {e, config} = loadResearchModel();
+const profiles = Object.values(REACH_PROFILES);
+assert.equal(createHash('sha256').update(JSON.stringify(REACH_PROFILES)).digest('hex'), PROFILE_ID);
+assert.equal(profiles.length, 326);
+assert.equal(profiles.filter(profile => 'dogleg' in profile).length, 154);
+assert.equal(profiles.filter(profile => profile.flagExtra === .0075).length, 188);
+assert.equal(profiles.filter(profile => profile.flagExtra === .005).length, 71);
+
+function start(id, prefix, rule) {
+  const {settings} = dailyManifest.holes.find(hole => hole.id === 'daily-' + id);
+  const game = new Game(e, settings.start, settings.target, settings.threshold, {
+    ...settings,
+    challenge: {version: 'stroke-play-v1', id, par: 5, attempt: 1},
+    contact_adjustment: newContactRule(0),
+    pair_arrival: newArrivalRule(0),
+    dogleg_entry: newDoglegEntry(0),
+    flag_contact_curve: newFlagContactCurve(0),
+    short_leg_recovery: newShortLegRecovery(0),
+    no_direct_completion: true,
+    breadth_eligibility: rule,
+  });
+  for (const word of prefix) assert.ok(game.submit(word).success);
+  return game;
+}
+
+const rule = newBreadthEligibility(0);
+function compare(id, prefix, word) {
+  const original = start(id, prefix).submit(word);
+  const adjusted = start(id, prefix, rule).submit(word);
+  for (const field of ['origin','leg_target','destination','trip_fraction','scoring_word','contact_word','destination_word']) {
+    assert.equal(adjusted[field], original[field], word + ' ' + field);
+  }
+  return {original, adjusted};
+}
+
+const contact = compare('2030-11-17', [], 'much');
+assert.equal(contact.original.success, true);
+assert.equal(contact.adjusted.success, false);
+assert.ok(Math.abs(contact.adjusted.required - 0.20967990083262794)<1e-12);
+assert.equal(compare('2031-10-24', ['distorted'], 'mind').adjusted.success, true);
+
+const dogleg = compare('2030-08-12', ['fill'], 'can');
+assert.equal(dogleg.original.waypoint_reached, true);
+assert.equal(dogleg.adjusted.success, true);
+assert.equal(Boolean(dogleg.adjusted.waypoint_reached), false);
+const index = bindContactModel(e);
+assert.equal(unifiedPair('can','fuel',index), null);
+assert.ok(unifiedPair('back','yard',index)?.basic);
+const targetPair = compare('2031-10-19', [], 'back');
+assert.equal(targetPair.adjusted.waypoint_reached, true);
+
+const finish = compare('2031-03-18', ['wonder'], 'literally');
+assert.equal(finish.original.won, true);
+assert.equal(finish.adjusted.won, false);
+assert.equal(finish.adjusted.success, true);
+
+const oldSave = start('2030-08-12', ['fill','can']).state();
+assert.deepEqual(restoreGame(e,oldSave).state(), oldSave);
+const deferred = start('2030-08-12', ['fill','can'], newBreadthEligibility(2)).state();
+assert.deepEqual(deferred.history, oldSave.history);
+assert.notEqual(activeClevernessKey(deferred,config.vector_sha256), activeClevernessKey(oldSave,config.vector_sha256));
+assert.deepEqual(restoreGame(e,deferred).state(), deferred);
+assert.throws(() => start('2030-08-12', [], {...rule,data:'unknown'}), /Unknown breadth eligibility rule/);
+console.log('Breadth eligibility checks passed.');

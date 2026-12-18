@@ -1,6 +1,6 @@
 import {activeHoleSelection,usesStandardSelection,hasActiveHoleSelection} from './hole-selection-policy.mjs?v=top400-thirty-v1';
-import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=watched28-nr02-v11';
-import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=watched28-nr02-v11';
+import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=authored-breadth-v1';
+import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=authored-breadth-v1';
 import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=top400-thirty-v1';
 import {HYBRID_POLICY_VERSION,hybridSettings,pairHybridSettings} from './hybrid-arrival-policy.mjs?v=watched28-nr02-v11';
 import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=watched28-nr02-v11';
@@ -9,22 +9,22 @@ import {mountBunkerPrototype} from './bunker-prototype.mjs?v=watched28-nr02-v11'
 import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=watched28-nr02-v11';
 import {SPELLING_EQUIVALENCE,stateSpelling} from './spelling-equivalence.mjs?v=watched28-nr02-v11';
 import {createResultMapCamera} from './result-map-camera.mjs?v=watched28-nr02-v11';
-import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=watched28-nr02-v11';
+import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=authored-breadth-v1';
 import {simulationSettingsKey} from './simulation-comparison.mjs?v=watched28-nr02-v11';
-import {bestRouteCard} from './best-route-card.mjs?v=watched28-nr02-v11';
-import {scoreVersionFor,activeClevernessKey as playtestKey} from './active-cleverness.mjs?v=watched28-nr02-v11';
+import {bestRouteCard} from './best-route-card.mjs?v=authored-breadth-v1';
+import {scoreVersionFor,activeClevernessKey as playtestKey} from './active-cleverness.mjs?v=authored-breadth-v1';
 import {bestResultState,recoverBestState} from './daily-results.mjs?v=watched28-nr02-v11';
 import {howToPlay} from './how-to-play.mjs?v=watched28-nr02-v11';
 import {animateLabelBody} from './label-motion.mjs?v=watched28-nr02-v11';
-import {openPlayArchive} from './play-archive.mjs?v=watched28-nr02-v11';
-import {featuredRoutes} from './best-route-selection.mjs?v=watched28-nr02-v11';
+import {openPlayArchive} from './play-archive.mjs?v=authored-breadth-v1';
+import {featuredRoutes} from './best-route-selection.mjs?v=authored-breadth-v1';
 import {PersonalPlayStorage,PERSONAL_BATCH_KEY,personalPlayExport} from './personal-play-storage.mjs?v=watched28-nr02-v11';
-import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=top400-thirty-v1';
-import {DailyGame,golfResult} from './daily-game.mjs?v=top400-thirty-v1';
-import {isNewBestFinish} from './new-best-finish.mjs?v=watched28-nr02-v11';
-import {mountDailyUI} from './daily-ui.mjs?v=top400-thirty-v1';
-import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=watched28-nr02-v11';
-import {completedPlaytests} from './cleverness-playtest-data.mjs?v=watched28-nr02-v11';
+import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=authored-breadth-v1';
+import {DailyGame,golfResult} from './daily-game.mjs?v=authored-breadth-v1';
+import {isNewBestFinish} from './new-best-finish.mjs?v=authored-breadth-v1';
+import {mountDailyUI} from './daily-ui.mjs?v=authored-breadth-v1';
+import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=authored-breadth-v1';
+import {completedPlaytests} from './cleverness-playtest-data.mjs?v=authored-breadth-v1';
 import {openCourseDialog} from './course-dialog.mjs?v=watched28-nr02-v11';
 import {completedCourseLift,completedCardOverlap,completedMapHeight,completedMapView,holePanelHeight,resultContext} from './result-presentation.mjs?v=watched28-nr02-v11';
 import {SCORING_CLOSED,PRACTICE_MODE,scoringReminder,currentStrokeText} from './scoring-status.mjs?v=watched28-nr02-v11';
@@ -42,10 +42,10 @@ import {courseSurrounds,courseTrees,par3PathArt,courseBunkers,courseLake,courseA
 import { pinPlacement, greenPath, greenContains, courseStyle, lakeGeometry } from './course-appearance.mjs?v=watched28-nr02-v11';
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=watched28-nr02-v11';
 import { hubWarningText } from './hub-warning.mjs?v=watched28-nr02-v11';
-import { createBrowserClient } from './engine.mjs?v=watched28-nr02-v11';
+import { createBrowserClient } from './engine.mjs?v=authored-breadth-v1';
 import { mapLayout, par3CentreTrace, projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=watched28-nr02-v11';
 import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=watched28-nr02-v11';
-import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=watched28-nr02-v11';
+import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=authored-breadth-v1';
 import {mountHoleFeedback} from './hole-feedback-ui.mjs?v=watched28-nr02-v11';
 import { bridgeKey, openingGreenShots } from './bridge-feedback.mjs?v=watched28-nr02-v11';
 import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=watched28-nr02-v11';
@@ -353,7 +353,7 @@ function adjacentDaily(offset){const all=daily.available(),selectedId=daily.sele
 function navigateDaily(day){return resultControlNavigation(()=>openDaily(day));}
 
 let selectedLogId=flightLog.data.activeId;
-const legacyPlaytestMount=simpleDaily?null:(await import('./cleverness-playtest-panel.mjs?v=watched28-nr02-v11')).mountPlaytestPanel;
+const legacyPlaytestMount=simpleDaily?null:(await import('./cleverness-playtest-panel.mjs?v=authored-breadth-v1')).mountPlaytestPanel;
 const playtestPanel=(simpleDaily?mountDailyCleverness:legacyPlaytestMount)($('cleverness-playtest'),{request:saved=>api('cleverness-vector',{state:saved}),modelHash,getSavedReport:key=>flightLog.data.journeys.find(j=>j.cleverness_playtest?.key===key)?.cleverness_playtest,onReport:(saved,report)=>{flightLog.recordClevernessPlaytest(report);if(simpleDaily){const journey=flightLog.data.journeys.find(j=>j.state.won&&j.cleverness_playtest?.key===report.key);if(!daily.recordRetainedReport(saved,report,journey)&&journey)daily.recordReport(journey);renderDailyBests();}}});
 const oldPanels=[];
 if(!simpleDaily){

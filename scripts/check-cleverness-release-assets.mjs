@@ -1,4 +1,5 @@
 /** Public release gate: complete asset integrity and frozen model bindings; no private research files needed. */
+import {clevernessSourceHash} from './cleverness-source-hash.mjs';
 import fs from 'node:fs';import zlib from 'node:zlib';import crypto from 'node:crypto';import assert from 'node:assert/strict';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
 const base='static/combined-cleverness/',sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
@@ -7,7 +8,7 @@ const m=bound(RELEASE.catalogue),model=bound(RELEASE.model),config=JSON.parse(fs
 if(RELEASE.linguistic_policy){
  assert.deepEqual(RELEASE.linguistic_policy,{version:'watched-generic-target-soft6-v2',generic_max:.08,target_soft_max:6});
  assert.ok(RELEASE.linguistic_code&&Object.keys(RELEASE.linguistic_code).length>=7);
- for(const[file,digest]of Object.entries(RELEASE.linguistic_code))assert.equal(sha(fs.readFileSync(base+file)),digest,'Linguistic source binding '+file);
+ for(const[file,digest]of Object.entries(RELEASE.linguistic_code))assert.equal(clevernessSourceHash(fs.readFileSync(base+file)),digest,'Linguistic source binding '+file);
  const unsigned={...RELEASE};delete unsigned.release_sha256;assert.equal(sha(JSON.stringify(unsigned)),RELEASE.release_sha256,'Exact release identity');
 }
 assert.equal(m.model_sha256,config.vector_sha256);assert.equal(m.words_sha256,sha(Buffer.from(JSON.stringify(words))));assert.equal(m.vocabulary,words.length);assert.equal(m.version,'shared-word-evidence-v1');assert.equal(m.research_only,false);assert.equal(m.publication_basis.kind,'user-confirmed-permission');assert.equal(m.gameplay_asset,undefined,'Do not ship a duplicate frequency/contact view');assert.equal(model.feature_names.length,69);assert.equal(model.score_parameterisation,'interval-midpoint-v1');

@@ -19,16 +19,35 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check out the published release for its frozen evidence checks
+        uses: actions/checkout@v4
+        with:
+          ref: f5e476a9509512c4f20de576f1b7c2deb70fd724
+          path: .published-breadth-baseline
+          persist-credentials: false
+      - name: Verify the published release certificates and authoring receipts
+        working-directory: .published-breadth-baseline
+        run: |
+          node tests/test_visible_reading_thirty.mjs
+          node tests/test_flow_replacement_thirty.mjs
+          node tests/test_breadth_replacement_thirty.mjs
+          node tests/test_top400_thirty.mjs
+          node scripts/check-unified-pairs-release.mjs
+          node tests/test_december_nine_thirty.mjs
+          node tests/test_december_eleven_thirty.mjs
+      - name: Certify the current engine, including the approved breadth rules
+        run: |
+          node scripts/certify-watched28-nr02.mjs --out "$RUNNER_TEMP/breadth-certification"
+          node scripts/certify-watched28-nr02.mjs --archive-only --out "$RUNNER_TEMP/breadth-certification"
+          node scripts/verify-setup-entry-release.mjs --out "$RUNNER_TEMP/breadth-certification"
+          node scripts/verify-authored-breadth-publication.mjs .published-breadth-baseline "$RUNNER_TEMP/breadth-certification"
+          node scripts/certify-authored-breadth.mjs
       - name: Check browser scoring against Python fixtures
         run: |
           node tests/test_fresh_top300_thirty.mjs
           node tests/test_forward_opening_thirty.mjs
           node tests/test_familiar_forward_thirty.mjs
           node tests/test_superlative_thirty.mjs
-          node tests/test_visible_reading_thirty.mjs
-          node tests/test_flow_replacement_thirty.mjs
-          node tests/test_breadth_replacement_thirty.mjs
-          node tests/test_top400_thirty.mjs
           node tests/test_pair_selection_scope.mjs
           node tests/test_authoring_synonyms.mjs
           node tests/test_synonym_opening_refresh.mjs
@@ -39,13 +58,13 @@ jobs:
           node scripts/build-arrival-pairs.mjs --check
           node scripts/build-dogleg-entry-data.mjs --check
           node tests/test_setup_earned_entry.mjs
+          node tests/test_breadth_eligibility.mjs
           node tests/test_pair_refresh_compatibility.mjs
           node tests/test_arrival_pairs.mjs
           node tests/test_arrival_cleverness.mjs
           node tests/test_hybrid_arrival.mjs
           node tests/test_hybrid_migration.mjs
           node tests/test_hybrid_collection.mjs
-          node scripts/check-unified-pairs-release.mjs
           node tests/test_contact_adjustments.mjs
           node tests/test_contact_pairs_v2.mjs
           node tests/test_contact_pairs_v3.mjs
@@ -138,8 +157,6 @@ jobs:
           node tests/test_december_seven_thirty.mjs
           node tests/test_december_eight_thirty.mjs
           node tests/test_december_eight_second_thirty.mjs
-          node tests/test_december_nine_thirty.mjs
-          node tests/test_december_eleven_thirty.mjs
           node tests/test_december_six_thirty.mjs
           node tests/test_completed_december_six_curation.mjs
           node tests/test_hole_feedback.mjs

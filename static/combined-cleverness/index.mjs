@@ -1,10 +1,10 @@
-import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=watched28-nr02-v11';
+import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=authored-breadth-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=watched28-nr02-v11';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=watched28-nr02-v11';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=authored-breadth-v1';
 import {RELEASE} from './release.mjs?v=watched28-nr02-v11';
 import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=watched28-nr02-v11';
 import {SharedEvidenceStore} from './catalogue.mjs?v=watched28-nr02-v11';
-import {scoreCandidate} from './candidate.mjs?v=watched28-nr02-v11';
+import {scoreCandidate} from './candidate.mjs?v=authored-breadth-v1';
 import {linguisticPlans} from './linguistic-plans.mjs?v=watched28-nr02-v11';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=watched28-nr02-v11';
 export {RELEASE};

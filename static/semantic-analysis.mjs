@@ -1,5 +1,5 @@
 /** Completed-route semantic experiments. Never used by shots, strokes or ranks. */
-import {Game} from './engine.mjs?v=watched28-nr02-v11';
+import {Game} from './engine.mjs?v=authored-breadth-v1';
 import {withWordModel} from './word-model.mjs?v=watched28-nr02-v11';
 import {withHeadwind} from './headwind.mjs?v=watched28-nr02-v11';
 import {analyseJourney} from './semantic-journey.mjs?v=watched28-nr02-v11';
@@ -44,6 +44,7 @@ export function semanticRouteKey(saved){
  if(saved.short_leg_recovery)key.push({short_leg_recovery:saved.short_leg_recovery});
  if(saved.dogleg_entry)key.push({dogleg_entry:saved.dogleg_entry});
  if(saved.flag_contact_curve)key.push({flag_contact_curve:saved.flag_contact_curve});
+ if(saved.breadth_eligibility)key.push({breadth_eligibility:saved.breadth_eligibility});
  if(saved.no_direct_completion)key.push({no_direct_completion:true,after:saved.no_direct_completion_after??0});
  if(saved.contact_adjustment)key.push({contact_adjustment:saved.contact_adjustment});
  if(saved.spelling_equivalence)key.push({spelling_equivalence:saved.spelling_equivalence});

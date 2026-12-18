@@ -1,6 +1,6 @@
 /** Application score identity. The native v9 kernel remains available for historical/experimental play. */
 import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=watched28-nr02-v11';
-import {PLAYTEST_VERSION,playtestKey} from './cleverness-playtest-data.mjs?v=watched28-nr02-v11';
+import {PLAYTEST_VERSION,playtestKey} from './cleverness-playtest-data.mjs?v=authored-breadth-v1';
 import {RELEASE} from './combined-cleverness/release.mjs?v=watched28-nr02-v11';
 export const ACTIVE_CLEVERNESS_VERSION=RELEASE.score_version;
 export function usesCombinedCleverness(state){

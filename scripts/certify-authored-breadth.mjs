@@ -1,0 +1,60 @@
+/** Exhaustive opening-shot check against the current approved rules. */
+import assert from 'node:assert/strict';
+import {Game} from '../static/engine.mjs';
+import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
+import {newDoglegEntry} from '../static/dogleg-entry.mjs';
+import {pairHybridSettings, hybridThreshold} from '../static/hybrid-arrival-policy.mjs';
+import {dailyManifest} from '../static/public-manifest.mjs';
+import {certifiedCollection} from '../static/hybrid-arrival-collection.mjs';
+import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
+import {loadResearchModel} from './cleverness-research-utils.mjs';
+
+const {e} = loadResearchModel();
+const rule = newBreadthEligibility(0);
+const collection = certifiedCollection(dailyManifest);
+assert.equal(collection.holes.length, dailyManifest.holes.length);
+const inspected = { holes: 0, words: 0, exact: 0, directChecks: 0, lostHits: 0, lostArrivals: 0 };
+const fields = ['origin','destination','trip_fraction','scoring_word','destination_word','contact_word'];
+const playable = e.words.map(word => !isBlockedPlayWord(word));
+
+for (const hole of collection.holes) {
+  const s = {...pairHybridSettings(hole.settings), dogleg_finish_rule:hole.settings.dogleg_finish_rule,
+    dogleg_entry:newDoglegEntry(0), no_direct_completion:false,
+    challenge:{version:'stroke-play-v1', id:hole.id, par:5, attempt:1, unlimited:true}};
+  const before = new Game(e,s.start,s.target,s.threshold,s);
+  const after = new Game(e,s.start,s.target,s.threshold,{...s,breadth_eligibility:rule});
+  let maximum = null;
+  for (const [i,word] of e.words.entries()) {
+    inspected.words++;
+    if (!playable[i] || before.sameWord(word,s.start)) continue;
+    const canArrive = before.waypointDestination(word).destination+1e-7 >= before.threshold ||
+      !!before.pairArrivalEvidence(word,'dogleg',false);
+    // Fixed first-leg geometry rejects these for both rules. Also submit every
+    // rejected word for the first three holes to check the shortcut directly.
+    if (!canArrive && inspected.holes >= 3) continue;
+    const launch = (game) => Object.assign(Object.create(Game.prototype),game,{
+      history:[],route:[s.start],automatic_shots:[],
+    }).submit(word);
+    const oldShot = launch(before), shot = launch(after);
+    inspected.exact++;
+    for (const field of fields) assert.equal(shot[field],oldShot[field],hole.id+' '+word+' '+field);
+    assert.ok(!shot.success || oldShot.success,hole.id+' '+word+' gained contact');
+    assert.ok(!shot.waypoint_reached || oldShot.waypoint_reached,hole.id+' '+word+' gained arrival');
+    assert.ok(!shot.waypoint_reached || canArrive,hole.id+' '+word+' failed geometry filter');
+    assert.equal(shot.won,false,hole.id+' '+word+' bypassed the dogleg');
+    if (oldShot.success && !shot.success) inspected.lostHits++;
+    if (oldShot.waypoint_reached && !shot.waypoint_reached) inspected.lostArrivals++;
+    if (shot.waypoint_reached) {
+      inspected.directChecks++;
+      const flag = before.e.cosine(shot.scoring_word??word,s.target);
+      maximum = Math.max(maximum??-1,flag);
+    }
+  }
+  assert.ok(maximum===null || maximum+1e-7<.50,hole.id+' exceeded the direct-arrival veto');
+  assert.ok(s.dogleg_finish_rule.threshold+1e-12>=hybridThreshold(maximum),hole.id+' exceeded the saved threshold');
+  inspected.holes++;
+  if (inspected.holes%100===0) console.log('Certified',inspected.holes,'/',collection.holes.length);
+}
+assert.equal(inspected.words,collection.holes.length*e.words.length);
+assert.ok(inspected.lostHits>0 && inspected.lostArrivals>0);
+console.log(JSON.stringify(inspected));
