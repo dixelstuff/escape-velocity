@@ -11,6 +11,8 @@ import {newFlagContactCurve} from '../static/flag-contact-curve.mjs';
 import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
 import {unifiedPair} from '../static/unified-pairs.mjs';
 import {dailyManifest} from '../static/public-manifest.mjs';
+import {mapLayout} from '../static/map.mjs';
+import {waypointAnchors, waypointLayout, waypointPosition} from '../static/waypoint-map.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 
 const {e, config} = loadResearchModel();
@@ -58,6 +60,26 @@ const dogleg = compare('2030-08-12', ['fill'], 'can');
 assert.equal(dogleg.original.waypoint_reached, true);
 assert.equal(dogleg.adjusted.success, true);
 assert.equal(Boolean(dogleg.adjusted.waypoint_reached), false);
+// Hole #192 reports WORK as a successful first-leg lie without reaching DEGREE.
+const block = start('2031-01-20', [], rule);
+const tee = block.state();
+const work = block.submit('work');
+const onWork = block.state();
+assert.equal(work.success, true);
+assert.equal(work.inside, false);
+assert.ok(work.destination >= work.leg_threshold);
+assert.equal(onWork.target, 'degree');
+const restoredWork = restoreGame(e, onWork).state();
+for (const narrow of [false, true]) {
+  const d = waypointLayout(mapLayout(narrow), onWork);
+  const bend = waypointAnchors(d).bend;
+  const pad = 16 * d.artScale + 5;
+  const pos = waypointPosition(onWork, 'work', d);
+  assert.ok(Math.hypot((pos.x-bend.x)/(d.width*.065+pad), (pos.y-bend.y)/(40+pad)) >= 1-1e-7,
+    'WORK and its ball must be outside the DEGREE area');
+  assert.deepEqual(waypointPosition(tee, 'work', d, work), pos, 'The preview and finished shot share a lie');
+  assert.deepEqual(waypointPosition(restoredWork, 'work', d), pos, 'Restoring the shot keeps it outside');
+}
 const index = bindContactModel(e);
 assert.equal(unifiedPair('can','fuel',index), null);
 assert.ok(unifiedPair('back','yard',index)?.basic);

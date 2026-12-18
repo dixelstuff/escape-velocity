@@ -1,5 +1,5 @@
 import {wordLieKey} from './word-lies.mjs?v=watched28-nr02-v11';
-import {waypointPosition} from './waypoint-map.mjs?v=watched28-nr02-v11';
+import {waypointPosition} from './waypoint-map.mjs?v=dogleg-zone-v1';
 import {projectPoint} from './map.mjs?v=watched28-nr02-v11';
 import {usefulForwardMiss} from './play-feedback.mjs?v=watched28-nr02-v11';
 /** Compare only retries in this challenge, including a completed attempt replayed within the same challenge. */

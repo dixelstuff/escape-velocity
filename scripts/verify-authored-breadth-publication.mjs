@@ -18,6 +18,8 @@ assert.equal(oldCommit,'f5e476a9509512c4f20de576f1b7c2deb70fd724');
 
 const receiptRoot = 'reports/top400-thirty-2026-12-18';
 const bindings = read('reports/authored-breadth-v1/runtime-bindings.json');
+const sourceBindings = {...bindings.mechanics,...bindings.presentation};
+const cacheVersions = new Set(['authored-breadth-v1','dogleg-zone-v1']);
 const publishedFiles = fs.readdirSync(path.join(published,'static'),{recursive:true,withFileTypes:true})
   .filter(entry=>entry.isFile()).map(entry=>path.relative(published,path.join(entry.parentPath,entry.name)));
 const actualFiles = fs.readdirSync('static',{recursive:true,withFileTypes:true})
@@ -26,15 +28,15 @@ assert.deepEqual(actualFiles.sort(),[...publishedFiles,...Object.keys(bindings.a
 for (const file of publishedFiles) {
   const previous = fs.readFileSync(path.join(published,file));
   const current = fs.readFileSync(file);
-  if (bindings.mechanics[file]) {
-    const {before,after} = bindings.mechanics[file];
+  if (sourceBindings[file]) {
+    const {before,after} = sourceBindings[file];
     assert.equal(sha(previous),before,'Published binding '+file);
     assert.equal(sha(current),after,'Breadth release binding '+file);
   } else if (!previous.equals(current)) {
     const imports = /((?:['"]\.\.?\/)[\w./-]+\.(?:mjs|js)\?v=)([\w.-]+)(?=['"])/g;
     const originalVersions = new Map([...previous.toString().matchAll(imports)].map(([,source,version])=>[source,version]));
     const normalized = current.toString().replace(imports,(text,source,version)=>
-      version === 'authored-breadth-v1' && originalVersions.has(source)
+      cacheVersions.has(version) && originalVersions.has(source)
         ? source + originalVersions.get(source)
         : text);
     assert.equal(sha(normalized),sha(previous),'Unexpected static change '+file);

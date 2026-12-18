@@ -61,7 +61,8 @@ export function waypointPosition(state,word,d,event=null){
  const h=event??state.history.findLast(h=>h.word===word&&h.success)??state.history.findLast(h=>h.word===word);
  const stage=h?.stage??(h?.leg_target===state.final_target?1:0);
  const legThreshold=h?.leg_threshold??(stage===0?state.waypoint.threshold:state.threshold)??state.threshold;
- const inside=!!h&&(!!h.waypoint_reached||h.destination+1e-7>=legThreshold);
+ // The engine may keep a successful shot outside even when its cosine crosses the line.
+ const inside=!!h&&(h.waypoint_reached||(h.inside??h.destination+1e-7>=legThreshold));
  if(same(word,state.start)&&stage!==1)return a.tee;
  if(same(word,state.final_target)&&(!h||stage===1||h.won))return a.flag;
  // The named dogleg is a fixed landmark; playing it must not move its marker.

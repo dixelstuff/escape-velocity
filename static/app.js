@@ -6,7 +6,7 @@ import {HYBRID_POLICY_VERSION,hybridSettings,pairHybridSettings} from './hybrid-
 import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=watched28-nr02-v11';
 import {bunkerExamples} from './bunker-examples.mjs?v=watched28-nr02-v11';
 import {mountBunkerPrototype} from './bunker-prototype.mjs?v=watched28-nr02-v11';
-import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=watched28-nr02-v11';
+import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=dogleg-zone-v1';
 import {SPELLING_EQUIVALENCE,stateSpelling} from './spelling-equivalence.mjs?v=watched28-nr02-v11';
 import {createResultMapCamera} from './result-map-camera.mjs?v=watched28-nr02-v11';
 import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=authored-breadth-v1';
@@ -35,7 +35,7 @@ import {holeAttemptLog,remainingHoleAttempts} from './hole-attempt-log.mjs?v=wat
 import {wordLieKey,currentLieKey} from './word-lies.mjs?v=watched28-nr02-v11';
 import {collectSavedHoles} from './saved-holes.mjs?v=watched28-nr02-v11';
 import {STROKE_PLAY,attemptLimit as baseAttemptLimit,maximumStrokes,isStrokePlay,exhausted,retryLieThrough,returnsToOriginalLie} from './stroke-play.mjs?v=watched28-nr02-v11';
-import {waypointLayout,waypointLake,waypointAnchors,waypointPosition,waypointLandscape,waypointGreen,waypointZone,waypointChipGuide} from './waypoint-map.mjs?v=watched28-nr02-v11';
+import {waypointLayout,waypointLake,waypointAnchors,waypointPosition,waypointLandscape,waypointGreen,waypointZone,waypointChipGuide} from './waypoint-map.mjs?v=dogleg-zone-v1';
 import {CourseRounds,bestAttempt,postedAttempt,attemptResult,roundTotal,scoreText,resultText} from './course-round.mjs?v=watched28-nr02-v11';
 import {typingCourseWidth,typingCourseFit,stableTypingViewport,shouldReturnHoleHeader,keyboardLayoutVisible,keyboardRestingHeight} from './typing-layout.mjs?v=watched28-nr02-v11';
 import {courseSurrounds,courseTrees,par3PathArt,courseBunkers,courseLake,courseArtDefs,approachLandscape,courseContinuation} from './course-art.mjs?v=watched28-nr02-v11';
@@ -48,7 +48,7 @@ import { startupAction, restartSettings, bankRestartSettings } from './startup.m
 import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=authored-breadth-v1';
 import {mountHoleFeedback} from './hole-feedback-ui.mjs?v=watched28-nr02-v11';
 import { bridgeKey, openingGreenShots } from './bridge-feedback.mjs?v=watched28-nr02-v11';
-import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=watched28-nr02-v11';
+import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=dogleg-zone-v1';
 import {attemptNotice,usefulForwardMiss,entryNotice,shortSecondShot} from './play-feedback.mjs?v=watched28-nr02-v11';
 import {nearestWordTarget} from './word-taps.mjs?v=watched28-nr02-v11';
 const $=id=>document.getElementById(id);
