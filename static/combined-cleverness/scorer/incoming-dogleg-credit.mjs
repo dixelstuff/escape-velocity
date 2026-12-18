@@ -1,6 +1,6 @@
 /** Incoming access after a setup: restore strategic relevance, without a second bonus. */
-import {ACCESS_EVIDENCE_VERSION,applyDoglegStrategyBonus} from './dogleg-strategy-bonus.mjs?v=authored-breadth-v1';
-import {bandFreeScore} from './vector-cleverness/band-free.mjs?v=watched28-nr02-v11';
+import {ACCESS_EVIDENCE_VERSION,applyDoglegStrategyBonus} from './dogleg-strategy-bonus.mjs?v=cc12-authored-breadth-v1';
+import {bandFreeScore} from './vector-cleverness/band-free.mjs?v=cc12-watched28-nr02-v11';
 export const INCOMING_DOGLEG_VERSION='incoming-dogleg-credit-v1';
 const clip=x=>Math.max(0,Math.min(1,x));
 export function applyIncomingDoglegCredit(report,components,continuation){

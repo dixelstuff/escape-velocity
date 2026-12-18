@@ -1,4 +1,4 @@
-import {DAILY_KEY} from './daily-game.mjs?v=top450-thirty-v1';
+import {DAILY_KEY} from './daily-game.mjs?v=cc12-top450-thirty-v1';
 export const DAILY_RESET_BACKUP_KEY='word-golf.personal-daily.reset-backup.v1';
 /** Reset a personal export batch, preserving hole definitions and selection.
  * The caller prepares a fresh engine state before touching saved history.

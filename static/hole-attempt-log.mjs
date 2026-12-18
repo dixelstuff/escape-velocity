@@ -1,4 +1,4 @@
-import {attemptLimit,challengeAttemptLimit} from './stroke-play.mjs?v=watched28-nr02-v11';
+import {attemptLimit,challengeAttemptLimit} from './stroke-play.mjs?v=cc12-watched28-nr02-v11';
 /** This challenge only; assumed prefixes describe the lie, not new guesses. */
 export function holeAttemptLog(journeys,state,activeId){
  if(!state?.challenge)return [];

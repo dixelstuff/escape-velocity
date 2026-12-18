@@ -1,5 +1,5 @@
-import {bunkerActive} from './semantic-bunker.mjs?v=watched28-nr02-v11';
-import {waypointBunkers} from './waypoint-map.mjs?v=dogleg-aim-v1';
+import {bunkerActive} from './semantic-bunker.mjs?v=cc12-watched28-nr02-v11';
+import {waypointBunkers} from './waypoint-map.mjs?v=cc12-dogleg-aim-v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function semanticBunkerPosition(d,stage=0){const b=waypointBunkers(d,d.style)[stage===1?1:0];return {x:b.x*d.width,y:d.reflectY?430-b.y:b.y};}
 /** Keep the label just outside the sand: inner rough first, behind the green second. */

@@ -1,0 +1,92 @@
+{
+  "base": "http://127.0.0.1:8931/",
+  "results": [
+    {
+      "mobile_emulation": false,
+      "admin": false,
+      "active_holes": 727,
+      "pair_checks": {
+        "high": {
+          "grade": 5,
+          "basic": true,
+          "high": true
+        },
+        "low": {
+          "grade": 2,
+          "basic": true,
+          "high": false
+        },
+        "control": {
+          "grade": 3,
+          "basic": true,
+          "high": false
+        },
+        "old": {
+          "grade": 4,
+          "basic": true,
+          "high": true
+        },
+        "id": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "route": [
+        "pot",
+        "plant",
+        "home",
+        "moving"
+      ],
+      "strokes": 3,
+      "score": 96.58234396338388,
+      "score_version": "combined-swow-monotone-target-norm-v12",
+      "reload_reuses_report": true,
+      "result_reopens": true,
+      "errors": []
+    },
+    {
+      "mobile_emulation": true,
+      "admin": true,
+      "active_holes": 727,
+      "pair_checks": {
+        "high": {
+          "grade": 5,
+          "basic": true,
+          "high": true
+        },
+        "low": {
+          "grade": 2,
+          "basic": true,
+          "high": false
+        },
+        "control": {
+          "grade": 3,
+          "basic": true,
+          "high": false
+        },
+        "old": {
+          "grade": 4,
+          "basic": true,
+          "high": true
+        },
+        "id": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "route": [
+        "pot",
+        "plant",
+        "home",
+        "moving"
+      ],
+      "strokes": 3,
+      "score": 96.58234396338388,
+      "score_version": "combined-swow-monotone-target-norm-v12",
+      "reload_reuses_report": true,
+      "result_reopens": true,
+      "errors": []
+    },
+    {
+      "legacy_v11_save": true,
+      "route_rules_threshold_strokes_preserved": true,
+      "backups_byte_preserved": true,
+      "current_score_version": "combined-swow-monotone-target-norm-v12",
+      "errors": []
+    }
+  ]
+}

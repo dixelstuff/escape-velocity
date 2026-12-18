@@ -1,11 +1,11 @@
-import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=authored-breadth-v1';
-import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=authored-breadth-v1';
-import {research} from './hooks.mjs?v=watched28-nr02-v11';
-import {infer} from './inference.mjs?v=watched28-nr02-v11';
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=watched28-nr02-v11';
-import {pairCredibility} from './scorer/vector-cleverness/cleverness-v6.mjs?v=watched28-nr02-v11';
-import {correctNativeAnchor} from './generic-word-policy.mjs?v=watched28-nr02-v11';
-import {linearPredictor,boundedTargetHead} from './bounded-head.mjs?v=watched28-nr02-v11';
+import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=cc12-authored-breadth-v1';
+import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=cc12-authored-breadth-v1';
+import {research} from './hooks.mjs?v=cc12-watched28-nr02-v11';
+import {infer} from './inference.mjs?v=cc12-watched28-nr02-v11';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=cc12-watched28-nr02-v11';
+import {pairCredibility} from './scorer/vector-cleverness/cleverness-v6.mjs?v=cc12-watched28-nr02-v11';
+import {correctNativeAnchor} from './generic-word-policy.mjs?v=cc12-watched28-nr02-v11';
+import {linearPredictor,boundedTargetHead} from './bounded-head.mjs?v=cc12-watched28-nr02-v11';
 const clip=x=>Math.max(0,Math.min(1,x)),mean=values=>values.reduce((a,b)=>a+b,0)/values.length;
 let queue=Promise.resolve();
 function oldHead(model,features,anchors,L,ceiling){

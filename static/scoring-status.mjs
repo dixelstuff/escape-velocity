@@ -1,4 +1,4 @@
-import {maximumStrokes} from './stroke-play.mjs?v=watched28-nr02-v11';
+import {maximumStrokes} from './stroke-play.mjs?v=cc12-watched28-nr02-v11';
 export const PRACTICE_MODE='Practice mode: best score already recorded';
 export const SCORING_CLOSED='Your best score is recorded. Play next hole when ready.';
 export function scoringReminder(remaining){

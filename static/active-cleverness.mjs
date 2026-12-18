@@ -1,7 +1,7 @@
 /** Application score identity. The native v9 kernel remains available for historical/experimental play. */
-import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=watched28-nr02-v11';
-import {PLAYTEST_VERSION,playtestKey} from './cleverness-playtest-data.mjs?v=authored-breadth-v1';
-import {RELEASE} from './combined-cleverness/release.mjs?v=watched28-nr02-v11';
+import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=cc12-watched28-nr02-v11';
+import {PLAYTEST_VERSION,playtestKey} from './cleverness-playtest-data.mjs?v=cc12-authored-breadth-v1';
+import {RELEASE} from './combined-cleverness/release.mjs?v=cc12-watched28-nr02-v11';
 export const ACTIVE_CLEVERNESS_VERSION=RELEASE.score_version;
 export function usesCombinedCleverness(state){
  return !!state?.waypoint&&!state.headwind&&!state.semantic_bunker&&!state.bunker_experiment&&

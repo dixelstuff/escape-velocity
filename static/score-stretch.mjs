@@ -1,4 +1,4 @@
-import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=watched28-nr02-v11';
+import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=cc12-watched28-nr02-v11';
 /** Historical monotone cubic Hermite display scale: fixes 0, 70, 100; slope 2 at 70. */
 export function stretchScore(score){
  const s=Math.max(0,Math.min(100,score));

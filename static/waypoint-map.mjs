@@ -1,7 +1,7 @@
-import {stateSpelling} from './spelling-equivalence.mjs?v=watched28-nr02-v11';
-import {mapFraction} from './map.mjs?v=dogleg-zone-labels-v1';
-import {appearanceUnit,greenPoints,greenPath,greenContains,bunkerPath,bunkerPoints,lakeGeometry,shoreY} from './course-appearance.mjs?v=watched28-nr02-v11';
-import {courseLake,courseBunkers} from './course-art.mjs?v=watched28-nr02-v11';
+import {stateSpelling} from './spelling-equivalence.mjs?v=cc12-watched28-nr02-v11';
+import {mapFraction} from './map.mjs?v=cc12-dogleg-zone-labels-v1';
+import {appearanceUnit,greenPoints,greenPath,greenContains,bunkerPath,bunkerPoints,lakeGeometry,shoreY} from './course-appearance.mjs?v=cc12-watched28-nr02-v11';
+import {courseLake,courseBunkers} from './course-art.mjs?v=cc12-watched28-nr02-v11';
 /** Longer holes use a smaller visual scale; semantic distances and text sizes stay unchanged. */
 export function waypointLayout(base,state,placement={depth:.6,vertical:.5},style={}){
  const turn=state.waypoint.turn??'up',mirror=turn==='down';

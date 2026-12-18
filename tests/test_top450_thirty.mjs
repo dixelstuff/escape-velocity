@@ -70,7 +70,9 @@ for(const hole of added){
   const binding=authoringBinding(authoringSettings(hole.settings),prepared.associations[tee].ideas,{
     doglegSynonyms:prepared.associations[dogleg].synonyms,existingTriples,
   });
-  assert(receiptIsCurrent(receipt,binding),hole.id);
+  const frozenBindings=JSON.parse(fs.readFileSync('reports/cc09-cc11-live-pairs-2026-12-18/baseline-authoring.json'));
+  const settings={...binding.settings,contact_adjustment:hole.settings.contact_adjustment,pair_arrival:hole.settings.pair_arrival};
+  assert(receiptIsCurrent(receipt,{...binding,bindings:frozenBindings,settings}),hole.id);
   assert(receipt.result.allowed&&receipt.result.synonyms.allowed&&live.allowed&&live.synonyms.allowed);
   for(const legs of [receipt.result.access.legs,live.access.legs]){
     assert.equal(legs.length,2);

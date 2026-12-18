@@ -1,8 +1,8 @@
-import {openCourseDialog} from './course-dialog.mjs?v=watched28-nr02-v11';
-import {holeBest} from './rolling-course.mjs?v=watched28-nr02-v11';
-import {scoreText,resultText} from './course-round.mjs?v=watched28-nr02-v11';
-import {TOURS as THREE_TOURS,tourFor as threeTourFor,spentAttempts,rankTourScores} from './tour-course.mjs?v=watched28-nr02-v11';
-import {CATEGORIES,categoryFor,competitiveStandings,socialPlacementText} from './competitive-course.mjs?v=watched28-nr02-v11';
+import {openCourseDialog} from './course-dialog.mjs?v=cc12-watched28-nr02-v11';
+import {holeBest} from './rolling-course.mjs?v=cc12-watched28-nr02-v11';
+import {scoreText,resultText} from './course-round.mjs?v=cc12-watched28-nr02-v11';
+import {TOURS as THREE_TOURS,tourFor as threeTourFor,spentAttempts,rankTourScores} from './tour-course.mjs?v=cc12-watched28-nr02-v11';
+import {CATEGORIES,categoryFor,competitiveStandings,socialPlacementText} from './competitive-course.mjs?v=cc12-watched28-nr02-v11';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dateText=day=>new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 export function mountTourUI(rounds,{simulation,competitive=false,onDaily,onPractice,onSubmit,onView,onLocked}){

@@ -50,8 +50,8 @@ jobs:
           node scripts/verify-authored-breadth-publication.mjs ../.published-breadth-baseline "$RUNNER_TEMP/breadth-certification"
       - name: Certify the current collection under both saved rule sets
         run: |
-          node scripts/certify-watched28-nr02.mjs --out "$RUNNER_TEMP/selection-certification"
-          node scripts/certify-watched28-nr02.mjs --archive-only --out "$RUNNER_TEMP/selection-certification"
+          node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
+          node scripts/certify-cc09-11-release.mjs --archive-only --out "$RUNNER_TEMP/selection-certification"
           node scripts/verify-setup-entry-release.mjs --out "$RUNNER_TEMP/selection-certification"
           set -o pipefail
           node scripts/certify-authored-breadth.mjs | tee "$RUNNER_TEMP/selection-certification/live-breadth.log"

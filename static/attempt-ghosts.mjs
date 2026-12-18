@@ -1,7 +1,7 @@
-import {wordLieKey} from './word-lies.mjs?v=watched28-nr02-v11';
-import {waypointPosition} from './waypoint-map.mjs?v=dogleg-aim-v1';
-import {projectPoint} from './map.mjs?v=dogleg-zone-labels-v1';
-import {usefulForwardMiss} from './play-feedback.mjs?v=watched28-nr02-v11';
+import {wordLieKey} from './word-lies.mjs?v=cc12-watched28-nr02-v11';
+import {waypointPosition} from './waypoint-map.mjs?v=cc12-dogleg-aim-v1';
+import {projectPoint} from './map.mjs?v=cc12-dogleg-zone-labels-v1';
+import {usefulForwardMiss} from './play-feedback.mjs?v=cc12-watched28-nr02-v11';
 /** Compare only retries in this challenge, including a completed attempt replayed within the same challenge. */
 export function previousAttempts(journeys,state,activeId){
  if(!state?.challenge)return [];

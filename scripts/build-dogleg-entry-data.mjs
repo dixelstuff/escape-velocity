@@ -3,6 +3,16 @@ import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'no
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
 import {UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from '../static/unified-pairs.mjs';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
+if(UNIFIED_PAIR_VERSION==='unified-pairs-v8'){
+ const R=RELEASE.pair_release_report,old=(await import('../static/dogleg-entry-data-v6.mjs')).default;
+ const catalogue=JSON.parse(fs.readFileSync(R+'/catalogue.json')).rows;
+ const pairs=Object.entries(catalogue).filter(([,r])=>r.grade>=2&&!r.blockers.length).map(([k,r])=>[k,r.grade]).sort((a,b)=>a[0].localeCompare(b[0]));
+ const payload={version:'setup-earned-entry-data-v7',source:UNIFIED_PAIR_ID,words:old.words,pairs,bindings:{approved_sha256:crypto.createHash('sha256').update(fs.readFileSync(R+'/approved.json')).digest('hex')}};
+ const id=crypto.createHash('sha256').update(JSON.stringify(payload)).digest('hex');
+ assert.deepEqual((await import('../static/dogleg-entry-data.mjs')).default,{...payload,id});
+ console.log('Entry permissions match the approved catalogue.');
+ process.exit(0);
+}
 if(RELEASE.score_version==='combined-swow-monotone-target-norm-v11'){
  const R=RELEASE.pair_release_report,oldText=fs.readFileSync('static/dogleg-entry-data-v5.mjs','utf8'),old=JSON.parse(oldText.slice(oldText.indexOf('export default ')+15).trim().replace(/;$/,'')),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
  const delta=JSON.parse(fs.readFileSync(R+'/accepted/accepted-pair-delta.json')),pairs=new Map(old.pairs);for(const r of delta.rows)pairs.set(r.pair_key,r.grade);

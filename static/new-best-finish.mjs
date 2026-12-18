@@ -1,4 +1,4 @@
-import {scoreVersionFor} from './active-cleverness.mjs?v=authored-breadth-v1';
+import {scoreVersionFor} from './active-cleverness.mjs?v=cc12-authored-breadth-v1';
 /** Compare against the best retained BEFORE this completion, never its updated copy.
  * An equal-stroke improvement waits for comparable unrounded Cleverness evidence.
  */

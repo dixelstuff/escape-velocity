@@ -7,7 +7,7 @@ assert.equal(pairs.id,release.pair_catalogue_id,'Pair data and release must be c
 const sourceFiles=['index.mjs','candidate.mjs','hooks.mjs','generic-word-policy.mjs','target-moment.mjs','bounded-head.mjs','linguistic-plans.mjs'];
 function visit(folder){for(const entry of fs.readdirSync(base+folder,{withFileTypes:true})){const name=path.posix.join(folder,entry.name);if(entry.isDirectory())visit(name);else if(name.endsWith('.mjs'))sourceFiles.push(name);}}
 visit('scorer');sourceFiles.sort();
-Object.assign(release,{score_version:'combined-swow-monotone-target-norm-v11',report_version:'live-combined-cleverness-v11',candidate_id:'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
+Object.assign(release,{score_version:release.score_version,report_version:release.report_version,candidate_id:'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
  linguistic_policy:{version:'watched-generic-target-soft6-v2',generic_max:.08,target_soft_max:6},
  linguistic_code:Object.fromEntries(sourceFiles.map(f=>[f,clevernessSourceHash(fs.readFileSync(base+f))]))});
 delete release.release_sha256;release.release_sha256=sha(JSON.stringify(release));
