@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {createBrowserClient,restoreGame} from '../static/engine.mjs';
+import {dailyManifest} from '../static/public-manifest.mjs';
+import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
+import {applyRemovableCeiling} from '../static/combined-cleverness/removable-ceiling.mjs';
+import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
+
+const {e,config}=loadResearchModel();
+const fetcher=async url=>new Response(fs.readFileSync(fileURLToPath(url)));
+globalThis.fetch=fetcher;
+const client=await createBrowserClient({progressive:false});
+const hole=dailyManifest.holes.find(h=>h.settings.start==='steam'&&h.settings.waypoint.word==='wax'&&h.settings.target==='sweet');
+await client.request('new',{...hole.settings,validate_waypoint:false,challenge:{id:hole.id,version:'stroke-play-v1',unlimited:true,par:5,attempt:1}});
+let state;
+for(const word of ['heat','melt','chocolate'])state=(await client.request('submit',{word})).state;
+assert(state.won);
+const analyser=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher});
+const offline=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher,release:{...RELEASE,report_version:'offline-removable-ceiling-90',release_sha256:'offline-removable-ceiling-90',removable_ceiling:90}});
+const saved=structuredClone(state),before=await analyser.analyse(state),after=await offline.analyse(state);
+assert.equal(before.score,100);
+assert.equal(after.score,90);
+assert.equal(after.primary_score,90);
+assert.equal(after.band_free.unrounded_score,90);
+assert.deepEqual(after.combined.removable_ceiling.shorter,{route:['steam','heat','chocolate','sweet'],strokes:3,landing:'chocolate'});
+assert.deepEqual(state,saved);
+assert.deepEqual(after.reproducibility.input.state,before.reproducibility.input.state);
+
+const withoutProof={...before,diagnostics:{...before.diagnostics,coherence:{...before.diagnostics.coherence,removal_proof:null}}};
+assert.deepEqual(applyRemovableCeiling(withoutProof,state,e,90).combined.removable_ceiling,after.combined.removable_ceiling);
+const below={...before,unrounded_score:89.9};
+assert.strictEqual(applyRemovableCeiling(below,state,e,90),below);
+
+const shortState=restoreGame(e,{...state,history:state.history.filter(shot=>shot.word!=='melt')}).state();
+const shortBefore=await analyser.analyse(shortState),shortAfter=await offline.analyse(shortState);
+assert.equal(shortBefore.score,97);
+assert.equal(shortAfter.unrounded_score,shortBefore.unrounded_score);
+assert.equal(shortAfter.combined.removable_ceiling,undefined);
+console.log('90 ceiling verified with saved-rule and exhaustive deletion proofs, a high short counterpart, and unchanged scores below the cap.');

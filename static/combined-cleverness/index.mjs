@@ -9,6 +9,7 @@ import {linguisticPlans} from './linguistic-plans.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
 import {routeReuseTreatment} from './route-reuse.mjs?v=wg19-repeat-taper-v14';
 import {commonPivotTreatment} from './common-pivot.mjs?v=wg19-common-pivot-v15';
+import {applyRemovableCeiling} from './removable-ceiling.mjs';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */
@@ -40,7 +41,16 @@ export class CombinedClevernessAnalyser{
  async analyse(state){
   if(!usesCombinedCleverness(state))throw Error('Unsupported combined Cleverness rules.');
   const key=reportKey(state,this.modelSha,this.release);if(this.cache.has(key))return this.cache.get(key);
-  const task=(async()=>{const native=await this.native.analyse(state),resources=await this.resources(),{model,store,expressions}=resources,plans=await this.linguistic(state,native,resources),result=await scoreCandidate(native,store,{recommended:model},expressions,{plans,policy:this.release.linguistic_policy,pairVersion:this.release.pair_version,singletonPresence:this.release.swow_singleton_presence});const commonPivot=commonPivotTreatment(native,result,this.release,store.index);return makeCombinedReport(state,native,result,this.release,commonPivot);})();
+  const task=(async()=>{
+   const native=await this.native.analyse(state),resources=await this.resources();
+   const {model,store,expressions}=resources,plans=await this.linguistic(state,native,resources);
+   const result=await scoreCandidate(native,store,{recommended:model},expressions,{
+    plans,policy:this.release.linguistic_policy,pairVersion:this.release.pair_version,singletonPresence:this.release.swow_singleton_presence,
+   });
+   const commonPivot=commonPivotTreatment(native,result,this.release,store.index);
+   const report=makeCombinedReport(state,native,result,this.release,commonPivot);
+   return applyRemovableCeiling(report,state,this.e,this.release.removable_ceiling);
+  })();
   this.cache.set(key,task);try{const report=await task;while(this.cache.size>12)this.cache.delete(this.cache.keys().next().value);return report;}catch(e){this.cache.delete(key);throw e;}
  }
 }
