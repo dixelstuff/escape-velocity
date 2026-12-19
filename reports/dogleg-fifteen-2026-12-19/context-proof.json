@@ -1,0 +1,2788 @@
+{
+  "results": [
+    {
+      "id": "daily-2032-05-08",
+      "nomination": 146,
+      "triple": [
+        "reel",
+        "field",
+        "seal"
+      ],
+      "geometry": [
+        {
+          "word": "farm",
+          "destination": 0.21999029602511655,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "grass",
+          "destination": 0.35093168722232804,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "land",
+          "destination": 0.24544455447903601,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "sport",
+          "destination": 0.2678252335745128,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "area",
+          "destination": 0.3837400308402721,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "study",
+          "destination": 0.2946671148583846,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "film",
+          "landing": "study",
+          "onward": "sample",
+          "actualLanding": "study",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "film",
+              "origin": "reel",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.15001682591173449,
+              "baseline": -0.007172141034970991,
+              "forward": true,
+              "progress": 0.15718896694670548,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "study",
+              "origin": "film",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.2946671148583846,
+              "baseline": -0.007172141034970991,
+              "forward": true,
+              "progress": 0.3018392558933556,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "sample",
+              "origin": "study",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.11551295693607244,
+              "baseline": 0.041189368455434305,
+              "forward": true,
+              "progress": 0.07432358848063814,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "fish",
+          "landing": "grass",
+          "onward": "pond",
+          "actualLanding": "grass",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "fish",
+              "origin": "reel",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.035185586420993786,
+              "baseline": -0.007172141034970991,
+              "forward": true,
+              "progress": 0.04235772745596478,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "grass",
+              "origin": "fish",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.35093168722232804,
+              "baseline": -0.007172141034970991,
+              "forward": true,
+              "progress": 0.35810382825729903,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "pond",
+              "origin": "grass",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.17599847096812482,
+              "baseline": 0.062132670278515434,
+              "forward": true,
+              "progress": 0.11386580068960939,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "line",
+          "landing": "area",
+          "onward": "mark",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "line",
+              "origin": "reel",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.31537464201937837,
+              "baseline": -0.007172141034970991,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "990b0af8358895c7e38bd98dfb0a361cca96ffd6d6026dd38dfcf0d551f337ee",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-09",
+      "nomination": 162,
+      "triple": [
+        "canvas",
+        "frost",
+        "chew"
+      ],
+      "geometry": [
+        {
+          "word": "ice",
+          "destination": 0.28398072474692526,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cold",
+          "destination": 0.3155710837600054,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "white",
+          "destination": 0.15837551855747733,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "winter",
+          "destination": 0.38057133541042276,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "freeze",
+          "destination": 0.2069553268429445,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "window",
+          "destination": 0.12743295087329898,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "white",
+          "landing": "ice",
+          "onward": "crunch",
+          "actualLanding": "ice",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "white",
+              "origin": "canvas",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.15837551855747733,
+              "baseline": -0.022388027477063588,
+              "forward": true,
+              "progress": 0.18076354603454092,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "ice",
+              "origin": "white",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.28398072474692526,
+              "baseline": -0.022388027477063588,
+              "forward": true,
+              "progress": 0.30636875222398885,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "crunch",
+              "origin": "ice",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1278546270041261,
+              "baseline": -0.006008807571561192,
+              "forward": true,
+              "progress": 0.13386343457568728,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "paint",
+          "landing": "cold",
+          "onward": "bite",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "paint",
+              "origin": "canvas",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.07594778169777783,
+              "baseline": -0.022388027477063588,
+              "forward": true,
+              "progress": 0.09833580917484142,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "cold",
+              "origin": "paint",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.3155710837600054,
+              "baseline": -0.022388027477063588,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "cover",
+          "landing": "winter",
+          "onward": "snow",
+          "actualLanding": "winter",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "cover",
+              "origin": "canvas",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1502902100655774,
+              "baseline": -0.022388027477063588,
+              "forward": true,
+              "progress": 0.172678237542641,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "winter",
+              "origin": "cover",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.38057133541042276,
+              "baseline": -0.022388027477063588,
+              "forward": true,
+              "progress": 0.40295936288748635,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "snow",
+              "origin": "winter",
+              "success": true,
+              "outcome": "landed",
+              "destination": -0.004443881431143382,
+              "baseline": -0.039315821553827845,
+              "forward": true,
+              "progress": 0.034871940122684464,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "8d9843b282571867f8c0784e3f385004cdfe7e3fab0805a5e0344a894bdc8377",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-10",
+      "nomination": 220,
+      "triple": [
+        "steam",
+        "wax",
+        "sweet"
+      ],
+      "geometry": [
+        {
+          "word": "candle",
+          "destination": 0.37124242109166516,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "melt",
+          "destination": 0.300844595531089,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "polish",
+          "destination": 0.13991106906087225,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "seal",
+          "destination": 0.278032556110702,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "bee",
+          "destination": 0.1176491426526809,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "ear",
+          "destination": 0.23088766482032952,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "heat",
+          "landing": "melt",
+          "onward": "sugar",
+          "actualLanding": "melt",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "heat",
+              "origin": "steam",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.174860584349517,
+              "baseline": 0.12274403339324635,
+              "forward": true,
+              "progress": 0.05211655095627066,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "melt",
+              "origin": "heat",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.300844595531089,
+              "baseline": 0.12274403339324635,
+              "forward": true,
+              "progress": 0.17810056213784264,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "sugar",
+              "origin": "melt",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.42026454942970304,
+              "baseline": 0.11360245344621944,
+              "forward": true,
+              "progress": 0.3066620959834836,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "hot",
+          "landing": "candle",
+          "onward": "cake",
+          "actualLanding": "candle",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "hot",
+              "origin": "steam",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.2187459010801831,
+              "baseline": 0.12274403339324635,
+              "forward": true,
+              "progress": 0.09600186768693675,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "candle",
+              "origin": "hot",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.37124242109166516,
+              "baseline": 0.12274403339324635,
+              "forward": true,
+              "progress": 0.2484983876984188,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "cake",
+              "origin": "candle",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3940225617855049,
+              "baseline": 0.18621815528422303,
+              "forward": true,
+              "progress": 0.20780440650128185,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "water",
+          "landing": "seal",
+          "onward": "jar",
+          "actualLanding": "seal",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "water",
+              "origin": "steam",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.13607782336475793,
+              "baseline": 0.12274403339324635,
+              "forward": true,
+              "progress": 0.013333789971511578,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "seal",
+              "origin": "water",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.278032556110702,
+              "baseline": 0.12274403339324635,
+              "forward": true,
+              "progress": 0.15528852271745563,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "jar",
+              "origin": "seal",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.24009510147016044,
+              "baseline": 0.06932888514347724,
+              "forward": true,
+              "progress": 0.1707662163266832,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "5f469de92f6b62e8f87f61a83897111fc65ff2f9340ca41ec82a29814ec47a85",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-11",
+      "nomination": 329,
+      "triple": [
+        "trunk",
+        "page",
+        "shut"
+      ],
+      "geometry": [
+        {
+          "word": "book",
+          "destination": 0.4318252414432209,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "paper",
+          "destination": 0.4517787213444535,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "read",
+          "destination": 0.5214012371670833,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "sheet",
+          "destination": 0.27065033728285925,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "turn",
+          "destination": 0.27586236056686175,
+          "destinationWord": null,
+          "placement": "near"
+        },
+        {
+          "word": "number",
+          "destination": 0.24461639623541487,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "tree",
+          "landing": "paper",
+          "onward": "fold",
+          "actualLanding": "paper",
+          "reached": true,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "tree",
+              "origin": "trunk",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.07298963001812808,
+              "baseline": -0.006574281318535213,
+              "forward": true,
+              "progress": 0.0795639113366633,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "paper",
+              "origin": "tree",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.4517787213444535,
+              "baseline": -0.006574281318535213,
+              "forward": true,
+              "progress": 0.45835300266298873,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "fold",
+              "origin": "paper",
+              "success": false,
+              "outcome": "water",
+              "destination": 0.13402074824261945,
+              "baseline": 0.19444101652334211,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "wood",
+          "landing": "book",
+          "onward": "cover",
+          "actualLanding": "book",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "wood",
+              "origin": "trunk",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.12690086523298305,
+              "baseline": -0.006574281318535213,
+              "forward": true,
+              "progress": 0.13347514655151826,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "book",
+              "origin": "wood",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.4318252414432209,
+              "baseline": -0.006574281318535213,
+              "forward": true,
+              "progress": 0.4383995227617561,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "cover",
+              "origin": "book",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.19473745644336304,
+              "baseline": 0.09099008973407763,
+              "forward": true,
+              "progress": 0.10374736670928542,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "case",
+          "landing": "sheet",
+          "onward": "lid",
+          "actualLanding": "sheet",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "case",
+              "origin": "trunk",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.20480375119586824,
+              "baseline": -0.006574281318535213,
+              "forward": true,
+              "progress": 0.21137803251440346,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "sheet",
+              "origin": "case",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.27065033728285925,
+              "baseline": -0.006574281318535213,
+              "forward": true,
+              "progress": 0.27722461860139447,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "lid",
+              "origin": "sheet",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.24649397245593718,
+              "baseline": 0.098166510964802,
+              "forward": true,
+              "progress": 0.14832746149113518,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "fd0e1e7834269f45d20c2bd6fc213a2a587657b0ebd0182112646ae1b1088f7a",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-12",
+      "nomination": 625,
+      "triple": [
+        "land",
+        "clock",
+        "cricket"
+      ],
+      "geometry": [
+        {
+          "word": "time",
+          "destination": 0.4091968401498889,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "watch",
+          "destination": 0.38312741566551267,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "hour",
+          "destination": 0.38065008806643164,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "minute",
+          "destination": 0.3128473120250419,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "face",
+          "destination": 0.18418402778115706,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "tick",
+          "destination": 0.36015355785821157,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "sun",
+          "landing": "time",
+          "onward": "day",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "sun",
+              "origin": "land",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.17540662604415047,
+              "baseline": 0.10179621375937131,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "earth",
+          "landing": "hour",
+          "onward": "match",
+          "actualLanding": "hour",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "earth",
+              "origin": "land",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.17032240731350612,
+              "baseline": 0.10179621375937131,
+              "forward": true,
+              "progress": 0.0685261935541348,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "hour",
+              "origin": "earth",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.38065008806643164,
+              "baseline": 0.10179621375937131,
+              "forward": true,
+              "progress": 0.2788538743070603,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "match",
+              "origin": "hour",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.512807189630621,
+              "baseline": 0.10475889197914512,
+              "forward": true,
+              "progress": 0.4080482976514759,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "stop",
+          "landing": "watch",
+          "onward": "game",
+          "actualLanding": "stop",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "stop",
+              "origin": "land",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.32383319296422997,
+              "baseline": 0.10179621375937131,
+              "forward": true,
+              "progress": 0.22203697920485865,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "game",
+              "origin": "stop",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.33127562104982644,
+              "baseline": 0.1437557112444665,
+              "forward": true,
+              "progress": 0.18751990980535993,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "bbbba3ce0ee9fdfa3ab4efe6f560cbd7652ed9bfa04cd1c71c599bb84c755919",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-13",
+      "nomination": 749,
+      "triple": [
+        "shout",
+        "ghost",
+        "draught"
+      ],
+      "geometry": [
+        {
+          "word": "spirit",
+          "destination": 0.31489699465873855,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "dead",
+          "destination": 0.31291329524265166,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "white",
+          "destination": 0.26403834037864726,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "fear",
+          "destination": 0.24114509071296197,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "haunt",
+          "destination": 0.3655576218955048,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "story",
+          "destination": 0.3700738135812571,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "scream",
+          "landing": "haunt",
+          "onward": "dark",
+          "actualLanding": "haunt",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "scream",
+              "origin": "shout",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.23171378136248677,
+              "baseline": 0.1107119488360695,
+              "forward": true,
+              "progress": 0.12100183252641727,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "haunt",
+              "origin": "scream",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3655576218955048,
+              "baseline": 0.1107119488360695,
+              "forward": true,
+              "progress": 0.2548456730594353,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "dark",
+              "origin": "haunt",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.10897038170151063,
+              "baseline": -0.028925379155680275,
+              "forward": true,
+              "progress": 0.1378957608571909,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "cry",
+          "landing": "spirit",
+          "onward": "cold",
+          "actualLanding": "spirit",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "cry",
+              "origin": "shout",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.2556898176262621,
+              "baseline": 0.1107119488360695,
+              "forward": true,
+              "progress": 0.1449778687901926,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "spirit",
+              "origin": "cry",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.31489699465873855,
+              "baseline": 0.1107119488360695,
+              "forward": true,
+              "progress": 0.20418504582266905,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "cold",
+              "origin": "spirit",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.09294352580309351,
+              "baseline": 0.05551681771612493,
+              "forward": true,
+              "progress": 0.037426708086968574,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "voice",
+          "landing": "story",
+          "onward": "night",
+          "actualLanding": "story",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "voice",
+              "origin": "shout",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.21973425726173446,
+              "baseline": 0.1107119488360695,
+              "forward": true,
+              "progress": 0.10902230842566496,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "story",
+              "origin": "voice",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3700738135812571,
+              "baseline": 0.1107119488360695,
+              "forward": true,
+              "progress": 0.25936186474518763,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "night",
+              "origin": "story",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.005386215703765629,
+              "baseline": -0.014711440897372086,
+              "forward": true,
+              "progress": 0.020097656601137714,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "2b8ec187c37f0caae1d8dc08377342044c252081bd756285875befed300482cb",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-14",
+      "nomination": 771,
+      "triple": [
+        "live",
+        "yarn",
+        "front"
+      ],
+      "geometry": [
+        {
+          "word": "wool",
+          "destination": 0.5522712179925406,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "knit",
+          "destination": 0.39185506483335075,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "thread",
+          "destination": 0.4820866656227736,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "story",
+          "destination": 0.17492599645561313,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "spin",
+          "destination": 0.3452711603495118,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "colour",
+          "destination": 0.15990923788740474,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "story",
+          "landing": "spin",
+          "onward": "turn",
+          "actualLanding": "spin",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "story",
+              "origin": "live",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.17492599645561313,
+              "baseline": -0.08007039215135592,
+              "forward": true,
+              "progress": 0.25499638860696905,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "spin",
+              "origin": "story",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3452711603495118,
+              "baseline": -0.08007039215135592,
+              "forward": true,
+              "progress": 0.4253415525008677,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "turn",
+              "origin": "spin",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.4291968476227339,
+              "baseline": 0.128968487209022,
+              "forward": true,
+              "progress": 0.3002283604137119,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "sheep",
+          "landing": "wool",
+          "onward": "coat",
+          "actualLanding": "wool",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "sheep",
+              "origin": "live",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.15306213625478904,
+              "baseline": -0.08007039215135592,
+              "forward": true,
+              "progress": 0.23313252840614496,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "wool",
+              "origin": "sheep",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.5522712179925406,
+              "baseline": -0.08007039215135592,
+              "forward": true,
+              "progress": 0.6323416101438966,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "coat",
+              "origin": "wool",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2083236951584695,
+              "baseline": 0.07440989965834888,
+              "forward": true,
+              "progress": 0.1339137955001206,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "warm",
+          "landing": "knit",
+          "onward": "pattern",
+          "actualLanding": "knit",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "warm",
+              "origin": "live",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.0735715527262073,
+              "baseline": -0.08007039215135592,
+              "forward": true,
+              "progress": 0.15364194487756322,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "knit",
+              "origin": "warm",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.39185506483335075,
+              "baseline": -0.08007039215135592,
+              "forward": true,
+              "progress": 0.47192545698470667,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "pattern",
+              "origin": "knit",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.16193290389855974,
+              "baseline": 0.03232289714560466,
+              "forward": true,
+              "progress": 0.1296100067529551,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "cb817bfdc5a5dd95b6e879255124cbebd19622b20f93a480c560ba71356dfb85",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-15",
+      "nomination": 833,
+      "triple": [
+        "flight",
+        "roll",
+        "bird"
+      ],
+      "geometry": [
+        {
+          "word": "turn",
+          "destination": 0.3532728469072026,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "round",
+          "destination": 0.2129909568830044,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "bread",
+          "destination": 0.3394008863745057,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "move",
+          "destination": 0.2757079982893629,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "paper",
+          "destination": 0.2498818384774495,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "fold",
+          "destination": 0.3512091385819076,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "plane",
+          "landing": "turn",
+          "onward": "fly",
+          "actualLanding": "turn",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "plane",
+              "origin": "flight",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.17101484736303973,
+              "baseline": 0.12523112549661164,
+              "forward": true,
+              "progress": 0.045783721866428095,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "turn",
+              "origin": "plane",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3532728469072026,
+              "baseline": 0.12523112549661164,
+              "forward": true,
+              "progress": 0.22804172141059098,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "fly",
+              "origin": "turn",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3194166889670669,
+              "baseline": 0.19371531401884567,
+              "forward": true,
+              "progress": 0.1257013749482212,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "air",
+          "landing": "move",
+          "onward": "wing",
+          "actualLanding": "move",
+          "reached": true,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "air",
+              "origin": "flight",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.16012480281472108,
+              "baseline": 0.12523112549661164,
+              "forward": true,
+              "progress": 0.03489367731810944,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "move",
+              "origin": "air",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.2757079982893629,
+              "baseline": 0.12523112549661164,
+              "forward": true,
+              "progress": 0.15047687279275124,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "wing",
+              "origin": "move",
+              "success": true,
+              "outcome": "recovery",
+              "destination": 0.14673743479943369,
+              "baseline": 0.14707254656696023,
+              "forward": false,
+              "progress": -0.00033511176752654137,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "meal",
+          "landing": "bread",
+          "onward": "seed",
+          "actualLanding": "bread",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "meal",
+              "origin": "flight",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.18051364268285397,
+              "baseline": 0.12523112549661164,
+              "forward": true,
+              "progress": 0.05528251718624233,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "bread",
+              "origin": "meal",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3394008863745057,
+              "baseline": 0.12523112549661164,
+              "forward": true,
+              "progress": 0.21416976087789408,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "seed",
+              "origin": "bread",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1440483741130265,
+              "baseline": 0.08341608793125488,
+              "forward": true,
+              "progress": 0.06063228618177163,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "4cfdce035dc0b853b24702a9a7e64e7f010b33fc707cce0e1fe0d6abad01f669",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-16",
+      "nomination": 856,
+      "triple": [
+        "attic",
+        "pressure",
+        "compass"
+      ],
+      "geometry": [
+        {
+          "word": "force",
+          "destination": 0.3997429074279353,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "push",
+          "destination": 0.5664289293708862,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "stress",
+          "destination": 0.4827992589252972,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "air",
+          "destination": 0.3267484064785151,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "blood",
+          "destination": 0.3479397154897015,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "weight",
+          "destination": 0.3990810668365157,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "room",
+          "landing": "air",
+          "onward": "direction",
+          "actualLanding": "air",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "room",
+              "origin": "attic",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.25819407767812663,
+              "baseline": 0.0493523490113148,
+              "forward": true,
+              "progress": 0.20884172866681183,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "air",
+              "origin": "room",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3267484064785151,
+              "baseline": 0.0493523490113148,
+              "forward": true,
+              "progress": 0.2773960574672003,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "direction",
+              "origin": "air",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.28256071200667066,
+              "baseline": 0.01809691704602301,
+              "forward": true,
+              "progress": 0.26446379496064765,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "roof",
+          "landing": "weight",
+          "onward": "balance",
+          "actualLanding": "weight",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "roof",
+              "origin": "attic",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.15549006087894668,
+              "baseline": 0.0493523490113148,
+              "forward": true,
+              "progress": 0.10613771186763188,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "weight",
+              "origin": "roof",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3990810668365157,
+              "baseline": 0.0493523490113148,
+              "forward": true,
+              "progress": 0.3497287178252009,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "balance",
+              "origin": "weight",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.10260946550442895,
+              "baseline": 0.06374860550567973,
+              "forward": true,
+              "progress": 0.03886085999874922,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "heat",
+          "landing": "stress",
+          "onward": "needle",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "heat",
+              "origin": "attic",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.36727132518080907,
+              "baseline": 0.0493523490113148,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "e79ac49f44bc0c9b2b685d03a16ce2d474dbf0ee4cc5de718ef9ff2df3040708",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-17",
+      "nomination": 871,
+      "triple": [
+        "balance",
+        "rash",
+        "skim"
+      ],
+      "geometry": [
+        {
+          "word": "skin",
+          "destination": 0.36868535138728475,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "red",
+          "destination": 0.15183800041631912,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "itch",
+          "destination": 0.3089809415359923,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "quick",
+          "destination": 0.24254523476338363,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "sudden",
+          "destination": 0.41014268377330154,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "decision",
+          "destination": 0.1523400935961945,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "fall",
+          "landing": "sudden",
+          "onward": "dive",
+          "actualLanding": "sudden",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "fall",
+              "origin": "balance",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.12785644391806272,
+              "baseline": -0.004991856403648853,
+              "forward": true,
+              "progress": 0.13284830032171158,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "sudden",
+              "origin": "fall",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.41014268377330154,
+              "baseline": -0.004991856403648853,
+              "forward": true,
+              "progress": 0.4151345401769504,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "dive",
+              "origin": "sudden",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.06178606184403179,
+              "baseline": -0.026602518104482442,
+              "forward": true,
+              "progress": 0.08838857994851423,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "body",
+          "landing": "skin",
+          "onward": "surface",
+          "actualLanding": "skin",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "body",
+              "origin": "balance",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14965472727590168,
+              "baseline": -0.004991856403648853,
+              "forward": true,
+              "progress": 0.15464658367955053,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "skin",
+              "origin": "body",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.36868535138728475,
+              "baseline": -0.004991856403648853,
+              "forward": true,
+              "progress": 0.3736772077909336,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "surface",
+              "origin": "skin",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2407170851565752,
+              "baseline": 0.10016942923539318,
+              "forward": true,
+              "progress": 0.140547655921182,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "tip",
+          "landing": "itch",
+          "onward": "scratch",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "tip",
+              "origin": "balance",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.052362877468112856,
+              "baseline": -0.004991856403648853,
+              "forward": true,
+              "progress": 0.05735473387176171,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "itch",
+              "origin": "tip",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.3089809415359923,
+              "baseline": -0.004991856403648853,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "81cefde39581744788a95807d668af2414846bddaa4989ff96ddf8004140e27c",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-18",
+      "nomination": 1029,
+      "triple": [
+        "seek",
+        "bottle",
+        "groove"
+      ],
+      "geometry": [
+        {
+          "word": "glass",
+          "destination": 0.5050115585527237,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "water",
+          "destination": 0.3833090033967892,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "drink",
+          "destination": 0.5678976417575541,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "wine",
+          "destination": 0.5303906406384158,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cap",
+          "destination": 0.3140738346919534,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "milk",
+          "destination": 0.3807813604981902,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "find",
+          "landing": "glass",
+          "onward": "edge",
+          "actualLanding": "glass",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "find",
+              "origin": "seek",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.208226973048113,
+              "baseline": -0.031275041375010915,
+              "forward": true,
+              "progress": 0.2395020144231239,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "glass",
+              "origin": "find",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.5050115585527237,
+              "baseline": -0.031275041375010915,
+              "forward": true,
+              "progress": 0.5362865999277346,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "edge",
+              "origin": "glass",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.23315551358246012,
+              "baseline": 0.05987017745064804,
+              "forward": true,
+              "progress": 0.17328533613181207,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "thirst",
+          "landing": "drink",
+          "onward": "beat",
+          "actualLanding": "drink",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "thirst",
+              "origin": "seek",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.11612986898308009,
+              "baseline": -0.031275041375010915,
+              "forward": true,
+              "progress": 0.147404910358091,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "drink",
+              "origin": "thirst",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.5678976417575541,
+              "baseline": -0.031275041375010915,
+              "forward": true,
+              "progress": 0.599172683132565,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "beat",
+              "origin": "drink",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14769789922138443,
+              "baseline": 0.07824954546595109,
+              "forward": true,
+              "progress": 0.06944835375543335,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "store",
+          "landing": "cap",
+          "onward": "lid",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "store",
+              "origin": "seek",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.3021612317770632,
+              "baseline": -0.031275041375010915,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "b34b2e0b90d079bcc762606aeba04906042fe2f9c739b7bb5d8e1256ce07802f",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-19",
+      "nomination": 1043,
+      "triple": [
+        "moss",
+        "ranch",
+        "hedge"
+      ],
+      "geometry": [
+        {
+          "word": "farm",
+          "destination": 0.45872415413214185,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cattle",
+          "destination": 0.4205791713484359,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "horse",
+          "destination": 0.3198484271779307,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "land",
+          "destination": 0.3174245778425302,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cow",
+          "destination": 0.2870143259551696,
+          "destinationWord": "cows",
+          "placement": "inside"
+        },
+        {
+          "word": "country",
+          "destination": 0.18793254064826215,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "grass",
+          "landing": "land",
+          "onward": "garden",
+          "actualLanding": "land",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "grass",
+              "origin": "moss",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1892323036590824,
+              "baseline": 0.07161805938085308,
+              "forward": true,
+              "progress": 0.11761424427822931,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "land",
+              "origin": "grass",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3174245778425302,
+              "baseline": 0.07161805938085308,
+              "forward": true,
+              "progress": 0.24580651846167711,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "garden",
+              "origin": "land",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1294314263304841,
+              "baseline": 0.07751703012399958,
+              "forward": true,
+              "progress": 0.051914396206484525,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "green",
+          "landing": "farm",
+          "onward": "field",
+          "actualLanding": "farm",
+          "reached": true,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "green",
+              "origin": "moss",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.13339133949364168,
+              "baseline": 0.07161805938085308,
+              "forward": true,
+              "progress": 0.0617732801127886,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "farm",
+              "origin": "green",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.45872415413214185,
+              "baseline": 0.07161805938085308,
+              "forward": true,
+              "progress": 0.38710609475128877,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "field",
+              "origin": "farm",
+              "success": false,
+              "outcome": "water",
+              "destination": 0.05642246119077754,
+              "baseline": 0.13744283949290548,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "plant",
+          "landing": "cattle",
+          "onward": "pasture",
+          "actualLanding": "cattle",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "plant",
+              "origin": "moss",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14317122985266906,
+              "baseline": 0.07161805938085308,
+              "forward": true,
+              "progress": 0.07155317047181597,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "cattle",
+              "origin": "plant",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.4205791713484359,
+              "baseline": 0.07161805938085308,
+              "forward": true,
+              "progress": 0.34896111196758284,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "pasture",
+              "origin": "cattle",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.08263586549037427,
+              "baseline": 0.06180002671408147,
+              "forward": true,
+              "progress": 0.020835838776292803,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "09a3e991ad4eb00d73632c3b38e0af68481e04f12698ced46888c531a93167c6",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-20",
+      "nomination": 1270,
+      "triple": [
+        "ponder",
+        "blade",
+        "caravan"
+      ],
+      "geometry": [
+        {
+          "word": "knife",
+          "destination": 0.5478974243742414,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "sharp",
+          "destination": 0.29600656120146596,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cut",
+          "destination": 0.2712240554392338,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "sword",
+          "destination": 0.48962567045418837,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "grass",
+          "destination": 0.27702009672066197,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "razor",
+          "destination": 0.5050852609947469,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "think",
+          "landing": "sharp",
+          "onward": "knife",
+          "actualLanding": "sharp",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "think",
+              "origin": "ponder",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.05216648768509913,
+              "baseline": -0.09756700133584673,
+              "forward": true,
+              "progress": 0.14973348902094585,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "sharp",
+              "origin": "think",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.29600656120146596,
+              "baseline": -0.09756700133584673,
+              "forward": true,
+              "progress": 0.3935735625373127,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "knife",
+              "origin": "sharp",
+              "success": true,
+              "outcome": "landed",
+              "destination": -0.02198608809248981,
+              "baseline": -0.11922768959473729,
+              "forward": true,
+              "progress": 0.09724160150224748,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "mind",
+          "landing": "sword",
+          "onward": "horse",
+          "actualLanding": "sword",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "mind",
+              "origin": "ponder",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.11483580763524515,
+              "baseline": -0.09756700133584673,
+              "forward": true,
+              "progress": 0.21240280897109187,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "sword",
+              "origin": "mind",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.48962567045418837,
+              "baseline": -0.09756700133584673,
+              "forward": true,
+              "progress": 0.5871926717900351,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "horse",
+              "origin": "sword",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.1764111707225311,
+              "baseline": 0.03610693113114394,
+              "forward": true,
+              "progress": 0.14030423959138716,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "point",
+          "landing": "knife",
+          "onward": "camp",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "point",
+              "origin": "ponder",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.17221778007115063,
+              "baseline": -0.09756700133584673,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "4061599f0e77d20c0bdb8596b191bed675b4e0343d5e4a54ad0c4442dc047a17",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-21",
+      "nomination": 1291,
+      "triple": [
+        "drum",
+        "lie",
+        "light"
+      ],
+      "geometry": [
+        {
+          "word": "false",
+          "destination": 0.305108640659455,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "untrue",
+          "destination": 0.20932021638964216,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "rest",
+          "destination": 0.34664760253690474,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "bed",
+          "destination": 0.2925333652822246,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "tell",
+          "destination": 0.4207045569419279,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "recline",
+          "destination": 0.07965065654025238,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "beat",
+          "landing": "tell",
+          "onward": "story",
+          "actualLanding": "tell",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "beat",
+              "origin": "drum",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.11819922271342875,
+              "baseline": 0.09006422437232686,
+              "forward": true,
+              "progress": 0.02813499834110189,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "tell",
+              "origin": "beat",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.4207045569419279,
+              "baseline": 0.09006422437232686,
+              "forward": true,
+              "progress": 0.330640332569601,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "story",
+              "origin": "tell",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.19661541567802487,
+              "baseline": 0.1822531108809926,
+              "forward": true,
+              "progress": 0.014362304797032266,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "skin",
+          "landing": "bed",
+          "onward": "shade",
+          "actualLanding": "bed",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "skin",
+              "origin": "drum",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.13040639806240506,
+              "baseline": 0.09006422437232686,
+              "forward": true,
+              "progress": 0.0403421736900782,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "bed",
+              "origin": "skin",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.2925333652822246,
+              "baseline": 0.09006422437232686,
+              "forward": true,
+              "progress": 0.20246914090989776,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "shade",
+              "origin": "bed",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3913143572096942,
+              "baseline": 0.22609269303507062,
+              "forward": true,
+              "progress": 0.16522166417462358,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "sound",
+          "landing": "false",
+          "onward": "true",
+          "actualLanding": "false",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "sound",
+              "origin": "drum",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.12508334433186974,
+              "baseline": 0.09006422437232686,
+              "forward": true,
+              "progress": 0.03501911995954288,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "false",
+              "origin": "sound",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.305108640659455,
+              "baseline": 0.09006422437232686,
+              "forward": true,
+              "progress": 0.21504441628712812,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "true",
+              "origin": "false",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.29393386416086287,
+              "baseline": 0.1663259161505266,
+              "forward": true,
+              "progress": 0.12760794801033626,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "2c2defe9768f4050802c830f5d8f33265c12fd42cb1496cce72c21cf9c80fc65",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    },
+    {
+      "id": "daily-2032-05-22",
+      "nomination": 1451,
+      "triple": [
+        "timber",
+        "direction",
+        "hatch"
+      ],
+      "geometry": [
+        {
+          "word": "way",
+          "destination": 0.47428464060430997,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "north",
+          "destination": 0.30706816265137604,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "south",
+          "destination": 0.2495284225906289,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "east",
+          "destination": 0.31876431064938515,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "west",
+          "destination": 0.28554135479498655,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "point",
+          "destination": 0.3947624856909897,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "context": [
+        {
+          "setup": "tree",
+          "landing": "point",
+          "onward": "top",
+          "actualLanding": "point",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "tree",
+              "origin": "timber",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.07837018322607037,
+              "baseline": -0.008951490090112202,
+              "forward": true,
+              "progress": 0.08732167331618257,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "point",
+              "origin": "tree",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3947624856909897,
+              "baseline": -0.008951490090112202,
+              "forward": true,
+              "progress": 0.4037139757811019,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "top",
+              "origin": "point",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.17672838564749327,
+              "baseline": 0.07163416931325628,
+              "forward": true,
+              "progress": 0.10509421633423699,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "wood",
+          "landing": "way",
+          "onward": "door",
+          "actualLanding": "way",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "wood",
+              "origin": "timber",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.10340051031744224,
+              "baseline": -0.008951490090112202,
+              "forward": true,
+              "progress": 0.11235200040755444,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "way",
+              "origin": "wood",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.47428464060430997,
+              "baseline": -0.008951490090112202,
+              "forward": true,
+              "progress": 0.4832361306944222,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "door",
+              "origin": "way",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.33789634877757635,
+              "baseline": 0.09205110748007428,
+              "forward": true,
+              "progress": 0.24584524129750207,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "forest",
+          "landing": "north",
+          "onward": "bird",
+          "actualLanding": "north",
+          "reached": true,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "forest",
+              "origin": "timber",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.08285919564514188,
+              "baseline": -0.008951490090112202,
+              "forward": true,
+              "progress": 0.09181068573525408,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "north",
+              "origin": "forest",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.30706816265137604,
+              "baseline": -0.008951490090112202,
+              "forward": true,
+              "progress": 0.31601965274148824,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "bird",
+              "origin": "north",
+              "success": true,
+              "outcome": "recovery",
+              "destination": 0.07638841359585058,
+              "baseline": 0.07793765977567091,
+              "forward": false,
+              "progress": -0.0015492461798203294,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "authoringBindingHash": "fe0e0ff64a9927e18403f42ee1b6cc3548e5ca00951840626712a259a2436b3b",
+      "contextBinding": {
+        "context.mjs": "f47ddca54af8ac9d01a7d70789045c9ef281c35b980faa4b662cabfd9e324b7b",
+        "standalone-guess-source.json": "a95e0eac5ba364a75c2bfeb088ddae51606eb29c8ebf801da6dc46dfbfe1f624",
+        "standalone-readings.md": "0a1d35a98f697d5abc9f0fe252a7d11608d2ff2b85441fd7958ff3ba34439b88",
+        "context-plans-1.txt": "a96c17be197a62fb979e97eeba9ac330d6766184a04b487352a5dc5b82afc8a9",
+        "context-plans-2.txt": "d9fb18c448d52e7b545a1e3167b92785c9c26acff3fd7f49bcf2c33a955bce99",
+        "context-plans-3.txt": "f34afd98ae4b9f54dc86db2b8519491282b6a5075450ac9924039d6dc5df3f62"
+      }
+    }
+  ]
+}

@@ -44,6 +44,7 @@
     "bag",
     "bail",
     "balance",
+    "ballast",
     "bank",
     "bar",
     "barber",
@@ -140,7 +141,7 @@
     "character",
     "charge",
     "charm",
-    "chart",
+    "charter",
     "chase",
     "cheat",
     "check",
@@ -158,7 +159,6 @@
     "circuit",
     "claim",
     "clap",
-    "clasp",
     "class",
     "clay",
     "clear",
@@ -214,10 +214,10 @@
     "crash",
     "crawl",
     "cream",
-    "crease",
     "creek",
     "creep",
     "cricket",
+    "crook",
     "crop",
     "cross",
     "crowd",
@@ -247,6 +247,7 @@
     "decay",
     "deck",
     "declare",
+    "default",
     "defend",
     "degree",
     "delay",
@@ -262,7 +263,6 @@
     "detach",
     "dial",
     "digest",
-    "dimple",
     "dip",
     "direction",
     "dirt",
@@ -279,6 +279,7 @@
     "double",
     "draft",
     "drag",
+    "drape",
     "draught",
     "draw",
     "drawer",
@@ -300,7 +301,6 @@
     "edge",
     "elbow",
     "element",
-    "ember",
     "embrace",
     "empty",
     "end",
@@ -345,6 +345,7 @@
     "fine",
     "fire",
     "flag",
+    "flank",
     "flash",
     "flat",
     "fleece",
@@ -376,6 +377,7 @@
     "frame",
     "free",
     "fresh",
+    "fret",
     "front",
     "frost",
     "fuel",
@@ -389,6 +391,7 @@
     "gather",
     "gauge",
     "gaze",
+    "gear",
     "ghost",
     "gift",
     "glass",
@@ -414,6 +417,7 @@
     "grip",
     "groove",
     "ground",
+    "grounds",
     "group",
     "growth",
     "guard",
@@ -442,6 +446,7 @@
     "hero",
     "hesitate",
     "hide",
+    "hike",
     "hill",
     "hinge",
     "hit",
@@ -534,6 +539,7 @@
     "marble",
     "march",
     "margin",
+    "marker",
     "market",
     "mask",
     "mass",
@@ -545,6 +551,7 @@
     "measure",
     "memory",
     "mend",
+    "mesh",
     "mess",
     "metal",
     "middle",
@@ -571,7 +578,6 @@
     "neck",
     "nest",
     "net",
-    "nick",
     "night",
     "noise",
     "notch",
@@ -614,7 +620,6 @@
     "peace",
     "pearl",
     "peel",
-    "peg",
     "pen",
     "pencil",
     "perch",
@@ -650,11 +655,9 @@
     "point",
     "poison",
     "poke",
-    "polish",
     "ponder",
     "pool",
     "porch",
-    "pore",
     "port",
     "post",
     "pot",
@@ -690,6 +693,7 @@
     "quarry",
     "question",
     "race",
+    "radar",
     "radio",
     "rage",
     "rain",
@@ -770,7 +774,6 @@
     "scatter",
     "scene",
     "school",
-    "scramble",
     "scrape",
     "screen",
     "scrub",
@@ -840,6 +843,7 @@
     "soak",
     "soar",
     "sock",
+    "soda",
     "soft",
     "sole",
     "song",
@@ -878,6 +882,7 @@
     "stake",
     "stall",
     "stamp",
+    "stance",
     "stand",
     "standard",
     "staple",
@@ -1002,10 +1007,10 @@
     "turn",
     "twine",
     "twist",
-    "umbrella",
     "undo",
     "uniform",
     "urge",
+    "vacuum",
     "valley",
     "value",
     "valve",
@@ -1099,19 +1104,23 @@
     "canyon",
     "cellar",
     "chapel",
+    "chart",
     "chatter",
     "chuckle",
+    "clasp",
     "clatter",
     "clove",
     "cobweb",
     "cough",
     "courtyard",
+    "crease",
     "cringe",
     "crouch",
     "cubby",
     "custard",
     "dairy",
     "dangle",
+    "dimple",
     "diner",
     "doorway",
     "doze",
@@ -1119,6 +1128,7 @@
     "droop",
     "dune",
     "eager",
+    "ember",
     "faucet",
     "fidget",
     "flannel",
@@ -1169,6 +1179,7 @@
     "murmur",
     "nestle",
     "nibble",
+    "nick",
     "nursery",
     "oasis",
     "orchard",
@@ -1176,10 +1187,13 @@
     "patio",
     "pebble",
     "peep",
+    "peg",
     "picket",
     "pier",
     "plait",
     "pleat",
+    "polish",
+    "pore",
     "porridge",
     "pouch",
     "prairie",
@@ -1197,6 +1211,7 @@
     "scold",
     "scorch",
     "scowl",
+    "scramble",
     "scream",
     "shack",
     "shingle",
@@ -1246,6 +1261,7 @@
     "trowel",
     "tuft",
     "twitch",
+    "umbrella",
     "urn",
     "utter",
     "vacant",
@@ -1851,6 +1867,28 @@
         "group": "concentrated-place",
         "basis": "Current ordinary ideas concentrate on one place and its contents or immediate setting; retain in reserve while broadening the active mix."
       }
+    },
+    "ballast": {
+      "ideas": [
+        "weight",
+        "ship",
+        "balance",
+        "gravel",
+        "load",
+        "stability"
+      ],
+      "synonyms": [
+        "counterweight",
+        "weight"
+      ],
+      "status": "active",
+      "origin": "dogleg-pool-review-2026-12-19",
+      "ordinaryContexts": [
+        "weight and stability",
+        "ships",
+        "gravel and rail beds",
+        "loads"
+      ]
     },
     "bandage": {
       "ideas": [
@@ -3739,8 +3777,34 @@
         "graph",
         "map"
       ],
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "GRAPH, TABLE, MAP, PLOT and DATA were outside. Only MUSIC from the fresh guesses landed, leaving the chart-of-data and map readings with little to aim at.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
+    },
+    "charter": {
+      "ideas": [
+        "document",
+        "constitution",
+        "rights",
+        "hire",
+        "flight",
+        "school"
+      ],
+      "synonyms": [
+        "constitution",
+        "hire"
+      ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "fresh-dogleg-shortlist-2026-12-19",
+      "ordinaryContexts": [
+        "written rights and governing documents",
+        "hiring transport",
+        "schools"
+      ]
     },
     "chase": {
       "ideas": [
@@ -4073,8 +4137,13 @@
         "grip",
         "fastener"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "FASTEN, BUCKLE, GRIP, HOLD, HOOK and CLIP stayed outside. NECKLACE was close and the other leading associations were farther away.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
     },
     "class": {
       "ideas": [
@@ -5073,8 +5142,13 @@
         "fold",
         "wrinkle"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "FOLD, WRINKLE, LINE, IRON, PAPER and CRICKET all stayed outside, along with the ten strongest recorded links.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
     },
     "creek": {
       "ideas": [
@@ -5147,6 +5221,26 @@
         "group": "clustered-expression",
         "basis": "Current ordinary associations cluster around one bodily, emotional or expressive action; rest during this breadth repair."
       }
+    },
+    "crook": {
+      "ideas": [
+        "criminal",
+        "thief",
+        "bend",
+        "hook",
+        "arm",
+        "staff"
+      ],
+      "synonyms": [
+        "thief",
+        "hook"
+      ],
+      "status": "active",
+      "origin": "dogleg-pool-review-2026-12-19",
+      "ordinaryContexts": [
+        "a thief",
+        "a hook or hook-shaped object"
+      ]
     },
     "crop": {
       "ideas": [
@@ -5726,6 +5820,25 @@
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
     },
+    "default": {
+      "ideas": [
+        "setting",
+        "standard",
+        "automatic",
+        "payment",
+        "debt",
+        "failure"
+      ],
+      "synonyms": [
+        "preset"
+      ],
+      "status": "active",
+      "origin": "fresh-dogleg-shortlist-2026-12-19",
+      "ordinaryContexts": [
+        "standard settings",
+        "failure to pay a debt"
+      ]
+    },
     "defend": {
       "ideas": [
         "protect",
@@ -5981,8 +6094,13 @@
         "dent",
         "hollow"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "INDENTATION landed. CHEEK, SMILE, DENT, SKIN and BUMP stayed outside, leaving the ordinary facial reading difficult to aim at.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
     },
     "diner": {
       "ideas": [
@@ -6300,6 +6418,26 @@
       ],
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
+    },
+    "drape": {
+      "ideas": [
+        "curtain",
+        "cloth",
+        "hang",
+        "cover",
+        "fold",
+        "dress"
+      ],
+      "synonyms": [
+        "hang",
+        "cover"
+      ],
+      "status": "active",
+      "origin": "dogleg-pool-review-2026-12-19",
+      "ordinaryContexts": [
+        "curtains and home furnishings",
+        "cloth and clothing"
+      ]
     },
     "draught": {
       "ideas": [
@@ -6737,8 +6875,13 @@
         "cinder",
         "coal"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "COAL, ASH, FIRE, SPARK, GLOW and WOOD stayed outside, including in the nearby check.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
     },
     "embrace": {
       "ideas": [
@@ -7482,6 +7625,27 @@
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
     },
+    "flank": {
+      "ideas": [
+        "side",
+        "guard",
+        "army",
+        "attack",
+        "steak",
+        "hip"
+      ],
+      "synonyms": [
+        "side",
+        "edge"
+      ],
+      "status": "active",
+      "origin": "dogleg-pool-review-2026-12-19",
+      "ordinaryContexts": [
+        "the side of a body or object",
+        "military movement",
+        "a cut of meat"
+      ]
+    },
     "flannel": {
       "ideas": [
         "cloth",
@@ -8095,6 +8259,26 @@
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
     },
+    "fret": {
+      "ideas": [
+        "worry",
+        "guitar",
+        "strings",
+        "neck",
+        "anxious",
+        "fuss"
+      ],
+      "synonyms": [
+        "worry",
+        "fuss"
+      ],
+      "status": "active",
+      "origin": "dogleg-pool-review-2026-12-19",
+      "ordinaryContexts": [
+        "worry",
+        "guitar strings and playing"
+      ]
+    },
     "front": {
       "ideas": [
         "back",
@@ -8383,6 +8567,27 @@
       ],
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
+    },
+    "gear": {
+      "ideas": [
+        "wheel",
+        "cog",
+        "shift",
+        "engine",
+        "equipment",
+        "clothes"
+      ],
+      "synonyms": [
+        "equipment",
+        "kit"
+      ],
+      "status": "active",
+      "origin": "fresh-dogleg-shortlist-2026-12-19",
+      "ordinaryContexts": [
+        "machinery",
+        "changing gears",
+        "equipment and clothes"
+      ]
     },
     "gentle": {
       "ideas": [
@@ -8912,6 +9117,27 @@
       ],
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
+    },
+    "grounds": {
+      "ideas": [
+        "garden",
+        "land",
+        "coffee",
+        "reason",
+        "basis",
+        "property"
+      ],
+      "synonyms": [
+        "basis",
+        "land"
+      ],
+      "status": "active",
+      "origin": "fresh-dogleg-shortlist-2026-12-19",
+      "ordinaryContexts": [
+        "gardens and property",
+        "reasons or evidence",
+        "coffee grounds"
+      ]
     },
     "group": {
       "ideas": [
@@ -9466,6 +9692,26 @@
       ],
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
+    },
+    "hike": {
+      "ideas": [
+        "walk",
+        "trail",
+        "mountain",
+        "trek",
+        "increase",
+        "price"
+      ],
+      "synonyms": [
+        "trek",
+        "increase"
+      ],
+      "status": "active",
+      "origin": "fresh-dogleg-shortlist-2026-12-19",
+      "ordinaryContexts": [
+        "walking and trails",
+        "a rise in prices"
+      ]
     },
     "hill": {
       "ideas": [
@@ -11363,6 +11609,27 @@
       "origin": "top450-pool-refresh-2026-12-18",
       "review": "Pages, money, boundaries and measurement."
     },
+    "marker": {
+      "ideas": [
+        "pen",
+        "ink",
+        "sign",
+        "milestone",
+        "indicator",
+        "grave"
+      ],
+      "synonyms": [
+        "indicator",
+        "pen"
+      ],
+      "status": "active",
+      "origin": "fresh-dogleg-shortlist-2026-12-19",
+      "ordinaryContexts": [
+        "writing",
+        "signs and graves",
+        "milestones"
+      ]
+    },
     "market": {
       "ideas": [
         "shop",
@@ -11579,6 +11846,27 @@
       ],
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
+    },
+    "mesh": {
+      "ideas": [
+        "net",
+        "wire",
+        "screen",
+        "weave",
+        "fit",
+        "interlock"
+      ],
+      "synonyms": [
+        "netting",
+        "interlock"
+      ],
+      "status": "active",
+      "origin": "dogleg-pool-review-2026-12-19",
+      "ordinaryContexts": [
+        "wire and screens",
+        "weaving and fabric",
+        "fitting together"
+      ]
     },
     "mess": {
       "ideas": [
@@ -12111,8 +12399,13 @@
         "cut",
         "notch"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "CUT, SCRATCH, NOTCH, STEAL, PRISON and DENT all stayed outside, so the ordinary cut, theft and prison readings yielded no close guesses.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
     },
     "night": {
       "ideas": [
@@ -12950,8 +13243,13 @@
         "pin",
         "hook"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "CURRENCY landed, while PIN, CLIP, HOOK, STAKE and FIX stayed outside. The obvious physical reading had little to aim at.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
     },
     "pen": {
       "ideas": [
@@ -13616,8 +13914,13 @@
         "shine",
         "buff"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "SHINE, BUFF, WAX, SMOOTH and REFINE were outside, as were all ten leading recorded associations.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
     },
     "ponder": {
       "ideas": [
@@ -13681,12 +13984,17 @@
         "opening",
         "study"
       ],
-      "status": "active",
+      "status": "reserve",
       "origin": "flow-pool-repair-2026-12-17",
       "ordinaryContexts": [
         "small openings",
         "close examination or reading"
-      ]
+      ],
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "SKIN, SWEAT, HOLE, OPENING, READ and STUDY all stayed outside, across the physical and reading senses.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
     },
     "porridge": {
       "ideas": [
@@ -14393,6 +14701,26 @@
         "a dishonest business"
       ],
       "exclusion": "Andrew asked to retire RACKET from the authoring pool in the play note for hole 700 on 19 December 2026."
+    },
+    "radar": {
+      "ideas": [
+        "signal",
+        "screen",
+        "aircraft",
+        "weather",
+        "detect",
+        "tracking"
+      ],
+      "synonyms": [
+        "detector"
+      ],
+      "status": "active",
+      "origin": "fresh-dogleg-shortlist-2026-12-19",
+      "ordinaryContexts": [
+        "aircraft tracking",
+        "weather monitoring",
+        "detecting or noticing"
+      ]
     },
     "radio": {
       "ideas": [
@@ -15947,14 +16275,19 @@
         "clamber",
         "jumble"
       ],
-      "status": "active",
+      "status": "reserve",
       "origin": "play-review-pool-refresh-2026-12-19",
       "ordinaryContexts": [
         "cooking eggs",
         "hurried movement",
         "climbing",
         "mixing up a signal or an order"
-      ]
+      ],
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "RUSH and HURRY landed. EGGS, CLIMB, JUMBLE, MIX and SIGNAL stayed outside, concentrating the accessible choices in hurrying.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
     },
     "scrape": {
       "ideas": [
@@ -17458,6 +17791,26 @@
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
     },
+    "soda": {
+      "ideas": [
+        "drink",
+        "fizzy",
+        "cola",
+        "pop",
+        "baking",
+        "bicarbonate"
+      ],
+      "synonyms": [
+        "pop",
+        "cola"
+      ],
+      "status": "active",
+      "origin": "fresh-dogleg-shortlist-2026-12-19",
+      "ordinaryContexts": [
+        "fizzy drinks",
+        "baking soda"
+      ]
+    },
     "soft": {
       "ideas": [
         "hard",
@@ -18187,6 +18540,26 @@
       ],
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
+    },
+    "stance": {
+      "ideas": [
+        "position",
+        "stand",
+        "posture",
+        "opinion",
+        "view",
+        "attitude"
+      ],
+      "synonyms": [
+        "posture",
+        "position"
+      ],
+      "status": "active",
+      "origin": "fresh-dogleg-shortlist-2026-12-19",
+      "ordinaryContexts": [
+        "standing and posture",
+        "opinions and attitudes"
+      ]
     },
     "stand": {
       "ideas": [
@@ -20705,8 +21078,13 @@
         "parasol",
         "cover"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "standalone-dogleg",
+        "basis": "PROTECTION landed, and COVER and CANOPY came close. RAIN, SHADE and SHELTER stayed outside the live zone, and the play report identified difficulty aiming at the ordinary weather reading.",
+        "evidence": "reports/dogleg-pool-review-2026-12-19/review-results.json"
+      }
     },
     "undo": {
       "ideas": [
@@ -20815,6 +21193,27 @@
         "group": "narrow-state-or-description",
         "basis": "Current ideas mostly restate a feeling, disposition or narrow descriptive property; rest rather than treating synonym count as exploratory breadth."
       }
+    },
+    "vacuum": {
+      "ideas": [
+        "cleaner",
+        "dust",
+        "suction",
+        "space",
+        "empty",
+        "pressure"
+      ],
+      "synonyms": [
+        "void",
+        "cleaner"
+      ],
+      "status": "active",
+      "origin": "fresh-dogleg-shortlist-2026-12-19",
+      "ordinaryContexts": [
+        "cleaning",
+        "empty space",
+        "suction and pressure"
+      ]
     },
     "valley": {
       "ideas": [

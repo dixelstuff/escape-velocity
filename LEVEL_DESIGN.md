@@ -8,7 +8,7 @@ Read this file from disk before each batch. It is the complete editorial generat
 
 Aim for **easy to start, interesting to explore, challenging to perfect**, in this order:
 
-1. **Natural forward exploration.** Looking at the tee and dogleg together should suggest several natural words that generally advance towards the dogleg, including useful small setup shots. If many ordinary first-thought choices lead backwards, treat that as a strong warning. Reject clear cases where the player is left trying loosely related words merely to find a hit, despite a passing opening count. The dogleg should remain meaningful to the player's thinking from the start; it need not be obvious or directly reachable.
+1. **Natural forward exploration.** Looking at the tee and dogleg together should suggest several natural words that generally advance towards the dogleg, including useful small setup shots. A well-chosen opening should give the player a credible way to make the turn in two strokes or fewer. If many ordinary first-thought choices lead backwards, treat that as a strong warning. Reject clear cases where the player is left trying loosely related words merely to find a hit, despite a passing opening count.
 2. **Worthwhile discovery.** Reward finding connections between the visible words. Clever contextual one-shot arrivals are welcome. Finding a direct arrival should take a little satisfying thought, and the actual landing should leave something worthwhile to explore. Useful setups, related endpoints and quick finishes can all make good holes.
 3. **Familiar words with usable breadth.** Keep a broad natural mix of everyday vocabulary, gently favouring words with a little character and varied, readily available associations across everyday contexts. Multiple meanings, different uses and familiar figurative connections can all support exploration. Favour breadth at the tee and dogleg, where the player needs several useful ways to get started and change direction. A narrower flag can work when the earlier choices give the player room to line it up. Treat it as a warning when ordinary approaches repeatedly miss or offer little useful progress, or the practical possibilities collapse into one narrow association family. Several nearby synonyms or associations within one context do not establish breadth. Ambiguity remains an opportunity, not a requirement.
 4. **Gentle freshness.** Refresh the shared pool with less-used familiar words across ordinary activities, places, objects, actions and qualities, judging their usable breadth before nomination. Retain flexible familiar words and keep previous-use weighting gentle. Give overfamiliar words and recurring bridge patterns a rest where comparably broad alternatives exist. Preserve natural forward openings and avoid obscurity or narrow association families. Use recent and whole-archive endpoint counts, across all three slots and including withdrawn holes, to notice stale repetitions. Opening quality and exploratory breadth take priority over unused-word counts. Keep a broad spread within the proposed batch, without fixed reuse limits or novelty quotas.
@@ -16,6 +16,8 @@ Aim for **easy to start, interesting to explore, challenging to perfect**, in th
 ## Nominate lightly
 
 Start from the current shared bank in `authoring/word-pool.json`, reviewing additions at word level before nomination; preserve prior batch snapshots. Its reserve is a revisitable nomination rest, not a gameplay word ban. Refresh canonical archive-use counts and apply the bank's recorded gentle sampling weights. Randomly combine the pool into tee–dogleg–flag triples using a recorded seed. Use the same broad pool across slots, without grammatical templates or required word types. Let language supply connections; do not plan transitions, dogleg landings, meaning switches or intended solutions.
+
+When refreshing the bank, consider every active word as a standalone dogleg. Screen the word's ordinary associations against the live zone and review weak cases with fresh guesses made with the other endpoints hidden. Give a word a rest when familiar guesses in its ordinary readings consistently have little inside or close by. Use the same evidence to review additions, including familiar words with no prior archive use.
 
 Apply the checks once and keep combinations that pass both mechanical and editorial review. Reject a failing whole triple and take the next in the original nomination order. Do not tune its slots or move the dogleg towards the tee's category to improve counts. If more candidates are needed, broaden the pool with familiar words and record the addition.
 
@@ -30,13 +32,23 @@ Otherwise, let the hole through. Player feedback decides which holes merit keepi
 
 ## Mandatory authoring checks
 
-These checks retain their existing force. Mechanical eligibility is separate from editorial quality. Use the authoritative standard engine and exact current released rule/data settings referenced by AGENTS.md; never grant new permission from unreleased research grades. The current release uses `frequency-phrases-v10` contact, `graded-recognised-arrival-v8` and the separately scoped `setup-earned-entry-v6`. Keep historical readers, rule versions, activation boundaries and retained thresholds unchanged.
+These checks retain their existing force. Mechanical eligibility is separate from editorial quality. Run them with the published standard engine, model and rules, including current contact, arrival, breadth and setup-earned entry. Use the release bindings to identify the applicable rule versions. Keep saved rule versions, activation boundaries and retained thresholds unchanged.
+
+### Dogleg-first and in context
+
+Show the dogleg on its own. Before looking at model results or human associations, write six familiar words a player could imagine getting close to it or landing inside. Include ordinary ideas tied to different uses where they come naturally. Freeze those guesses and their intended readings. Under the live rules, record where each word would land assuming contact succeeds. A close guess gives the player a direction to explore. An in-zone guess gives them a word they can aim to reach, even if it would take a setup from the tee. If familiar first thoughts give the player little to aim at, treat the dogleg as restricted. A large zone concentrated in a less natural reading can still play tightly.
+
+Human association data can flag a second look. If no more than two of the ten strongest recorded links land inside, examine the ordinary guesses and which readings the zone supports. Thin association data leaves that check inconclusive. Use the same editorial judgment on natural choices and breadth in either case, without a numerical pass mark for the six guesses.
+
+Reveal the tee and flag. Before testing contact, fix up to three plausible branches. For a two-shot branch, choose one purposeful setup followed by a natural word that lands inside the zone, or choose a setup that gets close enough to play the named dogleg on shot two. Verify both shots with the live engine. A contextual direct arrival already found by the opening checks also counts. Reject the hole if these probes give the player no credible way to make the turn within two strokes.
+
+From each actual landing, try one natural onward word chosen before the probes. Reuse results from the other fixed checks. Look for several reachable landings with meaningfully different ways to advance toward the flag. Small forward shots count. Reject a hole when ordinary exploration collapses into one narrow family or the alternatives depend on an unlikely reading. Keep the independent synonym screen and the judgment about how much thought a direct arrival takes. Stop at the stated probes.
 
 ### Fixed opening evidence
 
 Nominate six familiar tee associations **independently of the dogleg** and check each once. Keep the six fixed; do not substitute pair-guided guesses to improve their count. Fewer than three legal forward moves is grounds to replace the candidate. Record successes, misses and direction as well as the count. Evaluate whether the successful moves are useful setups and whether the visible pair invites natural forward thinking; a passing count does not waive editorial rejection.
 
-The paired opening judgment is editorial and does not authorise a new probe sweep or solution search. The bounded checks below and exhaustive certification are the only permitted additional probing; reuse duplicate shots.
+Keep the paired opening judgment within the stated probes and exhaustive certification. Reuse duplicate shots.
 
 ### Mandatory hybrid arrival gate — no editorial exceptions
 
@@ -52,11 +64,11 @@ Choose up to three familiar, first-thought synonyms or near-synonyms of the dogl
 
 ### Bounded literal-dogleg follow-up
 
-For each distinct legal direct arrival found by the six fixed tee ideas or either fixed watch list below, replay that arrival under the assigned certified threshold and current live rules, then submit the literal dogleg word once. Reject the whole triple if that legal shot completes the hole, including its automatic finishing stroke. Record the results and reuse duplicate arrivals. Apart from the bounded colour follow-ups below, this is the only additional continuation probe; do not expand it into a search for finishing words.
+For each distinct legal direct arrival found by the six fixed tee ideas or either fixed watch list below, replay that arrival under the assigned certified threshold and current live rules, then submit the literal dogleg word once. Reject the whole triple if that legal shot completes the hole, including its automatic finishing stroke. Record the results and reuse duplicate arrivals. Keep continuation checks within this probe, the bounded colour follow-ups and the dogleg context check.
 
 ### Direct-arrival watch list
 
-Check LIGHT, MONEY, LOVE, RIGHT, LEFT and common size, extent and feeling words LONG, SHORT, HIGH, LOW, BIG, LARGE, SMALL, GOOD, BAD, HAPPY and SAD once each from the tee, reusing any result from the six independent opening probes. Minimise routine one-shot dogleg access through these words. If one reaches the dogleg directly from the tee, retain the candidate only when the second leg still offers a meaningful challenge from that actual word; reject an obvious or soft general finish. A watched word reached after a useful setup is not itself a concern. An accessible second leg can be satisfying when reaching its actual landing required a worthwhile discovery. Judge the onward connection editorially, with only the bounded literal-dogleg and colour follow-ups and no route searches. Record a brief actual-landing judgment when retaining such an arrival; passing the numerical gate is not a reason to accept it. These are watched bridges, not input bans; replace weak triples rather than tuning their endpoints.
+Check LIGHT, MONEY, LOVE, RIGHT, LEFT and common size, extent and feeling words LONG, SHORT, HIGH, LOW, BIG, LARGE, SMALL, GOOD, BAD, HAPPY and SAD once each from the tee, reusing any result from the six independent opening probes. Minimise routine one-shot dogleg access through these words. If one reaches the dogleg directly from the tee, retain the candidate only when the second leg still offers a meaningful challenge from that actual word; reject an obvious or soft general finish. A watched word reached after a useful setup is not itself a concern. An accessible second leg can be satisfying when reaching its actual landing required a worthwhile discovery. Judge the onward connection editorially within the stated probes. Record a brief actual-landing judgment when retaining such an arrival; passing the numerical gate is not a reason to accept it. These are watched bridges, not input bans; replace weak triples rather than tuning their endpoints.
 
 ### Basic-colour patterns
 
@@ -72,7 +84,7 @@ The released setup-earned-entry exception and its direct-access proof, penalty-w
 
 ## Record and verify
 
-Use `scripts/authoring-checks.mjs`. Record this file's hash, pool, recent/whole-archive endpoint counts, seed, original candidate order and rejection reasons, plus the bound receipts: both full-game endpoint screens, exhaustive certificate, six fixed tee probes, fixed dogleg synonyms, watch words, bounded follow-ups and colour evidence. Record the forward-opening editorial judgment and actual-landing judgments where required above.
+Use `scripts/authoring-checks.mjs`. Record this file's hash, pool, recent/whole-archive endpoint counts, seed, original candidate order and rejection reasons, plus the bound receipts: both full-game endpoint screens, exhaustive certificate, six fixed tee probes, fixed dogleg synonyms, watch words, bounded follow-ups and colour evidence. Record the frozen dogleg-only guesses and placement results, the fixed context probes and actual landings, and the judgment about the visible reading and onward choices.
 
 Before generation, independently verify:
 

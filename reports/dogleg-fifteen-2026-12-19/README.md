@@ -1,0 +1,11 @@
+# Fifteen-hole dogleg-first playtest — 19 December 2026
+
+Append only: #749–763, permanent IDs daily-2032-05-08 through daily-2032-05-22. All prior 748 active positions and all prior 2,027 permanent definitions and saved thresholds remain exact. The prior unreviewed playtests remain available. The engine, Cleverness, vocabulary and player storage are unchanged; application edits outside the four catalogue and selector files change import cache tokens only.
+
+## Authoring and verification
+
+- The byte-exact brief and refreshed bank are recorded in `design-brief.md` and `pool.json`. Pool weights use archive-wide and last-90 counts over all endpoints. See the recorded seed and original order in `nominations.json`.
+- `authoring-preflight.json` records the independent authoring regressions and their negative mutation controls, run before nominations. These include SIGHT–TRUST–STAKE with the independent second-leg screen, MONEY–BOX, ROOF–TILES–PATTERN, the synonym check, RIGHT and LEFT, and the colour cases.
+- `screen-and-review.jsonl` records decisions through the fifteenth selected candidate. Each recorded context plan froze at most three branches. `standalone-guess-source.json` preserves the word-only guesses and association readout predating nomination; `standalone-readings.md` explains their ordinary meanings. The final verification repeats the zone placements and the fixed contextual branches under the published settings. Each selected hole had at least two distinct actual landings by stroke two and at least two landings with different onward choices. The proofs are test evidence and do not define an intended route.
+- `publication-receipts/` binds the independent endpoint screens, complete-vocabulary arrival certificates, full direct-arrival replays, fixed opening and watch checks, and final saved settings. The live direct-albatross count was zero on every new hole. `context-proof.json` binds the additional dogleg evidence to those receipts. `verify-append.mjs` verifies all preserved definitions, thresholds and positions against their baseline hashes.
+- LIVE, RASH, GROOVE and RANCH are first appearances across the permanent archive. The selected triples come from the single refreshed shared bank in nomination order; no new word or difficulty quota was applied.

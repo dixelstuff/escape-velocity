@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {dailyManifest as permanent} from '../../static/daily-manifest.mjs';
+import {dailyManifest as active} from '../../static/public-manifest.mjs';
+import {hybridCatalogue} from '../../static/hybrid-arrival-catalogue.mjs';
+import {prepareAuthoringPool} from '../../scripts/authoring-pool.mjs';
+import {read} from './screen.mjs';
+
+const sha=text=>createHash('sha256').update(text).digest('hex');
+const old=read('archive-proof.json'),newHoles=read('new-holes.json'),review=read('review.json');
+const archivePrefix=permanent.holes.slice(0,-newHoles.length);
+const publicPrefix=active.holes.slice(0,-newHoles.length);
+assert.equal(archivePrefix.length,2027);
+assert.equal(publicPrefix.length,748);
+assert.deepEqual(active.holes.slice(-15),newHoles);
+assert.deepEqual(permanent.holes.slice(-15),newHoles);
+assert.deepEqual(publicPrefix.map(hole=>hole.id),old.originalPublicIds);
+assert.equal(sha(JSON.stringify(publicPrefix)),old.originalPublicDefinitionsSha256);
+assert.equal(sha(JSON.stringify(archivePrefix)),old.archiveDefinitionsSha256);
+assert.equal(sha(JSON.stringify(Object.fromEntries(old.originalCertificateIds.map(id=>[id,hybridCatalogue.holes[id]])))),old.certificateSetSha256);
+assert.equal(new Set(permanent.holes.map(hole=>hole.id)).size,2042);
+assert.equal(active.entryHoleId,newHoles[0].id);
+assert.equal(sha(fs.readFileSync('LEVEL_DESIGN.md')),review.designSha256);
+assert.equal(sha(fs.readFileSync('authoring/word-pool.json')),review.bankSha256);
+assert.deepEqual(prepareAuthoringPool(archivePrefix),read('pool.json'));
+console.log('Verified exact historical definitions and rules, all 748 prior positions, 15 fresh IDs and reviewed bank/brief hashes.');
