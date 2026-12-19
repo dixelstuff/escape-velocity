@@ -1,12 +1,13 @@
 import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=wg19-combined-v13';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=wg19-combined-v13';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=wg19-combined-v13';
-import {RELEASE} from './release.mjs?v=wg19-combined-v13';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=wg19-repeat-taper-v14';
+import {RELEASE} from './release.mjs?v=wg19-repeat-taper-v14';
 import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=wg19-combined-v13';
 import {SharedEvidenceStore} from './catalogue.mjs?v=wg19-combined-v13';
 import {scoreCandidate} from './candidate.mjs?v=wg19-combined-v13';
 import {linguisticPlans} from './linguistic-plans.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
+import {routeReuseTreatment} from './route-reuse.mjs?v=wg19-repeat-taper-v14';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */
@@ -45,8 +46,11 @@ export class CombinedClevernessAnalyser{
 function reportKey(state,sha,release){const parts=JSON.parse(activeClevernessKey(state,sha));parts[0]=release.report_version;parts[1]=release.release_sha256;return JSON.stringify(parts);}
 export function makeCombinedReport(state,native,result,RELEASE=undefined){
  RELEASE??=CURRENT_RELEASE;
- const value=result.scores.recommended;if(!Number.isFinite(value)||value<0||value>result.ceiling+1e-9||!result.mechanics_preserved)throw Error('Invalid combined Cleverness output.');
+ const score=result.scores.recommended;
+ if(!Number.isFinite(score)||score<0||score>result.ceiling+1e-9||!result.mechanics_preserved)throw Error('Invalid combined Cleverness output.');
+ const routeReuse=RELEASE.route_reuse_policy?routeReuseTreatment(state,RELEASE.route_reuse_policy,score):null;
+ const value=score-(routeReuse?.applied_points??0);
  return {...native,version:RELEASE.report_version,key:reportKey(state,native.model_sha,RELEASE),primary_scorer:RELEASE.score_version,primary_score:Math.round(value),formula_version:RELEASE.score_version,scorer_version:RELEASE.score_version,evidence_mode:'vectors-associations-reviewed-expressions',components:result.combined_components,opportunity:result.combined_opportunity,strongest_stage:result.selection.strongest_stage,strongest_sequence:result.selection.strongest_sequence,score:Math.round(value),unrounded_score:value,
-  combined:{release_sha256:RELEASE.release_sha256,candidate_id:RELEASE.candidate_id,native_scorer:RELEASE.native_version,anchors:result.anchors,native_components:native.components,raw_ingenuity:result.raw_I,expression_credible_elegance_increment:result.expression_credible_E_increment,mechanics_preserved:true,...(result.linguistic_treatment?{linguistic_treatment:result.linguistic_treatment}:{})},
-  band_free:{version:RELEASE.score_version,score:Math.round(value),unrounded_score:value,applied_factor:result.leg_factor,maximum_for_legs:result.ceiling,legs:native.band_free.legs,formula:'Fixed combined model within ±10 × leg factor of revised-ingenuity anchor, bounded by native leg ceiling.'}};
+  combined:{release_sha256:RELEASE.release_sha256,candidate_id:RELEASE.candidate_id,native_scorer:RELEASE.native_version,anchors:result.anchors,native_components:native.components,raw_ingenuity:result.raw_I,expression_credible_elegance_increment:result.expression_credible_E_increment,mechanics_preserved:true,...(result.linguistic_treatment?{linguistic_treatment:result.linguistic_treatment}:{}),...(routeReuse?{route_reuse:routeReuse}:{})},
+  band_free:{version:RELEASE.score_version,score:Math.round(value),unrounded_score:value,applied_factor:result.leg_factor,maximum_for_legs:result.ceiling,legs:native.band_free.legs,formula:'Fixed combined model within ±10 × leg factor of revised-ingenuity anchor, bounded by native leg ceiling.'+(routeReuse?' Then apply the route reuse deductions.':'')}};
 }

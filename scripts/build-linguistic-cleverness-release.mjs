@@ -6,10 +6,14 @@ const pairText=fs.readFileSync('static/unified-pair-data.mjs','utf8'),pairs=JSON
 assert.equal(pairs.id,release.pair_catalogue_id,'Pair data and release must be combined before binding scorer');
 const sourceFiles=['index.mjs','candidate.mjs','hooks.mjs','generic-word-policy.mjs','target-moment.mjs','bounded-head.mjs','linguistic-plans.mjs'];
 function visit(folder){for(const entry of fs.readdirSync(base+folder,{withFileTypes:true})){const name=path.posix.join(folder,entry.name);if(entry.isDirectory())visit(name);else if(name.endsWith('.mjs'))sourceFiles.push(name);}}
+if(release.route_reuse_policy){
+ assert.deepEqual(release.route_reuse_policy,{cross_leg_repeat_points:4,named_dogleg_second_leg_points:4,cross_leg_repeat_taper:{start_score:75,end_score:95,max_points:10}});
+ sourceFiles.push('route-reuse.mjs');
+}
 visit('scorer');sourceFiles.sort();
 const singletonRelease=release.swow_singleton_presence!==undefined;
 if(singletonRelease)assert.equal(release.swow_singleton_presence,0.5,'Expected the reviewed SWOW singleton weight');
-Object.assign(release,{candidate_id:singletonRelease?'combined-linguistic-swow-singleton50-v1':'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
+Object.assign(release,{candidate_id:release.route_reuse_policy?'combined-linguistic-route-reuse-taper-v14':singletonRelease?'combined-linguistic-swow-singleton50-v1':'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
  linguistic_policy:{version:'watched-generic-target-soft6-v2',generic_max:.08,target_soft_max:6},
  linguistic_code:Object.fromEntries(sourceFiles.map(f=>[f,clevernessSourceHash(fs.readFileSync(base+f))]))});
 delete release.release_sha256;release.release_sha256=sha(JSON.stringify(release));

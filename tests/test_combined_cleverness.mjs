@@ -2,6 +2,7 @@ import fs from 'node:fs';import assert from 'node:assert/strict';import {fileURL
 import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
 import {RELEASE as V12} from '../static/combined-cleverness/release-v12.mjs';
 import {scoreCandidate} from '../static/combined-cleverness/candidate.mjs';
+import {routeReuseTreatment} from '../static/combined-cleverness/route-reuse.mjs';
 import {scoreVersionFor,matchesClevernessReport,activeClevernessKey,usesCombinedCleverness} from '../static/active-cleverness.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 import {BAND_FREE_VERSION} from '../static/cleverness-score-config.mjs';
@@ -43,4 +44,29 @@ assert.equal(tapered.features.swow_r123_observed_min,0.5);
 assert.deepEqual(Object.keys(frozen.features).filter(name=>frozen.features[name]!==tapered.features[name]),
  ['swow_r123_observed_mean','swow_r123_observed_min']);
 assert(tapered.scores.recommended<frozen.scores.recommended);
+// Use only successful manual shots, and count the arrival on the first leg.
+const shot=(word,{success=true,waypoint_reached=false}={})=>({word,success,waypoint_reached});
+const reuse=(history,score=95)=>routeReuseTreatment({start:'tee',waypoint:{word:'web'},history,automatic_shots:[shot('fly')]},RELEASE.route_reuse_policy,score);
+const turn=shot('spider',{waypoint_reached:true});
+const repeated=reuse([shot('silk'),turn,shot('silk')]);
+assert.deepEqual(repeated.repeated_words,['silk']);
+assert.equal(repeated.applied_points,10);
+for(const [base,points] of [[70,4],[75,4],[80,5.5],[85,7],[90,8.5],[95,10],[99,10]]){
+ assert.equal(reuse([shot('silk'),turn,shot('silk')],base).applied_points,points);
+}
+for(const base of [74.999,75.001,94.999,95.001]){
+ const amount=x=>reuse([shot('silk'),turn,shot('silk')],x).applied_points;
+ assert(Math.abs(amount(base+.001)-amount(base))<=.000301);
+}
+const named=reuse([shot('silk'),turn,shot('web')]);
+assert.equal(named.named_dogleg_on_second_leg,true);
+assert.equal(named.applied_points,4);
+const both=[shot('silk'),turn,shot('silk'),shot('web'),shot('spider')];
+assert.deepEqual(reuse(both).repeated_words,['silk','spider']);
+assert.equal(reuse(both).applied_points,14,'Charge the repeat taper once and add four for the named dogleg');
+assert.equal(reuse(both,85).applied_points,11,'Use the score before the named-dogleg deduction for the taper');
+assert.equal(reuse(both,3).applied_points,3,'Final score floors at zero');
+assert.equal(reuse([shot('fly'),turn,shot('tee'),shot('web',{success:false}),shot('fly',{success:false})]).applied_points,0,'Tee, misses, and automatic shots are not counted');
+assert.equal(reuse([shot('silk'),shot('web',{waypoint_reached:true}),shot('scan')]).applied_points,0,'Named dogleg played on the first leg alone');
+assert.equal(reuse([shot('colour'),turn,shot('color')]).applied_points,10,'Curated spelling equivalents count as the same word');
 console.log('Combined Cleverness passed: exact production scores, saved mechanical rules, native/combined isolation, lazy failure/retry, monotone expression evidence, lower-score revisit migration, durable results and stale-tab merge protection.');

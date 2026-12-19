@@ -48,6 +48,15 @@ jobs:
           node scripts/certify-watched28-nr02.mjs --archive-only --out "$RUNNER_TEMP/breadth-certification"
           node scripts/verify-setup-entry-release.mjs --out "$RUNNER_TEMP/breadth-certification"
           node scripts/verify-authored-breadth-publication.mjs ../.published-breadth-baseline "$RUNNER_TEMP/breadth-certification"
+      - name: Check out the published top 500 release for authoring receipts
+        uses: actions/checkout@v4
+        with:
+          ref: a63814b02ea38e2a44fa9fa4284607bc8fdf53bc
+          path: .published-top500
+          persist-credentials: false
+      - name: Verify the exact published top 500 authoring receipts
+        working-directory: .published-top500
+        run: node tests/test_top500_thirty.mjs
       - name: Certify the current collection under both saved rule sets
         run: |
           node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
@@ -56,7 +65,7 @@ jobs:
           set -o pipefail
           node scripts/certify-authored-breadth.mjs | tee "$RUNNER_TEMP/selection-certification/live-breadth.log"
           node scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"
-          node tests/test_top500_thirty.mjs "$RUNNER_TEMP/selection-certification"
+          node scripts/verify-breadth-selection.mjs "$RUNNER_TEMP/selection-certification"
       - name: Check browser scoring against Python fixtures
         run: |
           node tests/test_fresh_top300_thirty.mjs

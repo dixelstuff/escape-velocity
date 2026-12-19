@@ -4,9 +4,13 @@ import fs from 'node:fs';import zlib from 'node:zlib';import crypto from 'node:c
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
 const base='static/combined-cleverness/',sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
 function bound(binding){const bytes=fs.readFileSync(base+binding.file);assert.equal(sha(bytes),binding.sha256,binding.file);return JSON.parse(bytes);}
-if(RELEASE.score_version==='combined-swow-monotone-target-norm-v13'){
+if(['combined-swow-monotone-target-norm-v13','combined-swow-monotone-target-norm-v14'].includes(RELEASE.score_version)){
  assert.equal(RELEASE.swow_singleton_presence,0.5);
  assert.equal(RELEASE.outgoing_contact_rule,'frequency-phrases-v12');
+}
+if(RELEASE.score_version==='combined-swow-monotone-target-norm-v14'){
+ assert.deepEqual(RELEASE.route_reuse_policy,{cross_leg_repeat_points:4,named_dogleg_second_leg_points:4,cross_leg_repeat_taper:{start_score:75,end_score:95,max_points:10}});
+ assert(RELEASE.linguistic_code['route-reuse.mjs']);
 }
 const m=bound(RELEASE.catalogue),model=bound(RELEASE.model),config=JSON.parse(fs.readFileSync('static/model/config.json')),words=JSON.parse(fs.readFileSync('static/model/'+config.words_file));
 if(RELEASE.linguistic_policy){

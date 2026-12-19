@@ -1,4 +1,4 @@
-import {currentBestCleverness} from './current-cleverness.mjs?v=wg19-combined-v13';
+import {currentBestCleverness} from './current-cleverness.mjs?v=wg19-repeat-taper-v14';
 /** Presentation of independent stroke/Cleverness bests without duplicate routes. */
 export function featuredRoutes(hole){
  if(!hole?.bestStrokes)return [];
