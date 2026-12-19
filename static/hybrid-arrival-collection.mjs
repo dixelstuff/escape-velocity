@@ -1,5 +1,5 @@
 import {excludedFromHoleSelection} from './hole-selection-exclusions.mjs?v=wg19-combined-v13';
-import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=dogleg-fifteen-v1';
+import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=mixed-playtest-dec20-v1';
 import {HYBRID_POLICY_VERSION,PAIR_HYBRID_POLICY_VERSION,LEGACY_PAIR_HYBRID_POLICY_VERSION,hybridSettings,validHybridCertificate,validHybridRule} from './hybrid-arrival-policy.mjs?v=wg19-combined-v13';
 export {hybridCatalogue};
 export function certifiedDefinition(h){

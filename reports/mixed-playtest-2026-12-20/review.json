@@ -1,0 +1,5752 @@
+{
+  "ordered": [
+    {
+      "number": 36,
+      "words": [
+        "wisdom",
+        "concert",
+        "cottage"
+      ],
+      "branches": [
+        [
+          "learn",
+          "music",
+          "folk"
+        ],
+        [
+          "old",
+          "stage",
+          "room"
+        ],
+        [
+          "advice",
+          "audience",
+          "house"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Learning music and old stage venues are recognisable concert approaches. Folk music points toward cottages and a stage points toward a room. LOVE offers concert enthusiasm with no routine connection to COTTAGE.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "learn",
+          "landing": "music",
+          "onward": "folk",
+          "actualLanding": "music",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "learn",
+              "origin": "wisdom",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14116693533469515,
+              "baseline": -0.004384803531138459,
+              "forward": true,
+              "progress": 0.1455517388658336,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "music",
+              "origin": "learn",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.5930095460371376,
+              "baseline": -0.004384803531138459,
+              "forward": true,
+              "progress": 0.5973943495682761,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "folk",
+              "origin": "music",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14529764455255645,
+              "baseline": 0.11715571746026399,
+              "forward": true,
+              "progress": 0.028141927092292462,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "old",
+          "landing": "stage",
+          "onward": "room",
+          "actualLanding": "stage",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "old",
+              "origin": "wisdom",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.12468613802957407,
+              "baseline": -0.004384803531138459,
+              "forward": true,
+              "progress": 0.12907094156071253,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "stage",
+              "origin": "old",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.4329223377208109,
+              "baseline": -0.004384803531138459,
+              "forward": true,
+              "progress": 0.43730714125194936,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "room",
+              "origin": "stage",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.34000996510803816,
+              "baseline": 0.01719156772378483,
+              "forward": true,
+              "progress": 0.32281839738425333,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "advice",
+          "landing": "audience",
+          "onward": "house",
+          "actualLanding": "audience",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "advice",
+              "origin": "wisdom",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.005713736394682201,
+              "baseline": -0.004384803531138459,
+              "forward": true,
+              "progress": 0.01009853992582066,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "audience",
+              "origin": "advice",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.41659701296157436,
+              "baseline": -0.004384803531138459,
+              "forward": true,
+              "progress": 0.4209818164927128,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "house",
+              "origin": "audience",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.37681534459261457,
+              "baseline": -0.04257559633060737,
+              "forward": true,
+              "progress": 0.41939094092322193,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "music",
+          "destination": 0.5930095460371376,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "band",
+          "destination": 0.5281724627875519,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "tickets",
+          "destination": 0.4064214387253742,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "stage",
+          "destination": 0.4329223377208109,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "audience",
+          "destination": 0.41659701296157436,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "effort",
+          "destination": 0.1769081067022853,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "binding": "f6003cf79f764cac08e76fa40b5f8bd79115794590eba6bf50fc7dc288446e18",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.17802265522186644,
+        "witness": "wonderful",
+        "arrivals": 23,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 72,
+      "words": [
+        "muscle",
+        "defend",
+        "room"
+      ],
+      "branches": [
+        [
+          "body",
+          "protect",
+          "shelter"
+        ],
+        [
+          "fight",
+          "guard",
+          "door"
+        ],
+        [
+          "strength",
+          "shield",
+          "wall"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Muscle suggests body protection and strength. Shelter and walls give natural second-leg directions. RIGHT can reach the turn, but choosing its spatial use still takes a separate thought toward ROOM.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "body",
+          "landing": "protect",
+          "onward": "shelter",
+          "actualLanding": "protect",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "body",
+              "origin": "muscle",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.16583918093306238,
+              "baseline": 0.08396958200501103,
+              "forward": true,
+              "progress": 0.08186959892805135,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "protect",
+              "origin": "body",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.6427278898863733,
+              "baseline": 0.08396958200501103,
+              "forward": true,
+              "progress": 0.5587583078813623,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "shelter",
+              "origin": "protect",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.31082339754721033,
+              "baseline": 0.12368535820587567,
+              "forward": true,
+              "progress": 0.18713803934133466,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "fight",
+          "landing": "guard",
+          "onward": "door",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "fight",
+              "origin": "muscle",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.5543833683832418,
+              "baseline": 0.08396958200501103,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "strength",
+          "landing": "shield",
+          "onward": "wall",
+          "actualLanding": "strength",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "strength",
+              "origin": "muscle",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.30739421629004937,
+              "baseline": 0.08396958200501103,
+              "forward": true,
+              "progress": 0.22342463428503834,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "wall",
+              "origin": "strength",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.35634807391886625,
+              "baseline": 0.17736150028258635,
+              "forward": true,
+              "progress": 0.1789865736362799,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "protect",
+          "destination": 0.6427278898863733,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "fight",
+          "destination": 0.5543833683832418,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "shield",
+          "destination": 0.34119376642775023,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "court",
+          "destination": 0.3008205184232793,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "attack",
+          "destination": 0.4183693006748399,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "guard",
+          "destination": 0.31068545160178473,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "f7f2d6f293c38929fd0c432cd0b1f74b5b76fb3f454a3487abd6d241da4a0d02",
+      "threshold": 0.4196032402048877,
+      "liveReplay": {
+        "maximum": 0.4096032402048877,
+        "witness": "rest",
+        "arrivals": 35,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4196032402048877
+      }
+    },
+    {
+      "number": -1,
+      "words": [
+        "balance",
+        "rash",
+        "draft"
+      ],
+      "branches": [
+        [
+          "decisions",
+          null,
+          "policy"
+        ],
+        [
+          "body",
+          "skin",
+          "cold"
+        ],
+        [
+          "fall",
+          "sudden",
+          "wind"
+        ]
+      ],
+      "kind": "revision",
+      "judgment": "Retains DECISIONS. The onward probe uses official decisions to reach a draft, while the skin and movement landings give physical alternatives.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "decisions",
+          "landing": null,
+          "onward": "policy",
+          "actualLanding": "decisions",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "decisions",
+              "origin": "balance",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.324721418779518,
+              "baseline": -0.004991856403648853,
+              "forward": true,
+              "progress": 0.32971327518316684,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "policy",
+              "origin": "decisions",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3017601082250394,
+              "baseline": 0.2828310449667697,
+              "forward": true,
+              "progress": 0.018929063258269707,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "body",
+          "landing": "skin",
+          "onward": "cold",
+          "actualLanding": "skin",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "body",
+              "origin": "balance",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14965472727590168,
+              "baseline": -0.004991856403648853,
+              "forward": true,
+              "progress": 0.15464658367955053,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "skin",
+              "origin": "body",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.36868535138728475,
+              "baseline": -0.004991856403648853,
+              "forward": true,
+              "progress": 0.3736772077909336,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "cold",
+              "origin": "skin",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.08992931166812923,
+              "baseline": -0.01229131576474174,
+              "forward": true,
+              "progress": 0.10222062743287097,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "fall",
+          "landing": "sudden",
+          "onward": "wind",
+          "actualLanding": "sudden",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "fall",
+              "origin": "balance",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.12785644391806272,
+              "baseline": -0.004991856403648853,
+              "forward": true,
+              "progress": 0.13284830032171158,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "sudden",
+              "origin": "fall",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.41014268377330154,
+              "baseline": -0.004991856403648853,
+              "forward": true,
+              "progress": 0.4151345401769504,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "wind",
+              "origin": "sudden",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.12176387231556873,
+              "baseline": 0.054572989623920876,
+              "forward": true,
+              "progress": 0.06719088269164786,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "skin",
+          "destination": 0.36868535138728475,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "red",
+          "destination": 0.15183800041631912,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "itch",
+          "destination": 0.3089809415359923,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "quick",
+          "destination": 0.24254523476338363,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "sudden",
+          "destination": 0.41014268377330154,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "decision",
+          "destination": 0.1523400935961945,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "binding": "32bc190f5c5fcd493f359dfcd8dab014ff0f7fbf2eb614f657c863a94738a7db",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.2828310449667697,
+        "witness": "decisions",
+        "arrivals": 11,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 135,
+      "words": [
+        "net",
+        "crash",
+        "glint"
+      ],
+      "branches": [
+        [
+          "fall",
+          "accident",
+          "spark"
+        ],
+        [
+          "fishing",
+          "boat",
+          "light"
+        ],
+        [
+          "catch",
+          "car",
+          "metal"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "A net can catch a fall or be used from a boat. A glint then suggests a spark, light on the water or polished metal. LEFT has no immediate finish.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "fall",
+          "landing": "accident",
+          "onward": "spark",
+          "actualLanding": "fall",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "fall",
+              "origin": "net",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3061889070140751,
+              "baseline": 0.09272078610592871,
+              "forward": true,
+              "progress": 0.21346812090814637,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "spark",
+              "origin": "fall",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.07059739057240222,
+              "baseline": -0.09003392156319023,
+              "forward": true,
+              "progress": 0.16063131213559245,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "fishing",
+          "landing": "boat",
+          "onward": "light",
+          "actualLanding": "boat",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "fishing",
+              "origin": "net",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.10710496763931587,
+              "baseline": 0.09272078610592871,
+              "forward": true,
+              "progress": 0.014384181533387164,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "boat",
+              "origin": "fishing",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.30629794749620487,
+              "baseline": 0.09272078610592871,
+              "forward": true,
+              "progress": 0.21357716139027616,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "light",
+              "origin": "boat",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14739601101609878,
+              "baseline": -0.033503203212603694,
+              "forward": true,
+              "progress": 0.18089921422870248,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "catch",
+          "landing": "car",
+          "onward": "metal",
+          "actualLanding": "car",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "catch",
+              "origin": "net",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.17522572528650926,
+              "baseline": 0.09272078610592871,
+              "forward": true,
+              "progress": 0.08250493918058055,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "car",
+              "origin": "catch",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.4762270921058871,
+              "baseline": 0.09272078610592871,
+              "forward": true,
+              "progress": 0.3835063059999584,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "metal",
+              "origin": "car",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.07794942456803255,
+              "baseline": -0.053148521858020104,
+              "forward": true,
+              "progress": 0.13109794642605266,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "car",
+          "destination": 0.4762270921058871,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "accident",
+          "destination": 0.7549633083890512,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "bang",
+          "destination": 0.1982454084920846,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "fall",
+          "destination": 0.3061889070140751,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "computer",
+          "destination": 0.213326407239947,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "plane",
+          "destination": 0.6641227798181717,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "cc429c42bc6ae2f677f07dcdb91a4e9248186065acf08d04ebe381be441fa9cd",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.05547568566271366,
+        "witness": "dive",
+        "arrivals": 46,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 263,
+      "words": [
+        "agree",
+        "novel",
+        "share"
+      ],
+      "branches": [
+        [
+          "say",
+          "story",
+          "tell"
+        ],
+        [
+          "like",
+          "book",
+          "give"
+        ],
+        [
+          "accept",
+          "idea",
+          "offer"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Agreeing leads naturally to talking, liking or accepting an idea. The turn can let the player tell a story, give a book or offer an idea.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "say",
+          "landing": "story",
+          "onward": "tell",
+          "actualLanding": "story",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "say",
+              "origin": "agree",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.08833993328880752,
+              "baseline": 0.006600480827728461,
+              "forward": true,
+              "progress": 0.08173945246107905,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "story",
+              "origin": "say",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.6157208944496233,
+              "baseline": 0.006600480827728461,
+              "forward": true,
+              "progress": 0.6091204136218948,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "tell",
+              "origin": "story",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.21394952032187575,
+              "baseline": 0.21448551672790472,
+              "forward": false,
+              "progress": -0.0005359964060289713,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "like",
+          "landing": "book",
+          "onward": "give",
+          "actualLanding": "book",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "like",
+              "origin": "agree",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.2591768641395902,
+              "baseline": 0.006600480827728461,
+              "forward": true,
+              "progress": 0.2525763833118617,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "book",
+              "origin": "like",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.6966786541961483,
+              "baseline": 0.006600480827728461,
+              "forward": true,
+              "progress": 0.6900781733684198,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "give",
+              "origin": "book",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.4247478266752296,
+              "baseline": 0.2287560850236332,
+              "forward": true,
+              "progress": 0.19599174165159639,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "accept",
+          "landing": "idea",
+          "onward": "offer",
+          "actualLanding": "idea",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "accept",
+              "origin": "agree",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.06957850362960016,
+              "baseline": 0.006600480827728461,
+              "forward": true,
+              "progress": 0.0629780228018717,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "idea",
+              "origin": "accept",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.32802170396917063,
+              "baseline": 0.006600480827728461,
+              "forward": true,
+              "progress": 0.32142122314144217,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "offer",
+              "origin": "idea",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.4998377579204316,
+              "baseline": 0.2702803195807064,
+              "forward": true,
+              "progress": 0.2295574383397252,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "book",
+          "destination": 0.6966786541961483,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "story",
+          "destination": 0.6157208944496233,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "author",
+          "destination": 0.6527009117562557,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "new",
+          "destination": 0.2743037853797432,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "fiction",
+          "destination": 0.695513556583137,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "idea",
+          "destination": 0.32802170396917063,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "ba5b1549d62dbc008347d45cb9f86d305abd967e356e46cf77b31ccfdc9a1cd8",
+      "threshold": 0.43857525501904093,
+      "liveReplay": {
+        "maximum": 0.4285752550190409,
+        "witness": "own",
+        "arrivals": 48,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.43857525501904093
+      }
+    },
+    {
+      "number": -2,
+      "words": [
+        "handle",
+        "plot",
+        "margin"
+      ],
+      "branches": [
+        [
+          "turn",
+          "story",
+          "page"
+        ],
+        [
+          "manage",
+          "plan",
+          "budget"
+        ],
+        [
+          "hold",
+          "land",
+          "boundary"
+        ]
+      ],
+      "kind": "revision",
+      "judgment": "Retains the handle/turn clue as the setup for STORY. PAGE, BUDGET and BOUNDARY represent distinct meanings of MARGIN.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "turn",
+          "landing": "story",
+          "onward": "page",
+          "actualLanding": "story",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "turn",
+              "origin": "handle",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.27871862405572756,
+              "baseline": 0.07833839481054383,
+              "forward": true,
+              "progress": 0.20038022924518373,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "story",
+              "origin": "turn",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.4391199648305246,
+              "baseline": 0.07833839481054383,
+              "forward": true,
+              "progress": 0.3607815700199808,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "page",
+              "origin": "story",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14141651334284688,
+              "baseline": 0.03605301398420124,
+              "forward": true,
+              "progress": 0.10536349935864564,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "manage",
+          "landing": "plan",
+          "onward": "budget",
+          "actualLanding": "plan",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "manage",
+              "origin": "handle",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.08863229383405269,
+              "baseline": 0.07833839481054383,
+              "forward": true,
+              "progress": 0.010293899023508857,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "plan",
+              "origin": "manage",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3167129737810228,
+              "baseline": 0.07833839481054383,
+              "forward": true,
+              "progress": 0.23837457897047898,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "budget",
+              "origin": "plan",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.19796020634930755,
+              "baseline": 0.13046836872308631,
+              "forward": true,
+              "progress": 0.06749183762622124,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "hold",
+          "landing": "land",
+          "onward": "boundary",
+          "actualLanding": "land",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "hold",
+              "origin": "handle",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.16504377456385555,
+              "baseline": 0.07833839481054383,
+              "forward": true,
+              "progress": 0.08670537975331172,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "land",
+              "origin": "hold",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.30117086140489846,
+              "baseline": 0.07833839481054383,
+              "forward": true,
+              "progress": 0.22283246659435463,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "boundary",
+              "origin": "land",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.12901631411477865,
+              "baseline": 0.08998918711586157,
+              "forward": true,
+              "progress": 0.03902712699891708,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "story",
+          "destination": 0.4391199648305246,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "garden",
+          "destination": 0.2129326777321694,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "plan",
+          "destination": 0.3167129737810228,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "graph",
+          "destination": 0.0987087852527111,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "scheme",
+          "destination": 0.38297085010162846,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "land",
+          "destination": 0.30117086140489846,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "f8fd9e1edb7b6e1e7f25fcaac222ae2d31882f599ba5c1eb232b4ca8b8246f2f",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.24871971076208865,
+        "witness": "fact",
+        "arrivals": 43,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 340,
+      "words": [
+        "glue",
+        "clear",
+        "stare"
+      ],
+      "branches": [
+        [
+          "stick",
+          "remove",
+          "notice"
+        ],
+        [
+          "paper",
+          "empty",
+          "blank"
+        ],
+        [
+          "clear",
+          "clean",
+          "look"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "An adhesive invites the practical question of how to remove it. Paper and blankness give another direction with a different connection to looking.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "stick",
+          "landing": "remove",
+          "onward": "notice",
+          "actualLanding": "stick",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "stick",
+              "origin": "glue",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3407516887791644,
+              "baseline": 0.08441821939231886,
+              "forward": true,
+              "progress": 0.25633346938684554,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "notice",
+              "origin": "stick",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.17583587418266688,
+              "baseline": 0.16250805464733276,
+              "forward": true,
+              "progress": 0.013327819535334129,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "paper",
+          "landing": "empty",
+          "onward": "blank",
+          "actualLanding": "paper",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "paper",
+              "origin": "glue",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.2651263463194482,
+              "baseline": 0.08441821939231886,
+              "forward": true,
+              "progress": 0.18070812692712934,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "blank",
+              "origin": "paper",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.394027908705084,
+              "baseline": -0.03536755128425284,
+              "forward": true,
+              "progress": 0.4293954599893368,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "clear",
+          "landing": "clean",
+          "onward": "look",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "clear",
+              "origin": "glue",
+              "success": false,
+              "outcome": "miss",
+              "destination": 1,
+              "baseline": 0.08441821939231886,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "clean",
+          "destination": 0.40195957607238597,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "obvious",
+          "destination": 0.552720761143064,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "glass",
+          "destination": 0.19958646147642867,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "bright",
+          "destination": 0.3637278152673389,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "remove",
+          "destination": 0.3825664812575269,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "empty",
+          "destination": 0.3044184540860897,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "ae7eb0f5c734e7d7b8ef7387aa53e3cb31026e9e460e01a982fa9997762c0649",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.2430734389117788,
+        "witness": "somebody",
+        "arrivals": 16,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 384,
+      "words": [
+        "chimney",
+        "star",
+        "thaw"
+      ],
+      "branches": [
+        [
+          "smoke",
+          "sky",
+          "sun"
+        ],
+        [
+          "night",
+          "light",
+          "warm"
+        ],
+        [
+          "fire",
+          "space",
+          "air"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Smoke and fire both point naturally from the chimney to the sky. Sun and air open different ideas for making something thaw.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "smoke",
+          "landing": "sky",
+          "onward": "sun",
+          "actualLanding": "sky",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "smoke",
+              "origin": "chimney",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.15756645579313044,
+              "baseline": 0.031024881995108444,
+              "forward": true,
+              "progress": 0.126541573798022,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "sky",
+              "origin": "smoke",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.35363604057056364,
+              "baseline": 0.031024881995108444,
+              "forward": true,
+              "progress": 0.3226111585754552,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "sun",
+              "origin": "sky",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.037903952059195944,
+              "baseline": -0.013368214362117214,
+              "forward": true,
+              "progress": 0.05127216642131316,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "night",
+          "landing": "light",
+          "onward": "warm",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "night",
+              "origin": "chimney",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.3437744728908001,
+              "baseline": 0.031024881995108444,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "fire",
+          "landing": "space",
+          "onward": "air",
+          "actualLanding": "space",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "fire",
+              "origin": "chimney",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1923841595707927,
+              "baseline": 0.031024881995108444,
+              "forward": true,
+              "progress": 0.16135927757568425,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "space",
+              "origin": "fire",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.2701310152624501,
+              "baseline": 0.031024881995108444,
+              "forward": true,
+              "progress": 0.23910613326734165,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "air",
+              "origin": "space",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.04932791699684458,
+              "baseline": -0.01568958046482294,
+              "forward": true,
+              "progress": 0.06501749746166752,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "sky",
+          "destination": 0.35363604057056364,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "night",
+          "destination": 0.3437744728908001,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "famous",
+          "destination": 0.3703213115040853,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "light",
+          "destination": 0.2755641677467793,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "space",
+          "destination": 0.2701310152624501,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "point",
+          "destination": 0.25465320059993246,
+          "destinationWord": null,
+          "placement": "near"
+        }
+      ],
+      "binding": "067b4c829e5fca13d75249ad455d23980f895c10287f501412a796a13cb1ff9e",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": -0.05183173786372208,
+        "witness": "starter",
+        "arrivals": 1,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": -3,
+      "words": [
+        "remind",
+        "run",
+        "stir"
+      ],
+      "branches": [
+        [
+          "trigger",
+          "start",
+          "move"
+        ],
+        [
+          "alarm",
+          "wake",
+          "coffee"
+        ],
+        [
+          "note",
+          "track",
+          "beat"
+        ]
+      ],
+      "kind": "revision",
+      "judgment": "Retains TRIGGER to START and gives that landing an onward move with more work. NOTE to TRACK gives a different route. GOOD and HAPPY reached the turn in the fixed checks. Neither suggests an immediate ordinary connection to STIR.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "trigger",
+          "landing": "start",
+          "onward": "move",
+          "actualLanding": "start",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "trigger",
+              "origin": "remind",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.13303354799518274,
+              "baseline": 0.06939597314340062,
+              "forward": true,
+              "progress": 0.06363757485178212,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "start",
+              "origin": "trigger",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.5214376226304012,
+              "baseline": 0.06939597314340062,
+              "forward": true,
+              "progress": 0.45204164948700054,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "move",
+              "origin": "start",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.17192776016781863,
+              "baseline": 0.15441496271341748,
+              "forward": true,
+              "progress": 0.017512797454401152,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "alarm",
+          "landing": "wake",
+          "onward": "coffee",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "alarm",
+              "origin": "remind",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.12024039919788265,
+              "baseline": 0.06939597314340062,
+              "forward": true,
+              "progress": 0.05084442605448203,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "wake",
+              "origin": "alarm",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.18748793171653233,
+              "baseline": 0.06939597314340062,
+              "forward": true,
+              "progress": 0.1180919585731317,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "note",
+          "landing": "track",
+          "onward": "beat",
+          "actualLanding": "track",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "note",
+              "origin": "remind",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.13389143965650874,
+              "baseline": 0.06939597314340062,
+              "forward": true,
+              "progress": 0.06449546651310811,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "track",
+              "origin": "note",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3612369547072376,
+              "baseline": 0.06939597314340062,
+              "forward": true,
+              "progress": 0.291840981563837,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "beat",
+              "origin": "track",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.19815077849079898,
+              "baseline": 0.007856932232243707,
+              "forward": true,
+              "progress": 0.19029384625855528,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "walk",
+          "destination": 0.4749146549147554,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "race",
+          "destination": 0.42719328528346523,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "water",
+          "destination": 0.27244873423387617,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "manage",
+          "destination": 0.38941606097023396,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "engine",
+          "destination": 0.19168667058784195,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "stocking",
+          "destination": 0.027073224384366767,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "binding": "a1d62af9041d6e42e0e2b5f160e16ca76de18fef6f952909a31cab1c5be911fc",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.3543307801528499,
+        "witness": "bring",
+        "arrivals": 160,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 469,
+      "words": [
+        "matter",
+        "workshop",
+        "control"
+      ],
+      "branches": [
+        [
+          "material",
+          "tools",
+          "handle"
+        ],
+        [
+          "work",
+          "craft",
+          "design"
+        ],
+        [
+          "object",
+          "room",
+          "panel"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Material work and the work of making or fixing things both suggest a workshop. Tools suggest a handle, while craft suggests design.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "material",
+          "landing": "tools",
+          "onward": "handle",
+          "actualLanding": "tools",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "material",
+              "origin": "matter",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.17165882335712013,
+              "baseline": 0.019901170726370765,
+              "forward": true,
+              "progress": 0.15175765263074936,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "tools",
+              "origin": "material",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3119495491901034,
+              "baseline": 0.019901170726370765,
+              "forward": true,
+              "progress": 0.29204837846373266,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "handle",
+              "origin": "tools",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3423712422195422,
+              "baseline": 0.2941186957359605,
+              "forward": true,
+              "progress": 0.04825254648358168,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "work",
+          "landing": "craft",
+          "onward": "design",
+          "actualLanding": "work",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "work",
+              "origin": "matter",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.35729849009021564,
+              "baseline": 0.019901170726370765,
+              "forward": true,
+              "progress": 0.33739731936384487,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "design",
+              "origin": "work",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2521628283558357,
+              "baseline": 0.30860036552076053,
+              "forward": false,
+              "progress": -0.056437537164924834,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "object",
+          "landing": "room",
+          "onward": "panel",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "object",
+              "origin": "matter",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.06109232850940316,
+              "baseline": 0.019901170726370765,
+              "forward": true,
+              "progress": 0.041191157783032395,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "room",
+              "origin": "object",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.30254448886080354,
+              "baseline": 0.019901170726370765,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "tools",
+          "destination": 0.3119495491901034,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "wood",
+          "destination": 0.21227363656544185,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "work",
+          "destination": 0.35729849009021564,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "repair",
+          "destination": 0.227866515313508,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "room",
+          "destination": 0.30254448886080354,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "craft",
+          "destination": 0.3149702347400307,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "90fea099e63a15386573f96099ce795c96aa10eed10d28bf03c1cf15b15e3337",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.3366915581182184,
+        "witness": "working",
+        "arrivals": 31,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 573,
+      "words": [
+        "feed",
+        "moment",
+        "crop"
+      ],
+      "branches": [
+        [
+          "eat",
+          "time",
+          "season"
+        ],
+        [
+          "food",
+          "brief",
+          "harvest"
+        ],
+        [
+          "give",
+          "now",
+          "grow"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Feeding is tied to time and seasons, and giving suggests growth. A simple direct GIVE opens a useful crop context through growth. Another route takes the time and season idea.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "eat",
+          "landing": "time",
+          "onward": "season",
+          "actualLanding": "time",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "eat",
+              "origin": "feed",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1588439631732399,
+              "baseline": 0.10357079900313693,
+              "forward": true,
+              "progress": 0.05527316417010297,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "time",
+              "origin": "eat",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.544447788341131,
+              "baseline": 0.10357079900313693,
+              "forward": true,
+              "progress": 0.440876989337994,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "season",
+              "origin": "time",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3008109554031648,
+              "baseline": 0.15256475250498625,
+              "forward": true,
+              "progress": 0.14824620289817858,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "food",
+          "landing": "brief",
+          "onward": "harvest",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "food",
+              "origin": "feed",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.16673978807784806,
+              "baseline": 0.10357079900313693,
+              "forward": true,
+              "progress": 0.06316898907471113,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "brief",
+              "origin": "food",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.3674046928044845,
+              "baseline": 0.10357079900313693,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "give",
+          "landing": "now",
+          "onward": "grow",
+          "actualLanding": "give",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "give",
+              "origin": "feed",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.4429771778604845,
+              "baseline": 0.10357079900313693,
+              "forward": true,
+              "progress": 0.3394063788573476,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "grow",
+              "origin": "give",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.4069735956090881,
+              "baseline": 0.13037335458147936,
+              "forward": true,
+              "progress": 0.2766002410276087,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "instant",
+          "destination": 0.24741555464743215,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "time",
+          "destination": 0.544447788341131,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "second",
+          "destination": 0.3533663085217995,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "brief",
+          "destination": 0.3674046928044845,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "pause",
+          "destination": 0.46462061718921177,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "now",
+          "destination": 0.4065441154880318,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "fa2f0d5dbd283c2d18894f5345037ac06120cc70fbc3aaffc55b2bc068222fd1",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.31253587009837247,
+        "witness": "amount",
+        "arrivals": 107,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": -4,
+      "words": [
+        "outlet",
+        "passenger",
+        "clip"
+      ],
+      "branches": [
+        [
+          "terminal",
+          null,
+          "ticket"
+        ],
+        [
+          "store",
+          "customer",
+          "coupon"
+        ],
+        [
+          "plug",
+          "driver",
+          "buckle"
+        ]
+      ],
+      "kind": "revision",
+      "judgment": "Retains TERMINAL, with a documented alternate via CUSTOMER. Travel and retail give different onward ideas, including tickets and coupons.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "terminal",
+          "landing": null,
+          "onward": "ticket",
+          "actualLanding": "terminal",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "terminal",
+              "origin": "outlet",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.47839120206117514,
+              "baseline": 0.09292211087995383,
+              "forward": true,
+              "progress": 0.3854690911812213,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "ticket",
+              "origin": "terminal",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14487956009543268,
+              "baseline": 0.03543838007226441,
+              "forward": true,
+              "progress": 0.10944118002316827,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "store",
+          "landing": "customer",
+          "onward": "coupon",
+          "actualLanding": "customer",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "store",
+              "origin": "outlet",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1806890810485129,
+              "baseline": 0.09292211087995383,
+              "forward": true,
+              "progress": 0.08776697016855906,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "customer",
+              "origin": "store",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3692870485574531,
+              "baseline": 0.09292211087995383,
+              "forward": true,
+              "progress": 0.27636493767749926,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "coupon",
+              "origin": "customer",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1582832394315119,
+              "baseline": 0.08446225746592972,
+              "forward": true,
+              "progress": 0.07382098196558218,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "plug",
+          "landing": "driver",
+          "onward": "buckle",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "plug",
+              "origin": "outlet",
+              "success": false,
+              "outcome": "water",
+              "destination": 0.07564302436855996,
+              "baseline": 0.09292211087995383,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "traveller",
+          "destination": 0.22092181451534998,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "seat",
+          "destination": 0.3693594721289628,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "train",
+          "destination": 0.5863372627700301,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "bus",
+          "destination": 0.5959350417706446,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "ticket",
+          "destination": 0.3826684905870934,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "ride",
+          "destination": 0.33839133975607183,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "7bcf6cbbf6ace53b1e4a2c182fe3cc7e07e08bb073a62a6d07f43f0445b307c3",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.3211486175241589,
+        "witness": "segment",
+        "arrivals": 34,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 598,
+      "words": [
+        "filter",
+        "jam",
+        "light"
+      ],
+      "branches": [
+        [
+          "food",
+          "fruit",
+          "peel"
+        ],
+        [
+          "water",
+          "traffic",
+          "stop"
+        ],
+        [
+          "block",
+          "music",
+          "sound"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "A jam can interrupt traffic or be a music session. FILTER gives natural separation and blocking ideas. Traffic and sound give different approaches to LIGHT.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "food",
+          "landing": "fruit",
+          "onward": "peel",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "food",
+              "origin": "filter",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.10388160010734282,
+              "baseline": 0.0440013963407182,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "water",
+          "landing": "traffic",
+          "onward": "stop",
+          "actualLanding": "traffic",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "water",
+              "origin": "filter",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.13057837593441946,
+              "baseline": 0.0440013963407182,
+              "forward": true,
+              "progress": 0.08657697959370125,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "traffic",
+              "origin": "water",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.26628900623200025,
+              "baseline": 0.0440013963407182,
+              "forward": true,
+              "progress": 0.22228760989128205,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "stop",
+              "origin": "traffic",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2503281610420345,
+              "baseline": 0.3273758380837535,
+              "forward": false,
+              "progress": -0.077047677041719,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "block",
+          "landing": "music",
+          "onward": "sound",
+          "actualLanding": "music",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "block",
+              "origin": "filter",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14802006477111718,
+              "baseline": 0.0440013963407182,
+              "forward": true,
+              "progress": 0.10401866843039898,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "music",
+              "origin": "block",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.34831605520798803,
+              "baseline": 0.0440013963407182,
+              "forward": true,
+              "progress": 0.3043146588672698,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "sound",
+              "origin": "music",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3183271033340134,
+              "baseline": 0.2260510599371628,
+              "forward": true,
+              "progress": 0.09227604339685058,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "fruit",
+          "destination": 0.29496312560877413,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "sweet",
+          "destination": 0.2474431127443495,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "spread",
+          "destination": 0.16917677866126724,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "traffic",
+          "destination": 0.26628900623200025,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "music",
+          "destination": 0.34831605520798803,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "stuck",
+          "destination": 0.2622957508565378,
+          "destinationWord": null,
+          "placement": "near"
+        }
+      ],
+      "binding": "2f9c3dfe95a0e9c03b376b2c3fe4d955ba08703f93ac70ebff1824b1e8c0af29",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.11231801688518317,
+        "witness": "cube",
+        "arrivals": 2,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 716,
+      "words": [
+        "mesh",
+        "sign",
+        "wool"
+      ],
+      "branches": [
+        [
+          "screen",
+          "symbol",
+          "pattern"
+        ],
+        [
+          "wire",
+          "signal",
+          "line"
+        ],
+        [
+          "weave",
+          "write",
+          "stitch"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "A mesh suggests a screen or wire; tests found a visual sign through symbols and a transmitted sign through signals. Pattern and line are different ways to think about wool.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "screen",
+          "landing": "symbol",
+          "onward": "pattern",
+          "actualLanding": "symbol",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "screen",
+              "origin": "mesh",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.21769520221937455,
+              "baseline": -0.028180990797409322,
+              "forward": true,
+              "progress": 0.24587619301678387,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "symbol",
+              "origin": "screen",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.37098076478696385,
+              "baseline": -0.028180990797409322,
+              "forward": true,
+              "progress": 0.39916175558437317,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "pattern",
+              "origin": "symbol",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.1840386648709682,
+              "baseline": 0.06396318268980394,
+              "forward": true,
+              "progress": 0.12007548218116426,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "wire",
+          "landing": "signal",
+          "onward": "line",
+          "actualLanding": "signal",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "wire",
+              "origin": "mesh",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.11103204660594201,
+              "baseline": -0.028180990797409322,
+              "forward": true,
+              "progress": 0.13921303740335134,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "signal",
+              "origin": "wire",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.37671006363984816,
+              "baseline": -0.028180990797409322,
+              "forward": true,
+              "progress": 0.4048910544372575,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "line",
+              "origin": "signal",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.0973393654684287,
+              "baseline": 0.0037038956634205533,
+              "forward": true,
+              "progress": 0.09363546980500814,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "weave",
+          "landing": "write",
+          "onward": "stitch",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "weave",
+              "origin": "mesh",
+              "success": false,
+              "outcome": "water",
+              "destination": -0.06115157082422229,
+              "baseline": -0.028180990797409322,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "symbol",
+          "destination": 0.37098076478696385,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "name",
+          "destination": 0.3090449414521572,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "write",
+          "destination": 0.27175063525282894,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "signal",
+          "destination": 0.37671006363984816,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "road",
+          "destination": 0.2269568676229028,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "mark",
+          "placement": "unsupported"
+        }
+      ],
+      "binding": "42638fca5919a8513b1161cf5384ef5293a5c040e071036b0cd59a5f3087ef5a",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.1362023980509548,
+        "witness": "attached",
+        "arrivals": 5,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": -5,
+      "words": [
+        "storm",
+        "flicker",
+        "trail"
+      ],
+      "branches": [
+        [
+          "wind",
+          "flame",
+          "smoke"
+        ],
+        [
+          "lightning",
+          "glow",
+          "light"
+        ],
+        [
+          "rain",
+          "candle",
+          "wax"
+        ]
+      ],
+      "kind": "revision",
+      "judgment": "Wind, lightning and rain give purposeful setups. Smoke, light and wax leave different sorts of trails. The standalone guesses still favour light and flame, so treat this as a playtest candidate.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "wind",
+          "landing": "flame",
+          "onward": "smoke",
+          "actualLanding": "flame",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "wind",
+              "origin": "storm",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.09223705222393619,
+              "baseline": -0.08069088802949409,
+              "forward": true,
+              "progress": 0.17292794025343028,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "flame",
+              "origin": "wind",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.31426974338683067,
+              "baseline": -0.08069088802949409,
+              "forward": true,
+              "progress": 0.39496063141632476,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "smoke",
+              "origin": "flame",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1635319443548724,
+              "baseline": 0.1523420158691806,
+              "forward": true,
+              "progress": 0.01118992848569178,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "lightning",
+          "landing": "glow",
+          "onward": "light",
+          "actualLanding": "glow",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "lightning",
+              "origin": "storm",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.18519770210332354,
+              "baseline": -0.08069088802949409,
+              "forward": true,
+              "progress": 0.2658885901328176,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "glow",
+              "origin": "lightning",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.37132828347193936,
+              "baseline": -0.08069088802949409,
+              "forward": true,
+              "progress": 0.45201917150143345,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "light",
+              "origin": "glow",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.10897738654603017,
+              "baseline": 0.07203400918660918,
+              "forward": true,
+              "progress": 0.03694337735942099,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "rain",
+          "landing": "candle",
+          "onward": "wax",
+          "actualLanding": "candle",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "rain",
+              "origin": "storm",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.07795396759502182,
+              "baseline": -0.08069088802949409,
+              "forward": true,
+              "progress": 0.1586448556245159,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "candle",
+              "origin": "rain",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.2655283031726867,
+              "baseline": -0.08069088802949409,
+              "forward": true,
+              "progress": 0.3462191912021808,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "wax",
+              "origin": "candle",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.10584461187681882,
+              "baseline": -0.05240033566951752,
+              "forward": true,
+              "progress": 0.15824494754633633,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "light",
+          "destination": 0.1739194667816264,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "flame",
+          "destination": 0.31426974338683067,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "candle",
+          "destination": 0.2655283031726867,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "eye",
+          "destination": 0.16847353252342145,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "screen",
+          "destination": 0.2027237785196121,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "glow",
+          "destination": 0.37132828347193936,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "949a220141a515c356f850cdff4cf6cdb0c2c05f317fd8385a9f0afaf6dac8df",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.05106714069370355,
+        "witness": "lamp",
+        "arrivals": 3,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 754,
+      "words": [
+        "browse",
+        "suit",
+        "log"
+      ],
+      "branches": [
+        [
+          "shop",
+          "jacket",
+          "pocket"
+        ],
+        [
+          "look",
+          "clothes",
+          "fold"
+        ],
+        [
+          "search",
+          "court",
+          "record"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Browsing naturally suggests searching or shopping. Clothing gives a pocket and legal suits give a record, leaving distinct paths toward LOG.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "shop",
+          "landing": "jacket",
+          "onward": "pocket",
+          "actualLanding": "jacket",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "shop",
+              "origin": "browse",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.16635788313942612,
+              "baseline": -0.09085669849173428,
+              "forward": true,
+              "progress": 0.2572145816311604,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "jacket",
+              "origin": "shop",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.524527143303203,
+              "baseline": -0.09085669849173428,
+              "forward": true,
+              "progress": 0.6153838417949373,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "pocket",
+              "origin": "jacket",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.07793403949654021,
+              "baseline": -0.004073854324815329,
+              "forward": true,
+              "progress": 0.08200789382135554,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "look",
+          "landing": "clothes",
+          "onward": "fold",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "look",
+              "origin": "browse",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.34997828348514304,
+              "baseline": -0.09085669849173428,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "search",
+          "landing": "court",
+          "onward": "record",
+          "actualLanding": "court",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "search",
+              "origin": "browse",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14420043748896205,
+              "baseline": -0.09085669849173428,
+              "forward": true,
+              "progress": 0.23505713598069633,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "court",
+              "origin": "search",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.46619257634870337,
+              "baseline": -0.09085669849173428,
+              "forward": true,
+              "progress": 0.5570492748404376,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "record",
+              "origin": "court",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.15958666698134039,
+              "baseline": 0.025180178785376484,
+              "forward": true,
+              "progress": 0.1344064881959639,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "clothes",
+          "destination": 0.3635126625540579,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "fit",
+          "destination": 0.366699220463488,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "jacket",
+          "destination": 0.524527143303203,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "court",
+          "destination": 0.46619257634870337,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cards",
+          "destination": 0.18769809431614703,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "match",
+          "destination": 0.19284932355003548,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "binding": "a48037869a887ab760cb5d904c2ba89ec55dbd17bdfb03455086b45fd7767386",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.35365115835611505,
+        "witness": "file",
+        "arrivals": 8,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 831,
+      "words": [
+        "peace",
+        "tide",
+        "fumble"
+      ],
+      "branches": [
+        [
+          "quiet",
+          "sea",
+          "float"
+        ],
+        [
+          "calm",
+          "rise",
+          "fall"
+        ],
+        [
+          "still",
+          "river",
+          "water"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Quiet, calm and stillness suggest natural first moves, including water and motion. Sea, rise and river led toward FUMBLE through floating, falling and water.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "quiet",
+          "landing": "sea",
+          "onward": "float",
+          "actualLanding": "sea",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "quiet",
+              "origin": "peace",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.08629082510742592,
+              "baseline": 0.03096008669308503,
+              "forward": true,
+              "progress": 0.055330738414340885,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "sea",
+              "origin": "quiet",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3087379733915441,
+              "baseline": 0.03096008669308503,
+              "forward": true,
+              "progress": 0.27777788669845904,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "float",
+              "origin": "sea",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.05850550950708566,
+              "baseline": -0.02411293179193308,
+              "forward": true,
+              "progress": 0.08261844129901874,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "calm",
+          "landing": "rise",
+          "onward": "fall",
+          "actualLanding": "rise",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "calm",
+              "origin": "peace",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.15102551418340227,
+              "baseline": 0.03096008669308503,
+              "forward": true,
+              "progress": 0.12006542749031723,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "rise",
+              "origin": "calm",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3325882776407525,
+              "baseline": 0.03096008669308503,
+              "forward": true,
+              "progress": 0.30162819094766746,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "fall",
+              "origin": "rise",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.04295141876900743,
+              "baseline": -0.01637975038102013,
+              "forward": true,
+              "progress": 0.05933116915002756,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "still",
+          "landing": "river",
+          "onward": "water",
+          "actualLanding": "river",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "still",
+              "origin": "peace",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.17231628546505817,
+              "baseline": 0.03096008669308503,
+              "forward": true,
+              "progress": 0.14135619877197314,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "river",
+              "origin": "still",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3198041414416366,
+              "baseline": 0.03096008669308503,
+              "forward": true,
+              "progress": 0.28884405474855157,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "water",
+              "origin": "river",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.006661129733402049,
+              "baseline": -0.008576902921049623,
+              "forward": true,
+              "progress": 0.015238032654451672,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "sea",
+          "destination": 0.3087379733915441,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "rise",
+          "destination": 0.3325882776407525,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "fall",
+          "destination": 0.26919420297417673,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "moon",
+          "destination": 0.22589914788568421,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "beach",
+          "destination": 0.23305701843196402,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "current",
+          "destination": 0.23962708035833202,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "binding": "b7d487dc92b6d478c1c06bf6b635b7c33f2637ed9068b715f8f20fc575539196",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.1437488903393387,
+        "witness": "momentum",
+        "arrivals": 6,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": -6,
+      "words": [
+        "face",
+        "porch",
+        "flight"
+      ],
+      "branches": [
+        [
+          "front",
+          null,
+          "step"
+        ],
+        [
+          "look",
+          "window",
+          "view"
+        ],
+        [
+          "nose",
+          "door",
+          "exit"
+        ]
+      ],
+      "kind": "revision",
+      "judgment": "Preserves the direct FRONT discovery. From there, FLIGHT gains a stair reading. DOOR offers another route involving leaving, and the fixed WINDOW continuation stalled.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "front",
+          "landing": null,
+          "onward": "step",
+          "actualLanding": "front",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "front",
+              "origin": "face",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.4372638716849906,
+              "baseline": 0.053018983933725394,
+              "forward": true,
+              "progress": 0.3842448877512652,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "step",
+              "origin": "front",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2137746052858347,
+              "baseline": 0.14621821722903405,
+              "forward": true,
+              "progress": 0.06755638805680064,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "look",
+          "landing": "window",
+          "onward": "view",
+          "actualLanding": "window",
+          "reached": true,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "look",
+              "origin": "face",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.21871637607273442,
+              "baseline": 0.053018983933725394,
+              "forward": true,
+              "progress": 0.16569739213900903,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "window",
+              "origin": "look",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.49811204106117657,
+              "baseline": 0.053018983933725394,
+              "forward": true,
+              "progress": 0.4450930571274512,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "view",
+              "origin": "window",
+              "success": false,
+              "outcome": "water",
+              "destination": 0.1585563263711265,
+              "baseline": 0.2337017120735254,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "nose",
+          "landing": "door",
+          "onward": "exit",
+          "actualLanding": "door",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "nose",
+              "origin": "face",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.12339907474597567,
+              "baseline": 0.053018983933725394,
+              "forward": true,
+              "progress": 0.07038009081225027,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "door",
+              "origin": "nose",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.47590092090740654,
+              "baseline": 0.053018983933725394,
+              "forward": true,
+              "progress": 0.42288193697368115,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "exit",
+              "origin": "door",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2074235783347831,
+              "baseline": 0.18616595403636893,
+              "forward": true,
+              "progress": 0.021257624298414157,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "house",
+          "destination": 0.29315067397328676,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "door",
+          "destination": 0.47590092090740654,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "shelter",
+          "destination": 0.26304476529185195,
+          "destinationWord": null,
+          "placement": "near"
+        },
+        {
+          "word": "entrance",
+          "destination": 0.4387641140199321,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "front",
+          "destination": 0.4372638716849906,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "step",
+          "destination": 0.09042960136866895,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "binding": "d1c36fffcdc2d86142eee7978840064f38ecf7b7c5faf1f044b025ee26fa41d4",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.24851998961412392,
+        "witness": "feet",
+        "arrivals": 33,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 897,
+      "words": [
+        "stain",
+        "supply",
+        "candle"
+      ],
+      "branches": [
+        [
+          "paint",
+          "goods",
+          "tool"
+        ],
+        [
+          "oil",
+          "power",
+          "light"
+        ],
+        [
+          "mark",
+          "water",
+          "melt"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Oil stains and paint stains invite different approaches; oil opens light and goods open tools. The successful routes differ in their material and object associations.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "paint",
+          "landing": "goods",
+          "onward": "tool",
+          "actualLanding": "goods",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "paint",
+              "origin": "stain",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.16476530318323057,
+              "baseline": -0.021444312729727244,
+              "forward": true,
+              "progress": 0.18620961591295782,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "goods",
+              "origin": "paint",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.47987082228064537,
+              "baseline": -0.021444312729727244,
+              "forward": true,
+              "progress": 0.5013151350103726,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "tool",
+              "origin": "goods",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.11524441987785394,
+              "baseline": -0.05392998854222242,
+              "forward": true,
+              "progress": 0.16917440842007636,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "oil",
+          "landing": "power",
+          "onward": "light",
+          "actualLanding": "oil",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "oil",
+              "origin": "stain",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.48764969184389884,
+              "baseline": -0.021444312729727244,
+              "forward": true,
+              "progress": 0.5090940045736261,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "light",
+              "origin": "oil",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3291484572364425,
+              "baseline": 0.10425588208454428,
+              "forward": true,
+              "progress": 0.2248925751518982,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "mark",
+          "landing": "water",
+          "onward": "melt",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "mark",
+              "error": "That word is outside the supported vocabulary. No shot used."
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "demand",
+          "destination": 0.5463060836264049,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "provide",
+          "destination": 0.5114359231210983,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "water",
+          "destination": 0.5178215435853417,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "goods",
+          "destination": 0.47987082228064537,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "power",
+          "destination": 0.3987566417349626,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "food",
+          "destination": 0.5310467578437965,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "3cc0451c26965d69819f542961354ef35417864551f85e762cbe566529023bd9",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.10425588208454428,
+        "witness": "oil",
+        "arrivals": 11,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 954,
+      "words": [
+        "uniform",
+        "depart",
+        "practice"
+      ],
+      "branches": [
+        [
+          "army",
+          "travel",
+          "march"
+        ],
+        [
+          "clothes",
+          "leave",
+          "change"
+        ],
+        [
+          "school",
+          "train",
+          "learn"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Army, clothes and school give ordinary openings. Getting under way leads onward through marching, changing or training.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "army",
+          "landing": "travel",
+          "onward": "march",
+          "actualLanding": "travel",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "army",
+              "origin": "uniform",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.13441195480845636,
+              "baseline": 0.02042445977258467,
+              "forward": true,
+              "progress": 0.11398749503587169,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "travel",
+              "origin": "army",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3937151414120308,
+              "baseline": 0.02042445977258467,
+              "forward": true,
+              "progress": 0.3732906816394461,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "march",
+              "origin": "travel",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2165599590043712,
+              "baseline": 0.21831924955495197,
+              "forward": false,
+              "progress": -0.001759290550580772,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "clothes",
+          "landing": "leave",
+          "onward": "change",
+          "actualLanding": "leave",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "clothes",
+              "origin": "uniform",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.08597067466791941,
+              "baseline": 0.02042445977258467,
+              "forward": true,
+              "progress": 0.06554621489533474,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "leave",
+              "origin": "clothes",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.5431125460918338,
+              "baseline": 0.02042445977258467,
+              "forward": true,
+              "progress": 0.5226880863192491,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "change",
+              "origin": "leave",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.32267394005771166,
+              "baseline": 0.26689722751461886,
+              "forward": true,
+              "progress": 0.0557767125430928,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "school",
+          "landing": "train",
+          "onward": "learn",
+          "actualLanding": "train",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "school",
+              "origin": "uniform",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.054432166818514816,
+              "baseline": 0.02042445977258467,
+              "forward": true,
+              "progress": 0.03400770704593015,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "train",
+              "origin": "school",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.38670628148611286,
+              "baseline": 0.02042445977258467,
+              "forward": true,
+              "progress": 0.3662818217135282,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "learn",
+              "origin": "train",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3885728887107689,
+              "baseline": 0.228584569056693,
+              "forward": true,
+              "progress": 0.1599883196540759,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "leave",
+          "destination": 0.5431125460918338,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "go",
+          "placement": "unsupported"
+        },
+        {
+          "word": "train",
+          "destination": 0.38670628148611286,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "arrive",
+          "destination": 0.6779039480006759,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "travel",
+          "destination": 0.3937151414120308,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "station",
+          "destination": 0.20112155972583423,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "binding": "a732ce35d35e661a2780f882ddd58d52112b14fdaf3487f736269628cd6d89c7",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.342528423638214,
+        "witness": "must",
+        "arrivals": 2,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": -7,
+      "words": [
+        "character",
+        "court",
+        "frame"
+      ],
+      "branches": [
+        [
+          "player",
+          "tennis",
+          "racket"
+        ],
+        [
+          "role",
+          null,
+          "stage"
+        ],
+        [
+          "story",
+          "case",
+          "evidence"
+        ]
+      ],
+      "kind": "revision",
+      "judgment": "Preserves PLAYER to TENNIS and introduces legal and performance directions. RIGHT reached the turn in the fixed checks. Its connection to FRAME takes a different idea, such as a frame of mind. RACKET is a submitted test word only.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "player",
+          "landing": "tennis",
+          "onward": "racket",
+          "actualLanding": "tennis",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "player",
+              "origin": "character",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.2598705499440257,
+              "baseline": 0.12908315189997666,
+              "forward": true,
+              "progress": 0.13078739804404904,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "tennis",
+              "origin": "player",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.3278121971161454,
+              "baseline": 0.12908315189997666,
+              "forward": true,
+              "progress": 0.19872904521616874,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "racket",
+              "origin": "tennis",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.13747415063198787,
+              "baseline": -0.013240320879276624,
+              "forward": true,
+              "progress": 0.1507144715112645,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "role",
+          "landing": null,
+          "onward": "stage",
+          "actualLanding": "role",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "role",
+              "origin": "character",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.27309443852936965,
+              "baseline": 0.12908315189997666,
+              "forward": true,
+              "progress": 0.144011286629393,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "stage",
+              "origin": "role",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.22706763463611424,
+              "baseline": 0.1839888397807954,
+              "forward": true,
+              "progress": 0.04307879485531885,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "story",
+          "landing": "case",
+          "onward": "evidence",
+          "actualLanding": "case",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "story",
+              "origin": "character",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.17633484691759804,
+              "baseline": 0.12908315189997666,
+              "forward": true,
+              "progress": 0.04725169501762139,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "case",
+              "origin": "story",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.645501909970335,
+              "baseline": 0.12908315189997666,
+              "forward": true,
+              "progress": 0.5164187580703583,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "evidence",
+              "origin": "case",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2225851700777639,
+              "baseline": 0.30632464201698895,
+              "forward": false,
+              "progress": -0.08373947193922504,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "judge",
+          "destination": 0.759589151628461,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "law",
+          "destination": 0.509508887355878,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "tennis",
+          "destination": 0.3278121971161454,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "royal",
+          "destination": 0.2917212674510665,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "trial",
+          "destination": 0.6104959018775844,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "case",
+          "destination": 0.645501909970335,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "c282da088161c75fc757b9fe78a3962456758947005c281a7851a3c323380ca6",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.3532270728255753,
+        "witness": "room",
+        "arrivals": 173,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 995,
+      "words": [
+        "double",
+        "patch",
+        "fault"
+      ],
+      "branches": [
+        [
+          "twice",
+          "repair",
+          "check"
+        ],
+        [
+          "pair",
+          "cloth",
+          "seam"
+        ],
+        [
+          "copy",
+          "piece",
+          "break"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "A copy and a pair suggest a join or repair. Cloth offers a seam and a piece offers a break, two ordinary ways to think about a fault.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "twice",
+          "landing": "repair",
+          "onward": "check",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "twice",
+              "origin": "double",
+              "success": false,
+              "outcome": "water",
+              "destination": 0.04182599134219345,
+              "baseline": 0.05379573805930704,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "pair",
+          "landing": "cloth",
+          "onward": "seam",
+          "actualLanding": "cloth",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "pair",
+              "origin": "double",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.13922973519629522,
+              "baseline": 0.05379573805930704,
+              "forward": true,
+              "progress": 0.08543399713698818,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "cloth",
+              "origin": "pair",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.28193691999786097,
+              "baseline": 0.05379573805930704,
+              "forward": true,
+              "progress": 0.22814118193855393,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "seam",
+              "origin": "cloth",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.1847101234116053,
+              "baseline": -0.06678288741022698,
+              "forward": true,
+              "progress": 0.2514930108218323,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "copy",
+          "landing": "piece",
+          "onward": "break",
+          "actualLanding": "piece",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "copy",
+              "origin": "double",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.19764623246464907,
+              "baseline": 0.05379573805930704,
+              "forward": true,
+              "progress": 0.14385049440534203,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "piece",
+              "origin": "copy",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.2715818102024059,
+              "baseline": 0.05379573805930704,
+              "forward": true,
+              "progress": 0.21778607214309886,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "break",
+              "origin": "piece",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.25693271583804744,
+              "baseline": 0.09169638753883191,
+              "forward": true,
+              "progress": 0.16523632829921553,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "repair",
+          "destination": 0.31677800986881266,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cloth",
+          "destination": 0.28193691999786097,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "piece",
+          "destination": 0.2715818102024059,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "eye",
+          "destination": 0.2776140007608774,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "small",
+          "destination": 0.2763887195778807,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "garden",
+          "destination": 0.2043563920806264,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "binding": "fd776fe303c802b59810f8f53836aaa1b6b8f7dc169094c0d7dc0429f728b671",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.2888296169876412,
+        "witness": "deep",
+        "arrivals": 25,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 1063,
+      "words": [
+        "display",
+        "cover",
+        "link"
+      ],
+      "branches": [
+        [
+          "screen",
+          "hide",
+          "block"
+        ],
+        [
+          "show",
+          "book",
+          "read"
+        ],
+        [
+          "window",
+          "protect",
+          "cover"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "A display can be a screen, a show or a window. Blocking and reading give distinct ideas for a link, while the window route was only a minor gain.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "screen",
+          "landing": "hide",
+          "onward": "block",
+          "actualLanding": "screen",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "screen",
+              "origin": "display",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.29885425067550386,
+              "baseline": 0.22216930563809,
+              "forward": true,
+              "progress": 0.07668494503741385,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "block",
+              "origin": "screen",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2376020960441565,
+              "baseline": 0.24864039031308494,
+              "forward": false,
+              "progress": -0.011038294268928439,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "show",
+          "landing": "book",
+          "onward": "read",
+          "actualLanding": "show",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "show",
+              "origin": "display",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.31101398959253856,
+              "baseline": 0.22216930563809,
+              "forward": true,
+              "progress": 0.08884468395444856,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "read",
+              "origin": "show",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.20708679757808568,
+              "baseline": 0.2512140946400905,
+              "forward": false,
+              "progress": -0.0441272970620048,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "window",
+          "landing": "protect",
+          "onward": "cover",
+          "actualLanding": "window",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "window",
+              "origin": "display",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.29870807896440965,
+              "baseline": 0.22216930563809,
+              "forward": true,
+              "progress": 0.07653877332631964,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "cover",
+              "origin": "window",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.16072901413463114,
+              "baseline": 0.15949866272603686,
+              "forward": true,
+              "progress": 0.001230351408594288,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "lid",
+          "destination": 0.2413063723920459,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "top",
+          "destination": 0.3085307068467955,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "hide",
+          "destination": 0.40994072543344373,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "protect",
+          "destination": 0.3655950647407735,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "book",
+          "destination": 0.35999904735763266,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "blanket",
+          "destination": 0.33663049209667406,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "1bafd7039f91e199328db19a803dcdfad9fd5c1aad894d538847e4ba73b5d34c",
+      "threshold": 0.44656454447591387,
+      "liveReplay": {
+        "maximum": 0.43656454447591386,
+        "witness": "provide",
+        "arrivals": 327,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.44656454447591387
+      }
+    },
+    {
+      "number": -8,
+      "words": [
+        "velvet",
+        "care",
+        "harbour"
+      ],
+      "branches": [
+        [
+          "cushion",
+          "protect",
+          "shelter"
+        ],
+        [
+          "soft",
+          "help",
+          "rescue"
+        ],
+        [
+          "theatre",
+          "nurse",
+          "ward"
+        ]
+      ],
+      "kind": "revision",
+      "judgment": "Preserves CUSHION to PROTECT and has another route via HELP. Sheltering and maritime rescue offer different onward ideas.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "cushion",
+          "landing": "protect",
+          "onward": "shelter",
+          "actualLanding": "protect",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "cushion",
+              "origin": "velvet",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.11126815037277993,
+              "baseline": -0.05743381546653836,
+              "forward": true,
+              "progress": 0.1687019658393183,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "protect",
+              "origin": "cushion",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.358816427851707,
+              "baseline": -0.05743381546653836,
+              "forward": true,
+              "progress": 0.41625024331824534,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "shelter",
+              "origin": "protect",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.24780595416632423,
+              "baseline": 0.1915409971538793,
+              "forward": true,
+              "progress": 0.05626495701244494,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "soft",
+          "landing": "help",
+          "onward": "rescue",
+          "actualLanding": "help",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "soft",
+              "origin": "velvet",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.20363582542267977,
+              "baseline": -0.05743381546653836,
+              "forward": true,
+              "progress": 0.26106964088921814,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "help",
+              "origin": "soft",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.4775399166337593,
+              "baseline": -0.05743381546653836,
+              "forward": true,
+              "progress": 0.5349737321002976,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "rescue",
+              "origin": "help",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.19993552176046592,
+              "baseline": 0.14362572504667526,
+              "forward": true,
+              "progress": 0.05630979671379066,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "theatre",
+          "landing": "nurse",
+          "onward": "ward",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "theatre",
+              "origin": "velvet",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.10704592231377319,
+              "baseline": -0.05743381546653836,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "help",
+          "destination": 0.4775399166337593,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "health",
+          "destination": 0.7631907254558428,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "love",
+          "destination": 0.2729347149524983,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "look",
+          "destination": 0.3694619268972019,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "worry",
+          "destination": 0.3876334538717856,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "nurse",
+          "destination": 0.4645000843620437,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "c936420927e08616dd0dba3b030d6f458f40dc11f5301a939930c2074effd5fe",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.1512948632462212,
+        "witness": "covered",
+        "arrivals": 2,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 1104,
+      "words": [
+        "chalk",
+        "support",
+        "ride"
+      ],
+      "branches": [
+        [
+          "board",
+          "hold",
+          "seat"
+        ],
+        [
+          "school",
+          "help",
+          "team"
+        ],
+        [
+          "white",
+          "back",
+          "horse"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Chalk points to a board and school. Support then opens a seat or help from a team, with distinct ways onward to a ride.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "board",
+          "landing": "hold",
+          "onward": "seat",
+          "actualLanding": "board",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "board",
+              "origin": "chalk",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.27363914933675915,
+              "baseline": -0.009488090861850651,
+              "forward": true,
+              "progress": 0.2831272401986098,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "seat",
+              "origin": "board",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2987277697866375,
+              "baseline": 0.194995089569602,
+              "forward": true,
+              "progress": 0.10373268021703552,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "school",
+          "landing": "help",
+          "onward": "team",
+          "actualLanding": "school",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "school",
+              "origin": "chalk",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.32045647397353605,
+              "baseline": -0.009488090861850651,
+              "forward": true,
+              "progress": 0.3299445648353867,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "team",
+              "origin": "school",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2384300358589826,
+              "baseline": 0.17500893713622645,
+              "forward": true,
+              "progress": 0.06342109872275614,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "white",
+          "landing": "back",
+          "onward": "horse",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "white",
+              "origin": "chalk",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.25988316452276194,
+              "baseline": -0.009488090861850651,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "help",
+          "destination": 0.5547234832629329,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "hold",
+          "destination": 0.4292283944423616,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "aid",
+          "destination": 0.5087676284401823,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "structure",
+          "destination": 0.23823464904558023,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "back",
+          "destination": 0.38577724816059344,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "care",
+          "destination": 0.42278487410254684,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "780e786b67e536ac0c3383baedd2eaa150a87f45dc8731be21cd12b864ec42c0",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.2516836870008774,
+        "witness": "line",
+        "arrivals": 7,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 1265,
+      "words": [
+        "fountain",
+        "life",
+        "spike"
+      ],
+      "branches": [
+        [
+          "water",
+          "live",
+          "flow"
+        ],
+        [
+          "garden",
+          "experience",
+          "grow"
+        ],
+        [
+          "park",
+          "death",
+          "fall"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "A fountain suggests water and a garden; a park can suggest the life cycle. The landings led to flow, growth and a fall.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "water",
+          "landing": "live",
+          "onward": "flow",
+          "actualLanding": "water",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "water",
+              "origin": "fountain",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.2964302052751009,
+              "baseline": 0.10328462119696269,
+              "forward": true,
+              "progress": 0.1931455840781382,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "flow",
+              "origin": "water",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.19053839125808736,
+              "baseline": 0.10066047336295014,
+              "forward": true,
+              "progress": 0.08987791789513722,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "garden",
+          "landing": "experience",
+          "onward": "grow",
+          "actualLanding": "garden",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "garden",
+              "origin": "fountain",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.2655138830323267,
+              "baseline": 0.10328462119696269,
+              "forward": true,
+              "progress": 0.162229261835364,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "grow",
+              "origin": "garden",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.18271070478704132,
+              "baseline": 0.052153989036014536,
+              "forward": true,
+              "progress": 0.1305567157510268,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "park",
+          "landing": "death",
+          "onward": "fall",
+          "actualLanding": "death",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "park",
+              "origin": "fountain",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.2126010753090668,
+              "baseline": 0.10328462119696269,
+              "forward": true,
+              "progress": 0.10931645411210411,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "death",
+              "origin": "park",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.5232963137990225,
+              "baseline": 0.10328462119696269,
+              "forward": true,
+              "progress": 0.42001169260205984,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "fall",
+              "origin": "death",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3763026763990638,
+              "baseline": 0.18695671963723726,
+              "forward": true,
+              "progress": 0.18934595676182653,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "live",
+          "destination": 0.4498330390915726,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "death",
+          "destination": 0.5232963137990225,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "living",
+          "destination": 0.5563015307998285,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "time",
+          "destination": 0.5467134329924193,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "human",
+          "destination": 0.43151916067381535,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "experience",
+          "destination": 0.5174385395441732,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "b8f52d9294eaa668a59c2adfc18968c04025ac8e4bec6f141c32d9c7812a166f",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.12356355050178536,
+        "witness": "depicts",
+        "arrivals": 21,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": -9,
+      "words": [
+        "tank",
+        "job",
+        "stamp"
+      ],
+      "branches": [
+        [
+          "soldier",
+          "driver",
+          "licence"
+        ],
+        [
+          "water",
+          "work",
+          "print"
+        ],
+        [
+          "army",
+          "mission",
+          "order"
+        ]
+      ],
+      "kind": "revision",
+      "judgment": "Preserves SOLDIER to DRIVER and offers another kind of work from the water route. Licence stamps and printing give different onward ideas.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "soldier",
+          "landing": "driver",
+          "onward": "licence",
+          "actualLanding": "driver",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "soldier",
+              "origin": "tank",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.15433801742256037,
+              "baseline": 0.07714195996959461,
+              "forward": true,
+              "progress": 0.07719605745296576,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "driver",
+              "origin": "soldier",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.28568039337642404,
+              "baseline": 0.07714195996959461,
+              "forward": true,
+              "progress": 0.20853843340682943,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "licence",
+              "origin": "driver",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14363318027892547,
+              "baseline": -0.0004776385394507088,
+              "forward": true,
+              "progress": 0.14411081881837617,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "water",
+          "landing": "work",
+          "onward": "print",
+          "actualLanding": "work",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "water",
+              "origin": "tank",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.15031651392928325,
+              "baseline": 0.07714195996959461,
+              "forward": true,
+              "progress": 0.07317455395968864,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "work",
+              "origin": "water",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.6071847253915621,
+              "baseline": 0.07714195996959461,
+              "forward": true,
+              "progress": 0.5300427654219675,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "print",
+              "origin": "work",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.3314449281660927,
+              "baseline": 0.20812659222139018,
+              "forward": true,
+              "progress": 0.12331833594470254,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "army",
+          "landing": "mission",
+          "onward": "order",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "army",
+              "origin": "tank",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.22169271734492213,
+              "baseline": 0.07714195996959461,
+              "forward": true,
+              "progress": 0.14455075737532752,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "mission",
+              "origin": "army",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.2353515671165951,
+              "baseline": 0.07714195996959461,
+              "forward": true,
+              "progress": 0.1582096071470005,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "work",
+          "destination": 0.6071847253915621,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "task",
+          "destination": 0.42778975329201785,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "career",
+          "destination": 0.45608915280718065,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "pay",
+          "destination": 0.4434719050024114,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "role",
+          "destination": 0.4292380742253954,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "office",
+          "destination": 0.47470524997697794,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ],
+      "binding": "94500cb9ad111c2316f33ea9310b5a84a28dd2eb27e58fad3e4c92339ddaadbc",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.2550347103505075,
+        "witness": "put",
+        "arrivals": 29,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 1273,
+      "words": [
+        "chalk",
+        "suit",
+        "muscle"
+      ],
+      "branches": [
+        [
+          "board",
+          "fit",
+          "shape"
+        ],
+        [
+          "school",
+          "court",
+          "sport"
+        ],
+        [
+          "white",
+          "jacket",
+          "arm"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Chalk suggests a board and a school. Fit and court open different lines through shape and sport, both ordinary ways onward.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "board",
+          "landing": "fit",
+          "onward": "shape",
+          "actualLanding": "fit",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "board",
+              "origin": "chalk",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.2331891145050804,
+              "baseline": -0.021821948784236156,
+              "forward": true,
+              "progress": 0.25501106328931655,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "fit",
+              "origin": "board",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.366699220463488,
+              "baseline": -0.021821948784236156,
+              "forward": true,
+              "progress": 0.3885211692477242,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "shape",
+              "origin": "fit",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.2920717832921582,
+              "baseline": 0.2988233466362544,
+              "forward": false,
+              "progress": -0.006751563344096212,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "school",
+          "landing": "court",
+          "onward": "sport",
+          "actualLanding": "court",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "school",
+              "origin": "chalk",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.16772209647842828,
+              "baseline": -0.021821948784236156,
+              "forward": true,
+              "progress": 0.18954404526266444,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "court",
+              "origin": "school",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.46619257634870337,
+              "baseline": -0.021821948784236156,
+              "forward": true,
+              "progress": 0.4880145251329395,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "sport",
+              "origin": "court",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.1528621986658436,
+              "baseline": 0.04753334708584589,
+              "forward": true,
+              "progress": 0.10532885157999772,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "white",
+          "landing": "jacket",
+          "onward": "arm",
+          "actualLanding": null,
+          "reached": false,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "white",
+              "origin": "chalk",
+              "success": false,
+              "outcome": "miss",
+              "destination": 0.34376027991675073,
+              "baseline": -0.021821948784236156,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "clothes",
+          "destination": 0.3635126625540579,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "fit",
+          "destination": 0.366699220463488,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "jacket",
+          "destination": 0.524527143303203,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "court",
+          "destination": 0.46619257634870337,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cards",
+          "destination": 0.18769809431614703,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "match",
+          "destination": 0.19284932355003548,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "binding": "b5742ec7bc81fcebc9d9fa2f6d4dda021e211d3f1e980386f564be3d089eed6e",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.11497539004722057,
+        "witness": "stripes",
+        "arrivals": 8,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    },
+    {
+      "number": 1291,
+      "words": [
+        "undo",
+        "relief",
+        "cook"
+      ],
+      "branches": [
+        [
+          "fix",
+          "ease",
+          "rest"
+        ],
+        [
+          "remove",
+          "help",
+          "aid"
+        ],
+        [
+          "repair",
+          "pain",
+          "treat"
+        ]
+      ],
+      "kind": "fresh",
+      "judgment": "Undoing a problem suggests fixing or repairing it. Easing toward rest and repairing toward treatment give different exploratory ideas around COOK.",
+      "allowed": true,
+      "reasons": [],
+      "evidence": [
+        {
+          "setup": "fix",
+          "landing": "ease",
+          "onward": "rest",
+          "actualLanding": "ease",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "fix",
+              "origin": "undo",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.14019890342024155,
+              "baseline": 0.018297372445431392,
+              "forward": true,
+              "progress": 0.12190153097481016,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "ease",
+              "origin": "fix",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.36275379838787103,
+              "baseline": 0.018297372445431392,
+              "forward": true,
+              "progress": 0.34445642594243964,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "rest",
+              "origin": "ease",
+              "success": true,
+              "outcome": "green",
+              "destination": 0.219446882656257,
+              "baseline": 0.14309730184641012,
+              "forward": true,
+              "progress": 0.07634958080984688,
+              "arrived": false,
+              "won": true
+            }
+          ]
+        },
+        {
+          "setup": "remove",
+          "landing": "help",
+          "onward": "aid",
+          "actualLanding": "help",
+          "reached": true,
+          "onwardAdvanced": false,
+          "shots": [
+            {
+              "word": "remove",
+              "origin": "undo",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.11651700360152972,
+              "baseline": 0.018297372445431392,
+              "forward": true,
+              "progress": 0.09821963115609833,
+              "arrived": false,
+              "won": false
+            },
+            {
+              "word": "help",
+              "origin": "remove",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.46585833673543675,
+              "baseline": 0.018297372445431392,
+              "forward": true,
+              "progress": 0.44756096429000536,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "aid",
+              "origin": "help",
+              "success": false,
+              "outcome": "water",
+              "destination": 0.08008117445251628,
+              "baseline": 0.2137625917657715,
+              "forward": false,
+              "progress": null,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        },
+        {
+          "setup": "repair",
+          "landing": "pain",
+          "onward": "treat",
+          "actualLanding": "repair",
+          "reached": true,
+          "onwardAdvanced": true,
+          "shots": [
+            {
+              "word": "repair",
+              "origin": "undo",
+              "success": true,
+              "outcome": "waypoint",
+              "destination": 0.2764287667032477,
+              "baseline": 0.018297372445431392,
+              "forward": true,
+              "progress": 0.2581313942578163,
+              "arrived": true,
+              "won": false
+            },
+            {
+              "word": "treat",
+              "origin": "repair",
+              "success": true,
+              "outcome": "landed",
+              "destination": 0.13920284661071491,
+              "baseline": 0.03162781759601785,
+              "forward": true,
+              "progress": 0.10757502901469707,
+              "arrived": false,
+              "won": false
+            }
+          ]
+        }
+      ],
+      "geometry": [
+        {
+          "word": "help",
+          "destination": 0.46585833673543675,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "pain",
+          "destination": 0.3774392187403919,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "ease",
+          "destination": 0.36275379838787103,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "comfort",
+          "destination": 0.2797983489319904,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "glad",
+          "destination": 0.11864893541314814,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "map",
+          "destination": 0.13121895225367552,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ],
+      "binding": "26dabd5f7de18075c9e47ca1956a0f34a624aada6f87d717b5e077e2d875c839",
+      "threshold": 0.4,
+      "liveReplay": {
+        "maximum": 0.1336740314036433,
+        "witness": "save",
+        "arrivals": 21,
+        "submitted": 38107,
+        "directFinishes": 0,
+        "wordsConsidered": 38128,
+        "requiredThreshold": 0.4
+      }
+    }
+  ],
+  "designSha256": "f4082d099ca495c6b36105dbe361af2453fc17e7bd65fb319b6788dd7af1432a",
+  "bankSha256": "95a320b7d59993eec765109d7f11236433f4065d4b54b706fac33bdd2521bb7d"
+}

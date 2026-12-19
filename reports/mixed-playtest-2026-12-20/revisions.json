@@ -1,0 +1,540 @@
+{
+  "sourceSha256": "0d58f38cba631ac50b0dee5974c80645e3cf7348de92e1b553d9dc348c2c1520",
+  "associations": {
+    "balance": {
+      "ideas": [
+        "scales",
+        "steady",
+        "equal",
+        "money",
+        "fall",
+        "beam"
+      ],
+      "synonyms": []
+    },
+    "rash": {
+      "ideas": [
+        "skin",
+        "red",
+        "itch",
+        "quick",
+        "sudden",
+        "decision"
+      ],
+      "synonyms": [
+        "hasty",
+        "reckless"
+      ]
+    },
+    "handle": {
+      "ideas": [
+        "hold",
+        "door",
+        "grip",
+        "manage",
+        "carry",
+        "touch"
+      ],
+      "synonyms": []
+    },
+    "plot": {
+      "ideas": [
+        "story",
+        "garden",
+        "plan",
+        "graph",
+        "scheme",
+        "land"
+      ],
+      "synonyms": [
+        "scheme",
+        "chart"
+      ]
+    },
+    "remind": {
+      "ideas": [
+        "remember",
+        "memory",
+        "tell",
+        "note",
+        "forget",
+        "notice"
+      ],
+      "synonyms": []
+    },
+    "run": {
+      "ideas": [
+        "walk",
+        "race",
+        "water",
+        "manage",
+        "engine",
+        "stocking"
+      ],
+      "synonyms": [
+        "jog",
+        "operate"
+      ]
+    },
+    "outlet": {
+      "ideas": [
+        "shop",
+        "store",
+        "plug",
+        "socket",
+        "power",
+        "terminal"
+      ],
+      "synonyms": []
+    },
+    "passenger": {
+      "ideas": [
+        "traveller",
+        "seat",
+        "train",
+        "bus",
+        "ticket",
+        "ride"
+      ],
+      "synonyms": [
+        "traveller",
+        "rider"
+      ]
+    },
+    "storm": {
+      "ideas": [
+        "rain",
+        "wind",
+        "weather",
+        "thunder",
+        "anger",
+        "sea"
+      ],
+      "synonyms": []
+    },
+    "flicker": {
+      "ideas": [
+        "light",
+        "flame",
+        "candle",
+        "eye",
+        "screen",
+        "glow"
+      ],
+      "synonyms": [
+        "flutter",
+        "flash"
+      ]
+    },
+    "face": {
+      "ideas": [
+        "head",
+        "smile",
+        "nose",
+        "front",
+        "expression",
+        "look"
+      ],
+      "synonyms": []
+    },
+    "porch": {
+      "ideas": [
+        "house",
+        "door",
+        "shelter",
+        "entrance",
+        "front",
+        "step"
+      ],
+      "synonyms": [
+        "veranda",
+        "entrance",
+        "balcony"
+      ]
+    },
+    "character": {
+      "ideas": [
+        "person",
+        "story",
+        "letter",
+        "role",
+        "personality",
+        "actor"
+      ],
+      "synonyms": []
+    },
+    "court": {
+      "ideas": [
+        "judge",
+        "law",
+        "tennis",
+        "royal",
+        "trial",
+        "case"
+      ],
+      "synonyms": [
+        "tribunal",
+        "yard"
+      ]
+    },
+    "velvet": {
+      "ideas": [
+        "cloth",
+        "soft",
+        "dress",
+        "smooth",
+        "theatre",
+        "curtain"
+      ],
+      "synonyms": []
+    },
+    "care": {
+      "ideas": [
+        "help",
+        "health",
+        "love",
+        "look",
+        "worry",
+        "nurse"
+      ],
+      "synonyms": [
+        "concern",
+        "tend"
+      ]
+    },
+    "tank": {
+      "ideas": [
+        "water",
+        "fish",
+        "metal",
+        "army",
+        "fuel",
+        "large"
+      ],
+      "synonyms": []
+    },
+    "job": {
+      "ideas": [
+        "work",
+        "task",
+        "career",
+        "pay",
+        "role",
+        "office"
+      ],
+      "synonyms": [
+        "work",
+        "task",
+        "occupation"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "number": -1,
+      "words": [
+        "balance",
+        "rash",
+        "draft"
+      ],
+      "branches": [
+        [
+          "decisions",
+          null,
+          "policy"
+        ],
+        [
+          "body",
+          "skin",
+          "cold"
+        ],
+        [
+          "fall",
+          "sudden",
+          "wind"
+        ]
+      ],
+      "judgment": "Retains DECISIONS. The onward probe uses official decisions to reach a draft, while the skin and movement landings give physical alternatives.",
+      "standaloneBaseline": [
+        "inside",
+        "outside",
+        "inside",
+        "outside",
+        "inside",
+        "outside"
+      ]
+    },
+    {
+      "number": -2,
+      "words": [
+        "handle",
+        "plot",
+        "margin"
+      ],
+      "branches": [
+        [
+          "turn",
+          "story",
+          "page"
+        ],
+        [
+          "manage",
+          "plan",
+          "budget"
+        ],
+        [
+          "hold",
+          "land",
+          "boundary"
+        ]
+      ],
+      "judgment": "Retains the handle/turn clue as the setup for STORY. PAGE, BUDGET and BOUNDARY represent distinct meanings of MARGIN.",
+      "standaloneBaseline": [
+        "inside",
+        "outside",
+        "inside",
+        "outside",
+        "inside",
+        "inside"
+      ]
+    },
+    {
+      "number": -3,
+      "words": [
+        "remind",
+        "run",
+        "stir"
+      ],
+      "branches": [
+        [
+          "trigger",
+          "start",
+          "move"
+        ],
+        [
+          "alarm",
+          "wake",
+          "coffee"
+        ],
+        [
+          "note",
+          "track",
+          "beat"
+        ]
+      ],
+      "judgment": "Retains TRIGGER to START and gives that landing an onward move with more work. NOTE to TRACK gives a different route. GOOD and HAPPY reached the turn in the fixed checks. Neither suggests an immediate ordinary connection to STIR.",
+      "standaloneBaseline": [
+        "inside",
+        "inside",
+        "inside",
+        "inside",
+        "outside",
+        "outside"
+      ]
+    },
+    {
+      "number": -4,
+      "words": [
+        "outlet",
+        "passenger",
+        "clip"
+      ],
+      "branches": [
+        [
+          "terminal",
+          null,
+          "ticket"
+        ],
+        [
+          "store",
+          "customer",
+          "coupon"
+        ],
+        [
+          "plug",
+          "driver",
+          "buckle"
+        ]
+      ],
+      "judgment": "Retains TERMINAL, with a documented alternate via CUSTOMER. Travel and retail give different onward ideas, including tickets and coupons.",
+      "standaloneBaseline": [
+        "outside",
+        "inside",
+        "inside",
+        "inside",
+        "inside",
+        "inside"
+      ]
+    },
+    {
+      "number": -5,
+      "words": [
+        "storm",
+        "flicker",
+        "trail"
+      ],
+      "branches": [
+        [
+          "wind",
+          "flame",
+          "smoke"
+        ],
+        [
+          "lightning",
+          "glow",
+          "light"
+        ],
+        [
+          "rain",
+          "candle",
+          "wax"
+        ]
+      ],
+      "judgment": "Wind, lightning and rain give purposeful setups. Smoke, light and wax leave different sorts of trails. The standalone guesses still favour light and flame, so treat this as a playtest candidate.",
+      "standaloneBaseline": [
+        "outside",
+        "inside",
+        "inside",
+        "outside",
+        "outside",
+        "inside"
+      ]
+    },
+    {
+      "number": -6,
+      "words": [
+        "face",
+        "porch",
+        "flight"
+      ],
+      "branches": [
+        [
+          "front",
+          null,
+          "step"
+        ],
+        [
+          "look",
+          "window",
+          "view"
+        ],
+        [
+          "nose",
+          "door",
+          "exit"
+        ]
+      ],
+      "judgment": "Preserves the direct FRONT discovery. From there, FLIGHT gains a stair reading. DOOR offers another route involving leaving, and the fixed WINDOW continuation stalled.",
+      "standaloneBaseline": [
+        "inside",
+        "inside",
+        "near",
+        "inside",
+        "inside",
+        "outside"
+      ]
+    },
+    {
+      "number": -7,
+      "words": [
+        "character",
+        "court",
+        "frame"
+      ],
+      "branches": [
+        [
+          "player",
+          "tennis",
+          "racket"
+        ],
+        [
+          "role",
+          null,
+          "stage"
+        ],
+        [
+          "story",
+          "case",
+          "evidence"
+        ]
+      ],
+      "judgment": "Preserves PLAYER to TENNIS and introduces legal and performance directions. RIGHT reached the turn in the fixed checks. Its connection to FRAME takes a different idea, such as a frame of mind. RACKET is a submitted test word only.",
+      "standaloneBaseline": [
+        "inside",
+        "inside",
+        "inside",
+        "inside",
+        "inside",
+        "inside"
+      ]
+    },
+    {
+      "number": -8,
+      "words": [
+        "velvet",
+        "care",
+        "harbour"
+      ],
+      "branches": [
+        [
+          "cushion",
+          "protect",
+          "shelter"
+        ],
+        [
+          "soft",
+          "help",
+          "rescue"
+        ],
+        [
+          "theatre",
+          "nurse",
+          "ward"
+        ]
+      ],
+      "judgment": "Preserves CUSHION to PROTECT and has another route via HELP. Sheltering and maritime rescue offer different onward ideas.",
+      "standaloneBaseline": [
+        "inside",
+        "inside",
+        "inside",
+        "inside",
+        "inside",
+        "inside"
+      ]
+    },
+    {
+      "number": -9,
+      "words": [
+        "tank",
+        "job",
+        "stamp"
+      ],
+      "branches": [
+        [
+          "soldier",
+          "driver",
+          "licence"
+        ],
+        [
+          "water",
+          "work",
+          "print"
+        ],
+        [
+          "army",
+          "mission",
+          "order"
+        ]
+      ],
+      "judgment": "Preserves SOLDIER to DRIVER and offers another kind of work from the water route. Licence stamps and printing give different onward ideas.",
+      "standaloneBaseline": [
+        "inside",
+        "inside",
+        "inside",
+        "inside",
+        "inside",
+        "inside"
+      ]
+    }
+  ]
+}

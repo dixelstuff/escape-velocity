@@ -1,6 +1,6 @@
 {
   "version": "shared-authoring-pool-v1",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "editorialBrief": "LEVEL_DESIGN.md",
   "source": {
     "path": "reports/visible-reading-thirty-2026-12-16/fixed-word-associations.json",
@@ -822,7 +822,6 @@
     "site",
     "size",
     "sketch",
-    "skim",
     "skin",
     "sky",
     "slate",
@@ -1078,7 +1077,6 @@
     "wrestle",
     "write",
     "yard",
-    "yarn",
     "year",
     "yield",
     "zest"
@@ -1225,6 +1223,7 @@
     "simmer",
     "sincere",
     "sip",
+    "skim",
     "sleet",
     "sliver",
     "slouch",
@@ -1279,6 +1278,7 @@
     "wisp",
     "wobble",
     "wring",
+    "yarn",
     "yawn"
   ],
   "words": {
@@ -17332,8 +17332,12 @@
         "scan",
         "glide"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "playtest-breadth",
+        "basis": "Removed from active nomination at the player’s request after BALANCE–RASH–SKIM felt too restricted on the second leg."
+      }
     },
     "skin": {
       "ideas": [
@@ -22583,9 +22587,13 @@
         "thread",
         "tale"
       ],
-      "status": "active",
+      "status": "reserve",
       "origin": "top450-pool-refresh-2026-12-18",
-      "review": "Craft and storytelling."
+      "review": {
+        "group": "playtest-breadth",
+        "basis": "Give YARN a rest after LIVE–YARN–FRONT. The ordinary storytelling guess STORY fell outside, while several textile guesses shared one reading."
+      },
+      "prior_review": "Craft and storytelling."
     },
     "yawn": {
       "ideas": [

@@ -42,7 +42,7 @@ Human association data can flag a second look. If no more than two of the ten st
 
 Reveal the tee and flag. Before testing contact, fix up to three plausible branches. For a two-shot branch, choose one purposeful setup followed by a natural word that lands inside the zone, or choose a setup that gets close enough to play the named dogleg on shot two. Verify both shots with the live engine. A contextual direct arrival already found by the opening checks also counts. Reject the hole if these probes give the player no credible way to make the turn within two strokes.
 
-From each actual landing, try one natural onward word chosen before the probes. Reuse results from the other fixed checks. Look for several reachable landings with meaningfully different ways to advance toward the flag. Small forward shots count. Reject a hole when ordinary exploration collapses into one narrow family or the alternatives depend on an unlikely reading. Keep the independent synonym screen and the judgment about how much thought a direct arrival takes. Stop at the stated probes.
+From each actual landing, try one natural onward word chosen before the probes. Reuse results from the other fixed checks. Look for several reachable landings that suggest distinct, natural ways toward the flag. Small forward shots count. Reject a hole when ordinary exploration collapses into one narrow family or the alternatives depend on an unlikely reading. Keep the independent synonym screen and the judgment about how much thought a direct arrival takes. Stop at the stated probes.
 
 ### Fixed opening evidence
 
