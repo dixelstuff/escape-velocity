@@ -1,6 +1,6 @@
 import {activeHoleSelection,usesStandardSelection,hasActiveHoleSelection} from './hole-selection-policy.mjs?v=mixed-playtest-dec20-v1';
-import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=wg19-common-pivot-v15';
-import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=wg19-common-pivot-v15';
+import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=wg20-recognition-v16';
+import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=wg20-recognition-v16';
 import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=mixed-playtest-dec20-v1';
 import {HYBRID_POLICY_VERSION,hybridSettings,pairHybridSettings} from './hybrid-arrival-policy.mjs?v=wg19-combined-v13';
 import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=wg19-combined-v13';
@@ -9,21 +9,21 @@ import {mountBunkerPrototype} from './bunker-prototype.mjs?v=wg19-combined-v13';
 import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=wg19-combined-v13';
 import {SPELLING_EQUIVALENCE,stateSpelling} from './spelling-equivalence.mjs?v=wg19-combined-v13';
 import {createResultMapCamera} from './result-map-camera.mjs?v=wg19-combined-v13';
-import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=wg19-common-pivot-v15';
+import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=wg20-recognition-v16';
 import {simulationSettingsKey} from './simulation-comparison.mjs?v=wg19-combined-v13';
-import {bestRouteCard} from './best-route-card.mjs?v=wg19-common-pivot-v15';
-import {scoreVersionFor,activeClevernessKey as playtestKey} from './active-cleverness.mjs?v=wg19-common-pivot-v15';
+import {bestRouteCard} from './best-route-card.mjs?v=wg20-recognition-v16';
+import {scoreVersionFor,activeClevernessKey as playtestKey} from './active-cleverness.mjs?v=wg20-recognition-v16';
 import {bestResultState,recoverBestState} from './daily-results.mjs?v=wg19-combined-v13';
 import {howToPlay} from './how-to-play.mjs?v=wg19-combined-v13';
 import {animateLabelBody} from './label-motion.mjs?v=wg19-combined-v13';
-import {openPlayArchive} from './play-archive.mjs?v=wg19-common-pivot-v15';
-import {featuredRoutes} from './best-route-selection.mjs?v=wg19-common-pivot-v15';
+import {openPlayArchive} from './play-archive.mjs?v=wg20-recognition-v16';
+import {featuredRoutes} from './best-route-selection.mjs?v=wg20-recognition-v16';
 import {PersonalPlayStorage,PERSONAL_BATCH_KEY,personalPlayExport} from './personal-play-storage.mjs?v=wg19-combined-v13';
-import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=mixed-playtest-dec20-v1';
-import {DailyGame,golfResult} from './daily-game.mjs?v=mixed-playtest-dec20-v1';
-import {isNewBestFinish} from './new-best-finish.mjs?v=wg19-common-pivot-v15';
-import {mountDailyUI} from './daily-ui.mjs?v=mixed-playtest-dec20-v1';
-import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=wg19-common-pivot-v15';
+import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=wg20-recognition-v16';
+import {DailyGame,golfResult} from './daily-game.mjs?v=wg20-recognition-v16';
+import {isNewBestFinish} from './new-best-finish.mjs?v=wg20-recognition-v16';
+import {mountDailyUI} from './daily-ui.mjs?v=wg20-recognition-v16';
+import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=wg20-recognition-v16';
 import {completedPlaytests} from './cleverness-playtest-data.mjs?v=wg19-combined-v13';
 import {openCourseDialog} from './course-dialog.mjs?v=wg19-combined-v13';
 import {completedCourseLift,completedCardOverlap,completedMapHeight,completedMapView,holePanelHeight,resultContext} from './result-presentation.mjs?v=wg19-combined-v13';
@@ -42,10 +42,10 @@ import {courseSurrounds,courseTrees,par3PathArt,courseBunkers,courseLake,courseA
 import { pinPlacement, greenPath, greenContains, courseStyle, lakeGeometry } from './course-appearance.mjs?v=wg19-combined-v13';
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=wg19-combined-v13';
 import { hubWarningText } from './hub-warning.mjs?v=wg19-combined-v13';
-import { createBrowserClient } from './engine.mjs?v=wg19-common-pivot-v15';
+import { createBrowserClient } from './engine.mjs?v=wg20-recognition-v16';
 import { mapLayout, par3CentreTrace, projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=wg19-combined-v13';
 import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=wg19-combined-v13';
-import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=wg19-common-pivot-v15';
+import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=wg20-recognition-v16';
 import {mountHoleFeedback} from './hole-feedback-ui.mjs?v=wg19-combined-v13';
 import { bridgeKey, openingGreenShots } from './bridge-feedback.mjs?v=wg19-combined-v13';
 import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=wg19-combined-v13';
@@ -353,7 +353,7 @@ function adjacentDaily(offset){const all=daily.available(),selectedId=daily.sele
 function navigateDaily(day){return resultControlNavigation(()=>openDaily(day));}
 
 let selectedLogId=flightLog.data.activeId;
-const legacyPlaytestMount=simpleDaily?null:(await import('./cleverness-playtest-panel.mjs?v=wg19-common-pivot-v15')).mountPlaytestPanel;
+const legacyPlaytestMount=simpleDaily?null:(await import('./cleverness-playtest-panel.mjs?v=wg20-recognition-v16')).mountPlaytestPanel;
 const playtestPanel=(simpleDaily?mountDailyCleverness:legacyPlaytestMount)($('cleverness-playtest'),{request:saved=>api('cleverness-vector',{state:saved}),modelHash,getSavedReport:key=>flightLog.data.journeys.find(j=>j.cleverness_playtest?.key===key)?.cleverness_playtest,onReport:(saved,report)=>{flightLog.recordClevernessPlaytest(report);if(simpleDaily){const journey=flightLog.data.journeys.find(j=>j.state.won&&j.cleverness_playtest?.key===report.key);if(!daily.recordRetainedReport(saved,report,journey)&&journey)daily.recordReport(journey);renderDailyBests();}}});
 const oldPanels=[];
 if(!simpleDaily){

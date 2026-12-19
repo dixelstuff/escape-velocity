@@ -1,4 +1,4 @@
-import {currentBestCleverness} from './current-cleverness.mjs?v=wg19-common-pivot-v15';
+import {currentBestCleverness} from './current-cleverness.mjs?v=wg20-recognition-v16';
 /** Presentation of independent stroke/Cleverness bests without duplicate routes. */
 export function featuredRoutes(hole){
  if(!hole?.bestStrokes)return [];

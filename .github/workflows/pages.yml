@@ -99,6 +99,8 @@ jobs:
           node tests/test_unified_pair_release.mjs
           node tests/test_unified_removals.mjs
           node tests/test_combined_cleverness.mjs
+          node tests/test_predicted_recognition.mjs
+          node tests/test_removable_ceiling.mjs
           node tests/test_linguistic_cleverness.mjs
           node tests/test_watched28_nr02.mjs
           node scripts/build-linguistic-cleverness-release.mjs --check

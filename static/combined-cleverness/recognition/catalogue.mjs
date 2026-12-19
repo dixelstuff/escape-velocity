@@ -1,6 +1,6 @@
 import {checkedBytes} from '../geometry-store.mjs';
 import {spellingIdentity} from '../../spelling-equivalence.mjs';
-import {RECOGNITION_PREDICTIONS} from './binding.mjs';
+import {RECOGNITION_PREDICTIONS} from './binding.mjs?v=wg20-recognition-v16';
 
 export {RECOGNITION_PREDICTIONS};
 

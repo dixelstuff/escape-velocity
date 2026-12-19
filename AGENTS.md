@@ -40,6 +40,8 @@ Current context: 6 December 2026. Prefer the executable live paths below over hi
 
 ## Live Cleverness
 
+The prepared v16 candidate adds 50% predicted familiarity support before the existing grade multiplier, with measured recognition taking priority, and applies the final 90 ceiling and one-displayed-point shorter-route margin for verified removals. The candidate is held for the next authorised release. See `reports/cleverness-v16-release-2026-12-20/README.md`. Public scoring remains v15.
+
 The prepared Cleverness v15 release combines two scoring-only rules. A successful manual word repeated across legs costs 4 points at a base score of 75 or below, rising linearly to 10 points at 95. Playing the original named dogleg on leg two adds 4 points. Each pattern is charged once, using the original combined score for the taper. The common-pivot adjustment trims only learned positive credit above both 90 and the revised-ingenuity anchor. It protects recognised incoming, active-target and immediately onward pairs for the credited pivot. See `reports/cleverness-v15-release-2026-12-19/README.md` for verification and release status.
 
 The 19 December joint release uses scorer and report v13. An unrecognised route-adjacent pair with a single SWOW R123 response earns half presence credit. Recognised pairs and those with two or more responses retain full presence credit. See `reports/combined-swow-outgoing-release-2026-12-19/README.md`.

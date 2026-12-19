@@ -1,0 +1,50 @@
+{
+  "published_base": "cd082eb1112a3a01379a861de290246c87fab0db",
+  "method": "Published result rows retained exactly. Binding updates cover the mechanically equivalent release metadata and URL-version-only engine changes. No saved play or collection replay was performed during preparation.",
+  "sources": {
+    "reports/mixed-playtest-2026-12-20/audits/certification.json": {
+      "source_sha256": "873b0ab032332413e6127beabbd50c5c2d9d581c7f37e5ea415daf3c85e35de9",
+      "bindings_changed": {
+        "static/combined-cleverness/release.mjs": {
+          "before": "3bf6ad36a185675af9819bc7d45e8def791b481133e1bd9c0fadca7af68a090c",
+          "after": "522c53148027fc9c9055f871edaeec5ce2d44900190e5e8c3319760bcea5160b"
+        },
+        "static/engine.mjs": {
+          "before": "4ae480056ecd543888aab47ac6fa3f0f4462a0c8bc02f60d1a0ffebe0aa42e91",
+          "after": "1137e626c165a76ecc4b02b0f10776c2863e7df29ca5b4f57291b181d8b271fd"
+        }
+      }
+    },
+    "reports/mixed-playtest-2026-12-20/audits/certification-archive.json": {
+      "source_sha256": "0a57183efa3d327a7c0b2b7242dbfb8bfb0bf1bf512fbe7af4bb059f61869125",
+      "bindings_changed": {
+        "static/combined-cleverness/release.mjs": {
+          "before": "3bf6ad36a185675af9819bc7d45e8def791b481133e1bd9c0fadca7af68a090c",
+          "after": "522c53148027fc9c9055f871edaeec5ce2d44900190e5e8c3319760bcea5160b"
+        },
+        "static/engine.mjs": {
+          "before": "4ae480056ecd543888aab47ac6fa3f0f4462a0c8bc02f60d1a0ffebe0aa42e91",
+          "after": "1137e626c165a76ecc4b02b0f10776c2863e7df29ca5b4f57291b181d8b271fd"
+        }
+      }
+    },
+    "reports/mixed-playtest-2026-12-20/audits/complete-audit.json": {
+      "source_sha256": "1635214feabfad153a34585879ea243906aec2a38aa428815e5c1585db13d8ff",
+      "bindings_changed": {
+        "static/engine.mjs": {
+          "before": "4ae480056ecd543888aab47ac6fa3f0f4462a0c8bc02f60d1a0ffebe0aa42e91",
+          "after": "1137e626c165a76ecc4b02b0f10776c2863e7df29ca5b4f57291b181d8b271fd"
+        }
+      }
+    },
+    "reports/mixed-playtest-2026-12-20/breadth-proof.json": {
+      "source_sha256": "11091670cfe92fe07a1e9c08a5b57c855ec798e5b2c84824fe7ffd9eb5c93425",
+      "bindings_changed": {
+        "static/engine.mjs": {
+          "before": "4ae480056ecd543888aab47ac6fa3f0f4462a0c8bc02f60d1a0ffebe0aa42e91",
+          "after": "1137e626c165a76ecc4b02b0f10776c2863e7df29ca5b4f57291b181d8b271fd"
+        }
+      }
+    }
+  }
+}

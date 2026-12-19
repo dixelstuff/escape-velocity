@@ -48,18 +48,18 @@ const make=(tag,predictedShare,approvedGrades)=>new CombinedClevernessAnalyser(e
  recognition_experiment:{binding:RECOGNITION_PREDICTIONS,approvedGrades,predictedShare,variantShare:.5},
 }});
 const gradeOnly=make('offline-grade',0,{'call|mating':5});
-const approved=make('offline-pr02',1,{'call|mating':5});
+const approved=new CombinedClevernessAnalyser(e,options);
 const publishedOnly=make('offline-live-scope',1,{});
 const snapshot=structuredClone(state);
 await approved.warm(state);
 assert(!requested.some(path=>path.includes('/recognition/predictions-')));
 const before=await gradeOnly.analyse(state),after=await approved.analyse(state),published=await publishedOnly.analyse(state);
 assert(Math.abs(before.unrounded_score-76.3584865852493)<1e-8);
-assert(after.unrounded_score>86&&after.unrounded_score<87);
+assert(Math.abs(after.unrounded_score-84.8903252612928)<1e-8);
 assert.equal(published.unrounded_score,before.unrounded_score);
 assert.deepEqual(after.reproducibility.input.state,before.reproducibility.input.state);
 assert.deepEqual(state,snapshot);
-assert.equal(after.combined.recognition_experiment.find(row=>row.pair==='call|mating').weight,.733537);
+assert.equal(after.combined.recognition_experiment.find(row=>row.pair==='call|mating').weight,.3667685);
 assert(!after.combined.recognition_experiment.some(row=>'known' in row||'total' in row));
 const n=requested.filter(path=>path.includes('/recognition/predictions-')).length;
 assert(n>=1);assert.strictEqual(await approved.analyse(state),after);

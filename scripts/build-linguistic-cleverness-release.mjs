@@ -1,4 +1,6 @@
 /** Bind the reviewed linguistic policy and exact production code to its release. */
+import {RECOGNITION_PREDICTIONS} from '../static/combined-cleverness/recognition/binding.mjs';
+import {RELEASE as V15} from '../static/combined-cleverness/release-v15.mjs';
 import {clevernessSourceHash} from './cleverness-source-hash.mjs';
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import assert from 'node:assert/strict';
 const base='static/combined-cleverness/',file=base+'release.mjs',text=fs.readFileSync(file,'utf8'),release=JSON.parse(text.slice(text.indexOf('Object.freeze(')+14,text.lastIndexOf(');'))),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
@@ -15,10 +17,27 @@ if(release.common_pivot_policy){
  assert.deepEqual(release.common_pivot_policy,{score_floor:90,hub_start:.9,hub_full:.975,contrast_full:.15,share:.75});
  sourceFiles.push('common-pivot.mjs');
 }
+const recognitionRelease=release.score_version==='combined-swow-monotone-target-norm-v16';
+if(recognitionRelease){
+ const policyFile='reports/recognition-scoring-integration-2026-12-20/policy-50.json';
+ const bytes=fs.readFileSync(policyFile),policy=JSON.parse(bytes);
+ assert.equal(policy.publishedScorerRelease,V15.release_sha256);
+ assert.equal(policy.removableCeiling,90);
+ assert.deepEqual(policy.recognitionExperiment.binding,RECOGNITION_PREDICTIONS);
+ assert.equal(policy.recognitionExperiment.predictedShare,.5);
+ assert.equal(Object.keys(policy.recognitionExperiment.approvedGrades).length,37);
+ assert.equal(policy.recognitionExperiment.approvedGrades['call|mating'],5);
+ assert.equal(policy.recognitionExperiment.approvedGrades['cut|sugar'],undefined);
+ release.removable_ceiling=policy.removableCeiling;
+ release.recognition_experiment=policy.recognitionExperiment;
+ release.recognition_policy_binding={file:policyFile,sha256:sha(bytes)};
+ sourceFiles.push('removable-ceiling.mjs');
+ visit('recognition');
+}
 visit('scorer');sourceFiles.sort();
 const singletonRelease=release.swow_singleton_presence!==undefined;
 if(singletonRelease)assert.equal(release.swow_singleton_presence,0.5,'Expected the reviewed SWOW singleton weight');
-Object.assign(release,{candidate_id:release.common_pivot_policy?'combined-linguistic-common-pivot-route-reuse-v15':release.route_reuse_policy?'combined-linguistic-route-reuse-taper-v14':singletonRelease?'combined-linguistic-swow-singleton50-v1':'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
+Object.assign(release,{candidate_id:recognitionRelease?'combined-linguistic-predicted-recognition50-removable90-v16':release.common_pivot_policy?'combined-linguistic-common-pivot-route-reuse-v15':release.route_reuse_policy?'combined-linguistic-route-reuse-taper-v14':singletonRelease?'combined-linguistic-swow-singleton50-v1':'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
  linguistic_policy:{version:'watched-generic-target-soft6-v2',generic_max:.08,target_soft_max:6},
  linguistic_code:Object.fromEntries(sourceFiles.map(f=>[f,clevernessSourceHash(fs.readFileSync(base+f))]))});
 delete release.release_sha256;release.release_sha256=sha(JSON.stringify(release));

@@ -1,0 +1,10 @@
+# Cleverness v16 prepared for the next release
+
+Published base `cd082eb1112a3a01379a861de290246c87fab0db` serves Cleverness v15. The prepared scorer is `combined-swow-monotone-target-norm-v16`, report identity `live-combined-cleverness-v16`, release SHA-256 `87cac0bc154de8d6346a15377423ade8e45b9a9aca7ae35b4445fa9006dfe428`.
+
+- Predicted familiarity contributes at 50% of its estimate before the existing grade factor. Existing measured weights are preserved. Verified variant support retains the independently tracked trial setting. The lookup is lazy, with a bound 98,645-byte compressed asset and plain fallback. The binding includes the pinned 37-row PR02 approval list for expression scoring. The shipped gameplay grade, contact and arrival tables retain their published identity.
+- A demonstrated removable shot gives a final ceiling of 90 and a one-point displayed margin below each verified shorter route's final score, with the zero floor. Exact saved mechanics govern the replay proofs used by normal scoring.
+
+The scorer, app entry, worker, saved-report readers, recognition assets and policy have new bound versions. The policy and original offline test evidence are frozen under `reports/recognition-scoring-integration-2026-12-20/`. FILL GLASS, FILL DELAY and any pending holds are outside the prepared pair scope. A later pair-data update can supply its own approved delta.
+
+Preparation checked source and cache bindings, the 1,097 packed assets, the 50% policy and the carried-forward 786-hole certification. Chrome at a mobile viewport loaded the versioned app entry and fetched the recognition gzip only on demand. The storage-upgrade regression verified saved play, backup bytes and stale-tab isolation. The certification results are inherited from the published release under proven equivalent mechanics. The new receipt records the prior hashes and binding-only changes. No saved play was replayed for this packaging step. The standard deployment workflow retains its executable release gates and runs the two new scoring regressions when publication is authorised. The candidate is held offline.

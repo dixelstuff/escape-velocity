@@ -1,9 +1,9 @@
 import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=wg19-combined-v13';
 import {bunkerExperimentId} from './semantic-bunker.mjs?v=wg19-combined-v13';
-import {mergeDailyRecords} from './play-record-merge.mjs?v=wg19-common-pivot-v15';
+import {mergeDailyRecords} from './play-record-merge.mjs?v=wg20-recognition-v16';
 import {isRetiredHole} from './hole-retirement.mjs?v=wg19-combined-v13';
-import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=wg19-common-pivot-v15';
-import {scoreVersionFor} from './active-cleverness.mjs?v=wg19-common-pivot-v15';
+import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=wg20-recognition-v16';
+import {scoreVersionFor} from './active-cleverness.mjs?v=wg20-recognition-v16';
 import {hasActiveHoleSelection,isActiveHole} from './hole-selection-policy.mjs?v=mixed-playtest-dec20-v1';
 /** Personal daily archive. No attempt budgets, submission state or scoring formulas. */
 export const DAILY_KEY='word-golf.personal-daily.v1';

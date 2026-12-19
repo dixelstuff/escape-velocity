@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {createBrowserClient,restoreGame} from '../static/engine.mjs';
 import {dailyManifest} from '../static/public-manifest.mjs';
-import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
+import {CombinedClevernessAnalyser} from '../static/combined-cleverness/index.mjs';
+import {RELEASE as V15} from '../static/combined-cleverness/release-v15.mjs';
 import {applyRemovableCeiling} from '../static/combined-cleverness/removable-ceiling.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 
@@ -16,9 +17,9 @@ await client.request('new',{...hole.settings,validate_waypoint:false,challenge:{
 let state;
 for(const word of ['heat','melt','chocolate'])state=(await client.request('submit',{word})).state;
 assert(state.won);
-const analyser=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher});
-const offline=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher,release:{...RELEASE,report_version:'offline-removable-ceiling-90',release_sha256:'offline-removable-ceiling-90',removable_ceiling:90}});
-const saved=structuredClone(state),before=await analyser.analyse(state),after=await offline.analyse(state);
+const analyser=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher,release:V15});
+const candidate=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher});
+const saved=structuredClone(state),before=await analyser.analyse(state),after=await candidate.analyse(state);
 assert.equal(before.score,100);
 assert.equal(after.score,90);
 assert.equal(after.primary_score,90);
@@ -39,7 +40,7 @@ const close={...before,score:81,unrounded_score:81.2};
 assert.strictEqual(await applyRemovableCeiling(close,state,e,90,verifiedShorter),close,'Keep the underlying score when it already displays at least a point lower');
 
 const shortState=restoreGame(e,{...state,history:state.history.filter(shot=>shot.word!=='melt')}).state();
-const shortBefore=await analyser.analyse(shortState),shortAfter=await offline.analyse(shortState);
+const shortBefore=await analyser.analyse(shortState),shortAfter=await candidate.analyse(shortState);
 assert.equal(shortBefore.score,97);
 assert.equal(shortAfter.unrounded_score,shortBefore.unrounded_score);
 assert.equal(shortAfter.combined.removable_ceiling,undefined);
@@ -49,7 +50,7 @@ for(const word of ['heat','warm','melt','chocolate'])nested=(await client.reques
 assert(nested.won);
 const alternate=restoreGame(e,{...nested,history:nested.history.filter(shot=>shot.word!=='melt')}).state();
 const [nestedBefore,warmBefore,warmAfter,nestedAfter]=await Promise.all([
- analyser.analyse(nested),analyser.analyse(alternate),offline.analyse(alternate),offline.analyse(nested),
+ analyser.analyse(nested),analyser.analyse(alternate),candidate.analyse(alternate),candidate.analyse(nested),
 ]);
 assert(warmAfter.score<=Math.min(90,shortAfter.score-1));
 assert(nestedAfter.score<=Math.min(90,after.score-1,warmAfter.score-1,shortAfter.score-1));
