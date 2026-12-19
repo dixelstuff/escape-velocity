@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "daily-2032-04-08",
+    "date": "2032-04-08",
+    "settings": {
+      "start": "load",
+      "target": "draft",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "compass",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 1,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 1
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-09",
+    "date": "2032-04-09",
+    "settings": {
+      "start": "ferry",
+      "target": "saddle",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "plan",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 2,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 2
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-10",
+    "date": "2032-04-10",
+    "settings": {
+      "start": "switch",
+      "target": "stable",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "flicker",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 3,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 3
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-11",
+    "date": "2032-04-11",
+    "settings": {
+      "start": "jug",
+      "target": "clump",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "pattern",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 4,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 4
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-12",
+    "date": "2032-04-12",
+    "settings": {
+      "start": "barber",
+      "target": "knot",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "reflect",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 5,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 5
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-13",
+    "date": "2032-04-13",
+    "settings": {
+      "start": "judge",
+      "target": "pity",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "shift",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 6,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 6
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-14",
+    "date": "2032-04-14",
+    "settings": {
+      "start": "ticket",
+      "target": "pound",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "court",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 7,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 7
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-15",
+    "date": "2032-04-15",
+    "settings": {
+      "start": "hum",
+      "target": "flight",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "supply",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 8,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 8
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-16",
+    "date": "2032-04-16",
+    "settings": {
+      "start": "margin",
+      "target": "ice",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "leak",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 9,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 9
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-17",
+    "date": "2032-04-17",
+    "settings": {
+      "start": "knock",
+      "target": "gold",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "stamp",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 10,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 10
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-18",
+    "date": "2032-04-18",
+    "settings": {
+      "start": "creek",
+      "target": "carrier",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "umbrella",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 11,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 11
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-19",
+    "date": "2032-04-19",
+    "settings": {
+      "start": "rate",
+      "target": "notch",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "spoke",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 12,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 12
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-20",
+    "date": "2032-04-20",
+    "settings": {
+      "start": "drown",
+      "target": "tower",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "arm",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 13,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 13
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-21",
+    "date": "2032-04-21",
+    "settings": {
+      "start": "sock",
+      "target": "long",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "mend",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 14,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 14
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-22",
+    "date": "2032-04-22",
+    "settings": {
+      "start": "list",
+      "target": "perch",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "clip",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 15,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 15
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-23",
+    "date": "2032-04-23",
+    "settings": {
+      "start": "channel",
+      "target": "dance",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "spine",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 16,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 16
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-24",
+    "date": "2032-04-24",
+    "settings": {
+      "start": "cling",
+      "target": "reef",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "wall",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 17,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 17
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-25",
+    "date": "2032-04-25",
+    "settings": {
+      "start": "pressure",
+      "target": "judge",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "language",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 18,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 18
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.41467527383589187,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-26",
+    "date": "2032-04-26",
+    "settings": {
+      "start": "shift",
+      "target": "stage",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "bolt",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 19,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 19
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-27",
+    "date": "2032-04-27",
+    "settings": {
+      "start": "chair",
+      "target": "serve",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "hide",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 20,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 20
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-28",
+    "date": "2032-04-28",
+    "settings": {
+      "start": "spill",
+      "target": "bend",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "paper",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 21,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 21
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-29",
+    "date": "2032-04-29",
+    "settings": {
+      "start": "pound",
+      "target": "note",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "sole",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 22,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 22
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-04-30",
+    "date": "2032-04-30",
+    "settings": {
+      "start": "cave",
+      "target": "fork",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "smoke",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 23,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 23
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-05-01",
+    "date": "2032-05-01",
+    "settings": {
+      "start": "toll",
+      "target": "retreat",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "fleet",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 24,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 24
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-05-02",
+    "date": "2032-05-02",
+    "settings": {
+      "start": "crumble",
+      "target": "rule",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "sample",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 25,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 25
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-05-03",
+    "date": "2032-05-03",
+    "settings": {
+      "start": "hide",
+      "target": "write",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "lantern",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 26,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 26
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-05-04",
+    "date": "2032-05-04",
+    "settings": {
+      "start": "nest",
+      "target": "spot",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "signal",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 27,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 27
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-05-05",
+    "date": "2032-05-05",
+    "settings": {
+      "start": "tap",
+      "target": "core",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "map",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 28,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 28
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-05-06",
+    "date": "2032-05-06",
+    "settings": {
+      "start": "fire",
+      "target": "rock",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "crawl",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 29,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 29
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-05-07",
+    "date": "2032-05-07",
+    "settings": {
+      "start": "silk",
+      "target": "memory",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "story",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "top500-thirty-2026-12-19",
+      "course_number": 30,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "top500-thirty-2026-12-19",
+        "style": "familiar-forward-usable-breadth",
+        "position": 30
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  }
+]

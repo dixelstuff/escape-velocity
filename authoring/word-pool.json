@@ -1,6 +1,6 @@
 {
   "version": "shared-authoring-pool-v1",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "editorialBrief": "LEVEL_DESIGN.md",
   "source": {
     "path": "reports/visible-reading-thirty-2026-12-16/fixed-word-associations.json",
@@ -53,12 +53,10 @@
     "basin",
     "batter",
     "beach",
-    "beacon",
     "beam",
     "bear",
     "beard",
     "bed",
-    "behave",
     "bell",
     "bench",
     "bend",
@@ -157,6 +155,7 @@
     "chord",
     "chute",
     "circle",
+    "circuit",
     "claim",
     "clap",
     "clasp",
@@ -429,6 +428,7 @@
     "handle",
     "harbour",
     "hard",
+    "hatch",
     "haunt",
     "head",
     "heal",
@@ -465,7 +465,6 @@
     "ivy",
     "jam",
     "jar",
-    "jog",
     "joke",
     "journey",
     "judge",
@@ -691,12 +690,12 @@
     "quarry",
     "question",
     "race",
-    "racket",
     "radio",
     "rage",
     "rain",
     "raise",
     "rake",
+    "rally",
     "ranch",
     "rash",
     "rate",
@@ -771,6 +770,7 @@
     "scatter",
     "scene",
     "school",
+    "scramble",
     "scrape",
     "screen",
     "scrub",
@@ -900,7 +900,6 @@
     "stock",
     "stomach",
     "stone",
-    "stoop",
     "store",
     "storm",
     "story",
@@ -1088,7 +1087,9 @@
     "balcony",
     "bandage",
     "bathe",
+    "beacon",
     "beetle",
+    "behave",
     "billboard",
     "blink",
     "blush",
@@ -1147,6 +1148,7 @@
     "itch",
     "jetty",
     "jingle",
+    "jog",
     "jostle",
     "keen",
     "kennel",
@@ -1220,6 +1222,7 @@
     "sprawl",
     "sprig",
     "stagger",
+    "stoop",
     "stroll",
     "stubble",
     "stumble",
@@ -2060,8 +2063,12 @@
         "signal",
         "light"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "playtest-opening-or-flag",
+        "basis": "On hole 711, the player found the flag restricted and the onward routes felt forced."
+      }
     },
     "beam": {
       "ideas": [
@@ -2159,8 +2166,12 @@
         "act",
         "conduct"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "playtest-opening-or-flag",
+        "basis": "On hole 725, the player found openings around manners and conduct difficult to connect to the dogleg while looking for a bridge into the archive context."
+      }
     },
     "bell": {
       "ideas": [
@@ -3995,6 +4006,28 @@
       ],
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
+    },
+    "circuit": {
+      "ideas": [
+        "wire",
+        "electricity",
+        "track",
+        "race",
+        "exercise",
+        "court"
+      ],
+      "synonyms": [
+        "loop",
+        "course"
+      ],
+      "status": "active",
+      "origin": "play-review-pool-refresh-2026-12-19",
+      "ordinaryContexts": [
+        "electrical wiring",
+        "race tracks",
+        "exercise circuits",
+        "courts"
+      ]
     },
     "claim": {
       "ideas": [
@@ -9201,6 +9234,27 @@
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
     },
+    "hatch": {
+      "ideas": [
+        "egg",
+        "chick",
+        "door",
+        "boat",
+        "plan",
+        "plot"
+      ],
+      "synonyms": [
+        "emerge",
+        "devise"
+      ],
+      "status": "active",
+      "origin": "play-review-pool-refresh-2026-12-19",
+      "ordinaryContexts": [
+        "eggs and young animals",
+        "doors and boat hatches",
+        "coming up with a plan"
+      ]
+    },
     "haunt": {
       "ideas": [
         "ghost",
@@ -9933,8 +9987,12 @@
         "trot",
         "nudge"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "playtest-opening-or-flag",
+        "basis": "On hole 711, the player found that workable dogleg landings stayed in the walking and exercise family."
+      }
     },
     "joke": {
       "ideas": [
@@ -14327,13 +14385,14 @@
         "racquet",
         "din"
       ],
-      "status": "active",
+      "status": "excluded",
       "origin": "flow-pool-repair-2026-12-17",
       "ordinaryContexts": [
         "sport",
         "disturbance",
         "a dishonest business"
-      ]
+      ],
+      "exclusion": "Andrew asked to retire RACKET from the authoring pool in the play note for hole 700 on 19 December 2026."
     },
     "radio": {
       "ideas": [
@@ -14412,6 +14471,27 @@
       ],
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
+    },
+    "rally": {
+      "ideas": [
+        "crowd",
+        "speech",
+        "tennis",
+        "market",
+        "recover",
+        "protest"
+      ],
+      "synonyms": [
+        "gather",
+        "rebound"
+      ],
+      "status": "active",
+      "origin": "play-review-pool-refresh-2026-12-19",
+      "ordinaryContexts": [
+        "public gatherings",
+        "a tennis exchange",
+        "market or personal recovery"
+      ]
     },
     "ramble": {
       "ideas": [
@@ -15852,6 +15932,29 @@
         "group": "clustered-expression",
         "basis": "Current ordinary associations cluster around one bodily, emotional or expressive action; rest during this breadth repair."
       }
+    },
+    "scramble": {
+      "ideas": [
+        "eggs",
+        "rush",
+        "climb",
+        "mix",
+        "signal",
+        "order"
+      ],
+      "synonyms": [
+        "hurry",
+        "clamber",
+        "jumble"
+      ],
+      "status": "active",
+      "origin": "play-review-pool-refresh-2026-12-19",
+      "ordinaryContexts": [
+        "cooking eggs",
+        "hurried movement",
+        "climbing",
+        "mixing up a signal or an order"
+      ]
     },
     "scrape": {
       "ideas": [
@@ -18467,8 +18570,12 @@
         "bend",
         "crouch"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "playtest-opening-or-flag",
+        "basis": "The opening of hole 726 felt too odd. The familiar bending and front-step readings offered little room in that pairing."
+      }
     },
     "store": {
       "ideas": [

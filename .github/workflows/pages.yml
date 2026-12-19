@@ -56,7 +56,7 @@ jobs:
           set -o pipefail
           node scripts/certify-authored-breadth.mjs | tee "$RUNNER_TEMP/selection-certification/live-breadth.log"
           node scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"
-          node tests/test_top450_thirty.mjs "$RUNNER_TEMP/selection-certification"
+          node tests/test_top500_thirty.mjs "$RUNNER_TEMP/selection-certification"
       - name: Check browser scoring against Python fixtures
         run: |
           node tests/test_fresh_top300_thirty.mjs

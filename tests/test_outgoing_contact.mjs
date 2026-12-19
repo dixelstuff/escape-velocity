@@ -13,22 +13,24 @@ import {activeClevernessKey} from '../static/active-cleverness.mjs';
 
 const {e,config}=loadResearchModel();
 const rule=(after=0,previous=null)=>newContactRule(after,previous,OUTGOING_CONTACT_VERSION);
-function settings(number){
-  const {id,settings:definition}=dailyManifest.holes[number-1];
+function settings(id){
+  const hole=dailyManifest.holes.find(candidate=>candidate.id===id);
+  assert(hole,id);
+  const {settings:definition}=hole;
   return {...pairHybridSettings(definition),dogleg_finish_rule:definition.dogleg_finish_rule,
     short_leg_recovery:newShortLegRecovery(0),dogleg_entry:newDoglegEntry(0),breadth_eligibility:newBreadthEligibility(0),
     challenge:{version:'stroke-play-v1',id,par:5,attempt:1,unlimited:true}};
 }
-function opener(number,updated){
-  const s=settings(number);
+function opener(id,updated){
+  const s=settings(id);
   return new Game(e,s.start,s.target,s.threshold,updated?{...s,contact_adjustment:rule()}:s);
 }
 function prefix(game,words){
   for(const word of words)assert.ok(game.submit(word).success,word);
   return game;
 }
-function compare(number,words,word,wanted,stage){
-  const before=prefix(opener(number,false),words),after=prefix(opener(number,true),words);
+function compare(id,words,word,wanted,stage){
+  const before=prefix(opener(id,false),words),after=prefix(opener(id,true),words);
   const oldShot=before.submit(word),newShot=after.submit(word);
   assert.ok(oldShot.success,word);
   assert.equal(newShot.success,wanted,word);
@@ -43,28 +45,29 @@ function compare(number,words,word,wanted,stage){
   if(stage==='finish')assert.ok(oldShot.won&&!newShot.won);
   return {before,after};
 }
-const white=compare(705,['writing'],'white',false,'finish');
-assert.deepEqual(prefix(opener(705,true),['writing']).entryDirectOptions(),
-  prefix(opener(705,false),['writing']).entryDirectOptions(), 'The contact cut cannot relax the entry proof');
-compare(62,[],'time',false,'dogleg');
-compare(221,['shed'],'hand',false);
-compare(522,['musical','highlight'],'half',false);
-compare(217,[],'show',true,'setup');
-compare(597,['curve'],'out',true,'setup');
-compare(161,['look','designer'],'home',true);
-compare(139,['screen','plot'],'plain',true);
-compare(375,['results'],'birth',true);
-compare(427,[],'set',true);
+const authorPracticeFeather='daily-2032-03-16';
+const white=compare(authorPracticeFeather,['writing'],'white',false,'finish');
+assert.deepEqual(prefix(opener(authorPracticeFeather,true),['writing']).entryDirectOptions(),
+  prefix(opener(authorPracticeFeather,false),['writing']).entryDirectOptions(), 'The contact cut cannot relax the entry proof');
+compare('daily-2031-05-15',[],'time',false,'dogleg');
+compare('daily-2031-08-26',['shed'],'hand',false);
+compare('daily-2029-11-28',['musical','highlight'],'half',false);
+compare('daily-2031-06-13',[],'show',true,'setup');
+compare('daily-2029-09-06',['curve'],'out',true,'setup');
+compare('daily-2031-05-24',['look','designer'],'home',true);
+compare('daily-2032-02-17',['screen','plot'],'plain',true);
+compare('daily-2032-03-02',['results'],'birth',true);
+compare('daily-2030-07-31',[],'set',true);
 
 for(const g of [white.before,white.after])assert.deepEqual(restoreGame(e,g.state()).state(),g.state());
-const old=prefix(opener(705,false),['writing']).state(),saved=white.before.state();
+const old=prefix(opener(authorPracticeFeather,false),['writing']).state(),saved=white.before.state();
 assert.ok(saved.won);
 const fileFetch=async url=>new Response(fs.readFileSync(new URL(url)));
 const originalFetch=globalThis.fetch,originalCaches=globalThis.caches;
 globalThis.fetch=fileFetch;globalThis.caches=undefined;
 try{
   const client=await createBrowserClient({progressive:false});
-  const fresh=(await client.request('new',settings(705))).state;
+  const fresh=(await client.request('new',settings(authorPracticeFeather))).state;
   assert.deepEqual(fresh.contact_adjustment,rule());
   assert.deepEqual((await client.request('restore',{state:saved})).state,saved);
   assert.deepEqual((await client.request('restore',{state:old})).state,old);
