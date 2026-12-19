@@ -15,7 +15,7 @@ const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */
 export class CombinedClevernessAnalyser{
  constructor(e,{modelSha,fetcher=(...args)=>fetch(...args),base=new URL('./',import.meta.url),release=RELEASE}={}){
-  this.release=release;this.e=e;this.modelSha=modelSha;this.base=base;this.fetcher=fetcher;this.cache=new Map();
+  this.release=release;this.e=e;this.modelSha=modelSha;this.base=base;this.fetcher=fetcher;this.cache=new Map();this.pending=new Map();
   const geometry=name=>new MinimalGeometryStore(release.geometry[name],{base,fetcher});
   this.native=new VectorClevernessAnalyser(e,{modelSha,store:geometry(e.words.length===EXPANDED_VOCABULARY?'expanded':'original')});
   if(e.words.length===EXPANDED_VOCABULARY){const n=VOCABULARY_REFERENCE.base_vocabulary,reference=Object.create(e);Object.assign(reference,{words:e.words.slice(0,n),index:new Map(e.words.slice(0,n).map((w,i)=>[w,i])),vectors:e.vectors.subarray(0,n*e.dimensions),hubs:e.hubs?.subarray(0,n),referenceVocabulary:n,mechanicalEmbeddings:e.mechanicalEmbeddings??e});this.native.referenceAnalyser=new VectorClevernessAnalyser(reference,{modelSha:VOCABULARY_REFERENCE.base_vector_sha256,store:geometry('original')});}
@@ -41,6 +41,7 @@ export class CombinedClevernessAnalyser{
  async analyse(state){
   if(!usesCombinedCleverness(state))throw Error('Unsupported combined Cleverness rules.');
   const key=reportKey(state,this.modelSha,this.release);if(this.cache.has(key))return this.cache.get(key);
+  if(this.pending.has(key))return this.pending.get(key);
   const task=(async()=>{
    const native=await this.native.analyse(state),resources=await this.resources();
    const {model,store,expressions}=resources,plans=await this.linguistic(state,native,resources);
@@ -49,9 +50,11 @@ export class CombinedClevernessAnalyser{
    });
    const commonPivot=commonPivotTreatment(native,result,this.release,store.index);
    const report=makeCombinedReport(state,native,result,this.release,commonPivot);
-   return applyRemovableCeiling(report,state,this.e,this.release.removable_ceiling);
+   return applyRemovableCeiling(report,state,this.e,this.release.removable_ceiling,shorter=>this.analyse(shorter));
   })();
-  this.cache.set(key,task);try{const report=await task;while(this.cache.size>12)this.cache.delete(this.cache.keys().next().value);return report;}catch(e){this.cache.delete(key);throw e;}
+  this.pending.set(key,task);
+  try{const report=await task;this.cache.set(key,report);while(this.cache.size>12)this.cache.delete(this.cache.keys().next().value);return report;}
+  finally{this.pending.delete(key);}
  }
 }
 function reportKey(state,sha,release){const parts=JSON.parse(activeClevernessKey(state,sha));parts[0]=release.report_version;parts[1]=release.release_sha256;return JSON.stringify(parts);}
