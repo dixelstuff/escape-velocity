@@ -10,6 +10,8 @@ import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13'
 import {routeReuseTreatment} from './route-reuse.mjs?v=wg19-repeat-taper-v14';
 import {commonPivotTreatment} from './common-pivot.mjs?v=wg19-common-pivot-v15';
 import {applyRemovableCeiling} from './removable-ceiling.mjs';
+import {loadRecognitionPredictions} from './recognition/catalogue.mjs';
+import {recognitionScoring,routeRecognition} from './recognition/scoring.mjs';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */
@@ -24,7 +26,14 @@ export class CombinedClevernessAnalyser{
   const RELEASE=this.release;
   if(!this.loading)this.loading=(async()=>{
    const model=JSON.parse(new TextDecoder().decode(await checkedBytes(new URL(RELEASE.model.file,this.base),RELEASE.model.sha256,this.fetcher))),store=await new SharedEvidenceStore(new URL(RELEASE.catalogue.file,this.base),{fetcher:this.fetcher,manifestSha:RELEASE.catalogue.sha256}).init(this.e.words);
-   return {model,store,expressions:await store.promotions()};
+   const policy=RELEASE.recognition_experiment;
+   if(!policy)return {model,store,expressions:await store.promotions()};
+   if(!policy.binding)throw Error('Recognition experiment requires a bound catalogue');
+   const [base,catalogue]=await Promise.all([
+    store.promotions(),loadRecognitionPredictions({fetcher:this.fetcher,binding:policy.binding}),
+   ]);
+   const {expressions,overrides}=recognitionScoring({...policy,base,index:store.index,pairVersion:RELEASE.pair_version,catalogue});
+   return {model,store,expressions,recognitionOverrides:overrides};
   })().catch(e=>{this.loading=null;throw e;});return this.loading;
  }
  warm(state){return this.native.warm(state);}
@@ -50,6 +59,10 @@ export class CombinedClevernessAnalyser{
    });
    const commonPivot=commonPivotTreatment(native,result,this.release,store.index);
    const report=makeCombinedReport(state,native,result,this.release,commonPivot);
+   if(resources.recognitionOverrides){
+    const evidence=routeRecognition(state,resources.recognitionOverrides);
+    if(evidence.length)report.combined.recognition_experiment=evidence;
+   }
    return applyRemovableCeiling(report,state,this.e,this.release.removable_ceiling,shorter=>this.analyse(shorter));
   })();
   this.pending.set(key,task);
