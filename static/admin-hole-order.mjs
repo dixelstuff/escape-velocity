@@ -1,5 +1,5 @@
 import {excludedFromHoleSelection} from './hole-selection-exclusions.mjs?v=wg19-combined-v13';
-import {hasActiveHoleSelection,activeHoleSelection} from './hole-selection-policy.mjs?v=top500-thirty-v1';
+import {hasActiveHoleSelection,activeHoleSelection} from './hole-selection-policy.mjs?v=top500-partial-withdrawal-v1';
 /** Keep the current public playtest first without changing permanent archive identity. */
 import {certifiedDefinition} from './hybrid-arrival-collection.mjs?v=top500-thirty-v1';
 export function adminHoleOrder(archive,publicCollection,{includeWithdrawn=false}={}){
