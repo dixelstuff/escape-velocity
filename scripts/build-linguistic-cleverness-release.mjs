@@ -10,10 +10,15 @@ if(release.route_reuse_policy){
  assert.deepEqual(release.route_reuse_policy,{cross_leg_repeat_points:4,named_dogleg_second_leg_points:4,cross_leg_repeat_taper:{start_score:75,end_score:95,max_points:10}});
  sourceFiles.push('route-reuse.mjs');
 }
+if(release.common_pivot_policy){
+ assert(release.route_reuse_policy,'The common-pivot release also carries the approved route reuse treatment');
+ assert.deepEqual(release.common_pivot_policy,{score_floor:90,hub_start:.9,hub_full:.975,contrast_full:.15,share:.75});
+ sourceFiles.push('common-pivot.mjs');
+}
 visit('scorer');sourceFiles.sort();
 const singletonRelease=release.swow_singleton_presence!==undefined;
 if(singletonRelease)assert.equal(release.swow_singleton_presence,0.5,'Expected the reviewed SWOW singleton weight');
-Object.assign(release,{candidate_id:release.route_reuse_policy?'combined-linguistic-route-reuse-taper-v14':singletonRelease?'combined-linguistic-swow-singleton50-v1':'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
+Object.assign(release,{candidate_id:release.common_pivot_policy?'combined-linguistic-common-pivot-route-reuse-v15':release.route_reuse_policy?'combined-linguistic-route-reuse-taper-v14':singletonRelease?'combined-linguistic-swow-singleton50-v1':'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
  linguistic_policy:{version:'watched-generic-target-soft6-v2',generic_max:.08,target_soft_max:6},
  linguistic_code:Object.fromEntries(sourceFiles.map(f=>[f,clevernessSourceHash(fs.readFileSync(base+f))]))});
 delete release.release_sha256;release.release_sha256=sha(JSON.stringify(release));

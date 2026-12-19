@@ -1,4 +1,4 @@
-import {featuredRoutes} from './best-route-selection.mjs?v=wg19-repeat-taper-v14';
+import {featuredRoutes} from './best-route-selection.mjs?v=wg19-common-pivot-v15';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function bestRouteCard(hole){
  const routes=featuredRoutes(hole);

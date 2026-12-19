@@ -1,4 +1,4 @@
-import {usesCombinedCleverness} from './active-cleverness.mjs?v=wg19-repeat-taper-v14';
+import {usesCombinedCleverness} from './active-cleverness.mjs?v=wg19-common-pivot-v15';
 import {assessWaypointHole} from './waypoint-assessment.mjs?v=wg19-combined-v13';
 import { Embeddings } from './engine.mjs?v=wg19-combined-v13';
 import { assessHole } from './assessment.mjs?v=wg19-combined-v13';
@@ -15,7 +15,7 @@ self.onmessage=async({data})=>{
   if(['cleverness-vector','cleverness-warm'].includes(data.operation)){
    const combined=usesCombinedCleverness(data.body.state),cacheKey=JSON.stringify([profile,combined]);
    if(!vectorAnalysers.has(cacheKey))vectorAnalysers.set(cacheKey,(combined?
-    import('./combined-cleverness/index.mjs?v=wg19-repeat-taper-v14').then(m=>m.CombinedClevernessAnalyser):
+    import('./combined-cleverness/index.mjs?v=wg19-common-pivot-v15').then(m=>m.CombinedClevernessAnalyser):
     import('./vector-cleverness/index.mjs?v=wg19-combined-v13').then(m=>m.VectorClevernessAnalyser)
    ).then(Analyser=>new Analyser(models.get(profile),{modelSha:modelShas.get(profile)})).catch(error=>{vectorAnalysers.delete(cacheKey);throw error;}));
    const analyser=await vectorAnalysers.get(cacheKey),result=await(data.operation==='cleverness-warm'?analyser.warm(data.body.state):analyser.analyse(data.body.state));self.postMessage({id:data.id,result});return;

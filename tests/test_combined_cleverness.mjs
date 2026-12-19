@@ -1,7 +1,8 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';import {fileURLToPath} from 'node:url';
-import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
+import {CombinedClevernessAnalyser,makeCombinedReport,RELEASE} from '../static/combined-cleverness/index.mjs';
 import {RELEASE as V12} from '../static/combined-cleverness/release-v12.mjs';
 import {scoreCandidate} from '../static/combined-cleverness/candidate.mjs';
+import {commonPivotTreatment} from '../static/combined-cleverness/common-pivot.mjs';
 import {routeReuseTreatment} from '../static/combined-cleverness/route-reuse.mjs';
 import {scoreVersionFor,matchesClevernessReport,activeClevernessKey,usesCombinedCleverness} from '../static/active-cleverness.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
@@ -69,4 +70,28 @@ assert.equal(reuse(both,3).applied_points,3,'Final score floors at zero');
 assert.equal(reuse([shot('fly'),turn,shot('tee'),shot('web',{success:false}),shot('fly',{success:false})]).applied_points,0,'Tee, misses, and automatic shots are not counted');
 assert.equal(reuse([shot('silk'),shot('web',{waypoint_reached:true}),shot('scan')]).applied_points,0,'Named dogleg played on the first leg alone');
 assert.equal(reuse([shot('colour'),turn,shot('color')]).applied_points,10,'Curated spelling equivalents count as the same word');
+// Check the named target on the actual leg and preserve attested links through the pivot.
+const pivotWord={position:2,evidence:{hub:.975,context_switch:0}};
+const pivotNative={
+ reproducibility:{input:{state:{route:['soothe','relax','time','food','apple'],waypoint:{word:'clock'},final_target:'apple'}},evidence:{position:2}},
+ diagnostics:{stages:{landing:{word_evidence:[pivotWord]}}},
+};
+const pivotResult={scores:{recommended:96},anchors:{ingenuity:91},selection:{strongest_stage:'landing',strongest_sequence:['relax','time','food']}};
+const treatment=()=>commonPivotTreatment(pivotNative,pivotResult,RELEASE,store.index);
+assert.deepEqual(treatment().protected_by,[{role:'active_target',word:'clock'}]);
+assert.equal(treatment().applied_points,0);
+pivotNative.reproducibility.evidence.position=1;
+const unprotected=treatment();
+assert.equal(unprotected.active_target,'apple');
+assert.equal(unprotected.applied_points,3.75,'Remove 75% of the five points above the anchor');
+pivotNative.diagnostics.stages.landing.word_evidence.push(pivotWord);
+assert.equal(treatment(),null,'Skip a pivot when the occurrence is ambiguous');
+pivotNative.diagnostics.stages.landing.word_evidence.pop();
+pivotResult.scores.recommended=90;
+assert.equal(treatment(),null);
+pivotResult.scores.recommended=96;
+const withRepeat={...s,history:[shot('hand'),turn,shot('hand')]};
+const combined=makeCombinedReport(withRepeat,native,{...pivotResult,ceiling:100,mechanics_preserved:true},RELEASE,unprotected);
+assert.equal(combined.combined.route_reuse.cross_leg_repeat_points,10,'Compute the repeat deduction from the original combined score');
+assert.equal(combined.unrounded_score,82.25);
 console.log('Combined Cleverness passed: exact production scores, saved mechanical rules, native/combined isolation, lazy failure/retry, monotone expression evidence, lower-score revisit migration, durable results and stale-tab merge protection.');

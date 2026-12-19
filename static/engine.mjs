@@ -1,4 +1,4 @@
-import {RELEASE} from './combined-cleverness/release.mjs?v=wg19-repeat-taper-v14';
+import {RELEASE} from './combined-cleverness/release.mjs?v=wg19-common-pivot-v15';
 import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,clearsBreadthDogleg,newBreadthEligibility} from './breadth-eligibility.mjs?v=wg19-combined-v13';
 import {doglegEntrySettings,newDoglegEntry,doglegEntryEligible,doglegEntryThreshold,activeDoglegEntryRule,DOGLEG_ENTRY_VERSION,DOGLEG_ENTRY_DATA_ID} from './dogleg-entry.mjs?v=wg19-combined-v13';
 import {arrivalSettings,newArrivalRule,arrivalEvidence,arrivalRuleForRetry,activeArrivalRule,arrivalPair,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=wg19-combined-v13';
@@ -649,7 +649,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       return (await import('./assessment.mjs?v=wg19-combined-v13')).assessHole(model,body);
     }
     if(!worker){
-      worker=new Worker(new URL('./assessment-worker.mjs?v=wg19-repeat-taper-v14',import.meta.url),{type:'module'});
+      worker=new Worker(new URL('./assessment-worker.mjs?v=wg19-common-pivot-v15',import.meta.url),{type:'module'});
       worker.onmessage=({data})=>{const p=pending.get(data.id);if(!p)return;pending.delete(data.id);data.error?p.reject(Error(data.error)):p.resolve(data.result);};
       worker.onerror=()=>{for(const p of pending.values())p.reject(Error('Hole assessment could not load. You can still choose a hole.'));pending.clear();worker.terminate();worker=null;workerModels.clear();};
 

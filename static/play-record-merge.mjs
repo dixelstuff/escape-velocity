@@ -1,5 +1,5 @@
-import {invalidateStaleCleverness} from './current-cleverness.mjs?v=wg19-repeat-taper-v14';
-import {scoreVersionFor,matchesClevernessReport} from './active-cleverness.mjs?v=wg19-repeat-taper-v14';
+import {invalidateStaleCleverness} from './current-cleverness.mjs?v=wg19-common-pivot-v15';
+import {scoreVersionFor,matchesClevernessReport} from './active-cleverness.mjs?v=wg19-common-pivot-v15';
 import {mergeHoleFeedback} from './hole-feedback.mjs?v=wg19-combined-v13';
 const timestamp=o=>String(o?.updatedAt??o?.updated_at??o?.completedAt??o?.startedAt??'');
 const score=b=>Number.isFinite(b?.unrounded)?b.unrounded:Number.isFinite(b?.cleverness)?b.cleverness:Number.isFinite(b?.score)?b.score:-1;

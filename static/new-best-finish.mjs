@@ -1,4 +1,4 @@
-import {scoreVersionFor} from './active-cleverness.mjs?v=wg19-repeat-taper-v14';
+import {scoreVersionFor} from './active-cleverness.mjs?v=wg19-common-pivot-v15';
 /** Compare against the best retained BEFORE this completion, never its updated copy.
  * An equal-stroke improvement waits for comparable unrounded Cleverness evidence.
  */
