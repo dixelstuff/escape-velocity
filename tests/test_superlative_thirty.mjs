@@ -1,3 +1,5 @@
+import {matchesV5PublicationReceipt} from './historical-authoring-receipt.mjs';
+
 import {publishedCcBaselineBytes} from '../scripts/cc-pair-baseline.mjs';
 import path from 'node:path';
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';
@@ -13,7 +15,7 @@ import {Game} from '../static/engine.mjs';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
 import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
-import {authoringBinding,authoringSettings,receiptIsCurrent} from '../scripts/authoring-checks.mjs';
+import {authoringBinding,authoringSettings} from '../scripts/authoring-checks.mjs';
 const D='reports/superlative-thirty-2026-12-14/',read=f=>JSON.parse(fs.readFileSync(D+f)),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
 const b=read('before.json'),c=read('curation.json'),baseline=read('preserved-baseline.json'),holes=read('new-holes.json'),bank=read('fixed-word-associations.json'),pool=read('pool.json'),review=read('review.json');
 // The old portable overlay remains historical evidence; current approval is in the new collection test.
@@ -47,7 +49,7 @@ const newKeys=holes.map(h=>[h.settings.start,h.settings.waypoint.word,h.settings
 const existingTriples=archive.holes.slice(0,1817).map(h=>[h.settings.start,h.settings.waypoint.word,h.settings.target].map(spellingIdentity).join('|')),{e}=loadResearchModel(),replays=[];
 for(const h of holes){
  const receipt=read('publication-receipts/'+h.id+'.json'),binding=authoringBinding(authoringSettings(h.settings),bank[h.settings.start].ideas,{existingTriples,doglegSynonyms:bank[h.settings.waypoint.word].synonyms});
- const original=JSON.parse(fs.readFileSync('reports/cc-pair-release-2026-12-16/baseline-authoring.json'));assert(receiptIsCurrent(receipt,{...binding,designSha256:pool.designSha256,bindings:original.bindings,settings:{...binding.settings,contact_adjustment:h.settings.contact_adjustment,pair_arrival:h.settings.pair_arrival}}),h.id+' frozen v8 receipt');assert(receipt.result.allowed&&receipt.result.synonyms.allowed);assert(receipt.binding.synonymChecks&&receipt.binding.colourChecks&&receipt.binding.directionChecks);assert.deepEqual(hybridCatalogue.holes[h.id],receipt.result.certificate);
+ const original=JSON.parse(fs.readFileSync('reports/cc-pair-release-2026-12-16/baseline-authoring.json'));assert(matchesV5PublicationReceipt(receipt,{...binding,designSha256:pool.designSha256,bindings:original.bindings,settings:{...binding.settings,contact_adjustment:h.settings.contact_adjustment,pair_arrival:h.settings.pair_arrival}}),h.id+' frozen v8 receipt');assert(receipt.result.allowed&&receipt.result.synonyms.allowed);assert(receipt.binding.synonymChecks&&receipt.binding.colourChecks&&receipt.binding.directionChecks);assert.deepEqual(hybridCatalogue.holes[h.id],receipt.result.certificate);
  assert.equal(h.settings.contact_adjustment.version,'frequency-phrases-v7');assert.equal(h.settings.pair_arrival.version,'graded-recognised-arrival-v5');assert.equal(h.settings.dogleg_entry.version,'setup-earned-entry-v3');
  let maximum=null,arrivals=0;
  for(const word of e.words){if(isBlockedPlayWord(word))continue;const g=new Game(e,h.settings.start,h.settings.target,h.settings.threshold,h.settings);if(g.sameWord(word,h.settings.start))continue;const event=g.submit(word);assert(!g.won,'Independent direct albatross '+h.id+'/'+word);if(event.waypoint_reached){arrivals++;maximum=Math.max(maximum??-1,g.e.cosine(event.scoring_word??word,h.settings.target));}}

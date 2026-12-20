@@ -1,0 +1,92 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {dailyManifest as archive} from '../../static/daily-manifest.mjs';
+import {dailyManifest as active} from '../../static/public-manifest.mjs';
+import {hybridCatalogue} from '../../static/hybrid-arrival-catalogue.mjs';
+import {validHybridCertificate} from '../../static/hybrid-arrival-policy.mjs';
+import {addDay} from '../../static/daily-game.mjs';
+import {loadResearchModel,researchSettings} from '../../scripts/cleverness-research-utils.mjs';
+import {exactCheck} from './exact.mjs';
+import {standing,probeBranches} from './context.mjs';
+import {holeWords,tripleKey,read} from './screen.mjs';
+
+const slug='settled-course-thirty-2026-12-20',selection='settled-course-dec20-v1';
+const folder=new URL('./',import.meta.url);
+const out=(name,object)=>fs.writeFileSync(new URL(name,folder),JSON.stringify(object,null,2)+'\n',{flag:'wx'});
+const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
+const {ids,withdrawals,baseManifestSha256}=read('retained-order.json');
+const {numbers}=read('selected-nominations.json');
+const pool=read('pool.json');
+assert.equal(sha(fs.readFileSync('LEVEL_DESIGN.md')),pool.designSha256);
+assert.equal(sha(fs.readFileSync('authoring/word-pool.json')),pool.bankSha256);
+assert.equal(sha(fs.readFileSync('static/public-manifest.mjs')),baseManifestSha256);
+assert.equal(active.holes.length,786);
+assert.equal(archive.holes.length,2071);
+assert.equal(ids.length,784);
+assert.equal(numbers.length,30);
+const oldById=new Map(active.holes.map(h=>[h.id,h]));
+const withdrawn=new Set(withdrawals.map(r=>r.id));
+assert.deepEqual(withdrawals.map(r=>r.number),[761,763]);
+assert.deepEqual(new Set(ids),new Set(active.holes.filter(h=>!withdrawn.has(h.id)).map(h=>h.id)));
+const retained=ids.map(id=>oldById.get(id));
+const contexts=new Map([...read('context-results-1.json').rows,...read('context-results-2.json').rows].map(x=>[x.number,x]));
+const checked=new Map(fs.readFileSync(new URL('exact-screen.jsonl',folder),'utf8').trim().split('\n').map(l=>{const x=JSON.parse(l);return [x.number,x];}));
+const existing=archive.holes.map(h=>tripleKey(holeWords(h)));
+const known=new Set(existing);
+const {e}=loadResearchModel(),certificates={},summary=[],receipts=[];
+const holes=numbers.map((number,i)=>{
+  const row=checked.get(number), context=contexts.get(number);
+  assert(row?.allowed && context, 'Missing exact or context evidence '+number);
+  assert.deepEqual(row.words,context.words);
+  const key=tripleKey(row.words);
+  assert(!known.has(key));
+  known.add(key);
+  const settings=researchSettings(...row.words);
+  delete settings.challenge;
+  Object.assign(settings,{par:5,success_mode:true,success_version:'stroke-play-v1',course_set:slug,course_number:i+1,golden_paths:[],
+    editorial_style:{experiment:slug,style:'purposeful-openings',position:i+1}});
+  settings.waypoint.turn=i%2?'down':'up';
+  const proof=exactCheck(e,settings,pool.associations,existing);
+  assert(proof.allowed,proof.reasons.join(', '));
+  const {settings:certified,certificate}=proof.receipt.result;
+  assert.equal(certificate.threshold,row.threshold);
+  assert(validHybridCertificate(certificate,certified));
+  assert.deepEqual(proof.live.replay,row.live);
+  assert.equal(proof.live.replay.directFinishes,0);
+  const geometry=standing(e,row.words[1],pool.associations[row.words[1]].ideas);
+  const native=probeBranches(e,proof.live.settings,context.branches);
+  const landingCount=new Set(native.filter(r=>r.reached).map(r=>r.actualLanding)).size;
+  const onwardCount=new Set(native.filter(r=>r.onwardAdvanced).map(r=>r.actualLanding)).size;
+  assert(landingCount>=1&&onwardCount>=1, 'No verified forward path for '+number);
+  assert(geometry.some(r=>r.placement==='inside'||r.placement==='near'), 'No familiar near or in-zone guesses for '+number);
+  const date=addDay(archive.holes.at(-1).date,i+1),id='daily-'+date;
+  assert(!hybridCatalogue.holes[id]&&!oldById.has(id));
+  certificates[id]=certificate;
+  summary.push({number:785+i,id,nomination:number,words:row.words,judgment:row.judgment,landingCount,onwardCount,
+    observedCompletionStrokes:native.filter(r=>r.shots.some(s=>s.won)).map(r=>r.shots.length+1),
+    nativeDirectReplays:proof.live.replay});
+  receipts.push({id,proof,geometry,branches:context.branches,onward:native});
+  console.log(785+i,row.words.join(' '),landingCount,onwardCount,certificate.threshold);
+  return {id,date,settings:certified};
+});
+const next={...active,view:selection,selectionRevision:selection,entryHoleId:holes[0].id,holes:[...retained,...holes]};
+assert.equal(next.holes.length,814);
+assert.equal(new Set(next.holes.map(h=>h.id)).size,814);
+const writeModule=(path,label,name,object)=>fs.writeFileSync(path,'/** '+label+' */\nexport const '+name+'='+JSON.stringify(object)+';\n');
+const policyPath='static/hole-selection-policy.mjs',policy=fs.readFileSync(policyPath,'utf8');
+assert.equal((policy.match(/const entries=\[.*?\];/gs)??[]).length,1);
+fs.mkdirSync(new URL('publication-receipts/',folder));
+for(const r of receipts) fs.writeFileSync(new URL('publication-receipts/'+r.id+'.json',folder),JSON.stringify(r)+'\n',{flag:'wx'});
+out('archive-proof.json',{base:'32943edbb34d9ac79b9f65facf09f1e29baca197',archiveCount:archive.holes.length,
+  archiveDefinitionsSha256:sha(JSON.stringify(archive.holes)),certificatesSha256:sha(JSON.stringify(hybridCatalogue.holes)),
+  certificateIds:Object.keys(hybridCatalogue.holes),publicCount:active.holes.length,previousEntry:active.entryHoleId});
+out('new-holes.json',holes);
+const path='reports/'+slug+'/new-holes.json';
+out('current-batch.json',{version:1,path,sha256:sha(fs.readFileSync(path)),firstNumber:785,lastNumber:814,count:30,freshCount:30,revisionCount:0});
+out('review.json',{designSha256:pool.designSha256,bankSha256:pool.bankSha256,summary});
+writeModule('static/daily-manifest.mjs','Permanent archive with fresh playtest identities.','dailyManifest',{...archive,holes:[...archive.holes,...holes]});
+writeModule('static/public-manifest.mjs','Shuffled curated selection followed by 30 fresh playtests.','dailyManifest',next);
+writeModule('static/hybrid-arrival-catalogue.mjs','Frozen current and historical arrival certificates.','hybridCatalogue',
+  {...hybridCatalogue,holes:{...hybridCatalogue.holes,...certificates}});
+fs.writeFileSync(policyPath,policy.replace(/const entries=\[.*?\];/s,'const entries='+JSON.stringify(next.holes.map(h=>[h.id,...holeWords(h)]))+';'));

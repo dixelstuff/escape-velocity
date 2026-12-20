@@ -1,3 +1,5 @@
+import {matchesV5PublicationReceipt} from './historical-authoring-receipt.mjs';
+
 import {publishedPairBaselineBytes} from '../scripts/pair-data-baseline.mjs';
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
@@ -11,7 +13,7 @@ import {Game} from '../static/engine.mjs';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
 import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
-import {authoringBinding,authoringSettings,receiptIsCurrent} from '../scripts/authoring-checks.mjs';
+import {authoringBinding,authoringSettings} from '../scripts/authoring-checks.mjs';
 const D='reports/forward-opening-thirty-2026-12-12/',read=f=>JSON.parse(fs.readFileSync(D+f)),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
 const pub=JSON.parse(fs.readFileSync('reports/familiar-forward-thirty-2026-12-13/before.json')).public;
 const b=read('before.json'),c=read('curation.json'),baseline=read('preserved-baseline.json'),holes=read('new-holes.json'),bank=read('fixed-word-associations.json'),pool=read('pool.json'),review=read('review.json');
@@ -44,7 +46,7 @@ for(const h of holes){
  // Preserve the preceding publication receipt; the new data revision is independently fully certified.
  const published=JSON.parse(fs.readFileSync('reports/pair-data-release-2026-12-12/baseline-authoring.json'));assert.equal(published.commit,'3b74e55d9c14ae87b35d8ea5b3943e188c17de71');
  const historicalBinding={...binding,designSha256:sha(fs.readFileSync(D+'design-brief.md')),bindings:published.bindings,settings:{...binding.settings,contact_adjustment:h.settings.contact_adjustment,pair_arrival:h.settings.pair_arrival}};
- assert(receiptIsCurrent(receipt,historicalBinding),h.id+' preceding published receipt');assert(receipt.result.allowed&&receipt.result.synonyms.allowed);assert(receipt.binding.synonymChecks&&receipt.binding.colourChecks&&receipt.binding.directionChecks);assert.deepEqual(hybridCatalogue.holes[h.id],receipt.result.certificate);
+ assert(matchesV5PublicationReceipt(receipt,historicalBinding),h.id+' preceding published receipt');assert(receipt.result.allowed&&receipt.result.synonyms.allowed);assert(receipt.binding.synonymChecks&&receipt.binding.colourChecks&&receipt.binding.directionChecks);assert.deepEqual(hybridCatalogue.holes[h.id],receipt.result.certificate);
  assert.equal(h.settings.contact_adjustment.version,'frequency-phrases-v5');assert.equal(h.settings.pair_arrival.version,'graded-recognised-arrival-v3');assert.equal(h.settings.dogleg_entry.version,'setup-earned-entry-v1');
  let maximum=null,arrivals=0;
  for(const word of e.words){if(isBlockedPlayWord(word))continue;const g=new Game(e,h.settings.start,h.settings.target,h.settings.threshold,h.settings);if(g.sameWord(word,h.settings.start))continue;const event=g.submit(word);assert(!g.won,'Independent direct albatross '+h.id+'/'+word);if(event.waypoint_reached){arrivals++;maximum=Math.max(maximum??-1,g.e.cosine(event.scoring_word??word,h.settings.target));}}
