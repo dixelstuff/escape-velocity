@@ -1,6 +1,6 @@
 import {checkedBytes} from '../geometry-store.mjs';
 import {spellingIdentity} from '../../spelling-equivalence.mjs';
-import {RECOGNITION_PREDICTIONS} from './binding.mjs?v=wg20-recognition-v16';
+import {RECOGNITION_PREDICTIONS} from './binding.mjs?v=wg20-recognition-combined-v16';
 
 export {RECOGNITION_PREDICTIONS};
 
@@ -25,7 +25,7 @@ function decode(bytes, binding) {
         !supportedValue(predicted) || !supportedValue(measured) || ![0, 1].includes(editorialFlag) ||
         (variant !== null && (!Array.isArray(variant) || variant.length !== 3 ||
           typeof variant[0] !== 'string' || typeof variant[1] !== 'string' ||
-          variant[2] === null || !supportedValue(variant[2]))) || (grade === null) !== (predicted === null)) {
+          variant[2] === null || !supportedValue(variant[2]))) || (grade === null ? predicted !== null : predicted === null && measured === null)) {
       throw new Error('Invalid recognition prediction catalogue row');
     }
     catalogue.set(key, {

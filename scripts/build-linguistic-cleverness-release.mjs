@@ -19,13 +19,26 @@ if(release.common_pivot_policy){
 }
 const recognitionRelease=release.score_version==='combined-swow-monotone-target-norm-v16';
 if(recognitionRelease){
- const policyFile='reports/recognition-scoring-integration-2026-12-20/policy-50.json';
+ const policyFile='reports/cleverness-v16-combined-2026-12-20/policy.json';
+ const intake=JSON.parse(fs.readFileSync('reports/cleverness-v16-combined-2026-12-20/pair-intake.json'));
+ const pinnedBytes=fs.readFileSync('reports/recognition-scoring-integration-2026-12-20/policy-50.json');
+ assert.equal(sha(pinnedBytes),intake.pinned_pr02_sha256);
+ const pinned=JSON.parse(pinnedBytes);
  const bytes=fs.readFileSync(policyFile),policy=JSON.parse(bytes);
  assert.equal(policy.publishedScorerRelease,V15.release_sha256);
  assert.equal(policy.removableCeiling,90);
  assert.deepEqual(policy.recognitionExperiment.binding,RECOGNITION_PREDICTIONS);
  assert.equal(policy.recognitionExperiment.predictedShare,.5);
- assert.equal(Object.keys(policy.recognitionExperiment.approvedGrades).length,37);
+ const priors=pinned.recognitionExperiment.approvedGrades,overlay=intake.overlayGrades;
+ assert.equal(Object.keys(priors).length,37);
+ assert.equal(Object.keys(overlay).length,660);
+ assert(Object.keys(overlay).every(key=>!Object.hasOwn(priors,key)));
+ assert.deepEqual(policy.recognitionExperiment.approvedGrades,{...priors,...overlay});
+ assert.deepEqual(policy.recognitionExperiment.binding,intake.asset);
+ assert.equal(policy.recognitionExperiment.variantShare,pinned.recognitionExperiment.variantShare);
+ assert.equal(policy.recognitionExperiment.approvalHash,pinned.recognitionExperiment.approvalHash);
+ assert.equal(overlay['fill|glass'],2);
+ assert.equal(overlay['delay|fill'],1);
  assert.equal(policy.recognitionExperiment.approvedGrades['call|mating'],5);
  assert.equal(policy.recognitionExperiment.approvedGrades['cut|sugar'],undefined);
  release.removable_ceiling=policy.removableCeiling;

@@ -1,0 +1,22 @@
+{
+  "workflow_commands": 209,
+  "initial_passes": 207,
+  "initial_failures": [
+    {
+      "command": [
+        "node",
+        "tests/test_unified_pair_release.mjs"
+      ],
+      "exit_code": 1,
+      "rerun_stdout": "Pair-data release contracts passed: all current and v11 memberships, entry data, removals, weights, immutable model/evidence, save boundaries and monotone replay.\nExact 128-pair whitelist and frozen Cleverness formula verified."
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_watched28_nr02.mjs"
+      ],
+      "exit_code": 1,
+      "rerun_stdout": "Watched28/NR02 passed: approved/excluded word scope, no forced-endpoint exception, grade2 pair protection, exact singular/plural evidence, and saved-v10 commit-boundary adoption."
+    }
+  ]
+}

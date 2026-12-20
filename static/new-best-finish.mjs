@@ -1,4 +1,4 @@
-import {scoreVersionFor} from './active-cleverness.mjs?v=wg20-recognition-v16';
+import {scoreVersionFor} from './active-cleverness.mjs?v=wg20-recognition-combined-v16';
 /** Compare against the best retained BEFORE this completion, never its updated copy.
  * An equal-stroke improvement waits for comparable unrounded Cleverness evidence.
  */

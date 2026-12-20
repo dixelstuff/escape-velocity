@@ -61,6 +61,14 @@ assert.deepEqual(after.reproducibility.input.state,before.reproducibility.input.
 assert.deepEqual(state,snapshot);
 assert.equal(after.combined.recognition_experiment.find(row=>row.pair==='call|mating').weight,.3667685);
 assert(!after.combined.recognition_experiment.some(row=>'known' in row||'total' in row));
+const combined=await approved.resources();
+assert.equal(combined.expressions['fill|glass'].grade,2);
+assert.equal(combined.expressions['fill|glass'].weight,.125*.5*.848306);
+assert.equal(combined.expressions['delay|fill'].grade,1);
+assert.equal(combined.expressions['delay|fill'].weight,0);
+assert.equal(combined.recognitionOverrides.get('delay|fill').source,'approved-grade');
+assert.equal(combined.recognitionOverrides.get('back|channel').source,'measured');
+assert.equal(combined.recognitionOverrides.get('woman|wonder').source,'predicted');
 const n=requested.filter(path=>path.includes('/recognition/predictions-')).length;
 assert(n>=1);assert.strictEqual(await approved.analyse(state),after);
 assert.equal(requested.filter(path=>path.includes('/recognition/predictions-')).length,n);

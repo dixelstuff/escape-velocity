@@ -1,7 +1,7 @@
 import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=wg19-combined-v13';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=wg19-combined-v13';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=wg20-recognition-v16';
-import {RELEASE} from './release.mjs?v=wg20-recognition-v16';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=wg20-recognition-combined-v16';
+import {RELEASE} from './release.mjs?v=wg20-recognition-combined-v16';
 import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=wg19-combined-v13';
 import {SharedEvidenceStore} from './catalogue.mjs?v=wg19-combined-v13';
 import {scoreCandidate} from './candidate.mjs?v=wg19-combined-v13';
@@ -9,9 +9,9 @@ import {linguisticPlans} from './linguistic-plans.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
 import {routeReuseTreatment} from './route-reuse.mjs?v=wg19-repeat-taper-v14';
 import {commonPivotTreatment} from './common-pivot.mjs?v=wg19-common-pivot-v15';
-import {applyRemovableCeiling} from './removable-ceiling.mjs?v=wg20-recognition-v16';
-import {loadRecognitionPredictions} from './recognition/catalogue.mjs?v=wg20-recognition-v16';
-import {recognitionScoring,routeRecognition} from './recognition/scoring.mjs?v=wg20-recognition-v16';
+import {applyRemovableCeiling} from './removable-ceiling.mjs?v=wg20-recognition-combined-v16';
+import {loadRecognitionPredictions} from './recognition/catalogue.mjs?v=wg20-recognition-combined-v16';
+import {recognitionScoring,routeRecognition} from './recognition/scoring.mjs?v=wg20-recognition-combined-v16';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */

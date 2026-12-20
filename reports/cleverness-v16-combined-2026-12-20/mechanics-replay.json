@@ -1,0 +1,48 @@
+{
+  "certification.json": {
+    "identical_results": true,
+    "metadata_differences": [
+      "bindings",
+      "elapsed_ms"
+    ]
+  },
+  "certification-archive.json": {
+    "identical_results": true,
+    "metadata_differences": [
+      "bindings",
+      "elapsed_ms"
+    ]
+  },
+  "complete-audit.json": {
+    "identical_results": true,
+    "metadata_differences": [
+      "bindings",
+      "elapsedMs"
+    ]
+  },
+  "live-breadth.log": {
+    "holes": 786,
+    "words": 29968608,
+    "exact": 600139,
+    "directChecks": 24024,
+    "lostHits": 142,
+    "lostArrivals": 1479
+  },
+  "live-outgoing.log": {
+    "holes": 786,
+    "words": 29968608,
+    "exact": 600139,
+    "directChecks": 24022,
+    "lostHits": 144,
+    "lostArrivals": 1481
+  },
+  "public_baseline_checked_files": [
+    "index.html",
+    "app.js",
+    "engine.mjs",
+    "public-manifest.mjs",
+    "daily-manifest.mjs",
+    "combined-cleverness/release.mjs",
+    "unified-pair-data.mjs"
+  ]
+}

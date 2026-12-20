@@ -46,5 +46,19 @@ if(RELEASE.score_version==='combined-swow-monotone-target-norm-v16'){
  const evidence=await loadRecognitionPredictions({binding:policy.binding,fetcher:async url=>new Response(fs.readFileSync(fileURLToPath(url)))});
  assert.deepEqual(evidence.lookup('mating','call'),{grade:5,predictedSupport:.733537,measuredSupport:null,editorialFlag:false,variantEvidence:null});
  assert.equal(evidence.lookup('cut','sugar'),null);
+ const intake=JSON.parse(fs.readFileSync('reports/cleverness-v16-combined-2026-12-20/pair-intake.json'));
+ assert.deepEqual(intake.asset,policy.binding);
+ for(const [key,grade] of Object.entries(intake.overlayGrades)){
+  const [left,right]=key.split('|'),row=evidence.lookup(left,right);
+  assert.equal(row,evidence.lookup(right,left));
+  assert.equal(row.grade,grade,key);
+  assert.equal(row.editorialFlag,false,key);
+ }
+ for(const key of intake.measured_only){
+  const row=evidence.lookup(...key.split('|'));
+  assert.equal(row.predictedSupport,null,key);
+  assert.notEqual(row.measuredSupport,null,key);
+ }
+
 }
 console.log(`Combined Cleverness asset gate passed: ${assets} losslessly packed assets; ${compressed} gzip bytes across both geometry models and the full lazy evidence pack; ${n} reviewed / ${positive} promoted pairs; all vocabulary, model and hash bindings exact.`);
