@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "daily-2032-07-21",
+    "date": "2032-07-21",
+    "settings": {
+      "start": "blade",
+      "target": "loan",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "seed",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 1,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 1
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-07-22",
+    "date": "2032-07-22",
+    "settings": {
+      "start": "neck",
+      "target": "wild",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "wake",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 2,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 2
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-07-23",
+    "date": "2032-07-23",
+    "settings": {
+      "start": "defend",
+      "target": "edge",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "tank",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 3,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 3
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-07-24",
+    "date": "2032-07-24",
+    "settings": {
+      "start": "depth",
+      "target": "spare",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "branch",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 4,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 4
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-07-25",
+    "date": "2032-07-25",
+    "settings": {
+      "start": "pause",
+      "target": "store",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "harbour",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 5,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 5
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-07-26",
+    "date": "2032-07-26",
+    "settings": {
+      "start": "bowl",
+      "target": "hedge",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "layer",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 6,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 6
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-07-27",
+    "date": "2032-07-27",
+    "settings": {
+      "start": "sketch",
+      "target": "practice",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "gear",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 7,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 7
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-07-28",
+    "date": "2032-07-28",
+    "settings": {
+      "start": "character",
+      "target": "image",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "cell",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 8,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 8
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.47688978878592025,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-07-29",
+    "date": "2032-07-29",
+    "settings": {
+      "start": "tongue",
+      "target": "plunge",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "web",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 9,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 9
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-07-30",
+    "date": "2032-07-30",
+    "settings": {
+      "start": "pinch",
+      "target": "toy",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "handle",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 10,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 10
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-07-31",
+    "date": "2032-07-31",
+    "settings": {
+      "start": "pat",
+      "target": "chew",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "feed",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 11,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 11
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-08-01",
+    "date": "2032-08-01",
+    "settings": {
+      "start": "soda",
+      "target": "handful",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "match",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 12,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 12
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-08-02",
+    "date": "2032-08-02",
+    "settings": {
+      "start": "pasture",
+      "target": "rattle",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "seat",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 13,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 13
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-08-03",
+    "date": "2032-08-03",
+    "settings": {
+      "start": "summit",
+      "target": "ladder",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "room",
+        "threshold": 0.265,
+        "turn": "down"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 14,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 14
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  },
+  {
+    "id": "daily-2032-08-04",
+    "date": "2032-08-04",
+    "settings": {
+      "start": "treasure",
+      "target": "heave",
+      "threshold": 0.27,
+      "mode": "distance",
+      "rules": "golf-distance-v3",
+      "launch_min": 0.095,
+      "launch_max": 0.215,
+      "finish_mode": "range",
+      "waypoint": {
+        "word": "chase",
+        "threshold": 0.265,
+        "turn": "up"
+      },
+      "waypoint_auto_finish": true,
+      "plural_rescue": true,
+      "family_rescue": true,
+      "plural_tolerance": 0.025,
+      "allow_backtracking": false,
+      "continuous_play": true,
+      "par": 5,
+      "success_mode": true,
+      "success_version": "stroke-play-v1",
+      "course_set": "first-thought-fifteen-2026-12-20",
+      "course_number": 15,
+      "golden_paths": [],
+      "editorial_style": {
+        "experiment": "first-thought-fifteen-2026-12-20",
+        "style": "first-thought-review",
+        "position": 15
+      },
+      "contact_adjustment": {
+        "version": "frequency-phrases-v11",
+        "after": 0,
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8"
+      },
+      "spelling_equivalence": "uk-us-v1",
+      "waypoint_rescue": {
+        "version": "fixed-destination-v1",
+        "after": 0
+      },
+      "dogleg_finish_rule": {
+        "version": "hybrid-arrival-v2",
+        "threshold": 0.4,
+        "after": 0
+      },
+      "second_leg_finish_span": 0.12,
+      "second_leg_finish_after": 0,
+      "flag_contact_curve": {
+        "version": "gentle-flag-contact-v1",
+        "after": 0
+      },
+      "pair_arrival": {
+        "version": "graded-recognised-arrival-v9",
+        "data": "df20e22c3daff87b185acc1262b19e0a1d75c339a83b7aee3878cc3d7b912de8",
+        "allowance": 0.025,
+        "after": 0
+      },
+      "no_direct_completion": true,
+      "no_direct_completion_version": "no-direct-completion-v1",
+      "no_direct_completion_after": 0,
+      "short_leg_recovery": {
+        "version": "short-leg-finishing-recovery-v1",
+        "after": 0
+      },
+      "dogleg_entry": {
+        "version": "setup-earned-entry-v7",
+        "data": "fc911c1d29fb6eb665d9bc4bab8b9a21e0cc5f4dd9b953dd09da81da8b4a45d6",
+        "after": 0
+      }
+    }
+  }
+]

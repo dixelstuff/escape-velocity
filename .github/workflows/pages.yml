@@ -79,6 +79,7 @@ jobs:
           node tests/test_authoring_colours.mjs
           node tests/test_authoring_direct_legs.mjs
           node tests/test_authoring_checks.mjs
+          node tests/test_authoring_editorial_review.mjs
           node scripts/build-arrival-pairs.mjs --check
           node scripts/build-dogleg-entry-data.mjs --check
           node tests/test_setup_earned_entry.mjs
