@@ -32,7 +32,9 @@ const dec21Withdrawn=new Set(dec21.withdrawals.map(h=>h.id));
 const settledWithdrawn=new Set(settled.withdrawals.map(hole=>hole.id));
 const partialIds=new Set(partial.withdrawnIds);
 const currentWithdrawn=new Set([...dec21Withdrawn,...settledWithdrawn,...mixed.withdrawnIds,...partialIds,...earlierCuration.withdrawnIds,...middleCuration.withdrawnIds,...priorCuration.withdrawnIds,...recentCuration.withdrawnIds,...visibleCuration.withdrawnIds,...flowCuration.withdrawnIds,...breadthCuration.withdrawnIds,...top400Curation.withdrawnIds,...top450Curation.withdrawnIds,...currentCuration.withdrawnIds]);
-assert.equal(ids.length,812);assert.equal(new Set(ids).size,812);assert.deepEqual(admin.holes,pub.holes);assert.equal(admin.includeCustom,false);assert.equal(pub.selectionPolicy,HOLE_SELECTION_VERSION);
+const newBatch=JSON.parse(fs.readFileSync('reports/dec22-thirty/new-holes.json'));
+assert.equal(newBatch.length,30);
+assert.equal(ids.length,812+newBatch.length);assert.equal(new Set(ids).size,ids.length);assert.deepEqual(admin.holes,pub.holes);assert.equal(admin.includeCustom,false);assert.equal(pub.selectionPolicy,HOLE_SELECTION_VERSION);
 assert.deepEqual(previous.holes.map(h=>h.id),before.holes.filter(h=>selection.active.some(r=>r.id===h.id)).map(project).map(h=>h.id),'Frozen cleanup/synonym order stays exact');const priorRelease=[...[...currentCuration.retainedPublic.holes,...currentNew].filter(h=>!partialIds.has(h.id)),...appended];
 const oldById=new Map(priorRelease.map(h=>[h.id,h]));
 const excluded=new Set([...mixed.withdrawnIds,...mixed.promotedIds]);
@@ -69,9 +71,10 @@ for(const row of dec21.withdrawals){
  assert.deepEqual(archive.holes.find(h=>h.id===row.id),definition);
 }
 assert.deepEqual(ids.slice(0,10),preDec21.slice(0,10).map(h=>h.id));
-assert.deepEqual(pub.holes,expected,'Only the approved promotions and withdrawals may change the selector');
+assert.deepEqual(pub.holes,[...expected,...newBatch],'Preserve the exact curated order before the 30-hole append');
+assert.deepEqual(archive.holes.slice(-newBatch.length),newBatch,'New identities append to the permanent archive');
 assert.equal(selection.active.filter(r=>r.enjoyment>=4).length,537);assert.equal(selection.active.filter(r=>r.reason==='missed-rating-exception').length,16);
-const entry=firstThoughtBatch[0];assert.equal(pub.entryHoleId,entry.id);
+const entry=newBatch[0];assert.equal(pub.entryHoleId,entry.id);
 for(const r of selection.active){const h=project(before.holes.find(h=>h.id===r.id));assert.ok(h);if(currentWithdrawn.has(h.id))assert.ok(!ids.includes(h.id));else assert.deepEqual(pub.holes.find(n=>n.id===h.id),h,'Retained settings/rules remain exact');assert.ok(r.enjoyment>=4||['missed-rating-exception','latest-unreviewed-thirty'].includes(r.reason));}
 for(const id of ['daily-2031-01-06','daily-2031-02-26'])assert.equal(selection.active.find(r=>r.id===id)?.enjoyment,4,'Explicit chat correction survives');
 for(const r of selection.hiddenFromPreviousPublic){assert.ok(!ids.includes(r.id));assert.ok(archive.holes.some(h=>h.id===r.id));}
@@ -83,7 +86,7 @@ const record=(h,n=4)=>({id:h.id,date:h.date,tee:h.settings.start,waypoint:h.sett
 const original={version:1,selected:custom.date,holes:Object.fromEntries([retained,hidden,custom].map(h=>[h.id,record(h)])),customHoles:[custom,duplicate],hybridMigration:'hybrid-arrival-v2'};
 const memory=new Map([[DAILY_KEY,JSON.stringify(original)],[DAILY_RESET_BACKUP_KEY,JSON.stringify(original)]]),storage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,String(v)),removeItem:k=>memory.delete(k)};
 const bytes=memory.get(DAILY_KEY),game=new DailyGame(storage,pub);
-assert.equal(memory.get(DAILY_KEY),bytes,'Loading selection never rewrites achievements or histories');assert.deepEqual(game.data,original);assert.equal(game.selected().id,entry.id);assert.equal(holeNumber(game,entry),'#'+dec21.promotions.find(h=>h.id===entry.id).number);
+assert.equal(memory.get(DAILY_KEY),bytes,'Loading selection never rewrites achievements or histories');assert.deepEqual(game.data,original);assert.equal(game.selected().id,entry.id);assert.equal(holeNumber(game,entry),'#813');
 const moved=previousById.get(settled.ids[1]);
 const activeSave={...original,selected:moved.date};
 const activeMemory=new Map([[DAILY_KEY,JSON.stringify(activeSave)]]);
@@ -97,7 +100,7 @@ assert.deepEqual(game.available().map(h=>h.id),ids);assert.deepEqual(completedHo
 // Render the real chooser into isolated nodes. Hidden personal results must not leak into
 // recent/best links; labels and next/previous use the same active definitions.
 const nodes=new Map();globalThis.document={getElementById(id){if(!nodes.has(id))nodes.set(id,{html:'',set innerHTML(v){this.html=v;},get innerHTML(){return this.html;},addEventListener(){},setAttribute(){}});return nodes.get(id);}};
-const ui=mountDailyUI(game,{onNavigate:day=>game.visit(day),onToday(){}});ui.render();assert.equal((nodes.get('personal-hole-picker').innerHTML.match(/<option /g)||[]).length,812);assert.ok(!nodes.get('personal-scorecard').innerHTML.includes(custom.date));assert.ok(!nodes.get('personal-scorecard').innerHTML.includes(hidden.date));
+const ui=mountDailyUI(game,{onNavigate:day=>game.visit(day),onToday(){}});ui.render();assert.equal((nodes.get('personal-hole-picker').innerHTML.match(/<option /g)||[]).length,ids.length);assert.ok(!nodes.get('personal-scorecard').innerHTML.includes(custom.date));assert.ok(!nodes.get('personal-scorecard').innerHTML.includes(hidden.date));
 // Stale old tabs still union custom definitions and selected hidden IDs into storage.
 // Selection filtering must win after either merge order and arbitrary backup restores.
 for(let i=0;i<3;i++){
@@ -107,7 +110,7 @@ for(let i=0;i<3;i++){
 const log={backup:{version:1},data:{journeys:[]},restorePrevious(){this.data={journeys:[{id:'preserved-history',state:{challenge:{id:custom.id}}}]};return true;}};
 assert.equal(restorePersonalPlay(game,log),true);assert.deepEqual(game.available().map(h=>h.id),ids);assert.deepEqual(game.data.holes,original.holes);assert.deepEqual(log.data.journeys,[{id:'preserved-history',state:{challenge:{id:custom.id}}}]);
 // Even a stale full archive carrying the new policy cannot inject a withdrawn ID.
-const injected=new DailyGame(storage,{...pub,holes:archive.holes});assert.deepEqual(new Set(injected.available().map(h=>h.id)),new Set(ids));assert.equal(injected.available().length,812);
+const injected=new DailyGame(storage,{...pub,holes:archive.holes});assert.deepEqual(new Set(injected.available().map(h=>h.id)),new Set(ids));assert.equal(injected.available().length,ids.length);
 const app=fs.readFileSync('static/app.js','utf8');assert.ok(app.includes("$('personal-create-hole').hidden=!adminMode||!customSelectionEnabled"));assert.ok(app.includes('if(adminMode&&customSelectionEnabled)bunkerPrototype='));assert.ok(app.includes('if(!customSelectionEnabled||!adminMode||busy||!config||creatingCustom)return;'));
 assert.match(fs.readFileSync('static/index.html','utf8'),/\.\/app\.js\?v=[\w.-]+/);
-console.log('Selection cleanup passed: 812 exact public/admin holes, 28 promotions and 17 withdrawals, unknown/duplicate customs hidden, old bookmarks fenced, stale merges/restores cannot reintroduce entries, byte-preserved records and chooser/results verified using isolated memory only.');
+console.log('Selection cleanup passed: 842 exact public/admin holes, 28 promotions and 17 withdrawals, unknown/duplicate customs hidden, old bookmarks fenced, stale merges/restores cannot reintroduce entries, byte-preserved records and chooser/results verified using isolated memory only.');
