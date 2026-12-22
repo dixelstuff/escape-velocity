@@ -1,4 +1,4 @@
-import {CourseRounds,bestAttempt,attemptResult,landedProgress} from './course-round.mjs?v=wg20-desktop-course-v1';
+import {CourseRounds,bestAttempt,attemptResult,landedProgress} from './course-round.mjs?v=wg22-player-pairs-v17';
 import {STROKE_PLAY,attemptLimit} from './stroke-play.mjs?v=wg19-combined-v13';
 export const utcDay=value=>new Date(value).toISOString().slice(0,10);
 export const addDays=(day,n)=>utcDay(Date.parse(day+'T00:00:00Z')+n*86400000);

@@ -1,9 +1,9 @@
-import {doglegAccessEvidence} from '../dogleg-strategy-bonus.mjs?v=wg20-faster-startup-v1';
-import {doglegContinuationEvidence} from '../dogleg-continuation.mjs?v=wg20-faster-startup-v1';
+import {doglegAccessEvidence} from '../dogleg-strategy-bonus.mjs?v=wg22-player-pairs-v17';
+import {doglegContinuationEvidence} from '../dogleg-continuation.mjs?v=wg22-player-pairs-v17';
 /** Maintained browser-only vector evidence adapter. No server or lexical queries. */
 /** Arbitrary completed-route evidence. Same operations as V6.4/V6.5 builders. */
-import {Game} from '../engine.mjs?v=wg20-faster-startup-v1';
-import {finishingRoleEvidence} from '../finishing-role.mjs?v=wg20-faster-startup-v1';
+import {Game} from '../engine.mjs?v=wg22-player-pairs-v17';
+import {finishingRoleEvidence} from '../finishing-role.mjs?v=wg22-player-pairs-v17';
 const wordnetPairEvidence=()=>({matches:[],phrase_matches:[],dictionary_semantic:[],morphology:null,source_scope:'Vectors only'}),wordnetCoverage={source:'Vectors only; lexical evidence excluded'};
 import {strategyStateKey} from './cleverness-v6.5.mjs?v=wg19-combined-v13';
 function evidenceFor(state,diagnostics,e){const pairs=[];for(let i=0;i<diagnostics.route.length;i++)for(let j=i+1;j<Math.min(diagnostics.route.length,i+4);j++)pairs.push({from_position:i,to_position:j,from:diagnostics.route[i],to:diagnostics.route[j],cosine:e.cosine(diagnostics.route[i],diagnostics.route[j])});const d=diagnostics.dogleg_strategy;return {state,diagnostics,pairs,waypoint_pair:d?{from:diagnostics.route[d.position],to:d.waypoint,cosine:e.cosine(diagnostics.route[d.position],d.waypoint)}:null};}

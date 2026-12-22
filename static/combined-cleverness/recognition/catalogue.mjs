@@ -1,6 +1,6 @@
 import {checkedBytes} from '../geometry-store.mjs';
 import {spellingIdentity} from '../../spelling-equivalence.mjs';
-import {RECOGNITION_PREDICTIONS} from './binding.mjs?v=wg20-recognition-combined-v16';
+import {RECOGNITION_PREDICTIONS} from './binding.mjs?v=wg22-player-pairs-v17';
 
 export {RECOGNITION_PREDICTIONS};
 

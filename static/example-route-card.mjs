@@ -1,4 +1,4 @@
-import {currentBestCleverness} from './current-cleverness.mjs?v=wg20-recognition-combined-v16';
+import {currentBestCleverness} from './current-cleverness.mjs?v=wg22-player-pairs-v17';
 
 export function shortestRouteResult(record){
  const strokes=record?.bestStrokes?.strokes;
@@ -22,7 +22,7 @@ export function exampleRouteOutcome(player,example){
  return player.score>example.score?beatExample:exampleDidBetter;
 }
 
-export function mountExampleRouteCard(node,{scoreVersion,load=()=>import('./example-routes.mjs?v=wg20-player-scorecard-v1')}){
+export function mountExampleRouteCard(node,{scoreVersion,load=()=>import('./example-routes.mjs?v=wg22-player-pairs-v17')}){
  const status=node.querySelector('[data-example-outcome]');
  const score=node.querySelector('[data-example-score]');
  const route=node.querySelector('[data-example-words]');

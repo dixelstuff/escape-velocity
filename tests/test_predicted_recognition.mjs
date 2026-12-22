@@ -69,6 +69,15 @@ assert.equal(combined.expressions['delay|fill'].weight,0);
 assert.equal(combined.recognitionOverrides.get('delay|fill').source,'approved-grade');
 assert.equal(combined.recognitionOverrides.get('back|channel').source,'measured');
 assert.equal(combined.recognitionOverrides.get('woman|wonder').source,'predicted');
+if (RELEASE.score_version === 'combined-swow-monotone-target-norm-v17') {
+  assert.equal(combined.expressions['dog|leg'].grade,5);
+  assert.equal(combined.expressions['dog|leg'].weight,.5*.70164);
+  assert.equal(combined.expressions['break|glass'].grade,3);
+  assert.equal(combined.expressions['artificial|bot'].weight,0);
+  assert.equal(combined.expressions['accelerate|off'].weight,0);
+  assert.equal(combined.expressions['apple|cart'],undefined);
+}
+
 const n=requested.filter(path=>path.includes('/recognition/predictions-')).length;
 assert(n>=1);assert.strictEqual(await approved.analyse(state),after);
 assert.equal(requested.filter(path=>path.includes('/recognition/predictions-')).length,n);

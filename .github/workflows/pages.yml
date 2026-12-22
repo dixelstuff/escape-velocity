@@ -56,7 +56,9 @@ jobs:
           persist-credentials: false
       - name: Verify the exact published top 500 authoring receipts
         working-directory: .published-top500
-        run: node tests/test_top500_thirty.mjs
+        run: |
+          node tests/test_top500_thirty.mjs
+          node tests/test_unified_pair_release.mjs
       - name: Certify the current collection under both saved rule sets
         run: |
           node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
@@ -122,6 +124,7 @@ jobs:
           node tests/test_bunker_hit_only.mjs
           node tests/test_personal_completed_ui.mjs
           node tests/test_example_routes.mjs
+          node tests/test_external_pair_gameplay_release.mjs
           node tests/test_admin_ui_work.mjs
           node tests/test_semantic_warm.mjs
           node tests/test_personal_reset.mjs

@@ -1,6 +1,6 @@
-import {RELEASE} from './combined-cleverness/release.mjs?v=wg19-combined-v13';
+import {RELEASE} from './combined-cleverness/release.mjs?v=wg22-player-pairs-v17';
 /** Generated views of a single frozen source. No linguistic evidence is loaded here. */
-import data from './unified-pair-data.mjs?v=wg19-combined-v13';
+import data from './unified-pair-data.mjs?v=wg22-player-pairs-v17';
 import previous from './unified-pair-data-v1.mjs?v=wg19-combined-v13';
 import previousV2 from './unified-pair-data-v2.mjs?v=wg19-combined-v13';
 import previousV3 from './unified-pair-data-v3.mjs?v=wg19-combined-v13';
@@ -9,7 +9,8 @@ import previousV4 from './unified-pair-data-v4.mjs?v=wg19-combined-v13';
 import previousV6 from './unified-pair-data-v6.mjs?v=wg19-combined-v13';
 import previousV5 from './unified-pair-data-v5.mjs?v=wg19-combined-v13';
 import previousV7 from './unified-pair-data-v7.mjs?v=wg19-combined-v13';
-const catalogues=[data,previous,previousV2,previousV3,previousV4,previousV5,previousV6,previousV7];
+import previousV8 from './unified-pair-data-v8.mjs?v=wg22-player-pairs-v17';
+const catalogues=[data,previousV8,previous,previousV2,previousV3,previousV4,previousV5,previousV6,previousV7];
 const selected=catalogues.find(catalogue=>catalogue.id===RELEASE.pair_catalogue_id);
 if(!selected)throw Error('Unknown released pair catalogue.');
 const catalogueByVersion=new Map(catalogues.map(catalogue=>[catalogue.version,catalogue]));
@@ -18,7 +19,8 @@ export const V4_UNIFIED_PAIR_ID=previousV4.id;
 export const V5_UNIFIED_PAIR_ID=previousV5.id;
 export const V6_UNIFIED_PAIR_ID=previousV6.id;
 export const V7_UNIFIED_PAIR_ID=previousV7.id;
-export const V8_UNIFIED_PAIR_ID=data.id;
+export const V8_UNIFIED_PAIR_ID=previousV8.id;
+export const V9_UNIFIED_PAIR_ID=data.id;
 export const UNIFIED_PAIR_ID=selected.id;
 export const UNIFIED_PAIR_VERSION=selected.version;
 export const UNIFIED_PAIR_BINDING=Object.freeze({model:selected.model,vocabulary:selected.vocabulary,wordCount:selected.wordCount});

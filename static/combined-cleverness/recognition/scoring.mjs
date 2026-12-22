@@ -1,5 +1,5 @@
 import {spellingIdentity} from '../../spelling-equivalence.mjs?v=wg19-combined-v13';
-import {unifiedPair} from '../../unified-pairs.mjs?v=wg20-faster-startup-v1';
+import {unifiedPair} from '../../unified-pairs.mjs?v=wg22-player-pairs-v17';
 
 const gradeFactor=[0,0,.125,.25,.5,1];
 const keyFor=(a,b)=>[spellingIdentity(a),spellingIdentity(b)].sort().join('|');

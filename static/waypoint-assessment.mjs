@@ -1,4 +1,4 @@
-import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=wg20-faster-startup-v1';
+import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=wg22-player-pairs-v17';
 export const WAYPOINT_PAR_VERSION='waypoint-par-v1';
 const caches=new WeakMap();
 function similarityRow(e,word){

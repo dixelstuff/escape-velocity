@@ -1,6 +1,6 @@
 /** Exhaustive opening-shot check against the current approved rules. */
 import assert from 'node:assert/strict';
-import {newContactRule,OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
+import {newContactRule,ACTIVE_OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
 import {Game} from '../static/engine.mjs';
 import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
 import {newDoglegEntry} from '../static/dogleg-entry.mjs';
@@ -25,7 +25,7 @@ for (const hole of collection.holes) {
     challenge:{version:'stroke-play-v1', id:hole.id, par:5, attempt:1, unlimited:true}};
   const before = new Game(e,s.start,s.target,s.threshold,s);
   const after = new Game(e,s.start,s.target,s.threshold,{...s,breadth_eligibility:rule,
-    ...(outgoing ? {contact_adjustment:newContactRule(0,null,OUTGOING_CONTACT_VERSION)} : {})});
+    ...(outgoing ? {contact_adjustment:newContactRule(0,null,ACTIVE_OUTGOING_CONTACT_VERSION)} : {})});
   let maximum = null;
   for (const [i,word] of e.words.entries()) {
     inspected.words++;

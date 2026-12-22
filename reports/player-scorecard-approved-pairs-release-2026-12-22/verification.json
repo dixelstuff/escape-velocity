@@ -1,0 +1,123 @@
+{
+  "publishedBaseline": "26fa9cba7137a3f8c69e6fa2d6c4c0a5eaa56252",
+  "uiParent": "bea8ccf72ba47c3553c47887b67330b35fde652b",
+  "approvedPairSource": "eee4048106667f524846eb0d63e37c86ae725f5a",
+  "scorer": "combined-swow-monotone-target-norm-v17",
+  "scorerHash": "f62437eb8d0487cd09e46aaf3a4aec0922d62b3984b5b9a717d9a11ba2273e55",
+  "gameplayPairs": "unified-pairs-v9",
+  "appTestFiles": 208,
+  "certifiedHoles": 858,
+  "wordsChecked": 32713824,
+  "directFinishes": 0,
+  "exampleRoutes": 822,
+  "exampleRouteAndStrokeChanges": 0,
+  "exampleScoreChanges": [
+    {
+      "id": "daily-2031-02-03",
+      "before": 90,
+      "after": 89
+    },
+    {
+      "id": "daily-2032-05-02",
+      "before": 86,
+      "after": 85
+    }
+  ],
+  "archivedFinishesReproduced": 2095,
+  "archivedDisplayedScoreChanges": 2,
+  "freshFirstShotsCompared": 313,
+  "freshFirstShotChanges": 41,
+  "freshOutcomeTransitions": {
+    "miss → water": 13,
+    "miss → waypoint": 6,
+    "miss → landed": 21,
+    "waypoint → landed": 1
+  },
+  "shiftedDoglegs": [
+    {
+      "number": 849,
+      "id": "daily-2032-09-14",
+      "tee": "sense",
+      "dogleg": "glass",
+      "flag": "current",
+      "word": "break",
+      "before": {
+        "success": true,
+        "waypoint_reached": true,
+        "outcome": "waypoint",
+        "required": 0.20670086554058967,
+        "launch": 0.26973996652577625,
+        "won": false,
+        "strokes": 1
+      },
+      "after": {
+        "success": true,
+        "waypoint_reached": false,
+        "outcome": "landed",
+        "required": 0.20670086554058967,
+        "launch": 0.26973996652577625,
+        "won": false,
+        "strokes": 1
+      }
+    }
+  ],
+  "playTest": {
+    "id": "daily-2032-07-15",
+    "archived": true,
+    "threshold": 0.4,
+    "before": {
+      "success": false,
+      "waypoint_reached": false,
+      "outcome": "miss",
+      "required": 0.21691078431372549,
+      "launch": 0.18800843364806497,
+      "won": false,
+      "strokes": 1
+    },
+    "after": {
+      "success": false,
+      "waypoint_reached": false,
+      "outcome": "miss",
+      "required": 0.21691078431372549,
+      "launch": 0.18800843364806497,
+      "won": false,
+      "strokes": 1
+    }
+  },
+  "rollback": [
+    {
+      "rollback": false,
+      "strokes": 3,
+      "rules": [
+        "frequency-phrases-v14",
+        "graded-recognised-arrival-v10",
+        "setup-earned-entry-v8"
+      ],
+      "route": [
+        "author",
+        "writing",
+        "paper",
+        "feather"
+      ],
+      "scorer": "combined-swow-monotone-target-norm-v17",
+      "savesRestored": true
+    },
+    {
+      "rollback": true,
+      "strokes": 3,
+      "rules": [
+        "frequency-phrases-v12",
+        "graded-recognised-arrival-v9",
+        "setup-earned-entry-v7"
+      ],
+      "route": [
+        "author",
+        "writing",
+        "paper",
+        "feather"
+      ],
+      "scorer": "combined-swow-monotone-target-norm-v16",
+      "savesRestored": true
+    }
+  ]
+}

@@ -1,7 +1,7 @@
-import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=wg20-player-scorecard-v1';
+import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=wg22-player-pairs-v17';
 import {PersonalPlayStorage} from './personal-play-storage.mjs?v=wg19-combined-v13';
-import {courseDimensions,courseScene,courseBall,COURSE_HEIGHT} from './course-scene.mjs?v=wg20-taller-course-v1';
-import {waypointAnchors,waypointZone} from './waypoint-map.mjs?v=wg20-desktop-course-v1';
+import {courseDimensions,courseScene,courseBall,COURSE_HEIGHT} from './course-scene.mjs?v=wg22-player-pairs-v17';
+import {waypointAnchors,waypointZone} from './waypoint-map.mjs?v=wg22-player-pairs-v17';
 import {isRetiredHole} from './hole-retirement.mjs?v=wg19-combined-v13';
 
 async function savedSelection(){
@@ -66,4 +66,4 @@ if(document.getElementById('map')?.dataset.openingScene&&!document.hidden){
   requestAnimationFrame(()=>requestAnimationFrame(()=>{clearTimeout(fallback);resolve();}));
  });
 }
-await import('./app.js?v=wg20-player-scorecard-v1');
+await import('./app.js?v=wg22-player-pairs-v17');

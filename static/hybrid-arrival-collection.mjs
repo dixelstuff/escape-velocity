@@ -1,6 +1,6 @@
 import {excludedFromHoleSelection} from './hole-selection-exclusions.mjs?v=wg19-combined-v13';
 import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=dec22-twenty-v1';
-import {HYBRID_POLICY_VERSION,PAIR_HYBRID_POLICY_VERSION,LEGACY_PAIR_HYBRID_POLICY_VERSION,hybridSettings,validHybridCertificate,validHybridRule} from './hybrid-arrival-certificate.mjs?v=wg20-course-first-v1';
+import {HYBRID_POLICY_VERSION,PAIR_HYBRID_POLICY_VERSION,LEGACY_PAIR_HYBRID_POLICY_VERSION,hybridSettings,validHybridCertificate,validHybridRule} from './hybrid-arrival-certificate.mjs?v=wg22-player-pairs-v17';
 export {hybridCatalogue};
 export function certifiedDefinition(h){
  const c=hybridCatalogue.holes[h.id];

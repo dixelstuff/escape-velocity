@@ -6,15 +6,15 @@ import {fileURLToPath} from 'node:url';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
 const base='static/combined-cleverness/',sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
 function bound(binding){const bytes=fs.readFileSync(base+binding.file);assert.equal(sha(bytes),binding.sha256,binding.file);return JSON.parse(bytes);}
-if(['combined-swow-monotone-target-norm-v13','combined-swow-monotone-target-norm-v14','combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16'].includes(RELEASE.score_version)){
+if(['combined-swow-monotone-target-norm-v13','combined-swow-monotone-target-norm-v14','combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17'].includes(RELEASE.score_version)){
  assert.equal(RELEASE.swow_singleton_presence,0.5);
- assert.equal(RELEASE.outgoing_contact_rule,'frequency-phrases-v12');
+ assert.equal(RELEASE.outgoing_contact_rule,RELEASE.pair_version==='unified-pairs-v9'?'frequency-phrases-v14':'frequency-phrases-v12');
 }
-if(['combined-swow-monotone-target-norm-v14','combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16'].includes(RELEASE.score_version)){
+if(['combined-swow-monotone-target-norm-v14','combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17'].includes(RELEASE.score_version)){
  assert.deepEqual(RELEASE.route_reuse_policy,{cross_leg_repeat_points:4,named_dogleg_second_leg_points:4,cross_leg_repeat_taper:{start_score:75,end_score:95,max_points:10}});
  assert(RELEASE.linguistic_code['route-reuse.mjs']);
 }
-if(['combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16'].includes(RELEASE.score_version)){
+if(['combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17'].includes(RELEASE.score_version)){
  assert.deepEqual(RELEASE.common_pivot_policy,{score_floor:90,hub_start:.9,hub_full:.975,contrast_full:.15,share:.75});
  assert(RELEASE.linguistic_code['common-pivot.mjs']);
 }
@@ -22,7 +22,7 @@ const m=bound(RELEASE.catalogue),model=bound(RELEASE.model),config=JSON.parse(fs
 if(RELEASE.linguistic_policy){
  assert.deepEqual(RELEASE.linguistic_policy,{version:'watched-generic-target-soft6-v2',generic_max:.08,target_soft_max:6});
  assert.ok(RELEASE.linguistic_code&&Object.keys(RELEASE.linguistic_code).length>=7);
- for(const[file,digest]of Object.entries(RELEASE.linguistic_code))assert.equal(clevernessSourceHash(fs.readFileSync(base+file)),digest,'Linguistic source binding '+file);
+ for(const[file,digest]of Object.entries(RELEASE.linguistic_code))assert.equal(clevernessSourceHash(fs.readFileSync(base+file),file),digest,'Linguistic source binding '+file);
  const unsigned={...RELEASE};delete unsigned.release_sha256;assert.equal(sha(JSON.stringify(unsigned)),RELEASE.release_sha256,'Exact release identity');
 }
 assert.equal(m.model_sha256,config.vector_sha256);assert.equal(m.words_sha256,sha(Buffer.from(JSON.stringify(words))));assert.equal(m.vocabulary,words.length);assert.equal(m.version,'shared-word-evidence-v1');assert.equal(m.research_only,false);assert.equal(m.publication_basis.kind,'user-confirmed-permission');assert.equal(m.gameplay_asset,undefined,'Do not ship a duplicate frequency/contact view');assert.equal(model.feature_names.length,69);assert.equal(model.score_parameterisation,'interval-midpoint-v1');
@@ -33,7 +33,7 @@ let assets=0,compressed=0;function check(a,folder=''){
 for(const a of [m.common_tuple_asset,m.promotion_asset,...m.assets])check(a,'data/');
 const promotion=fs.readFileSync(base+'data/'+m.promotion_asset.file),n=promotion.readUInt32LE(4);assert.equal(n,RELEASE.reviewed_pairs);let positive=0;for(let i=0;i<n;i++){const at=8+13*i;assert.ok(promotion[at+4]>=0&&promotion[at+4]<=5);const w=promotion.readDoubleLE(at+5);assert.ok(w>=0&&w<=1);if(promotion[at+4]===0)assert.equal(w,0);positive+=w>0;}assert.equal(positive,RELEASE.positive_pairs);
 for(const binding of Object.values(RELEASE.geometry)){const geometry=bound(binding);assert.equal(geometry.model_sha,binding.model_sha);assert.equal(geometry.word_order_sha256,sha(Buffer.from(words.slice(0,geometry.vocabulary).join('\0'))));for(const a of geometry.files)check(a,'geometry/');}
-if(RELEASE.score_version==='combined-swow-monotone-target-norm-v16'){
+if(['combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17'].includes(RELEASE.score_version)){
  const policy=RELEASE.recognition_experiment;
  assert.equal(RELEASE.removable_ceiling,90);
  assert.equal(policy.predictedShare,.5);
@@ -47,7 +47,19 @@ if(RELEASE.score_version==='combined-swow-monotone-target-norm-v16'){
  assert.deepEqual(evidence.lookup('mating','call'),{grade:5,predictedSupport:.733537,measuredSupport:null,editorialFlag:false,variantEvidence:null});
  assert.equal(evidence.lookup('cut','sugar'),null);
  const intake=JSON.parse(fs.readFileSync('reports/cleverness-v16-combined-2026-12-20/pair-intake.json'));
- assert.deepEqual(intake.asset,policy.binding);
+ if(RELEASE.score_version==='combined-swow-monotone-target-norm-v16')assert.deepEqual(intake.asset,policy.binding);
+ else{
+  const external=JSON.parse(fs.readFileSync('reports/approved-external-pairs-release-2026-12-21/intake.json'));
+  assert.deepEqual(external.asset,policy.binding);
+  for(const {pair,after} of external.delta){
+   const row=evidence.lookup(...pair.split('|'));
+   assert.equal(row.grade,after[1],pair);
+   assert.equal(row.predictedSupport,after[2]===null?null:after[2]/1e6,pair);
+   assert.equal(row.measuredSupport,after[3]===null?null:after[3]/1e6,pair);
+   assert.equal(row.editorialFlag,false,pair);
+  }
+  for(const key of external.exclusionsAlreadyAbsent)assert.equal(evidence.lookup(...key.split('|')),null,key);
+ }
  for(const [key,grade] of Object.entries(intake.overlayGrades)){
   const [left,right]=key.split('|'),row=evidence.lookup(left,right);
   assert.equal(row,evidence.lookup(right,left));

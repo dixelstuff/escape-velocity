@@ -1,6 +1,6 @@
 import {openCourseDialog} from './course-dialog.mjs?v=wg19-combined-v13';
-import {holeBest,usedAttempts,endedAttempts,addDays,publicationDays,arrivalsPerDay} from './rolling-course.mjs?v=wg20-desktop-course-v1';
-import {scoreText,resultText} from './course-round.mjs?v=wg20-desktop-course-v1';
+import {holeBest,usedAttempts,endedAttempts,addDays,publicationDays,arrivalsPerDay} from './rolling-course.mjs?v=wg22-player-pairs-v17';
+import {scoreText,resultText} from './course-round.mjs?v=wg22-player-pairs-v17';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function mountRollingUI(rounds,{simulation,onDaily,onPractice,onNext,onSubmit,onView,onLocked}){
  const $=id=>document.getElementById(id);

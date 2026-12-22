@@ -3,6 +3,23 @@ import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'no
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
 import {UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from '../static/unified-pairs.mjs';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
+if(UNIFIED_PAIR_VERSION==='unified-pairs-v9'){
+ const intake=JSON.parse(fs.readFileSync('reports/approved-external-pairs-release-2026-12-21/gameplay-intake.json'));
+ const old=(await import('../static/dogleg-entry-data-v7.mjs')).default;
+ const data=(await import('../static/dogleg-entry-data.mjs')).default;
+ const pairs=new Map(old.pairs);
+ for(const row of intake.changes){
+  assert.equal(pairs.get(row.key)??null,row.entryBefore,row.key);
+  if(row.entryAfter!==null)pairs.set(row.key,row.entryAfter);else pairs.delete(row.key);
+ }
+ const payload={version:'setup-earned-entry-data-v8',source:UNIFIED_PAIR_ID,words:old.words,
+  pairs:[...pairs].sort((a,b)=>a[0].localeCompare(b[0])),bindings:{adjudications_sha256:intake.source}};
+ const id=crypto.createHash('sha256').update(JSON.stringify(payload)).digest('hex');
+ assert.equal(intake.entryId,id);
+ assert.deepEqual(data,{...payload,id});
+ console.log('Versioned entry permissions match the approved gameplay data.');
+ process.exit(0);
+}
 if(UNIFIED_PAIR_VERSION==='unified-pairs-v8'){
  const R=RELEASE.pair_release_report,old=(await import('../static/dogleg-entry-data-v6.mjs')).default;
  const catalogue=JSON.parse(fs.readFileSync(R+'/catalogue.json')).rows;

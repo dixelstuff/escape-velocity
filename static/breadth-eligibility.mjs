@@ -1,8 +1,8 @@
-import {ARRIVAL_ALLOWANCE} from './arrival-pairs.mjs?v=wg20-faster-startup-v1';
-import {bindContactModel} from './contact-adjustments.mjs?v=wg20-faster-startup-v1';
-import {doglegEntryEligible} from './dogleg-entry.mjs?v=wg20-faster-startup-v1';
+import {ARRIVAL_ALLOWANCE} from './arrival-pairs.mjs?v=wg22-player-pairs-v17';
+import {bindContactModel} from './contact-adjustments.mjs?v=wg22-player-pairs-v17';
+import {doglegEntryEligible} from './dogleg-entry.mjs?v=wg22-player-pairs-v17';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
-import {unifiedPair} from './unified-pairs.mjs?v=wg20-faster-startup-v1';
+import {unifiedPair} from './unified-pairs.mjs?v=wg22-player-pairs-v17';
 import {PROFILE_ID, REACH_PROFILES} from './breadth-profiles-v1.mjs?v=wg19-combined-v13';
 
 export const BREADTH_ELIGIBILITY_VERSION = 'authored-breadth-v1';

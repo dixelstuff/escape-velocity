@@ -1,7 +1,7 @@
 /** Application score identity. The native v9 kernel remains available for historical/experimental play. */
 import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=wg19-combined-v13';
 import {PLAYTEST_VERSION,playtestKey} from './cleverness-playtest-data.mjs?v=wg19-combined-v13';
-import {RELEASE} from './combined-cleverness/release.mjs?v=wg20-recognition-combined-v16';
+import {RELEASE} from './combined-cleverness/release.mjs?v=wg22-player-pairs-v17';
 export const ACTIVE_CLEVERNESS_VERSION=RELEASE.score_version;
 export function usesCombinedCleverness(state){
  return !!state?.waypoint&&!state.headwind&&!state.semantic_bunker&&!state.bunker_experiment&&

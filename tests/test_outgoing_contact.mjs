@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
 import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
-import {newContactRule,OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
+import {newContactRule,ACTIVE_OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
 import {newDoglegEntry} from '../static/dogleg-entry.mjs';
 import {createBrowserClient,Game,restoreGame} from '../static/engine.mjs';
 import {pairHybridSettings} from '../static/hybrid-arrival-policy.mjs';
@@ -12,7 +12,7 @@ import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
 import {activeClevernessKey} from '../static/active-cleverness.mjs';
 
 const {e,config}=loadResearchModel();
-const rule=(after=0,previous=null)=>newContactRule(after,previous,OUTGOING_CONTACT_VERSION);
+const rule=(after=0,previous=null)=>newContactRule(after,previous,ACTIVE_OUTGOING_CONTACT_VERSION);
 function settings(id){
   const hole=dailyManifest.holes.find(candidate=>candidate.id===id);
   assert(hole,id);

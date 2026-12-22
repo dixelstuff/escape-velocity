@@ -1,4 +1,7 @@
 import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+
+const combinedReleaseImports=JSON.parse(readFileSync(new URL('./approved-pair-cache-bindings.json',import.meta.url),'utf8'));
 
 // These scorer imports were given a common cache key when gameplay and
 // assessment stopped loading duplicate copies. Only restore these exact
@@ -27,8 +30,16 @@ const startupImportVersions=new Map([
 
 // The mechanics release refreshes module URLs so replay and gameplay use the
 // same engine. Keep the frozen scorer identity bound to its executable source.
-export function clevernessSourceHash(bytes) {
-  const source = bytes.toString('utf8').replace(/(\.mjs\?v=)cc12-/g, '$1').replace(
+export function clevernessSourceHash(bytes,file) {
+  // Bind the combined build to the exact approved v17 scorer, while the
+  // browser uses one fresh URL for each module shared with startup or play.
+  const approvedImports=combinedReleaseImports[file];
+  const source=bytes.toString('utf8').replace(
+    /(['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=wg22-player-pairs-v17(?=['"])/g,
+    (match,quote,path)=>approvedImports&&Object.hasOwn(approvedImports,path)
+      ? quote+path+(approvedImports[path]?'?v='+approvedImports[path]:'')
+      : match,
+  ).replace(/(\.mjs\?v=)cc12-/g, '$1').replace(
     /(from ['"]\.{1,2}\/[\w./-]+\.mjs\?v=)(?:authored-breadth-v1|outgoing-contact-v1)(?=['"])/g,
     '$1watched28-nr02-v11',
   ).replace(

@@ -1,6 +1,6 @@
 import {mapLayout,par3CentreTrace} from './map.mjs?v=wg20-desktop-course-v1';
 import {courseStyle,pinPlacement,greenPath,lakeGeometry} from './course-appearance.mjs?v=wg19-combined-v13';
-import {waypointLayout,waypointLake,waypointLandscape,waypointGreen} from './waypoint-map.mjs?v=wg20-desktop-course-v1';
+import {waypointLayout,waypointLake,waypointLandscape,waypointGreen} from './waypoint-map.mjs?v=wg22-player-pairs-v17';
 import {courseArtDefs,courseSurrounds,courseBunkers,courseLake,approachLandscape,par3PathArt,courseTrees} from './course-art.mjs?v=wg19-combined-v13';
 
 export const COURSE_HEIGHT=430;

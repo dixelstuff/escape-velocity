@@ -1,0 +1,53 @@
+{
+  "candidate.mjs": {
+    "./scorer/vector-cleverness/index.mjs": "wg19-combined-v13",
+    "../cleverness-live-score.mjs": "wg19-combined-v13",
+    "../unified-pairs.mjs": "wg21-pair-gameplay-v17"
+  },
+  "common-pivot.mjs": {
+    "../unified-pairs.mjs": "wg21-pair-gameplay-v17"
+  },
+  "index.mjs": {
+    "../vector-cleverness/index.mjs": "wg19-combined-v13",
+    "../active-cleverness.mjs": "wg21-pair-gameplay-v17",
+    "./release.mjs": "wg21-pair-gameplay-v17",
+    "./candidate.mjs": "wg19-combined-v13",
+    "./linguistic-plans.mjs": "wg19-combined-v13",
+    "./common-pivot.mjs": "wg19-common-pivot-v15",
+    "./removable-ceiling.mjs": "wg21-pair-gameplay-v17",
+    "./recognition/catalogue.mjs": "wg21-pair-gameplay-v17",
+    "./recognition/scoring.mjs": "wg21-pair-gameplay-v17"
+  },
+  "linguistic-plans.mjs": {
+    "../unified-pairs.mjs": "wg21-pair-gameplay-v17"
+  },
+  "recognition/catalogue.mjs": {
+    "./binding.mjs": "wg21-pair-gameplay-v17"
+  },
+  "recognition/scoring.mjs": {
+    "../../unified-pairs.mjs": "wg21-pair-gameplay-v17"
+  },
+  "removable-ceiling.mjs": {
+    "../engine.mjs": "wg21-pair-gameplay-v17"
+  },
+  "scorer/cleverness-live-score.mjs": {
+    "./dogleg-continuation.mjs": "wg19-combined-v13",
+    "./dogleg-strategy-bonus.mjs": "wg19-combined-v13",
+    "../../finishing-role.mjs": "wg19-combined-v13",
+    "./incoming-dogleg-credit.mjs": "wg19-combined-v13"
+  },
+  "scorer/dogleg-continuation.mjs": {
+    "../../engine.mjs": "wg21-pair-gameplay-v17"
+  },
+  "scorer/dogleg-strategy-bonus.mjs": {
+    "../../engine.mjs": "wg21-pair-gameplay-v17"
+  },
+  "scorer/incoming-dogleg-credit.mjs": {
+    "./dogleg-strategy-bonus.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/index.mjs": {
+    "../dogleg-continuation.mjs": "wg19-combined-v13",
+    "../cleverness-live-score.mjs": "wg19-combined-v13",
+    "../../../finishing-role.mjs": "wg19-combined-v13"
+  }
+}
