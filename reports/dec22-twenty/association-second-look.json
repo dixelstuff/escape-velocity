@@ -1,0 +1,3252 @@
+{
+  "source": {
+    "file": "data/manifest-unified-v12.json",
+    "sha256": "876ff1d008e79fc58f27d2912cb23734fe497dab7b1cebb86bd84ceac149a603"
+  },
+  "results": [
+    {
+      "dogleg": "agree",
+      "coverage": 34,
+      "inside": 9,
+      "flagged": false,
+      "top": [
+        {
+          "word": "concur",
+          "r1": 72,
+          "r123": 77,
+          "secondary": 8,
+          "p1": 0.7741935483870968,
+          "p123": 0.3142857142857143
+        },
+        {
+          "word": "consent",
+          "r1": 16,
+          "r123": 29,
+          "secondary": 13,
+          "p1": 0.16161616161616163,
+          "p123": 0.10583941605839416
+        },
+        {
+          "word": "comply",
+          "r1": 16,
+          "r123": 26,
+          "secondary": 10,
+          "p1": 0.1702127659574468,
+          "p123": 0.09961685823754789
+        },
+        {
+          "word": "disagree",
+          "r1": 22,
+          "r123": 25,
+          "secondary": 3,
+          "p1": 0.22,
+          "p123": 0.08928571428571429
+        },
+        {
+          "word": "confirm",
+          "r1": 12,
+          "r123": 23,
+          "secondary": 11,
+          "p1": 0.12244897959183673,
+          "p123": 0.08273381294964029
+        },
+        {
+          "word": "accept",
+          "r1": 11,
+          "r123": 20,
+          "secondary": 9,
+          "p1": 0.1111111111111111,
+          "p123": 0.07168458781362007
+        },
+        {
+          "word": "nod",
+          "r1": 6,
+          "r123": 20,
+          "secondary": 14,
+          "p1": 0.061855670103092786,
+          "p123": 0.07246376811594203
+        },
+        {
+          "word": "approve",
+          "r1": 10,
+          "r123": 18,
+          "secondary": 8,
+          "p1": 0.10309278350515463,
+          "p123": 0.06716417910447761
+        },
+        {
+          "word": "compromise",
+          "r1": 10,
+          "r123": 18,
+          "secondary": 8,
+          "p1": 0.10309278350515463,
+          "p123": 0.06498194945848375
+        },
+        {
+          "word": "accord",
+          "r1": 10,
+          "r123": 17,
+          "secondary": 7,
+          "p1": 0.10989010989010989,
+          "p123": 0.06719367588932806
+        }
+      ],
+      "geometry": [
+        {
+          "word": "concur",
+          "destination": 0.31813913087981405,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "consent",
+          "destination": 0.3290935577097116,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "comply",
+          "destination": 0.4728652975773002,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "disagree",
+          "destination": 0.654152670213989,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "confirm",
+          "destination": 0.4182376203207241,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "accept",
+          "destination": 0.6767029927482326,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "nod",
+          "destination": 0.14761240579537116,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "approve",
+          "destination": 0.5659218033561046,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "compromise",
+          "destination": 0.5539343735799775,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "accord",
+          "destination": 0.4803508839340793,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "album",
+      "coverage": 15,
+      "inside": 5,
+      "flagged": false,
+      "top": [
+        {
+          "word": "music",
+          "r1": 25,
+          "r123": 50,
+          "secondary": 25,
+          "p1": 0.25,
+          "p123": 0.17667844522968199
+        },
+        {
+          "word": "photo",
+          "r1": 17,
+          "r123": 30,
+          "secondary": 13,
+          "p1": 0.17,
+          "p123": 0.10600706713780919
+        },
+        {
+          "word": "record",
+          "r1": 15,
+          "r123": 26,
+          "secondary": 11,
+          "p1": 0.15,
+          "p123": 0.09187279151943463
+        },
+        {
+          "word": "photos",
+          "r1": 8,
+          "r123": 14,
+          "secondary": 6,
+          "p1": 0.08,
+          "p123": 0.04946996466431095
+        },
+        {
+          "word": "pictures",
+          "r1": 5,
+          "r123": 11,
+          "secondary": 6,
+          "p1": 0.05,
+          "p123": 0.038869257950530034
+        },
+        {
+          "word": "collection",
+          "r1": 2,
+          "r123": 9,
+          "secondary": 7,
+          "p1": 0.02,
+          "p123": 0.03180212014134275
+        },
+        {
+          "word": "cover",
+          "r1": 5,
+          "r123": 8,
+          "secondary": 3,
+          "p1": 0.05,
+          "p123": 0.028268551236749116
+        },
+        {
+          "word": "picture",
+          "r1": 2,
+          "r123": 7,
+          "secondary": 5,
+          "p1": 0.02,
+          "p123": 0.024734982332155476
+        },
+        {
+          "word": "family",
+          "r1": 1,
+          "r123": 7,
+          "secondary": 6,
+          "p1": 0.01,
+          "p123": 0.024734982332155476
+        },
+        {
+          "word": "memories",
+          "r1": 0,
+          "r123": 6,
+          "secondary": 6,
+          "p1": 0,
+          "p123": 0.02120141342756184
+        }
+      ],
+      "geometry": [
+        {
+          "word": "music",
+          "destination": 0.5752001824266699,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "photo",
+          "destination": 0.17340542814599758,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "record",
+          "destination": 0.3924784386927058,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "photos",
+          "destination": 0.15065151822454936,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "pictures",
+          "destination": 0.2240351466480206,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "collection",
+          "destination": 0.351568626727385,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cover",
+          "destination": 0.3981922793868762,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "picture",
+          "destination": 0.26683337310464594,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "family",
+          "destination": 0.13809391324480202,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "memories",
+          "destination": 0.16211218639364233,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ]
+    },
+    {
+      "dogleg": "care",
+      "coverage": 51,
+      "inside": 9,
+      "flagged": false,
+      "top": [
+        {
+          "word": "nurture",
+          "r1": 13,
+          "r123": 32,
+          "secondary": 19,
+          "p1": 0.13131313131313133,
+          "p123": 0.1095890410958904
+        },
+        {
+          "word": "foster",
+          "r1": 15,
+          "r123": 31,
+          "secondary": 16,
+          "p1": 0.15306122448979592,
+          "p123": 0.10954063604240283
+        },
+        {
+          "word": "love",
+          "r1": 10,
+          "r123": 31,
+          "secondary": 21,
+          "p1": 0.10204081632653061,
+          "p123": 0.10689655172413794
+        },
+        {
+          "word": "concern",
+          "r1": 20,
+          "r123": 29,
+          "secondary": 9,
+          "p1": 0.20408163265306123,
+          "p123": 0.10943396226415095
+        },
+        {
+          "word": "tend",
+          "r1": 13,
+          "r123": 21,
+          "secondary": 8,
+          "p1": 0.13131313131313133,
+          "p123": 0.07553956834532374
+        },
+        {
+          "word": "nurse",
+          "r1": 8,
+          "r123": 13,
+          "secondary": 5,
+          "p1": 0.08,
+          "p123": 0.04421768707482993
+        },
+        {
+          "word": "pastoral",
+          "r1": 8,
+          "r123": 13,
+          "secondary": 5,
+          "p1": 0.08695652173913043,
+          "p123": 0.04868913857677903
+        },
+        {
+          "word": "compassion",
+          "r1": 7,
+          "r123": 13,
+          "secondary": 6,
+          "p1": 0.0707070707070707,
+          "p123": 0.04529616724738676
+        },
+        {
+          "word": "loving",
+          "r1": 5,
+          "r123": 12,
+          "secondary": 7,
+          "p1": 0.050505050505050504,
+          "p123": 0.041811846689895474
+        },
+        {
+          "word": "help",
+          "r1": 1,
+          "r123": 11,
+          "secondary": 10,
+          "p1": 0.01020408163265306,
+          "p123": 0.03793103448275862
+        }
+      ],
+      "geometry": [
+        {
+          "word": "nurture",
+          "destination": 0.18676718675988013,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "foster",
+          "destination": 0.3417988795754354,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "love",
+          "destination": 0.2729347149524983,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "concern",
+          "destination": 0.3400481583053079,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "tend",
+          "destination": 0.33470557355394703,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "nurse",
+          "destination": 0.4645000843620437,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "pastoral",
+          "destination": 0.2753417138428631,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "compassion",
+          "destination": 0.2873462168613514,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "loving",
+          "destination": 0.283970978567595,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "help",
+          "destination": 0.4775399166337593,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "claim",
+      "coverage": 15,
+      "inside": 8,
+      "flagged": false,
+      "top": [
+        {
+          "word": "insurance",
+          "r1": 8,
+          "r123": 13,
+          "secondary": 8,
+          "p1": 0.08,
+          "p123": 0.04529616724738676
+        },
+        {
+          "word": "take",
+          "r1": 3,
+          "r123": 13,
+          "secondary": 10,
+          "p1": 0.03,
+          "p123": 0.045454545454545456
+        },
+        {
+          "word": "baggage",
+          "r1": 9,
+          "r123": 12,
+          "secondary": 3,
+          "p1": 0.09090909090909091,
+          "p123": 0.041237113402061855
+        },
+        {
+          "word": "own",
+          "r1": 5,
+          "r123": 12,
+          "secondary": 7,
+          "p1": 0.05,
+          "p123": 0.04195804195804196
+        },
+        {
+          "word": "stake",
+          "r1": 5,
+          "r123": 12,
+          "secondary": 7,
+          "p1": 0.05154639175257732,
+          "p123": 0.043010752688172046
+        },
+        {
+          "word": "mine",
+          "r1": 5,
+          "r123": 9,
+          "secondary": 4,
+          "p1": 0.05,
+          "p123": 0.03146853146853147
+        },
+        {
+          "word": "gold",
+          "r1": 2,
+          "r123": 7,
+          "secondary": 5,
+          "p1": 0.02,
+          "p123": 0.024475524475524476
+        },
+        {
+          "word": "state",
+          "r1": 2,
+          "r123": 7,
+          "secondary": 5,
+          "p1": 0.02,
+          "p123": 0.024475524475524476
+        },
+        {
+          "word": "assert",
+          "r1": 3,
+          "r123": 6,
+          "secondary": 4,
+          "p1": 0.03,
+          "p123": 0.023255813953488372
+        },
+        {
+          "word": "ownership",
+          "r1": 3,
+          "r123": 6,
+          "secondary": 3,
+          "p1": 0.03,
+          "p123": 0.02097902097902098
+        }
+      ],
+      "geometry": [
+        {
+          "word": "insurance",
+          "destination": 0.27209451147791697,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "take",
+          "destination": 0.42022580699085665,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "baggage",
+          "destination": 0.21911975011971663,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "own",
+          "destination": 0.41015548490918263,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "stake",
+          "destination": 0.26934516298251765,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "mine",
+          "destination": 0.17541017249277502,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "gold",
+          "destination": 0.2701757859958889,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "state",
+          "destination": 0.2817753614872345,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "assert",
+          "destination": 0.5723713547299667,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "ownership",
+          "destination": 0.3885766965586299,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "corner",
+      "coverage": 21,
+      "inside": 7,
+      "flagged": false,
+      "top": [
+        {
+          "word": "nook",
+          "r1": 4,
+          "r123": 22,
+          "secondary": 18,
+          "p1": 0.043010752688172046,
+          "p123": 0.08494208494208494
+        },
+        {
+          "word": "store",
+          "r1": 7,
+          "r123": 14,
+          "secondary": 7,
+          "p1": 0.0707070707070707,
+          "p123": 0.05017921146953405
+        },
+        {
+          "word": "edge",
+          "r1": 7,
+          "r123": 13,
+          "secondary": 8,
+          "p1": 0.0707070707070707,
+          "p123": 0.04642857142857143
+        },
+        {
+          "word": "angled",
+          "r1": 5,
+          "r123": 13,
+          "secondary": 8,
+          "p1": 0.05102040816326531,
+          "p123": 0.05138339920948617
+        },
+        {
+          "word": "street",
+          "r1": 6,
+          "r123": 12,
+          "secondary": 6,
+          "p1": 0.06060606060606061,
+          "p123": 0.043010752688172046
+        },
+        {
+          "word": "angle",
+          "r1": 5,
+          "r123": 12,
+          "secondary": 7,
+          "p1": 0.05,
+          "p123": 0.041666666666666664
+        },
+        {
+          "word": "cranny",
+          "r1": 1,
+          "r123": 12,
+          "secondary": 11,
+          "p1": 0.011627906976744186,
+          "p123": 0.05106382978723404
+        },
+        {
+          "word": "room",
+          "r1": 6,
+          "r123": 10,
+          "secondary": 4,
+          "p1": 0.06060606060606061,
+          "p123": 0.035842293906810034
+        },
+        {
+          "word": "dunce",
+          "r1": 0,
+          "r123": 9,
+          "secondary": 9,
+          "p1": 0,
+          "p123": 0.03614457831325301
+        },
+        {
+          "word": "bend",
+          "r1": 2,
+          "r123": 7,
+          "secondary": 5,
+          "p1": 0.02,
+          "p123": 0.02413793103448276
+        }
+      ],
+      "geometry": [
+        {
+          "word": "nook",
+          "destination": 0.24786635865893913,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "store",
+          "destination": 0.3660229982888268,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "edge",
+          "destination": 0.531244078112195,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "angled",
+          "destination": 0.44498261633543734,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "street",
+          "destination": 0.4756246044380532,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "angle",
+          "destination": 0.3501142239274486,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cranny",
+          "destination": 0.09386791080396506,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "room",
+          "destination": 0.40354175605239107,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "dunce",
+          "destination": 0.08069746919591125,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "bend",
+          "destination": 0.27391113998396577,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "crash",
+      "coverage": 31,
+      "inside": 5,
+      "flagged": false,
+      "top": [
+        {
+          "word": "collision",
+          "r1": 47,
+          "r123": 60,
+          "secondary": 13,
+          "p1": 0.47,
+          "p123": 0.20618556701030927
+        },
+        {
+          "word": "car",
+          "r1": 43,
+          "r123": 58,
+          "secondary": 15,
+          "p1": 0.43,
+          "p123": 0.19931271477663232
+        },
+        {
+          "word": "collide",
+          "r1": 33,
+          "r123": 47,
+          "secondary": 14,
+          "p1": 0.336734693877551,
+          "p123": 0.1649122807017544
+        },
+        {
+          "word": "bandicoot",
+          "r1": 25,
+          "r123": 26,
+          "secondary": 1,
+          "p1": 0.390625,
+          "p123": 0.1511627906976744
+        },
+        {
+          "word": "cymbal",
+          "r1": 12,
+          "r123": 24,
+          "secondary": 12,
+          "p1": 0.12371134020618557,
+          "p123": 0.08664259927797834
+        },
+        {
+          "word": "accident",
+          "r1": 14,
+          "r123": 21,
+          "secondary": 10,
+          "p1": 0.14,
+          "p123": 0.07167235494880546
+        },
+        {
+          "word": "impact",
+          "r1": 7,
+          "r123": 21,
+          "secondary": 14,
+          "p1": 0.07,
+          "p123": 0.07368421052631578
+        },
+        {
+          "word": "bang",
+          "r1": 8,
+          "r123": 15,
+          "secondary": 7,
+          "p1": 0.08,
+          "p123": 0.05154639175257732
+        },
+        {
+          "word": "smash",
+          "r1": 7,
+          "r123": 15,
+          "secondary": 11,
+          "p1": 0.07,
+          "p123": 0.05172413793103448
+        },
+        {
+          "word": "wreck",
+          "r1": 7,
+          "r123": 14,
+          "secondary": 7,
+          "p1": 0.07142857142857142,
+          "p123": 0.04912280701754386
+        }
+      ],
+      "geometry": [
+        {
+          "word": "collision",
+          "destination": 0.6124268439434672,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "car",
+          "destination": 0.4762270921058871,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "collide",
+          "destination": 0.2578113312047208,
+          "destinationWord": null,
+          "placement": "near"
+        },
+        {
+          "word": "bandicoot",
+          "destination": 0.2448118923966831,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "cymbal",
+          "destination": 0.18517816978055635,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "accident",
+          "destination": 0.7549633083890512,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "impact",
+          "destination": 0.36109857378232846,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "bang",
+          "destination": 0.1982454084920846,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "smash",
+          "destination": 0.11899356850335607,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "wreck",
+          "destination": 0.44764748673969734,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "deck",
+      "coverage": 21,
+      "inside": 7,
+      "flagged": false,
+      "top": [
+        {
+          "word": "cards",
+          "r1": 16,
+          "r123": 33,
+          "secondary": 19,
+          "p1": 0.16161616161616163,
+          "p123": 0.11262798634812286
+        },
+        {
+          "word": "ship",
+          "r1": 14,
+          "r123": 33,
+          "secondary": 19,
+          "p1": 0.1414141414141414,
+          "p123": 0.11262798634812286
+        },
+        {
+          "word": "wood",
+          "r1": 8,
+          "r123": 24,
+          "secondary": 16,
+          "p1": 0.08080808080808081,
+          "p123": 0.08191126279863481
+        },
+        {
+          "word": "patio",
+          "r1": 6,
+          "r123": 15,
+          "secondary": 9,
+          "p1": 0.06382978723404255,
+          "p123": 0.0539568345323741
+        },
+        {
+          "word": "boat",
+          "r1": 5,
+          "r123": 15,
+          "secondary": 10,
+          "p1": 0.050505050505050504,
+          "p123": 0.051194539249146756
+        },
+        {
+          "word": "shuffle",
+          "r1": 3,
+          "r123": 11,
+          "secondary": 8,
+          "p1": 0.03,
+          "p123": 0.039568345323741004
+        },
+        {
+          "word": "chair",
+          "r1": 7,
+          "r123": 10,
+          "secondary": 3,
+          "p1": 0.0707070707070707,
+          "p123": 0.034129692832764506
+        },
+        {
+          "word": "observation",
+          "r1": 7,
+          "r123": 10,
+          "secondary": 3,
+          "p1": 0.07,
+          "p123": 0.03424657534246575
+        },
+        {
+          "word": "porch",
+          "r1": 6,
+          "r123": 10,
+          "secondary": 5,
+          "p1": 0.061855670103092786,
+          "p123": 0.034129692832764506
+        },
+        {
+          "word": "hit",
+          "r1": 1,
+          "r123": 9,
+          "secondary": 8,
+          "p1": 0.010101010101010102,
+          "p123": 0.030716723549488054
+        }
+      ],
+      "geometry": [
+        {
+          "word": "cards",
+          "destination": 0.3343542357897604,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "ship",
+          "destination": 0.42326050894007494,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "wood",
+          "destination": 0.29902790772575827,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "patio",
+          "destination": 0.4485991595865926,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "boat",
+          "destination": 0.36889704324130435,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "shuffle",
+          "destination": 0.2348677075442538,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "chair",
+          "destination": 0.2346334126916645,
+          "destinationWord": null,
+          "placement": "near"
+        },
+        {
+          "word": "observation",
+          "destination": 0.29121952393325046,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "porch",
+          "destination": 0.4705374592667795,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "hit",
+          "destination": 0.1879774054640393,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ]
+    },
+    {
+      "dogleg": "dock",
+      "coverage": 14,
+      "inside": 7,
+      "flagged": false,
+      "top": [
+        {
+          "word": "boat",
+          "r1": 29,
+          "r123": 47,
+          "secondary": 18,
+          "p1": 0.3020833333333333,
+          "p123": 0.16725978647686832
+        },
+        {
+          "word": "pier",
+          "r1": 18,
+          "r123": 32,
+          "secondary": 14,
+          "p1": 0.19148936170212766,
+          "p123": 0.11552346570397112
+        },
+        {
+          "word": "wharf",
+          "r1": 11,
+          "r123": 23,
+          "secondary": 12,
+          "p1": 0.12643678160919541,
+          "p123": 0.092
+        },
+        {
+          "word": "ship",
+          "r1": 12,
+          "r123": 20,
+          "secondary": 8,
+          "p1": 0.125,
+          "p123": 0.0711743772241993
+        },
+        {
+          "word": "water",
+          "r1": 5,
+          "r123": 20,
+          "secondary": 15,
+          "p1": 0.052083333333333336,
+          "p123": 0.0711743772241993
+        },
+        {
+          "word": "bay",
+          "r1": 9,
+          "r123": 18,
+          "secondary": 9,
+          "p1": 0.09375,
+          "p123": 0.06405693950177936
+        },
+        {
+          "word": "port",
+          "r1": 5,
+          "r123": 13,
+          "secondary": 11,
+          "p1": 0.052083333333333336,
+          "p123": 0.04498269896193772
+        },
+        {
+          "word": "wood",
+          "r1": 4,
+          "r123": 12,
+          "secondary": 8,
+          "p1": 0.041666666666666664,
+          "p123": 0.042704626334519574
+        },
+        {
+          "word": "harbor",
+          "r1": 2,
+          "r123": 12,
+          "secondary": 12,
+          "p1": 0.020833333333333332,
+          "p123": 0.041379310344827586
+        },
+        {
+          "word": "lake",
+          "r1": 3,
+          "r123": 9,
+          "secondary": 6,
+          "p1": 0.03125,
+          "p123": 0.03202846975088968
+        }
+      ],
+      "geometry": [
+        {
+          "word": "boat",
+          "destination": 0.4496003788171947,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "pier",
+          "destination": 0.5130562826279856,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "wharf",
+          "destination": 0.5144911940444672,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "ship",
+          "destination": 0.484973377233473,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "water",
+          "destination": 0.21537221110884275,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "bay",
+          "destination": 0.3327602573031072,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "port",
+          "destination": 0.5244048584445409,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "wood",
+          "destination": 0.12216977134130502,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "harbor",
+          "destination": 0.4042499954803134,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "lake",
+          "destination": 0.2275863965278404,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ]
+    },
+    {
+      "dogleg": "enjoy",
+      "coverage": 20,
+      "inside": 8,
+      "flagged": false,
+      "top": [
+        {
+          "word": "relish",
+          "r1": 18,
+          "r123": 39,
+          "secondary": 21,
+          "p1": 0.20689655172413793,
+          "p123": 0.1598360655737705
+        },
+        {
+          "word": "savor",
+          "r1": 8,
+          "r123": 39,
+          "secondary": 31,
+          "p1": 0.08695652173913043,
+          "p123": 0.14885496183206107
+        },
+        {
+          "word": "fun",
+          "r1": 11,
+          "r123": 26,
+          "secondary": 15,
+          "p1": 0.11,
+          "p123": 0.09219858156028368
+        },
+        {
+          "word": "happy",
+          "r1": 9,
+          "r123": 26,
+          "secondary": 17,
+          "p1": 0.09,
+          "p123": 0.09219858156028368
+        },
+        {
+          "word": "pleasure",
+          "r1": 6,
+          "r123": 19,
+          "secondary": 13,
+          "p1": 0.06,
+          "p123": 0.0673758865248227
+        },
+        {
+          "word": "liking",
+          "r1": 7,
+          "r123": 10,
+          "secondary": 3,
+          "p1": 0.0707070707070707,
+          "p123": 0.039525691699604744
+        },
+        {
+          "word": "amuse",
+          "r1": 5,
+          "r123": 10,
+          "secondary": 5,
+          "p1": 0.05,
+          "p123": 0.03546099290780142
+        },
+        {
+          "word": "love",
+          "r1": 6,
+          "r123": 9,
+          "secondary": 3,
+          "p1": 0.06,
+          "p123": 0.031914893617021274
+        },
+        {
+          "word": "smile",
+          "r1": 1,
+          "r123": 9,
+          "secondary": 8,
+          "p1": 0.01,
+          "p123": 0.031914893617021274
+        },
+        {
+          "word": "appreciate",
+          "r1": 4,
+          "r123": 8,
+          "secondary": 4,
+          "p1": 0.04081632653061224,
+          "p123": 0.028268551236749116
+        }
+      ],
+      "geometry": [
+        {
+          "word": "relish",
+          "destination": 0.347846694411146,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "savor",
+          "destination": 0.4254418586333486,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "fun",
+          "destination": 0.5527202548569221,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "happy",
+          "destination": 0.5213718906743452,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "pleasure",
+          "destination": 0.5034591417095271,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "liking",
+          "destination": 0.32379635401593987,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "amuse",
+          "destination": 0.23022708646067258,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "love",
+          "destination": 0.4354031302573276,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "smile",
+          "destination": 0.22282511468438315,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "appreciate",
+          "destination": 0.5178680771314248,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "flow",
+      "coverage": 24,
+      "inside": 8,
+      "flagged": false,
+      "top": [
+        {
+          "word": "water",
+          "r1": 32,
+          "r123": 50,
+          "secondary": 18,
+          "p1": 0.32,
+          "p123": 0.17064846416382254
+        },
+        {
+          "word": "river",
+          "r1": 21,
+          "r123": 34,
+          "secondary": 13,
+          "p1": 0.21,
+          "p123": 0.11604095563139932
+        },
+        {
+          "word": "gush",
+          "r1": 17,
+          "r123": 19,
+          "secondary": 2,
+          "p1": 0.18478260869565216,
+          "p123": 0.08016877637130802
+        },
+        {
+          "word": "flux",
+          "r1": 7,
+          "r123": 17,
+          "secondary": 10,
+          "p1": 0.07865168539325842,
+          "p123": 0.06967213114754098
+        },
+        {
+          "word": "lava",
+          "r1": 5,
+          "r123": 14,
+          "secondary": 9,
+          "p1": 0.050505050505050504,
+          "p123": 0.047619047619047616
+        },
+        {
+          "word": "stream",
+          "r1": 4,
+          "r123": 12,
+          "secondary": 8,
+          "p1": 0.04040404040404041,
+          "p123": 0.041811846689895474
+        },
+        {
+          "word": "downstream",
+          "r1": 2,
+          "r123": 11,
+          "secondary": 9,
+          "p1": 0.020833333333333332,
+          "p123": 0.04044117647058824
+        },
+        {
+          "word": "fluid",
+          "r1": 2,
+          "r123": 10,
+          "secondary": 8,
+          "p1": 0.02040816326530612,
+          "p123": 0.035211267605633804
+        },
+        {
+          "word": "chart",
+          "r1": 6,
+          "r123": 8,
+          "secondary": 5,
+          "p1": 0.06060606060606061,
+          "p123": 0.0273972602739726
+        },
+        {
+          "word": "ebb",
+          "r1": 5,
+          "r123": 8,
+          "secondary": 3,
+          "p1": 0.05,
+          "p123": 0.027303754266211604
+        }
+      ],
+      "geometry": [
+        {
+          "word": "water",
+          "destination": 0.4717413327925897,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "river",
+          "destination": 0.37955415699343575,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "gush",
+          "destination": 0.16967082729570393,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "flux",
+          "destination": 0.34213597370853677,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "lava",
+          "destination": 0.4452404127441696,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "stream",
+          "destination": 0.6292376594756206,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "downstream",
+          "destination": 0.4188937349357502,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "fluid",
+          "destination": 0.4946312237503889,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "chart",
+          "destination": 0.16447173870983534,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "ebb",
+          "destination": 0.36355868439432015,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "flower",
+      "coverage": 86,
+      "inside": 8,
+      "flagged": false,
+      "top": [
+        {
+          "word": "petal",
+          "r1": 77,
+          "r123": 91,
+          "secondary": 14,
+          "p1": 0.77,
+          "p123": 0.3181818181818182
+        },
+        {
+          "word": "orchid",
+          "r1": 76,
+          "r123": 87,
+          "secondary": 11,
+          "p1": 0.7676767676767676,
+          "p123": 0.29896907216494845
+        },
+        {
+          "word": "bloom",
+          "r1": 66,
+          "r123": 83,
+          "secondary": 17,
+          "p1": 0.66,
+          "p123": 0.2832764505119454
+        },
+        {
+          "word": "blossom",
+          "r1": 60,
+          "r123": 78,
+          "secondary": 18,
+          "p1": 0.6060606060606061,
+          "p123": 0.2653061224489796
+        },
+        {
+          "word": "daisy",
+          "r1": 60,
+          "r123": 78,
+          "secondary": 18,
+          "p1": 0.6060606060606061,
+          "p123": 0.26621160409556316
+        },
+        {
+          "word": "lily",
+          "r1": 51,
+          "r123": 73,
+          "secondary": 22,
+          "p1": 0.53125,
+          "p123": 0.2597864768683274
+        },
+        {
+          "word": "tulip",
+          "r1": 57,
+          "r123": 72,
+          "secondary": 15,
+          "p1": 0.5757575757575758,
+          "p123": 0.24573378839590443
+        },
+        {
+          "word": "violet",
+          "r1": 23,
+          "r123": 64,
+          "secondary": 41,
+          "p1": 0.23,
+          "p123": 0.21768707482993196
+        },
+        {
+          "word": "iris",
+          "r1": 22,
+          "r123": 64,
+          "secondary": 42,
+          "p1": 0.2268041237113402,
+          "p123": 0.22614840989399293
+        },
+        {
+          "word": "daffodil",
+          "r1": 51,
+          "r123": 62,
+          "secondary": 11,
+          "p1": 0.5368421052631579,
+          "p123": 0.22382671480144403
+        }
+      ],
+      "geometry": [
+        {
+          "word": "petal",
+          "destination": 0.4091807394679563,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "orchid",
+          "destination": 0.4707987826413955,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "bloom",
+          "destination": 0.4063130355480098,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "blossom",
+          "destination": 0.45406143537184107,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "daisy",
+          "destination": 0.26136129360384075,
+          "destinationWord": null,
+          "placement": "near"
+        },
+        {
+          "word": "lily",
+          "destination": 0.406713511541966,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "tulip",
+          "destination": 0.33134044084818015,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "violet",
+          "destination": 0.28556878594099544,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "iris",
+          "destination": 0.19385022583446698,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "daffodil",
+          "destination": 0.31117623073077993,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "glass",
+      "coverage": 111,
+      "inside": 8,
+      "flagged": false,
+      "top": [
+        {
+          "word": "shatter",
+          "r1": 30,
+          "r123": 67,
+          "secondary": 37,
+          "p1": 0.3,
+          "p123": 0.22635135135135134
+        },
+        {
+          "word": "shard",
+          "r1": 46,
+          "r123": 60,
+          "secondary": 14,
+          "p1": 0.5411764705882353,
+          "p123": 0.2459016393442623
+        },
+        {
+          "word": "pane",
+          "r1": 21,
+          "r123": 55,
+          "secondary": 34,
+          "p1": 0.22340425531914893,
+          "p123": 0.21739130434782608
+        },
+        {
+          "word": "breakable",
+          "r1": 29,
+          "r123": 53,
+          "secondary": 24,
+          "p1": 0.29,
+          "p123": 0.1872791519434629
+        },
+        {
+          "word": "window",
+          "r1": 17,
+          "r123": 48,
+          "secondary": 31,
+          "p1": 0.17,
+          "p123": 0.16216216216216217
+        },
+        {
+          "word": "tumbler",
+          "r1": 29,
+          "r123": 46,
+          "secondary": 17,
+          "p1": 0.30526315789473685,
+          "p123": 0.18473895582329317
+        },
+        {
+          "word": "bottles",
+          "r1": 19,
+          "r123": 44,
+          "secondary": 25,
+          "p1": 0.19,
+          "p123": 0.15942028985507245
+        },
+        {
+          "word": "windshield",
+          "r1": 11,
+          "r123": 43,
+          "secondary": 32,
+          "p1": 0.1111111111111111,
+          "p123": 0.1524822695035461
+        },
+        {
+          "word": "windows",
+          "r1": 17,
+          "r123": 42,
+          "secondary": 25,
+          "p1": 0.17,
+          "p123": 0.14383561643835616
+        },
+        {
+          "word": "jar",
+          "r1": 6,
+          "r123": 42,
+          "secondary": 36,
+          "p1": 0.06,
+          "p123": 0.14093959731543623
+        }
+      ],
+      "geometry": [
+        {
+          "word": "shatter",
+          "destination": 0.296940193451519,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "shard",
+          "destination": 0.32646714722977777,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "pane",
+          "destination": 0.37079463263557955,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "breakable",
+          "destination": 0.19923297809191354,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "window",
+          "destination": 0.5532074398461191,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "tumbler",
+          "destination": 0.19632996015934623,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "bottles",
+          "destination": 0.5050103086237243,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "windshield",
+          "destination": 0.3986674683419551,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "windows",
+          "destination": 0.47462918878591154,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "jar",
+          "destination": 0.34455161341293206,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "king",
+      "coverage": 76,
+      "inside": 9,
+      "flagged": false,
+      "top": [
+        {
+          "word": "throne",
+          "r1": 55,
+          "r123": 83,
+          "secondary": 28,
+          "p1": 0.55,
+          "p123": 0.28135593220338984
+        },
+        {
+          "word": "monarch",
+          "r1": 52,
+          "r123": 74,
+          "secondary": 22,
+          "p1": 0.5306122448979592,
+          "p123": 0.25517241379310346
+        },
+        {
+          "word": "monarchy",
+          "r1": 54,
+          "r123": 68,
+          "secondary": 14,
+          "p1": 0.5510204081632653,
+          "p123": 0.23367697594501718
+        },
+        {
+          "word": "queen",
+          "r1": 53,
+          "r123": 62,
+          "secondary": 10,
+          "p1": 0.5353535353535354,
+          "p123": 0.2108843537414966
+        },
+        {
+          "word": "emperor",
+          "r1": 41,
+          "r123": 60,
+          "secondary": 19,
+          "p1": 0.41414141414141414,
+          "p123": 0.20477815699658702
+        },
+        {
+          "word": "reign",
+          "r1": 36,
+          "r123": 59,
+          "secondary": 23,
+          "p1": 0.3673469387755102,
+          "p123": 0.20921985815602837
+        },
+        {
+          "word": "royalty",
+          "r1": 40,
+          "r123": 53,
+          "secondary": 13,
+          "p1": 0.4,
+          "p123": 0.17845117845117844
+        },
+        {
+          "word": "crown",
+          "r1": 30,
+          "r123": 50,
+          "secondary": 20,
+          "p1": 0.3,
+          "p123": 0.16891891891891891
+        },
+        {
+          "word": "ruler",
+          "r1": 23,
+          "r123": 43,
+          "secondary": 20,
+          "p1": 0.23232323232323232,
+          "p123": 0.1482758620689655
+        },
+        {
+          "word": "royal",
+          "r1": 26,
+          "r123": 38,
+          "secondary": 12,
+          "p1": 0.26,
+          "p123": 0.12794612794612795
+        }
+      ],
+      "geometry": [
+        {
+          "word": "throne",
+          "destination": 0.5606386863073567,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "monarch",
+          "destination": 0.5900005990952195,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "monarchy",
+          "destination": 0.37217453699304315,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "queen",
+          "destination": 0.6336447066332767,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "emperor",
+          "destination": 0.4836888938637003,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "reign",
+          "destination": 0.5217298091374687,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "royalty",
+          "destination": 0.24567633220044627,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "crown",
+          "destination": 0.5224630152370082,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "ruler",
+          "destination": 0.48486592453537014,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "royal",
+          "destination": 0.48754313290328355,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "mild",
+      "coverage": 18,
+      "inside": 7,
+      "flagged": false,
+      "top": [
+        {
+          "word": "meek",
+          "r1": 17,
+          "r123": 22,
+          "secondary": 5,
+          "p1": 0.20238095238095238,
+          "p123": 0.09166666666666666
+        },
+        {
+          "word": "weather",
+          "r1": 10,
+          "r123": 20,
+          "secondary": 10,
+          "p1": 0.10101010101010101,
+          "p123": 0.06944444444444445
+        },
+        {
+          "word": "salsa",
+          "r1": 4,
+          "r123": 14,
+          "secondary": 10,
+          "p1": 0.04040404040404041,
+          "p123": 0.04861111111111111
+        },
+        {
+          "word": "tame",
+          "r1": 5,
+          "r123": 10,
+          "secondary": 5,
+          "p1": 0.050505050505050504,
+          "p123": 0.03484320557491289
+        },
+        {
+          "word": "warm",
+          "r1": 5,
+          "r123": 10,
+          "secondary": 5,
+          "p1": 0.050505050505050504,
+          "p123": 0.034722222222222224
+        },
+        {
+          "word": "calm",
+          "r1": 3,
+          "r123": 10,
+          "secondary": 7,
+          "p1": 0.030303030303030304,
+          "p123": 0.034722222222222224
+        },
+        {
+          "word": "moderate",
+          "r1": 2,
+          "r123": 10,
+          "secondary": 8,
+          "p1": 0.02040816326530612,
+          "p123": 0.03571428571428571
+        },
+        {
+          "word": "mannered",
+          "r1": 3,
+          "r123": 8,
+          "secondary": 5,
+          "p1": 0.030303030303030304,
+          "p123": 0.027777777777777776
+        },
+        {
+          "word": "soft",
+          "r1": 2,
+          "r123": 8,
+          "secondary": 6,
+          "p1": 0.020202020202020204,
+          "p123": 0.027777777777777776
+        },
+        {
+          "word": "spicy",
+          "r1": 4,
+          "r123": 7,
+          "secondary": 3,
+          "p1": 0.04040404040404041,
+          "p123": 0.024305555555555556
+        }
+      ],
+      "geometry": [
+        {
+          "word": "meek",
+          "destination": 0.11697648084964385,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "weather",
+          "destination": 0.35237102842711465,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "salsa",
+          "destination": 0.1300568583974382,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "tame",
+          "destination": 0.1859612510147599,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "warm",
+          "destination": 0.4907454428835081,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "calm",
+          "destination": 0.29220758972587646,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "moderate",
+          "destination": 0.4422043687573023,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "mannered",
+          "destination": 0.504332622345828,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "soft",
+          "destination": 0.3310162303459947,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "spicy",
+          "destination": 0.3191973717384826,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "mine",
+      "coverage": 39,
+      "inside": 3,
+      "flagged": false,
+      "top": [
+        {
+          "word": "own",
+          "r1": 25,
+          "r123": 50,
+          "secondary": 25,
+          "p1": 0.25,
+          "p123": 0.1736111111111111
+        },
+        {
+          "word": "belongings",
+          "r1": 14,
+          "r123": 27,
+          "secondary": 13,
+          "p1": 0.14285714285714285,
+          "p123": 0.09854014598540146
+        },
+        {
+          "word": "ownership",
+          "r1": 14,
+          "r123": 25,
+          "secondary": 11,
+          "p1": 0.14432989690721648,
+          "p123": 0.09363295880149813
+        },
+        {
+          "word": "his",
+          "r1": 2,
+          "r123": 25,
+          "secondary": 23,
+          "p1": 0.020618556701030927,
+          "p123": 0.09293680297397769
+        },
+        {
+          "word": "shaft",
+          "r1": 9,
+          "r123": 24,
+          "secondary": 15,
+          "p1": 0.09278350515463918,
+          "p123": 0.08727272727272728
+        },
+        {
+          "word": "possession",
+          "r1": 15,
+          "r123": 22,
+          "secondary": 7,
+          "p1": 0.15306122448979592,
+          "p123": 0.07913669064748201
+        },
+        {
+          "word": "coal",
+          "r1": 7,
+          "r123": 22,
+          "secondary": 16,
+          "p1": 0.07,
+          "p123": 0.07829181494661921
+        },
+        {
+          "word": "possessive",
+          "r1": 9,
+          "r123": 18,
+          "secondary": 9,
+          "p1": 0.09,
+          "p123": 0.06896551724137931
+        },
+        {
+          "word": "ore",
+          "r1": 4,
+          "r123": 18,
+          "secondary": 14,
+          "p1": 0.0425531914893617,
+          "p123": 0.06716417910447761
+        },
+        {
+          "word": "personal",
+          "r1": 7,
+          "r123": 16,
+          "secondary": 9,
+          "p1": 0.07291666666666667,
+          "p123": 0.05860805860805861
+        }
+      ],
+      "geometry": [
+        {
+          "word": "own",
+          "destination": 0.2306156357171858,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "belongings",
+          "destination": 0.0034173766034655273,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "ownership",
+          "destination": 0.15135112430652953,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "his",
+          "destination": 0.12214584793855465,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "shaft",
+          "destination": 0.46334544452662385,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "possession",
+          "destination": 0.02299919212509849,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "coal",
+          "destination": 0.6400184599888803,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "possessive",
+          "destination": 0.023781973542099877,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "ore",
+          "destination": 0.4516807885729577,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "personal",
+          "destination": 0.057638396647917034,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ]
+    },
+    {
+      "dogleg": "pump",
+      "coverage": 17,
+      "inside": 5,
+      "flagged": false,
+      "top": [
+        {
+          "word": "water",
+          "r1": 14,
+          "r123": 35,
+          "secondary": 21,
+          "p1": 0.14285714285714285,
+          "p123": 0.12152777777777778
+        },
+        {
+          "word": "gas",
+          "r1": 22,
+          "r123": 31,
+          "secondary": 9,
+          "p1": 0.22448979591836735,
+          "p123": 0.1076388888888889
+        },
+        {
+          "word": "shoe",
+          "r1": 7,
+          "r123": 11,
+          "secondary": 4,
+          "p1": 0.07142857142857142,
+          "p123": 0.03819444444444445
+        },
+        {
+          "word": "gasoline",
+          "r1": 2,
+          "r123": 11,
+          "secondary": 9,
+          "p1": 0.02040816326530612,
+          "p123": 0.03728813559322034
+        },
+        {
+          "word": "air",
+          "r1": 0,
+          "r123": 11,
+          "secondary": 11,
+          "p1": 0,
+          "p123": 0.03819444444444445
+        },
+        {
+          "word": "tire",
+          "r1": 4,
+          "r123": 10,
+          "secondary": 6,
+          "p1": 0.04081632653061224,
+          "p123": 0.034722222222222224
+        },
+        {
+          "word": "suction",
+          "r1": 5,
+          "r123": 9,
+          "secondary": 4,
+          "p1": 0.05319148936170213,
+          "p123": 0.036
+        },
+        {
+          "word": "iron",
+          "r1": 4,
+          "r123": 9,
+          "secondary": 5,
+          "p1": 0.04081632653061224,
+          "p123": 0.03125
+        },
+        {
+          "word": "push",
+          "r1": 2,
+          "r123": 8,
+          "secondary": 6,
+          "p1": 0.02040816326530612,
+          "p123": 0.027777777777777776
+        },
+        {
+          "word": "bike",
+          "r1": 3,
+          "r123": 7,
+          "secondary": 4,
+          "p1": 0.030612244897959183,
+          "p123": 0.024305555555555556
+        }
+      ],
+      "geometry": [
+        {
+          "word": "water",
+          "destination": 0.43995031571739673,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "gas",
+          "destination": 0.5002049790970204,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "shoe",
+          "destination": 0.1667572998048854,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "gasoline",
+          "destination": 0.4784348981711446,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "air",
+          "destination": 0.25146085434244014,
+          "destinationWord": null,
+          "placement": "near"
+        },
+        {
+          "word": "tire",
+          "destination": 0.2528321644413154,
+          "destinationWord": null,
+          "placement": "near"
+        },
+        {
+          "word": "suction",
+          "destination": 0.36818070742174314,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "iron",
+          "destination": 0.23171442287639366,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "push",
+          "destination": 0.3231547424929886,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "bike",
+          "destination": 0.2178268980296707,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ]
+    },
+    {
+      "dogleg": "razor",
+      "coverage": 12,
+      "inside": 8,
+      "flagged": false,
+      "top": [
+        {
+          "word": "sharp",
+          "r1": 38,
+          "r123": 58,
+          "secondary": 20,
+          "p1": 0.38,
+          "p123": 0.19661016949152543
+        },
+        {
+          "word": "shaving",
+          "r1": 19,
+          "r123": 48,
+          "secondary": 29,
+          "p1": 0.19387755102040816,
+          "p123": 0.1672473867595819
+        },
+        {
+          "word": "blade",
+          "r1": 21,
+          "r123": 45,
+          "secondary": 24,
+          "p1": 0.21,
+          "p123": 0.15254237288135594
+        },
+        {
+          "word": "shave",
+          "r1": 15,
+          "r123": 44,
+          "secondary": 30,
+          "p1": 0.15,
+          "p123": 0.15017064846416384
+        },
+        {
+          "word": "cut",
+          "r1": 6,
+          "r123": 24,
+          "secondary": 18,
+          "p1": 0.06,
+          "p123": 0.08135593220338982
+        },
+        {
+          "word": "edge",
+          "r1": 4,
+          "r123": 13,
+          "secondary": 9,
+          "p1": 0.04,
+          "p123": 0.04406779661016949
+        },
+        {
+          "word": "beard",
+          "r1": 0,
+          "r123": 9,
+          "secondary": 9,
+          "p1": 0,
+          "p123": 0.030508474576271188
+        },
+        {
+          "word": "scooter",
+          "r1": 3,
+          "r123": 8,
+          "secondary": 5,
+          "p1": 0.030303030303030304,
+          "p123": 0.02768166089965398
+        },
+        {
+          "word": "barber",
+          "r1": 1,
+          "r123": 8,
+          "secondary": 7,
+          "p1": 0.01,
+          "p123": 0.026755852842809364
+        },
+        {
+          "word": "thin",
+          "r1": 0,
+          "r123": 7,
+          "secondary": 7,
+          "p1": 0,
+          "p123": 0.023728813559322035
+        }
+      ],
+      "geometry": [
+        {
+          "word": "sharp",
+          "destination": 0.3477320625484026,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "shaving",
+          "destination": 0.40953321811321075,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "blade",
+          "destination": 0.5050852609947469,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "shave",
+          "destination": 0.33144613867170847,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "cut",
+          "destination": 0.29244728762523664,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "edge",
+          "destination": 0.38503431834305957,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "beard",
+          "destination": 0.24141036657329096,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "scooter",
+          "destination": 0.27056145396636566,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "barber",
+          "destination": 0.11540006947598158,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "thin",
+          "destination": 0.42759136201402725,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "scan",
+      "coverage": 14,
+      "inside": 5,
+      "flagged": false,
+      "top": [
+        {
+          "word": "look",
+          "r1": 6,
+          "r123": 20,
+          "secondary": 14,
+          "p1": 0.06060606060606061,
+          "p123": 0.0711743772241993
+        },
+        {
+          "word": "copy",
+          "r1": 7,
+          "r123": 18,
+          "secondary": 11,
+          "p1": 0.0707070707070707,
+          "p123": 0.06405693950177936
+        },
+        {
+          "word": "computer",
+          "r1": 5,
+          "r123": 13,
+          "secondary": 8,
+          "p1": 0.050505050505050504,
+          "p123": 0.046263345195729534
+        },
+        {
+          "word": "read",
+          "r1": 8,
+          "r123": 12,
+          "secondary": 4,
+          "p1": 0.08080808080808081,
+          "p123": 0.042704626334519574
+        },
+        {
+          "word": "scanner",
+          "r1": 5,
+          "r123": 11,
+          "secondary": 6,
+          "p1": 0.050505050505050504,
+          "p123": 0.03914590747330961
+        },
+        {
+          "word": "photocopy",
+          "r1": 1,
+          "r123": 11,
+          "secondary": 11,
+          "p1": 0.010101010101010102,
+          "p123": 0.037800687285223365
+        },
+        {
+          "word": "paper",
+          "r1": 5,
+          "r123": 9,
+          "secondary": 4,
+          "p1": 0.050505050505050504,
+          "p123": 0.03202846975088968
+        },
+        {
+          "word": "xerox",
+          "r1": 0,
+          "r123": 7,
+          "secondary": 7,
+          "p1": 0,
+          "p123": 0.025830258302583026
+        },
+        {
+          "word": "see",
+          "r1": 6,
+          "r123": 6,
+          "secondary": 0,
+          "p1": 0.06060606060606061,
+          "p123": 0.021352313167259787
+        },
+        {
+          "word": "cat",
+          "r1": 3,
+          "r123": 5,
+          "secondary": 2,
+          "p1": 0.030303030303030304,
+          "p123": 0.017793594306049824
+        }
+      ],
+      "geometry": [
+        {
+          "word": "look",
+          "destination": 0.23695464406318933,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "copy",
+          "destination": 0.3289307580116656,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "computer",
+          "destination": 0.318556064493805,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "read",
+          "destination": 0.256527125256639,
+          "destinationWord": null,
+          "placement": "near"
+        },
+        {
+          "word": "scanner",
+          "destination": 0.621881890205259,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "photocopy",
+          "destination": 0.3330477530580538,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "paper",
+          "destination": 0.21463250930742106,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "xerox",
+          "destination": 0.16782051664267783,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "see",
+          "destination": 0.27152392119023716,
+          "destinationWord": null,
+          "placement": "near"
+        },
+        {
+          "word": "cat",
+          "destination": 0.3626967122727365,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "tend",
+      "coverage": 8,
+      "inside": 3,
+      "flagged": false,
+      "top": [
+        {
+          "word": "care",
+          "r1": 13,
+          "r123": 21,
+          "secondary": 8,
+          "p1": 0.13131313131313133,
+          "p123": 0.07553956834532374
+        },
+        {
+          "word": "garden",
+          "r1": 7,
+          "r123": 14,
+          "secondary": 7,
+          "p1": 0.0707070707070707,
+          "p123": 0.050359712230215826
+        },
+        {
+          "word": "lean",
+          "r1": 5,
+          "r123": 12,
+          "secondary": 7,
+          "p1": 0.050505050505050504,
+          "p123": 0.04316546762589928
+        },
+        {
+          "word": "tender",
+          "r1": 1,
+          "r123": 7,
+          "secondary": 6,
+          "p1": 0.010101010101010102,
+          "p123": 0.025179856115107913
+        },
+        {
+          "word": "incline",
+          "r1": 4,
+          "r123": 6,
+          "secondary": 2,
+          "p1": 0.04040404040404041,
+          "p123": 0.02158273381294964
+        },
+        {
+          "word": "minister",
+          "r1": 2,
+          "r123": 6,
+          "secondary": 4,
+          "p1": 0.02,
+          "p123": 0.020761245674740483
+        },
+        {
+          "word": "prone",
+          "r1": 3,
+          "r123": 5,
+          "secondary": 2,
+          "p1": 0.03225806451612903,
+          "p123": 0.018867924528301886
+        },
+        {
+          "word": "sheep",
+          "r1": 3,
+          "r123": 5,
+          "secondary": 2,
+          "p1": 0.030303030303030304,
+          "p123": 0.017985611510791366
+        }
+      ],
+      "geometry": [
+        {
+          "word": "care",
+          "destination": 0.33470557355394703,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "garden",
+          "destination": 0.12378124773749732,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "lean",
+          "destination": 0.36548671506534447,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "tender",
+          "destination": 0.10690102744774777,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "incline",
+          "destination": 0.028902100068080472,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "minister",
+          "destination": -0.032706945845347946,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "prone",
+          "destination": 0.32401149347788305,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "sheep",
+          "destination": 0.2003478234182694,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ]
+    },
+    {
+      "dogleg": "tool",
+      "coverage": 52,
+      "inside": 3,
+      "flagged": false,
+      "top": [
+        {
+          "word": "wrench",
+          "r1": 38,
+          "r123": 58,
+          "secondary": 20,
+          "p1": 0.3958333333333333,
+          "p123": 0.21481481481481482
+        },
+        {
+          "word": "hammer",
+          "r1": 27,
+          "r123": 53,
+          "secondary": 26,
+          "p1": 0.2727272727272727,
+          "p123": 0.18275862068965518
+        },
+        {
+          "word": "screwdriver",
+          "r1": 34,
+          "r123": 52,
+          "secondary": 18,
+          "p1": 0.34,
+          "p123": 0.17869415807560138
+        },
+        {
+          "word": "implement",
+          "r1": 23,
+          "r123": 34,
+          "secondary": 11,
+          "p1": 0.24731182795698925,
+          "p123": 0.13076923076923078
+        },
+        {
+          "word": "pliers",
+          "r1": 22,
+          "r123": 33,
+          "secondary": 11,
+          "p1": 0.23157894736842105,
+          "p123": 0.12043795620437957
+        },
+        {
+          "word": "ratchet",
+          "r1": 12,
+          "r123": 29,
+          "secondary": 17,
+          "p1": 0.1518987341772152,
+          "p123": 0.13615023474178403
+        },
+        {
+          "word": "instrument",
+          "r1": 5,
+          "r123": 27,
+          "secondary": 22,
+          "p1": 0.05,
+          "p123": 0.09215017064846416
+        },
+        {
+          "word": "device",
+          "r1": 9,
+          "r123": 26,
+          "secondary": 17,
+          "p1": 0.09,
+          "p123": 0.08996539792387544
+        },
+        {
+          "word": "chisel",
+          "r1": 16,
+          "r123": 25,
+          "secondary": 9,
+          "p1": 0.16494845360824742,
+          "p123": 0.08771929824561403
+        },
+        {
+          "word": "gadget",
+          "r1": 10,
+          "r123": 25,
+          "secondary": 15,
+          "p1": 0.1,
+          "p123": 0.08741258741258741
+        }
+      ],
+      "geometry": [
+        {
+          "word": "wrench",
+          "destination": 0.20254922702224576,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "hammer",
+          "destination": 0.24728682816930814,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "screwdriver",
+          "destination": 0.17705186953571683,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "implement",
+          "destination": 0.28664804602522054,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "pliers",
+          "destination": 0.1938870836620481,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "ratchet",
+          "destination": 0.1664858657768491,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "instrument",
+          "destination": 0.48285394587219344,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "device",
+          "destination": 0.45565128451835335,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "chisel",
+          "destination": 0.20376619372109417,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "gadget",
+          "destination": 0.20160331735496584,
+          "destinationWord": null,
+          "placement": "outside"
+        }
+      ]
+    },
+    {
+      "dogleg": "treasure",
+      "coverage": 32,
+      "inside": 9,
+      "flagged": false,
+      "top": [
+        {
+          "word": "gold",
+          "r1": 19,
+          "r123": 46,
+          "secondary": 27,
+          "p1": 0.19,
+          "p123": 0.15593220338983052
+        },
+        {
+          "word": "chest",
+          "r1": 18,
+          "r123": 34,
+          "secondary": 16,
+          "p1": 0.18,
+          "p123": 0.1152542372881356
+        },
+        {
+          "word": "booty",
+          "r1": 10,
+          "r123": 30,
+          "secondary": 20,
+          "p1": 0.10309278350515463,
+          "p123": 0.10676156583629894
+        },
+        {
+          "word": "loot",
+          "r1": 7,
+          "r123": 23,
+          "secondary": 16,
+          "p1": 0.07692307692307693,
+          "p123": 0.08778625954198473
+        },
+        {
+          "word": "pirate",
+          "r1": 8,
+          "r123": 20,
+          "secondary": 12,
+          "p1": 0.08,
+          "p123": 0.06779661016949153
+        },
+        {
+          "word": "find",
+          "r1": 4,
+          "r123": 19,
+          "secondary": 15,
+          "p1": 0.04040404040404041,
+          "p123": 0.06985294117647059
+        },
+        {
+          "word": "island",
+          "r1": 8,
+          "r123": 16,
+          "secondary": 8,
+          "p1": 0.08,
+          "p123": 0.05423728813559322
+        },
+        {
+          "word": "trove",
+          "r1": 6,
+          "r123": 14,
+          "secondary": 8,
+          "p1": 0.06,
+          "p123": 0.04745762711864407
+        },
+        {
+          "word": "bounty",
+          "r1": 4,
+          "r123": 13,
+          "secondary": 9,
+          "p1": 0.04040404040404041,
+          "p123": 0.045454545454545456
+        },
+        {
+          "word": "shipwreck",
+          "r1": 2,
+          "r123": 13,
+          "secondary": 11,
+          "p1": 0.02040816326530612,
+          "p123": 0.045936395759717315
+        }
+      ],
+      "geometry": [
+        {
+          "word": "gold",
+          "destination": 0.32089826887204254,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "chest",
+          "destination": 0.20339450061146636,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "booty",
+          "destination": 0.35536246933270377,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "loot",
+          "destination": 0.3698962854396086,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "pirate",
+          "destination": 0.39229951149354747,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "find",
+          "destination": 0.3612601815502785,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "island",
+          "destination": 0.31347264161740895,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "trove",
+          "destination": 0.6595556854003917,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "bounty",
+          "destination": 0.36519722041339264,
+          "destinationWord": null,
+          "placement": "inside"
+        },
+        {
+          "word": "shipwreck",
+          "destination": 0.46868747777807584,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    },
+    {
+      "dogleg": "yield",
+      "coverage": 8,
+      "inside": 1,
+      "flagged": false,
+      "top": [
+        {
+          "word": "stop",
+          "r1": 22,
+          "r123": 32,
+          "secondary": 10,
+          "p1": 0.2222222222222222,
+          "p123": 0.11347517730496454
+        },
+        {
+          "word": "give",
+          "r1": 14,
+          "r123": 18,
+          "secondary": 4,
+          "p1": 0.1414141414141414,
+          "p123": 0.06382978723404255
+        },
+        {
+          "word": "sign",
+          "r1": 2,
+          "r123": 12,
+          "secondary": 10,
+          "p1": 0.020202020202020204,
+          "p123": 0.0425531914893617
+        },
+        {
+          "word": "slow",
+          "r1": 2,
+          "r123": 12,
+          "secondary": 10,
+          "p1": 0.020202020202020204,
+          "p123": 0.0425531914893617
+        },
+        {
+          "word": "yellow",
+          "r1": 4,
+          "r123": 11,
+          "secondary": 7,
+          "p1": 0.04040404040404041,
+          "p123": 0.03900709219858156
+        },
+        {
+          "word": "surrender",
+          "r1": 1,
+          "r123": 10,
+          "secondary": 9,
+          "p1": 0.010101010101010102,
+          "p123": 0.03546099290780142
+        },
+        {
+          "word": "field",
+          "r1": 5,
+          "r123": 7,
+          "secondary": 2,
+          "p1": 0.050505050505050504,
+          "p123": 0.024822695035460994
+        },
+        {
+          "word": "crops",
+          "r1": 2,
+          "r123": 5,
+          "secondary": 3,
+          "p1": 0.020202020202020204,
+          "p123": 0.01773049645390071
+        }
+      ],
+      "geometry": [
+        {
+          "word": "stop",
+          "destination": 0.04203773680796985,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "give",
+          "destination": 0.2351555603563611,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "sign",
+          "destination": 0.15737692450375107,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "slow",
+          "destination": 0.17200907490951067,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "yellow",
+          "destination": 0.07644958950641012,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "surrender",
+          "destination": 0.20669579002742466,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "field",
+          "destination": 0.14929132077850227,
+          "destinationWord": null,
+          "placement": "outside"
+        },
+        {
+          "word": "crops",
+          "destination": 0.3595903459317924,
+          "destinationWord": null,
+          "placement": "inside"
+        }
+      ]
+    }
+  ]
+}
