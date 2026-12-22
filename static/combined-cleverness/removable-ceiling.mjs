@@ -1,4 +1,4 @@
-import {Game} from '../engine.mjs?v=wg19-combined-v13';
+import {Game} from '../engine.mjs?v=wg20-faster-startup-v1';
 
 async function* shorterFinishes(embeddings,state,strokes){
   const words=state.history.map(shot=>shot.word);

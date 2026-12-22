@@ -1,5 +1,5 @@
 import {stateSpelling} from './spelling-equivalence.mjs?v=wg19-combined-v13';
-import {mapFraction} from './map.mjs?v=wg19-combined-v13';
+import {mapFraction} from './map.mjs?v=wg20-desktop-course-v1';
 import {appearanceUnit,greenPoints,greenPath,greenContains,bunkerPath,bunkerPoints,lakeGeometry,shoreY} from './course-appearance.mjs?v=wg19-combined-v13';
 import {courseLake,courseBunkers} from './course-art.mjs?v=wg19-combined-v13';
 /** Longer holes use a smaller visual scale; semantic distances and text sizes stay unchanged. */

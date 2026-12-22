@@ -113,7 +113,7 @@ assert.deepEqual(game.available().map(h=>h.id),ids);assert.deepEqual(completedHo
 // Render the real chooser into isolated nodes. Hidden personal results must not leak into
 // recent/best links; labels and next/previous use the same active definitions.
 const nodes=new Map();globalThis.document={getElementById(id){if(!nodes.has(id))nodes.set(id,{html:'',set innerHTML(v){this.html=v;},get innerHTML(){return this.html;},addEventListener(){},setAttribute(){}});return nodes.get(id);}};
-const ui=mountDailyUI(game,{onNavigate:day=>game.visit(day),onToday(){}});ui.render();assert.equal((nodes.get('personal-hole-picker').innerHTML.match(/<option /g)||[]).length,ids.length);assert.ok(!nodes.get('personal-scorecard').innerHTML.includes(custom.date));assert.ok(!nodes.get('personal-scorecard').innerHTML.includes(hidden.date));
+const ui=mountDailyUI(game,{onNavigate:day=>game.visit(day),onToday(){}});ui.render();assert.equal((nodes.get('personal-hole-picker').innerHTML.match(/<option /g)||[]).length,ids.length);assert.ok(!nodes.get('personal-finishes-list').innerHTML.includes(custom.date));assert.ok(!nodes.get('personal-finishes-list').innerHTML.includes(hidden.date));
 // Stale old tabs still union custom definitions and selected hidden IDs into storage.
 // Selection filtering must win after either merge order and arbitrary backup restores.
 for(let i=0;i<3;i++){

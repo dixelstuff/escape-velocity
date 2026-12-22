@@ -2,7 +2,7 @@
 import data from './contact-pair-table.mjs?v=wg19-combined-v13';
 import recognized from './contact-recognized-pairs.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
-import {unifiedPair,UNIFIED_PAIR_BINDING,PREVIOUS_UNIFIED_PAIR_ID,V2_UNIFIED_PAIR_ID,V3_UNIFIED_PAIR_ID,V4_UNIFIED_PAIR_ID,V5_UNIFIED_PAIR_ID,V6_UNIFIED_PAIR_ID,V7_UNIFIED_PAIR_ID,V8_UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=wg19-combined-v13';
+import {unifiedPair,UNIFIED_PAIR_BINDING,PREVIOUS_UNIFIED_PAIR_ID,V2_UNIFIED_PAIR_ID,V3_UNIFIED_PAIR_ID,V4_UNIFIED_PAIR_ID,V5_UNIFIED_PAIR_ID,V6_UNIFIED_PAIR_ID,V7_UNIFIED_PAIR_ID,V8_UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=wg20-faster-startup-v1';
 export const CONTACT_ADJUSTMENT_VERSION=({'unified-pairs-v1':'frequency-phrases-v4','unified-pairs-v2':'frequency-phrases-v5','unified-pairs-v3':'frequency-phrases-v6','unified-pairs-v4':'frequency-phrases-v7','unified-pairs-v5':'frequency-phrases-v8','unified-pairs-v6':'frequency-phrases-v9','unified-pairs-v7':'frequency-phrases-v10','unified-pairs-v8':'frequency-phrases-v11'})[UNIFIED_PAIR_VERSION];
 export const OUTGOING_CONTACT_BASE_VERSION='frequency-phrases-v11';
 export const OUTGOING_CONTACT_VERSION='frequency-phrases-v12';

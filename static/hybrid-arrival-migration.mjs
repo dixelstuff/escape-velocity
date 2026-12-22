@@ -1,5 +1,5 @@
 /** Approved selective clean migration. Never run against real storage in tests. */
-import {HYBRID_POLICY_VERSION,hybridSettings} from './hybrid-arrival-policy.mjs?v=wg19-combined-v13';
+import {HYBRID_POLICY_VERSION,hybridSettings} from './hybrid-arrival-policy.mjs?v=wg20-faster-startup-v1';
 const DAILY='word-golf.personal-daily.v1',LOG='escape-velocity.flight-log.v1',DAILY_BACKUP='word-golf.personal-daily.reset-backup.v1',LOG_BACKUP='escape-velocity.flight-log.reset-backup.v1';
 const ordinary=s=>!!s?.waypoint&&!s.semantic_bunker&&!s.bunker_experiment&&!s.headwind&&!s.word_model;
 export async function cleanHybridRecords(dailyData,logData,definitions,replay,{certifyCustom}={}){
@@ -36,20 +36,36 @@ export async function cleanHybridRecords(dailyData,logData,definitions,replay,{c
  daily.hybridMigration=HYBRID_POLICY_VERSION;log.hybridMigration=HYBRID_POLICY_VERSION;
  return {daily,log,removed,retained};
 }
-export async function migrateHybridPlay(daily,log,api,definitions,{certifyCustom}={}){
+function hasSavedHoles(daily,log){
+  return Object.keys(daily?.holes??{}).length>0||
+    (daily?.customHoles?.length??0)>0||(log?.journeys?.length??0)>0;
+}
+
+export async function migrateHybridPlay(daily,log,api,definitionsOrLoad,{certifyCustom}={}){
  if(daily.data.hybridMigration===HYBRID_POLICY_VERSION&&log.data.hybridMigration===HYBRID_POLICY_VERSION)return null;
  const storage=daily.storage;if(!storage||daily.unreadable||log.unreadableRaw)throw Error('Saved routes could not be checked. Reload to retry.');
  await storage.root?.refresh?.();daily.refreshSaved();log.refreshSaved();
  const beforeDaily=JSON.stringify(daily.data),beforeLog=JSON.stringify(log.data),beforeBatch=storage.batch;
+ const db=storage.getItem(DAILY_BACKUP),lb=storage.getItem(LOG_BACKUP);
+ const parse=value=>{try{return JSON.parse(value||'null');}catch{return null;}},oldDailyBackup=parse(db),oldLogBackup=parse(lb);
+ const migrateBackup=oldDailyBackup?.version===1||oldLogBackup?.version===1;
+ // Keep the same atomic migration for empty stores, but only load the archive
+ // if a save or backup can actually reference a hole in it.
+ let definitions=definitionsOrLoad;
+ if(typeof definitionsOrLoad==='function'){
+  const needsArchive=hasSavedHoles(daily.data,log.data)||
+    (migrateBackup&&hasSavedHoles(oldDailyBackup,oldLogBackup));
+  definitions=needsArchive?await definitionsOrLoad():[];
+ }
  const replay=(state,def)=>api('hybrid-replay',{state,settings:def.settings});
  const cleaned=await cleanHybridRecords(daily.data,log.data,definitions,replay,{certifyCustom});
  const backups={};
- const db=storage.getItem(DAILY_BACKUP),lb=storage.getItem(LOG_BACKUP);
- const parse=value=>{try{return JSON.parse(value||'null');}catch{return null;}},oldDailyBackup=parse(db),oldLogBackup=parse(lb);
- if(oldDailyBackup?.version===1||oldLogBackup?.version===1){const backup=await cleanHybridRecords(oldDailyBackup??{version:1,holes:{}},oldLogBackup??{version:1,journeys:[]},[...definitions,...(cleaned.daily.customHoles??[])],replay,{certifyCustom});if(oldDailyBackup)backups[DAILY_BACKUP]=JSON.stringify(backup.daily);if(oldLogBackup)backups[LOG_BACKUP]=JSON.stringify(backup.log);}
+ if(migrateBackup){const backup=await cleanHybridRecords(oldDailyBackup??{version:1,holes:{}},oldLogBackup??{version:1,journeys:[]},[...definitions,...(cleaned.daily.customHoles??[])],replay,{certifyCustom});if(oldDailyBackup)backups[DAILY_BACKUP]=JSON.stringify(backup.daily);if(oldLogBackup)backups[LOG_BACKUP]=JSON.stringify(backup.log);}
  // Re-read after async analysis; never overwrite another tab's intervening play.
  await storage.root?.refresh?.();daily.refreshSaved();log.refreshSaved();
- if(JSON.stringify(daily.data)!==beforeDaily||JSON.stringify(log.data)!==beforeLog)throw Error('Saved play changed during the rule update. Reload to retry safely.');
+ if(storage.batch!==beforeBatch||JSON.stringify(daily.data)!==beforeDaily||JSON.stringify(log.data)!==beforeLog||
+    storage.getItem(DAILY_BACKUP)!==db||storage.getItem(LOG_BACKUP)!==lb)
+  throw Error('Saved play changed during the rule update. Reload to retry safely.');
  const write=()=>storage.newBatch(()=>{storage.setItem(DAILY,JSON.stringify(cleaned.daily));storage.setItem(LOG,JSON.stringify(cleaned.log));for(const[k,v]of Object.entries(backups))storage.setItem(k,v);});
  try{if(storage.root?.transaction)await storage.root.transaction(write);else write();}
  catch(error){storage.batch=beforeBatch;throw error;}

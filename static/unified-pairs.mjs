@@ -9,7 +9,10 @@ import previousV4 from './unified-pair-data-v4.mjs?v=wg19-combined-v13';
 import previousV6 from './unified-pair-data-v6.mjs?v=wg19-combined-v13';
 import previousV5 from './unified-pair-data-v5.mjs?v=wg19-combined-v13';
 import previousV7 from './unified-pair-data-v7.mjs?v=wg19-combined-v13';
-const selected=[data,previous,previousV2,previousV3,previousV4,previousV5,previousV6,previousV7].find(d=>d.id===RELEASE.pair_catalogue_id);if(!selected)throw Error('Unknown released pair catalogue.');
+const catalogues=[data,previous,previousV2,previousV3,previousV4,previousV5,previousV6,previousV7];
+const selected=catalogues.find(catalogue=>catalogue.id===RELEASE.pair_catalogue_id);
+if(!selected)throw Error('Unknown released pair catalogue.');
+const catalogueByVersion=new Map(catalogues.map(catalogue=>[catalogue.version,catalogue]));
 export const V3_UNIFIED_PAIR_ID=previousV3.id;
 export const V4_UNIFIED_PAIR_ID=previousV4.id;
 export const V5_UNIFIED_PAIR_ID=previousV5.id;
@@ -29,11 +32,19 @@ if(at!==bytes.length)throw Error('Invalid unified pair stream.');
 
 return {keys,grades,flags,arrivals:new Map(data.highPairs)};
 }
-const currentView=decode(data),previousView=decode(previous),previousV2View=decode(previousV2),previousV3View=decode(previousV3),previousV4View=decode(previousV4),previousV5View=decode(previousV5),previousV6View=decode(previousV6),previousV7View=decode(previousV7);
 export const V2_UNIFIED_PAIR_ID=previousV2.id;
 export const PREVIOUS_UNIFIED_PAIR_ID=previous.id;
 export const PREVIOUS_UNIFIED_PAIR_VERSION=previous.version;
-const viewFor=version=>{if(version===data.version)return currentView;if(version===previous.version)return previousView;if(version===previousV2.version)return previousV2View;if(version===previousV3.version)return previousV3View;if(version===previousV4.version)return previousV4View;if(version===previousV5.version)return previousV5View;if(version===previousV6.version)return previousV6View;if(version===previousV7.version)return previousV7View;throw Error("Unknown unified pair version.");};
+
+// A fresh game uses one catalogue. Keep the saved versions available and
+// unpack each only when a route asks for it.
+const decodedViews=new Map();
+function viewFor(version){
+  const catalogue=catalogueByVersion.get(version);
+  if(!catalogue)throw Error("Unknown unified pair version.");
+  if(!decodedViews.has(catalogue))decodedViews.set(catalogue,decode(catalogue));
+  return decodedViews.get(catalogue);
+}
 export function unifiedPair(a,b,index,version=selected.version){
   const {keys,grades,flags}=viewFor(version);
   const x=index?.get(spellingIdentity(a)),y=index?.get(spellingIdentity(b));if(x==null||y==null||x===y)return null;

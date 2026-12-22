@@ -1,14 +1,14 @@
 import previousV6 from './dogleg-entry-data-v6.mjs?v=wg19-combined-v13';
 import previousV5 from './dogleg-entry-data-v5.mjs?v=wg19-combined-v13';
 import previousV4 from './dogleg-entry-data-v4.mjs?v=wg19-combined-v13';
-import {UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=wg19-combined-v13';
+import {UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=wg20-faster-startup-v1';
 /** Versioned setup-earned automatic finishing. Never changes a submitted shot. */
 import previousV3 from './dogleg-entry-data-v3.mjs?v=wg19-combined-v13';
 import data from './dogleg-entry-data.mjs?v=wg19-combined-v13';
 import previous from './dogleg-entry-data-v1.mjs?v=wg19-combined-v13';
 import previousV2 from './dogleg-entry-data-v2.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
-import {standardContactEligible} from './contact-adjustments.mjs?v=wg19-combined-v13';
+import {standardContactEligible} from './contact-adjustments.mjs?v=wg20-faster-startup-v1';
 export const DOGLEG_ENTRY_VERSION=UNIFIED_PAIR_VERSION==='unified-pairs-v8'?'setup-earned-entry-v7':UNIFIED_PAIR_VERSION==='unified-pairs-v7'?'setup-earned-entry-v6':UNIFIED_PAIR_VERSION==='unified-pairs-v6'?'setup-earned-entry-v5':UNIFIED_PAIR_VERSION==='unified-pairs-v5'?'setup-earned-entry-v4':UNIFIED_PAIR_VERSION==='unified-pairs-v4'?'setup-earned-entry-v3':UNIFIED_PAIR_VERSION==='unified-pairs-v3'?'setup-earned-entry-v2':'setup-earned-entry-v1';
 export const PREVIOUS_DOGLEG_ENTRY_VERSION='setup-earned-entry-v1';
 export const DOGLEG_ENTRY_DATA_ID=DOGLEG_ENTRY_VERSION==='setup-earned-entry-v7'?data.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v6'?previousV6.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v5'?previousV5.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v4'?previousV4.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v3'?previousV3.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v2'?previousV2.id:previous.id;

@@ -1,9 +1,9 @@
 import {RELEASE} from './combined-cleverness/release.mjs?v=wg20-recognition-combined-v16';
-import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,clearsBreadthDogleg,newBreadthEligibility} from './breadth-eligibility.mjs?v=wg19-combined-v13';
-import {doglegEntrySettings,newDoglegEntry,doglegEntryEligible,doglegEntryThreshold,activeDoglegEntryRule,DOGLEG_ENTRY_VERSION,DOGLEG_ENTRY_DATA_ID} from './dogleg-entry.mjs?v=wg19-combined-v13';
-import {arrivalSettings,newArrivalRule,arrivalEvidence,arrivalRuleForRetry,activeArrivalRule,arrivalPair,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=wg19-combined-v13';
-import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,shortLegRecoveryEvidence} from './short-leg-recovery.mjs?v=wg19-combined-v13';
-import {flagContactCurveSettings,newFlagContactCurve,flagContactCurveEligible,flagContactReduction} from './flag-contact-curve.mjs?v=wg19-combined-v13';
+import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,clearsBreadthDogleg,newBreadthEligibility} from './breadth-eligibility.mjs?v=wg20-faster-startup-v1';
+import {doglegEntrySettings,newDoglegEntry,doglegEntryEligible,doglegEntryThreshold,activeDoglegEntryRule,DOGLEG_ENTRY_VERSION,DOGLEG_ENTRY_DATA_ID} from './dogleg-entry.mjs?v=wg20-faster-startup-v1';
+import {arrivalSettings,newArrivalRule,arrivalEvidence,arrivalRuleForRetry,activeArrivalRule,arrivalPair,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=wg20-faster-startup-v1';
+import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,shortLegRecoveryEvidence} from './short-leg-recovery.mjs?v=wg20-faster-startup-v1';
+import {flagContactCurveSettings,newFlagContactCurve,flagContactCurveEligible,flagContactReduction} from './flag-contact-curve.mjs?v=wg20-faster-startup-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from './vocabulary-release.mjs?v=wg19-combined-v13';
 import {bunkerSettings,bunkerCatch,bunkerActive} from './semantic-bunker.mjs?v=wg19-combined-v13';
 import {checkLiveVocabulary,isBlockedPlayWord} from './playable-vocabulary.mjs?v=wg19-combined-v13';
@@ -16,9 +16,9 @@ import { chipRange } from './chip-range.mjs?v=wg19-combined-v13';
 import { endpointHubs } from './hub-warning.mjs?v=wg19-combined-v13';
 import {withWordModel} from './word-model.mjs?v=wg19-combined-v13';
 import {localScalingModel} from './local-scaling.mjs?v=wg19-combined-v13';
-import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=wg19-combined-v13';
+import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=wg20-faster-startup-v1';
 import {successSettings,parUnreachable,challengeFailure} from './success-mode.mjs?v=wg19-combined-v13';
-import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,OUTGOING_CONTACT_BASE_VERSION,OUTGOING_CONTACT_VERSION,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=wg19-combined-v13';
+import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,OUTGOING_CONTACT_BASE_VERSION,OUTGOING_CONTACT_VERSION,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=wg20-faster-startup-v1';
 import {REACH_PROFILES} from './breadth-profiles-v1.mjs?v=wg19-combined-v13';
 /** GloVe cosine scoring, independent of the map and animations. */
 export class Embeddings {
@@ -639,17 +639,17 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     await loader?.whenComplete();
     const model=await ensureModel((body.state??body).word_model);
     if(typeof Worker==='undefined'){
-      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=wg19-combined-v13')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
-      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=wg19-combined-v13')).assessWaypointHole(model,body);
-      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg19-combined-v13')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=wg19-combined-v13')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=wg19-combined-v13')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=wg19-combined-v13')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
-      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg19-combined-v13')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=wg19-combined-v13')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=wg19-combined-v13')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
-      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg19-combined-v13')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=wg19-combined-v13')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
-      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg19-combined-v13')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
-      if(operation==='skill')return new (await import('./skill.mjs?v=wg19-combined-v13')).SkillAnalyser(model).analyse(body.state);
-      return (await import('./assessment.mjs?v=wg19-combined-v13')).assessHole(model,body);
+      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=wg20-faster-startup-v1')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
+      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=wg20-faster-startup-v1')).assessWaypointHole(model,body);
+      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg20-faster-startup-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=wg20-faster-startup-v1')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=wg20-faster-startup-v1')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=wg20-faster-startup-v1')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
+      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg20-faster-startup-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=wg20-faster-startup-v1')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=wg20-faster-startup-v1')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
+      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg20-faster-startup-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=wg20-faster-startup-v1')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
+      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=wg20-faster-startup-v1')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
+      if(operation==='skill')return new (await import('./skill.mjs?v=wg20-faster-startup-v1')).SkillAnalyser(model).analyse(body.state);
+      return (await import('./assessment.mjs?v=wg20-faster-startup-v1')).assessHole(model,body);
     }
     if(!worker){
-      worker=new Worker(new URL('./assessment-worker.mjs?v=wg20-recognition-combined-v16',import.meta.url),{type:'module'});
+      worker=new Worker(new URL('./assessment-worker.mjs?v=wg20-faster-startup-v1',import.meta.url),{type:'module'});
       worker.onmessage=({data})=>{const p=pending.get(data.id);if(!p)return;pending.delete(data.id);data.error?p.reject(Error(data.error)):p.resolve(data.result);};
       worker.onerror=()=>{for(const p of pending.values())p.reject(Error('Hole assessment could not load. You can still choose a hole.'));pending.clear();worker.terminate();worker=null;workerModels.clear();};
 
@@ -685,7 +685,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     if(path==='display'){const saved=body.state;game=null;return {state:structuredClone(saved)};}
     if(path==='breadth')return endpointHubs(embeddings,body);
     await ensureModel((body.state??body).word_model);
-    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=wg19-combined-v13')).reviewRoute(embeddings,body.state);}
+    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=wg20-faster-startup-v1')).reviewRoute(embeddings,body.state);}
     if(path==='hybrid-eligibility'||path==='hybrid-legacy-eligibility')return assess(body,path);
     if(path==='assess'||path==='assess-waypoint'||path==='skill'||path==='semantic-analysis'||path==='cleverness-analysis'||path==='association-analysis'||path==='cleverness-v4'||path==='cleverness-v5'||path==='cleverness-vector'||path==='cleverness-warm')return assess(body,path);
     if(!['assess','skill'].includes(path))await prepare(path==='submit'?{...game?.state(),word:body.word}:body);

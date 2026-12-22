@@ -1,8 +1,8 @@
 import {openCourseDialog} from './course-dialog.mjs?v=wg19-combined-v13';
-import {holeBest} from './rolling-course.mjs?v=wg19-combined-v13';
-import {scoreText,resultText} from './course-round.mjs?v=wg19-combined-v13';
-import {TOURS as THREE_TOURS,tourFor as threeTourFor,spentAttempts,rankTourScores} from './tour-course.mjs?v=wg19-combined-v13';
-import {CATEGORIES,categoryFor,competitiveStandings,socialPlacementText} from './competitive-course.mjs?v=wg19-combined-v13';
+import {holeBest} from './rolling-course.mjs?v=wg20-desktop-course-v1';
+import {scoreText,resultText} from './course-round.mjs?v=wg20-desktop-course-v1';
+import {TOURS as THREE_TOURS,tourFor as threeTourFor,spentAttempts,rankTourScores} from './tour-course.mjs?v=wg20-desktop-course-v1';
+import {CATEGORIES,categoryFor,competitiveStandings,socialPlacementText} from './competitive-course.mjs?v=wg20-desktop-course-v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dateText=day=>new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 export function mountTourUI(rounds,{simulation,competitive=false,onDaily,onPractice,onSubmit,onView,onLocked}){

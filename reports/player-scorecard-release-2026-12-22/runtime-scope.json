@@ -1,0 +1,460 @@
+{
+  "base": "26fa9cba7137a3f8c69e6fa2d6c4c0a5eaa56252",
+  "scopes": {
+    "scripts/build-example-routes.mjs": {
+      "before": null,
+      "after": "09ca8d7750346b9bed5649f81268a82da5423a0266136aba62f9d18ae8f0b720",
+      "scope": "Validate archived routes and owner selections using the current game"
+    },
+    "scripts/cleverness-source-hash.mjs": {
+      "before": "d473973a96851bb889e41787794aaf3147049893670517e83accc04cd4624b66",
+      "after": "a584c4c580f0c4278a65e94bc3212e99c91945008ab4e65c2ebd909e28964a07",
+      "scope": "Keep scorer binding stable across the approved import cache keys"
+    },
+    "scripts/example-route-picks.json": {
+      "before": null,
+      "after": "5fa5a6a12bb1cdb8d96a53ae6212abc98569fb65932fa7b3833d9b7573ef0dfa",
+      "scope": "Explicitly accepted editorial routes"
+    },
+    "static/admin-hole-order.mjs": {
+      "before": "410c08bda86086aacf3f8bff6afd589a8877b6ad879f380eb2bf47525dee65e2",
+      "after": "111f3b6173d320ec2ed2d3fa054c42aee11bbd4022275ab0eb4a5bfd84c9ddf0",
+      "scope": "import URLs only"
+    },
+    "static/app.js": {
+      "before": "de14a56fa6114f23d6cede824630641620866ef31ace21c06007579ce7ef3172",
+      "after": "0ab73e3a66f57d1db46943d3eb61574de33187d49033c0486b14e2eb2e0e2f90",
+      "scope": "Early course handoff, complete history, admin review, and public example scorecards"
+    },
+    "static/arrival-pairs.mjs": {
+      "before": "5d068b23a3c5268df0e958916a26dff8f256f88224e5505eb8776a0a2bb000d4",
+      "after": "938971f9688f5ed27fb129b9217cce489f9ef202f37d38153f43f1cf00f5ddca",
+      "scope": "import URLs only"
+    },
+    "static/assessment-worker.mjs": {
+      "before": "e03dfb956010bd1177184613d7ef18efa579f058d7a8107534090b1d5bc566ea",
+      "after": "70d8393866fa6d2b16723643c0e5f6c6f563eacf1a36d2630919e93b8c37a951",
+      "scope": "import URLs only"
+    },
+    "static/assessment.mjs": {
+      "before": "2e1e53701af54edc536022fac6c3c93b5fc9bebdd67e8754def5f348a67e93c6",
+      "after": "504f070a46ae231ae79b5824f431510def6953150b7f0ffaf1c2614ff612a4ff",
+      "scope": "import URLs only"
+    },
+    "static/association-core.mjs": {
+      "before": "9bce681194af3377ddc3d1c03dd5df2d23cd7fb180f34f97c36d0df8a8db0498",
+      "after": "e7c270fdfcf76c438c3664e11c823d3f1456b9ad494a4fd06f96335a0ba5cbb9",
+      "scope": "import URLs only"
+    },
+    "static/association-key.mjs": {
+      "before": "9bd64917e83e48be2886a1a6249b663c88a2101527baa788bbdb7473a13dae38",
+      "after": "5a5ac420287a21ce29b7ee404e837b6e981477f4afad2f113792781e54b57410",
+      "scope": "import URLs only"
+    },
+    "static/association-panel.mjs": {
+      "before": "114ffdf8e01cd3621ae7555d73d4d8ae89d784f1055be17cdb946bc42c81ac8d",
+      "after": "1390778f8359a19161398dccc3a851c82978727207b17504f31dbb85bb8c0bd9",
+      "scope": "import URLs only"
+    },
+    "static/association.mjs": {
+      "before": "a1605bea84209f9b0fff3c62f712820d61c5ee2a924f631a00f62bfc74030e06",
+      "after": "caa6729ed9aa09c14c7ca5c605a5d7134d938e6889f01158e53db90af5d3c126",
+      "scope": "import URLs only"
+    },
+    "static/attempt-ghosts.mjs": {
+      "before": "94fdc71658607cde9f5cb14e3e8bc33b74276a4c404147710bc6f451d3bf1ed3",
+      "after": "15f9c4cfe73020a71545bcd673e33c66cfe547da5eed8d47d9286df6828b855d",
+      "scope": "import URLs only"
+    },
+    "static/breadth-eligibility.mjs": {
+      "before": "779266ab5acd4497a3b0c51c12c2b33c22574987e055a90744899a9f0ee293ca",
+      "after": "f96e6122f6d72ce434febb6adee6c0cd7d34c4518f032923870957ffcb1b4118",
+      "scope": "import URLs only"
+    },
+    "static/cleverness-key.mjs": {
+      "before": "0712921c707fc1efb091da0b567ae652363807d9469f1325d46d935a300dbf91",
+      "after": "0acf43e7ab7ebc35ac045f7f6f2281c71c9ba6d98cb51d517aaf1705850b22fe",
+      "scope": "import URLs only"
+    },
+    "static/cleverness-live-score.mjs": {
+      "before": "0aab1dc4cbee2f0c9ad582a45b9e437f9884fec5d078a60fee1079a24b5113c9",
+      "after": "015a053a468c1753b5f6fddf5e029b904a51e6c9d0c16c824336524d30eec2a7",
+      "scope": "import URLs only"
+    },
+    "static/cleverness-panel.mjs": {
+      "before": "ea7bccc58c19fcaaeb2f1090b42a705346c43d9b51c77fbd34ab1700242862ee",
+      "after": "aaaf61c2171a32dacd7a3887eb56f2ce442e0ce05f85a8b35b0ca8a72da504c9",
+      "scope": "import URLs only"
+    },
+    "static/cleverness-v4-key.mjs": {
+      "before": "9130c1c6e778000c56c8ad875d7079af6245992e6a0dea7fdc4150836ddb10f6",
+      "after": "c2ff45379779b03a05f9ee2c7be6050a1b8ee7be60fed69511eeca411307315e",
+      "scope": "import URLs only"
+    },
+    "static/cleverness-v4-panel.mjs": {
+      "before": "e113a714c66209719d68f11b44e3fbd01f39e7bc5dfff9708665d1d0b5464822",
+      "after": "192cd53ae01fceabff47538e0bf748f88529af01424d7757e1d513e86ff1d2ab",
+      "scope": "import URLs only"
+    },
+    "static/cleverness-v4.mjs": {
+      "before": "e0f7946891c81a07a01d5392a3f66f19023a65a296ee6d05df3545df9a9833ae",
+      "after": "c3b2e04c69bef3cabd90fa8f1f3e6d5b15cde7f19c3644c6b74773facebe0831",
+      "scope": "import URLs only"
+    },
+    "static/cleverness-v5-key.mjs": {
+      "before": "b59ddf0c96cf8c24eb4af7ff9b13d8d83002723235fd3c08c32a162e63e00164",
+      "after": "e4e780f462d600b41f16f4c836d87e6ef6a536be5d228a34165307e1914d42bc",
+      "scope": "import URLs only"
+    },
+    "static/cleverness-v5-panel.mjs": {
+      "before": "885283007c507d6330ea82daaf94b2921fad505b671279bde45dfc5108a05273",
+      "after": "f413d125cee0dbeb7829076bb21b0293f18ffca710cf8856b9e5847d605b4af9",
+      "scope": "import URLs only"
+    },
+    "static/cleverness-v5.mjs": {
+      "before": "a716af8262aeee82b385c8e3e6dfec2ed4b8f5ae631982ca9014b4b08ce24df1",
+      "after": "a082cb5aede034e3486d10d38b4b3b929ff2f704a8f23d5381538befe8aa6fab",
+      "scope": "import URLs only"
+    },
+    "static/cleverness.mjs": {
+      "before": "2011a39ee251b818ec3c25a8e99fbffe990ea3a190de2852298889ecd29c33b9",
+      "after": "c0dbdc8acce96c5ddd31ef2a0a395ab1c50f13813d118d7fe99ac4e0493309a0",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/candidate.mjs": {
+      "before": "c98673544e93f9c24d8df1958efc31595154b5d812745f07c1f2ee9d2a84925b",
+      "after": "bfd0e1499b691671f4d707b220c8236393d273e87bbc46247020065fac54bff0",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/common-pivot.mjs": {
+      "before": "0f24952918efded1033e68befd1cfa56704d931a572cd3b786352012d720702e",
+      "after": "ec57676b7497d0a359f5e0987ca1615ff8e5051e3923df6dbb013f544af027e1",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/index.mjs": {
+      "before": "843c1c058118cb0453533227889de4601af4c5f0d830ae85f2e38642536ba157",
+      "after": "813976993db3c28f943c291ef67b8dec79666789e8bda6975d46a8dc920e507d",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/linguistic-plans.mjs": {
+      "before": "158a546a3a2b6bbe51621d08d88c42ee4aae0e2cae4500d97f555d801090ee95",
+      "after": "0d17cf0f71bafaba3699cad83dc96052f813b74ff3b7ba51954d420a2ccc3cc0",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/recognition/scoring.mjs": {
+      "before": "7a9cf52165e2c89cc7054d77be1f91b8b427dc25607528df7e1c11fe1edcb180",
+      "after": "2ef208865c0bcd1dc25b89d5b3caaa6e4cd94c97e4f8cd4aace277df33936e07",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/release.mjs": {
+      "before": "dbd8bb10fb506593ec8159232308728a897df68b2a2aafbe69aa36016d73ecbc",
+      "after": "dbd8bb10fb506593ec8159232308728a897df68b2a2aafbe69aa36016d73ecbc",
+      "scope": "same file"
+    },
+    "static/combined-cleverness/removable-ceiling.mjs": {
+      "before": "7b8a5279920f84d6f27040e9281c78562ce1a18e1a4ef018561ba36ecad801c3",
+      "after": "7398275cfc973ee7e3205ca8c0cc8f66e282a6f4d226cdece817baaa38185b95",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/scorer/cleverness-live-score.mjs": {
+      "before": "eccc3fec9cbc6d98e1502059bdf6beee889a70d83e1db593cf4afc9b981872e0",
+      "after": "921100fd6cb7e26d1f8a8e1868706018f888256f67006761523bd5d153a33d02",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/scorer/dogleg-continuation.mjs": {
+      "before": "e1e90db47f67c6ac6ec52ae5b132d2631cb16c9d684926f588d06f50bbbdb922",
+      "after": "6784df1c710adda1241f493afc361d7842422ae23853dae9a3d99ac955738eca",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/scorer/dogleg-strategy-bonus.mjs": {
+      "before": "14afda1d909fcf7d9ecf036896806f2dceb5c2887316040a533b8f5a08a43726",
+      "after": "1edc3c3a95a68e79891dddfee4297e425a5d61376f3cc4255bdee7ca8e0e8892",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/scorer/incoming-dogleg-credit.mjs": {
+      "before": "3deb2f38dcb566d87dba26c5eb0c06f2de569c1067078058907ef250d84cfb81",
+      "after": "e7f396876dd7068ddd35a0a363cd6e1917315e746f3e2bbf16a6b2228f7fd37d",
+      "scope": "import URLs only"
+    },
+    "static/combined-cleverness/scorer/vector-cleverness/index.mjs": {
+      "before": "741a4def718aa79dac63b22cdc28a5533b1a7a7457190c7e0fe2eb3fb5b0e3af",
+      "after": "5b087bceda00f1606321899b37e7053cf685759b92d3488601389e509940a061",
+      "scope": "import URLs only"
+    },
+    "static/competitive-course.mjs": {
+      "before": "122dd6bea8e24d995ab743a096e9ce136a56290fce85d969ba4eca4387d593ef",
+      "after": "3b38e80c8a5837cdf5d2ef52c4775bf14c4acfe91160c1f6fbe8efa938300e0a",
+      "scope": "import URLs only"
+    },
+    "static/contact-adjustments.mjs": {
+      "before": "454b68610162d269049aab2511c494cfed80a992d7fca753edb7b3839c1ccb72",
+      "after": "f976c6033fb2b300726ea1929c74050b97cd3db776d10ec9d6f57629dccb0c0e",
+      "scope": "import URLs only"
+    },
+    "static/course-round.mjs": {
+      "before": "0c63eb0cb7a02e38de2a9e0905aed2c5c6a2b476418a8590a6ab012da61ef5a9",
+      "after": "11c286fddf0ca5c54bc807d069aa6a82d0c666d35678c958f25f0eb1c29c7102",
+      "scope": "import URLs only"
+    },
+    "static/course-scene.mjs": {
+      "before": null,
+      "after": "0b7d182f320580f477541d63403a8d2e945cf7578d9ea96b36710709ec1461c5",
+      "scope": "Shared deterministic course artwork and ball marker"
+    },
+    "static/daily-game.mjs": {
+      "before": "4ef8c2c9fb0f5b957a460ae8f7e1b725054158db291ce02ce8dae9c673a1678a",
+      "after": "1321e0978b2421fbfe5f1a8021a63d8cdf8ab51868fcd672045efc7e0ec4d7e2",
+      "scope": "Read-only result summaries and excluding review play from public stats"
+    },
+    "static/daily-manifest.mjs": {
+      "before": "0fc53bc1c0dfd9778a2d4b42f5604b867cbdd1649aa8f0a05439b9d92237d132",
+      "after": "0fc53bc1c0dfd9778a2d4b42f5604b867cbdd1649aa8f0a05439b9d92237d132",
+      "scope": "same file"
+    },
+    "static/daily-ui.mjs": {
+      "before": "92180547e4855a275f734daadc8ab93aaf93bdbf115cfc31a8b0418b7f08d710",
+      "after": "0246e9b0dfff7dbfe847ba9c381faf85e3a90d467ff7d7aae323dd55b22959d3",
+      "scope": "Finish history, personal averages, and grouped admin picker"
+    },
+    "static/dogleg-continuation.mjs": {
+      "before": "355858ece707c6b8af7096567d7768900627e6aff80488cf0c193c9106ded18c",
+      "after": "0609d6081321ccf000e7fd6025acfac4fb4de58b88e65f447b6678d6df9b3243",
+      "scope": "import URLs only"
+    },
+    "static/dogleg-entry.mjs": {
+      "before": "dd08047826a672e65d79fb4137eca0513845513a9044d2f936ad6c8327cb752b",
+      "after": "40cc3994161d1990b11063610dcafdf59ce506094c2d32030ce9923375dc6a95",
+      "scope": "import URLs only"
+    },
+    "static/dogleg-strategy-bonus.mjs": {
+      "before": "ffc410fab9b0e2eb2b1e07394c875b22bf775573d47c5f066b187ed72c40979f",
+      "after": "3b1e43e8d8bd5a707fec2757535b1fe594ed69d750b3a2ac624f4161207592c0",
+      "scope": "import URLs only"
+    },
+    "static/engine.mjs": {
+      "before": "b9eaadd8b2f05078dd42f5c14b01ec861d5f17eea44927eaa0b9ae266272a612",
+      "after": "410a5836b49b79bd37bcb77fbc0877e61ce5a31f145ed8f0d5a232cd9287bf2e",
+      "scope": "import URLs only"
+    },
+    "static/example-route-card.mjs": {
+      "before": null,
+      "after": "3bf26aef72be5a9426cf06a5a48cf3848087d91ecb88a9dad8ea95550d589098",
+      "scope": "Lazy example disclosure and strokes-first comparison"
+    },
+    "static/example-routes.mjs": {
+      "before": null,
+      "after": "3cd676497d3611194faa3eb3bfba5e7098a44641ad31f91884d2526d392f5d11",
+      "scope": "Verified public examples in the approved collection"
+    },
+    "static/finishing-role.mjs": {
+      "before": "ce61fe681f17d48e1a3be8a2d89ecfc40d7bccadbf5bd6db313c62548afffb7c",
+      "after": "717a6dfd374f8656366037c820e2dd003a9c7139865ced2a40322c617ed071c2",
+      "scope": "import URLs only"
+    },
+    "static/flag-contact-curve.mjs": {
+      "before": "beb576d570b464d8388067ad959b9aea84c674beecf9d588abf59a8431902f93",
+      "after": "5c1b88777a5128bc719ac7de60fe0551e482da736eb8d1fafc00ce92759e57c2",
+      "scope": "import URLs only"
+    },
+    "static/flight-log.mjs": {
+      "before": "cf888a6e95d7b7f6d71234b60eaa1639bb382108f6aeca25906da608f8160ec8",
+      "after": "3c2edb59446ae3d8493210589f43c212b659c7216f12ef78864ef965fd72a950",
+      "scope": "import URLs only"
+    },
+    "static/hole-review-queue.mjs": {
+      "before": null,
+      "after": "b792a73a91a3655f2fed82dcf88c82974ef867fab4c01284aa6ed0bce9b226e4",
+      "scope": "Approval by permanent hole ID and exact tee/dogleg/flag"
+    },
+    "static/hole-selection-policy.mjs": {
+      "before": "cd57fed7556eee116c1e1c0924720373d1b3e6eb71d7d9baba4317b12e8b130d",
+      "after": "cd57fed7556eee116c1e1c0924720373d1b3e6eb71d7d9baba4317b12e8b130d",
+      "scope": "same file"
+    },
+    "static/hybrid-arrival-catalogue.mjs": {
+      "before": "065a284bbac25469feabcdb115134443fdfebf92276a2f65e56fe3e4fc876937",
+      "after": "065a284bbac25469feabcdb115134443fdfebf92276a2f65e56fe3e4fc876937",
+      "scope": "same file"
+    },
+    "static/hybrid-arrival-certificate.mjs": {
+      "before": null,
+      "after": "28df16f9171206d4a72bc35c70cf6d6146d4a16680c0a0bb06e0f80ac0cc3bd3",
+      "scope": "Pure certificate reader extracted from the live policy"
+    },
+    "static/hybrid-arrival-collection.mjs": {
+      "before": "222567d3d00264506192cc077d2f3903e673dd56407eaf62bc7150db65482c79",
+      "after": "b0f4a6cfab2f32a7c7df87a66b09e10905f590c6bcec021b848fc2c660e32ba8",
+      "scope": "Read certified hole definitions without loading gameplay pair data"
+    },
+    "static/hybrid-arrival-evaluator.mjs": {
+      "before": "d6ff886fca560a3d032fe8993eb0d9a23f01405f921980aafad404196c9e8d36",
+      "after": "46148ca5318c3513888a27aad779d8aa0e6dbb8584c30031ef0ca9515cf7162f",
+      "scope": "import URLs only"
+    },
+    "static/hybrid-arrival-migration.mjs": {
+      "before": "a66f092d36dd61fda5988f7e0c0e01bd755c68d99b8b6ba34e871ccb51dea465",
+      "after": "9ab180f26d46d721f32e58a3313775b45e6a1a761e8aa6ecf80482d736b126a7",
+      "scope": "Load the historical catalogue only when existing saves or backups need it"
+    },
+    "static/hybrid-arrival-policy.mjs": {
+      "before": "a765b4ab25ade424e707360dc993038549b069c9ffd680b617911b16b9f70797",
+      "after": "52ad0e998a35b7d9b3d7a2a72cd5fa6204cd2f670205dbea606366faec1d5965",
+      "scope": "Re-export the existing certificate functions and retain live rule settings"
+    },
+    "static/incoming-dogleg-credit.mjs": {
+      "before": "3deb2f38dcb566d87dba26c5eb0c06f2de569c1067078058907ef250d84cfb81",
+      "after": "e7f396876dd7068ddd35a0a363cd6e1917315e746f3e2bbf16a6b2228f7fd37d",
+      "scope": "import URLs only"
+    },
+    "static/index.html": {
+      "before": "8253358406f84f837ae2c344527a082b7dc97fd21856c9d7d0beabbd70c5b662",
+      "after": "248b8c1862db8fad75dd6f9c8e2f103f8ca5f4fb6345dc049c0d03d06f09e1e7",
+      "scope": "Early course bootstrap, layout, finish history and scorecard markup"
+    },
+    "static/model/config.json": {
+      "before": "ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628",
+      "after": "ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628",
+      "scope": "same file"
+    },
+    "static/opening-hole.mjs": {
+      "before": null,
+      "after": "d4e5de669a4f51ef43fdf2ea1d87b4cb0d62fbb607dd4f25d3fdb0c6b8de3ceb",
+      "scope": "Draw the selected course before evaluating the full game"
+    },
+    "static/personal-play-storage.mjs": {
+      "before": "9363d8894eb174cce527e81fcc97862b6432ebee8cb4d4ef78cf6a2eb573b9a1",
+      "after": "9363d8894eb174cce527e81fcc97862b6432ebee8cb4d4ef78cf6a2eb573b9a1",
+      "scope": "same file"
+    },
+    "static/play-archive.mjs": {
+      "before": "0562bddcb3df9df26e71e86d51c0d45ea458798165e543d95c0cb7b271738e28",
+      "after": "0562bddcb3df9df26e71e86d51c0d45ea458798165e543d95c0cb7b271738e28",
+      "scope": "same file"
+    },
+    "static/playable-vocabulary.mjs": {
+      "before": "21218d98c0dd1f88c756e23e90d4fd9dcb3fa8bbd3cbf085ab25d0f3f3031240",
+      "after": "21218d98c0dd1f88c756e23e90d4fd9dcb3fa8bbd3cbf085ab25d0f3f3031240",
+      "scope": "same file"
+    },
+    "static/public-course.mjs": {
+      "before": null,
+      "after": "57d8e9d43bf589578529a4352b3355d40b57d022e40528ecefc56ef181d1e279",
+      "scope": "Publish approved definitions and keep the remainder in admin"
+    },
+    "static/public-manifest.mjs": {
+      "before": "acc2c5db339509ec5dde1c29244d98e1caf7eb03464b851c6eccee15937e847c",
+      "after": "acc2c5db339509ec5dde1c29244d98e1caf7eb03464b851c6eccee15937e847c",
+      "scope": "same file"
+    },
+    "static/reset-personal-play.mjs": {
+      "before": "d9407e6f68001de87fa93cb671a82a66a3c13e260bd5e4fe685739aeb7418e46",
+      "after": "52d22201756e51eebcf539a4df47a7be550631b5cb14505f3cbb5993d6729090",
+      "scope": "import URLs only"
+    },
+    "static/rolling-course.mjs": {
+      "before": "dccbda7f3f7e95183918f71c3d91f6526aef01024faf8f771b10a2ded178beb6",
+      "after": "40990038d65f709beb1ff9e34e7e6b501cfd4a827c23f5e17c9b44920b157192",
+      "scope": "import URLs only"
+    },
+    "static/rolling-ui.mjs": {
+      "before": "bb9251a2758cd656371376b9ea5a87931a4d89058b850fb444db7c8fae1df12e",
+      "after": "831bf57e9829f192761d1eb753f92da882dce4b6ec4a29c9f146bba09634cd2d",
+      "scope": "import URLs only"
+    },
+    "static/route-review.mjs": {
+      "before": "37481ec507b0b5559268b1a2dc919ba09623e23797483349f92055e063bd705f",
+      "after": "0b27e6ce0337e3aaa9a5b860e159fc9ae2431ee88928eae0b9b33cd6bdc30ad4",
+      "scope": "import URLs only"
+    },
+    "static/semantic-analysis.mjs": {
+      "before": "5099ab01b685320f84f6da85b2eceb31486242e1189e4c8bf1b6f7fde55d37b4",
+      "after": "1124cbdaca5322a440fcd304769fb4502a2ea4e4c530ec323cbc9b339f99ba42",
+      "scope": "import URLs only"
+    },
+    "static/semantic-bunker-map.mjs": {
+      "before": "7d3672d446d5ab602b00e5a64015882a8d002fcff0e8554353845a86c8edb760",
+      "after": "5ccb3e2a9b77eff448c00092ec4a98aee6e8749ba46a9e05370c3a2cd16a784d",
+      "scope": "import URLs only"
+    },
+    "static/semantic-panel.mjs": {
+      "before": "70721e28a4501862eae298bc8e4c7f9daab45a117e1c395135337de1cff2c9ac",
+      "after": "778b8753c30cbd488fb39c324b4908f78f8bd70f364c0e8f25e5a15d018add5e",
+      "scope": "import URLs only"
+    },
+    "static/short-leg-recovery.mjs": {
+      "before": "88d3895913645de5fae752acb162ce8b8d48e2dbfb4cb398352fd560ea8f8a97",
+      "after": "223239ede1f0bdc5753b9808b443799d8964137cb58ac172a70f9715396fb1ed",
+      "scope": "import URLs only"
+    },
+    "static/skill.mjs": {
+      "before": "c8a48e0246f6d116e3584899546576166af57033b3f4e3f593866942a2579080",
+      "after": "408474b2baa7233c53a50f19279c230895069b294ed97bc29028b954953c96f1",
+      "scope": "import URLs only"
+    },
+    "static/style.css": {
+      "before": "c72f21e864e3187563609d22adc3b56a0fb9ebdc58b2c493133c3191c73fbf66",
+      "after": "3476c056ba1ab197239f97f81bda7652f67ccc680b53593886d3d3a20ba1af66",
+      "scope": "Responsive course size and player scorecards"
+    },
+    "static/tour-course.mjs": {
+      "before": "1240310257fc207ac4b89de2f7e72354d6e3b05b6f3a8d63fabea8f8da691825",
+      "after": "eee27bcf7b518d5326d670a2a109ab3336ae60912ca48113eac00b8b5ad13413",
+      "scope": "import URLs only"
+    },
+    "static/tour-schedule.mjs": {
+      "before": "7ec1f11c25f54e493c57927134a2bdd6ffb941d97725addd450d1aceab7a5bd0",
+      "after": "ecd628b5db14de2b4e1efa5e160d82e2243ea66d357bfca3508ad32a352bb226",
+      "scope": "import URLs only"
+    },
+    "static/tour-ui.mjs": {
+      "before": "2c939d02c787bf780873a48422ed7846b69bb823012311f978e38eda2117aa82",
+      "after": "999b53f544f0cc8b39f7e858f62456655965408f3a2fd32384be50103b4c5573",
+      "scope": "import URLs only"
+    },
+    "static/unified-pairs.mjs": {
+      "before": "e9e2ad75a2ec3cd0adfbbe59bc59ea5568e171cebd61e18de222688870fed79f",
+      "after": "7365cf04814ced887f156b88f46d9954e6ddfc9ac8bbf49ba5eada5ade6e9da3",
+      "scope": "Decode each retained pair catalogue on demand"
+    },
+    "static/vector-cleverness/association-core.mjs": {
+      "before": "871f34b261694a105fb2696f3eabbe994fa97a7bd5dfda3c01584683934c3216",
+      "after": "99ced632c2dfeac30855caba2c023c2ecbeebb1438a5e5f65edc1755dd589520",
+      "scope": "import URLs only"
+    },
+    "static/vector-cleverness/cleverness-v4.mjs": {
+      "before": "859077000dc44b173501109933e80fb1d361dbf9f4f03c06678cbb8384b67485",
+      "after": "944fb9c0b73c5fdb50742cc21b0100b0967045a55f6df45fed25c66ac0e8c5da",
+      "scope": "import URLs only"
+    },
+    "static/vector-cleverness/cleverness-v5.mjs": {
+      "before": "054b6158c150e96b6ad6c83e5430414325260b0ae5b0c609b25cd0e60fe081e3",
+      "after": "bfc1597478f99896b18242b77ac226679b35e89e54dc610814dbaa88ab4c5256",
+      "scope": "import URLs only"
+    },
+    "static/vector-cleverness/cleverness.mjs": {
+      "before": "6a3ab4ae145e1c0df251b8afda73dbebddc09af2590e94824c00f6156e6f6cbc",
+      "after": "803d9f317efc02b3a843fc54b968a4c15b7650057660e198a48c4c3d008d92b6",
+      "scope": "import URLs only"
+    },
+    "static/vector-cleverness/evidence.mjs": {
+      "before": "d43c7195e238f789f17d58bb6ed7c2a3e1ff1f4e9bd1d21a59bf3d7b3da28a00",
+      "after": "f1cf1eea51c1d081325c9390a44a4f6124b727f09c3db808ec8aec329ae32aff",
+      "scope": "import URLs only"
+    },
+    "static/vector-cleverness/index.mjs": {
+      "before": "e0bfa6a51e737facf2c27209332a788a9ea3f28dcc4f628ebda0583d3370ca0b",
+      "after": "6e7bbd338f817bff86e4695166c5f518961b4cbf39a0d6b97abbd0e49ffef683",
+      "scope": "import URLs only"
+    },
+    "static/waypoint-assessment.mjs": {
+      "before": "48ad1f18c76c1006010e985619a4f8bcda97f110f58b5981b4c840d393b3424b",
+      "after": "c17667fec1abf1ec618472be29b9a8b70b2542fd1cd92f46470fcc9f6edd26c5",
+      "scope": "import URLs only"
+    },
+    "static/waypoint-map.mjs": {
+      "before": "0ca11da2c6dbc15600dfe847dea1d188a19a5d76717049e86968ad57e7fd0ab8",
+      "after": "bea84a991a2015ea9e5dcf38c775049c10ad9e05aac5d4c140d6daf09e863409",
+      "scope": "import URLs only"
+    }
+  }
+}

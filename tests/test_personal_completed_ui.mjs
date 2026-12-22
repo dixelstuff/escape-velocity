@@ -1,21 +1,69 @@
 import {ACTIVE_CLEVERNESS_VERSION as BAND_FREE_VERSION} from '../static/active-cleverness.mjs';
 import assert from 'node:assert/strict';
-import {completedHoles,topHoles,resultGroup,mountDailyUI} from '../static/daily-ui.mjs';
-const holes={};for(let i=0;i<12;i++)holes[i]={id:String(i),date:'2026-10-'+String(i+10).padStart(2,'0'),tee:'tee',flag:'flag',completedAt:String(i).padStart(2,'0'),lastPlayedAt:String(30-i),bestStrokes:{scoreVersion:BAND_FREE_VERSION,cleverness:60+i,strokes:3+i%4,route:['tee','flag']},bestCleverness:{version:BAND_FREE_VERSION,unrounded:60+i,score:60+i,route:['tee','flag']}};
+import {completedHoles,mountDailyUI} from '../static/daily-ui.mjs';
+import {DailyGame} from '../static/daily-game.mjs';
+const holes={};for(let i=0;i<12;i++)holes[i]={id:String(i),date:'2026-10-'+String(i+10).padStart(2,'0'),tee:'tee',flag:'flag',completedAt:String(i).padStart(2,'0'),lastPlayedAt:String(30-i),bestStrokes:{scoreVersion:BAND_FREE_VERSION,cleverness:60+i,strokes:[3,4,5,6,3,4,7,6,3,4,5,8][i],route:['tee','flag']},bestCleverness:{version:BAND_FREE_VERSION,unrounded:60+i,score:60+i,route:['tee','flag']}};
+Object.assign(holes[11].bestCleverness,{score:90,unrounded:90});
 holes.unfinished={id:'unfinished',date:'2026-10-28',lastPlayedAt:'zz'};
-const game={data:{holes},stats:()=>({completed:12,counts:{Eagle:3,Birdie:3,Par:3,Bogey:3,'Double bogey+':0},clevernessByResult:{Eagle:64,Birdie:65,Par:66,Bogey:67},averageBestCleverness:66}),selected:()=>({id:'11',date:'2026-10-21'}),available:()=>Object.values(holes).filter(h=>h.bestStrokes).map(h=>({...h,settings:{start:h.tee,target:h.flag,waypoint:{word:"middle"}}})),latest:()=>({id:'11'}),manifest:{holes:[]},warning:''};
-assert.equal(completedHoles(game).length,12);assert.equal(completedHoles(game)[0].id,'11');assert.deepEqual(topHoles(game).map(h=>h.id),['11','10','9']);assert.ok(topHoles(game,'strokes').every(h=>h.bestStrokes.strokes===3));assert.equal(resultGroup(holes[0]),'Eagle');
+const game={data:{holes},stats:DailyGame.prototype.stats,visibleRecords:()=>Object.values(holes),selected:()=>({id:'11',date:'2026-10-21'}),available:()=>Object.values(holes).filter(h=>h.bestStrokes).map(h=>({...h,settings:{start:h.tee,target:h.flag,waypoint:{word:"middle"}}})),latest:()=>({id:'11'}),manifest:{holes:[]},warning:''};
+assert.equal(completedHoles(game).length,12);assert.equal(completedHoles(game)[0].id,'11');
 const nodes=new Map();globalThis.document={getElementById:id=>{if(!nodes.has(id))nodes.set(id,{innerHTML:'',textContent:'',hidden:false,addEventListener(name,fn){this.listener=fn;},setAttribute(){}});return nodes.get(id);}};
-const ui=mountDailyUI(game,{onNavigate(){},onToday(){}});ui.render();const card=nodes.get('personal-scorecard');assert.ok(!card.innerHTML.includes('unfinished'));assert.match(card.innerHTML,/Your best three/);assert.match(card.innerHTML,/Cleverness/);assert.match(nodes.get('personal-stats').innerHTML,/aria-pressed="false"/);
-nodes.get('personal-stats').listener({target:{closest:()=>({dataset:{resultFilter:'Eagle'}})}});assert.match(card.innerHTML,/Eagle finishes/);assert.ok(!card.innerHTML.includes('<small>Birdie</small>'));assert.match(nodes.get('personal-stats').innerHTML,/aria-pressed="true"/);
-console.log('Completed UI passed: completion recency, unfinished exclusion, two top-three rankings, interactive result filter and empty-safe rendering.');
+let navigated;
+const ui=mountDailyUI(game,{onNavigate(day){navigated=day;},onToday(){}});
+ui.render();
+const card=nodes.get('personal-finishes-list');
+const title=nodes.get('personal-finishes-title');
+const scope=nodes.get('personal-finishes-scope');
+const scores=()=>[...card.innerHTML.matchAll(/<th><button type="button" data-daily-date="([^"]+)"/g)].map(match=>match[1]);
+const latest=completedHoles(game).map(h=>h.date);
+assert.equal(title.textContent,'Recent finishes');
+assert.deepEqual(scores(),latest.slice(0,9));
+assert.equal(scope.hidden,false);
+assert.equal(scope.textContent,'All completed holes');
+scope.onclick();
+assert.equal(title.textContent,'All completed holes');
+assert.deepEqual(scores(),latest);
+assert.equal(scope.textContent,'Recent finishes');
+nodes.get('personal-scorecard').listener({target:{closest:selector=>selector==='[data-daily-date]'?{dataset:{dailyDate:latest.at(-1)}}:null}});
+assert.equal(navigated,latest.at(-1));
+scope.onclick();
+assert.deepEqual(scores(),latest.slice(0,9));
+assert.equal(title.textContent,'Recent finishes');
+assert.doesNotMatch(card.innerHTML,/Your best three|data-best-order/);
+assert.match(card.innerHTML,/Cleverness/);
+console.log('Finish history shows the newest nine or all completions, with navigation from both views.');
 
-nodes.get('personal-stats').listener({target:{closest:()=>({dataset:{resultFilter:'all'}})}});assert.match(card.innerHTML,/Recent finishes/);assert.ok(!card.innerHTML.includes('Eagle finishes'));assert.match(nodes.get('personal-stats').innerHTML,/data-result-filter="all" aria-pressed="true"/);
-nodes.get('personal-stats').listener({target:{closest:()=>({dataset:{resultFilter:'Birdie'}})}});nodes.get('personal-stats').listener({target:{closest:()=>({dataset:{resultFilter:'Birdie'}})}});assert.match(card.innerHTML,/Recent finishes/);
-console.log('Result filters clear with All holes or a repeated selection; horizontal rows retain explicit selection state.');
-
-assert.match(nodes.get("personal-stats").innerHTML,/Overall Cleverness/);assert.ok(!nodes.get("personal-stats").innerHTML.includes("Average best cleverness"));assert.match(nodes.get("personal-stats").innerHTML,/aria-label="Average Cleverness">64/);
+const assertOverallAverages=()=>{
+ const markup=nodes.get('personal-stats').innerHTML;
+ assert.match(markup,/<dt>Average strokes<\/dt><dd>4\.8<\/dd>/);
+ assert.match(markup,/<dt>Average Cleverness<\/dt><dd>67<small class="out-of">\/100<\/small><\/dd>/);
+};
+assertOverallAverages();
+assert.match(nodes.get('personal-stats').innerHTML,/class="result-cleverness">64/);
 
 assert.equal(nodes.get("hole-number").textContent,"#12");assert.match(card.innerHTML,/<th>Hole<\/th>/);assert.ok(!card.innerHTML.includes("<th>Date</th>"));assert.match(nodes.get("personal-hole-picker").innerHTML,/#12 · TEE → MIDDLE → FLAG/);assert.ok(!nodes.get("personal-hole-picker").innerHTML.includes("Oct"));
 
-assert.ok(!card.innerHTML.includes("<details"),"Recent finishes and best-three cards link to full results instead of repeating route expanders");
+assert.ok(!card.innerHTML.includes("<details"),"Recent finishes link to full results instead of repeating route expanders");
+
+const statsPanel=nodes.get('personal-stats');
+assert.deepEqual(game.stats({parPlus:true}).counts,{Eagle:3,Birdie:3,'Par+':6});
+assert.equal(game.stats({parPlus:true}).clevernessByResult['Par+'],67);
+assert.equal(game.stats().counts.Bogey,2,'The exported stats can still report individual results');
+assert.doesNotMatch(statsPanel.innerHTML,/data-result-filter|<button/);
+for(const label of ['Eagle','Birdie','Par+'])assert.ok(statsPanel.innerHTML.includes(`<dt>${label}</dt>`));
+console.log('Result categories are read-only summaries, and retain average Cleverness by result.');
+
+assertOverallAverages();
+assert.equal(game.stats({includeAverageStrokes:true}).averageStrokes,58/12);
+assert.equal(game.stats().averageBestCleverness,67);
+scope.onclick();
+assert.equal(title.textContent,'All completed holes');
+assertOverallAverages();
+game.visibleRecords=()=>[];
+ui.render();
+assert.equal(scope.hidden,true);
+assert.equal(title.textContent,'Recent finishes');
+assert.match(card.innerHTML,/Your completed holes will appear here/);
+assert.match(statsPanel.innerHTML,/<dt>Average strokes<\/dt><dd>—<\/dd>/);
+assert.match(statsPanel.innerHTML,/<dt>Average Cleverness<\/dt><dd>—<\/dd>/);
+console.log('Overall averages count each scored hole once, use independent bests, and do not change with the finish history view.');

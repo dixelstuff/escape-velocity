@@ -1,5 +1,5 @@
 /** Approved setting C. A saved suffix rule; never an ordinary backwards shot. */
-import {standardContactEligible} from './contact-adjustments.mjs?v=wg19-combined-v13';
+import {standardContactEligible} from './contact-adjustments.mjs?v=wg20-faster-startup-v1';
 export const SHORT_LEG_RECOVERY_VERSION='short-leg-finishing-recovery-v1';
 export const SHORT_LEG_RECOVERY_ONSET=.05;
 export const SHORT_LEG_RECOVERY_MAXIMUM=.075;

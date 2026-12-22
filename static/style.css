@@ -531,7 +531,8 @@ body.typing .map-card{touch-action:pan-x pan-y;}
 .map-reset{width:32px;height:32px;padding:7px;}
 .round-scorecard th:first-child,.round-scorecard td:first-child{width:62px;min-width:62px;}
 @media(min-width:651px){
- .mission,.map-card{width:100%;max-width:1020px;margin-left:auto;margin-right:auto;}
+ :root{--desktop-course-max:645px;}
+ .mission,.map-card,body.personal-daily main>footer{width:100%;max-width:var(--desktop-course-max);margin-left:auto;margin-right:auto;}
  .round-scorecard{max-width:1020px;width:100%;padding-left:clamp(32px,7vw,100px);padding-right:clamp(32px,7vw,100px);}
 }
 @media(max-width:650px){
@@ -838,7 +839,7 @@ body.personal-daily .hole-navigation button:disabled{opacity:.3;cursor:default;}
 .menu-chip-range{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:13px;padding:11px 0 2px;border-top:1px solid #e6e9db;color:#365d3e;cursor:pointer;}
 .menu-chip-range input{order:2;accent-color:#356b46;width:17px;height:17px;min-height:0;margin:0;}
 #golf-bag-menu #chip-range-note{font-size:11px;line-height:1.4;}
-.personal-card,.personal-data,#personal-storage-warning{max-width:1020px;margin:28px auto;}
+.personal-card,.personal-data,#personal-storage-warning{max-width:var(--desktop-course-max,1020px);margin:28px auto;}
 .personal-card{background:#fffdf4;border:1px solid #d3dbc7;border-radius:9px;padding:20px 22px;box-sizing:border-box;}
 .personal-card-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:15px;}
 .personal-card-heading h2{font-size:20px;margin:0;color:#294b35;}
@@ -852,12 +853,10 @@ body.personal-daily .hole-navigation button:disabled{opacity:.3;cursor:default;}
 .personal-card tbody td:nth-child(2) span{color:#99a58e;}
 .personal-card small{display:block;color:#7c8b73;font-size:11px;font-weight:400;}
 .personal-card .out-of{display:inline;font-size:10px;margin-left:1px;}
-.personal-distribution{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:15px 0 0;}
-.personal-distribution>div{text-align:center;}
-.personal-distribution dt{font-size:12px;color:#71846a;}
-.personal-distribution dd{margin:5px 0 0;font-size:28px;color:#31553a;}
-.personal-average{border-top:1px solid #e0e5d8;margin:18px 0 0;padding-top:15px;font-size:13px;color:#71846a;}
-.personal-average strong{float:right;color:#31553a;}
+.personal-averages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px;}
+.personal-averages>div{padding:12px 14px;background:#f3f6eb;border:1px solid #dce4d1;border-radius:7px;}
+.personal-averages dt{font-size:12px;color:#64785e;}
+.personal-averages dd{margin:4px 0 0;color:#31553a;font:500 28px/1.1 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums;}
 .personal-data{text-align:center;font-size:12px;}
 .personal-data button{padding:3px;background:transparent;box-shadow:none;border:0;text-decoration:underline;font-size:12px;color:#7b8972;}
 #personal-storage-warning{font-size:12px;color:#8b4d29;}
@@ -877,7 +876,6 @@ body.typing :is(#personal-scorecard,#personal-stats,#personal-storage-warning,.p
  .personal-card table{font-size:12px;}.personal-card thead th{font-size:9px;letter-spacing:.03em;padding:0 5px 9px;}
  .personal-card tbody :is(th,td){padding:11px 5px;}.personal-card tbody th{white-space:nowrap;font-size:11px;font-weight:500;}
  .personal-card td:nth-child(2){overflow-wrap:anywhere;}.personal-card small{font-size:10px;}
- .personal-distribution{gap:3px;}.personal-distribution dt{font-size:10px;}.personal-distribution dd{font-size:23px;}
  body.personal-daily .hole-navigation{gap:6px;}body.personal-daily .mission h2{white-space:nowrap;}
  body.personal-daily #header-next-hole{font-size:12px;}body.personal-daily #header-next-hole span{font-size:17px;}
  .menu-chip-range{font-size:12px;}
@@ -939,42 +937,18 @@ body.typing .personal-testing{display:none;}
 #personal-restore{margin-left:12px;}
 /* A single quiet wordmark, with navigation framing the current hole. */
 body.personal-daily .intro{display:none;}
-body.personal-daily .mission{grid-template-columns:58px minmax(0,1fr) 58px;border:0;border-radius:0;padding:0 2px;margin:16px auto 12px;width:100%;max-width:1020px;gap:0;}
+body.personal-daily .mission{grid-template-columns:58px minmax(0,1fr) 58px;border:0;border-radius:0;padding:0 2px;margin:16px auto 12px;width:100%;max-width:var(--desktop-course-max,1020px);gap:0;}
 body.personal-daily .mission h2,body.personal-daily.typing .mission h2{font:500 clamp(19px,5.2vw,28px)/1.2 'Space Grotesk',sans-serif;letter-spacing:-1px;text-transform:none;white-space:nowrap;}
 .personal-wordmark{display:none;}
 body.personal-daily .personal-wordmark{display:inline;color:#294b35;font-weight:600;}
 body.personal-daily .mission #hole-number{color:#7b8a74;font-weight:400;}
 body.personal-daily .mission .hole-navigation :is(#header-prev-hole,#header-next-hole){width:56px;}
 body.personal-daily .hole-tools .bag-toggle{width:26px;height:27px;border-radius:6px;font:500 16px/1 'Space Grotesk',sans-serif;color:#6e8265;font-variant-numeric:tabular-nums;}
-.personal-highlights{margin-top:25px;padding-top:22px;border-top:1px solid #dce2d3;}
-.personal-switch{display:flex;gap:2px;background:#eef1e7;padding:3px;border-radius:20px;}
-.personal-switch button{font-size:11px;background:transparent;color:#74826b;padding:6px 10px;border-radius:18px;font-weight:500;}
-.personal-switch button[aria-pressed=true]{background:#fffdf4;color:#31553a;box-shadow:0 1px 4px #294b3518;}
-.personal-best-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
-.personal-best-grid article{border:1px solid #dde3d3;border-radius:8px;padding:15px;background:#f7f8ee;}
-.best-rank{display:block;font:500 27px 'Space Grotesk',sans-serif;color:#a6b396;line-height:1;margin-bottom:10px;}
-.personal-best-grid .best-hole-name{background:none;box-shadow:none;color:#31553a;text-align:left;padding:0;font-size:13px;line-height:1.5;}
-.personal-best-grid p{font-size:12px;line-height:1.6;color:#6f8067;overflow-wrap:anywhere;}
-.personal-best-grid p span{color:#a0ad93;margin:0 4px;}
-.personal-best-grid summary{color:#708366;cursor:pointer;font-size:11px;}
-.personal-best-grid details{padding-top:8px;border-top:1px solid #e0e5d8;}
-.personal-best-grid details p{font-size:11px;margin:5px 0 12px;color:#31553a;}
-.personal-best-grid details small{margin-top:10px;}
-.personal-distribution>button{background:transparent;color:#31553a;box-shadow:none;padding:12px 7px;border:1px solid transparent;border-radius:8px;}
-.personal-distribution>button[aria-pressed=true]{background:#edf3e5;border-color:#b9c8aa;}
-.personal-distribution strong{display:block;font:500 32px/1.2 'Space Grotesk',sans-serif;}
-.personal-distribution span{display:block;font-size:12px;font-weight:400;color:#71846a;margin:5px 0 12px;}
-.personal-distribution i{display:block;height:4px;border-radius:3px;background:linear-gradient(to right,#879f70 var(--share),#e7ecdf var(--share));}
-.personal-stat-hint{font-size:11px;text-align:center;color:#87947c;}
 .personal-empty{font-size:13px;color:#7b8a74;padding:12px 0;}
 @media(max-width:650px){
  body.personal-daily main{padding-top:11px;}
  body.personal-daily .mission,body.personal-daily.typing .mission{padding:0 2px;margin:0 auto 8px;scroll-margin-top:11px;}
  .personal-card-heading{flex-wrap:wrap;gap:8px;}
- .personal-best-grid{grid-template-columns:1fr;gap:9px;}
- .personal-best-grid article{position:relative;padding:13px 14px 13px 45px;}
- .best-rank{position:absolute;left:14px;top:15px;font-size:23px;}
- .personal-distribution{gap:0;}.personal-distribution>button{padding:9px 3px;}.personal-distribution strong{font-size:27px;}.personal-distribution span{font-size:10px;}
 }
 
 .personal-card .finish-routes{margin-top:5px;}
@@ -984,21 +958,22 @@ body.personal-daily .hole-tools{width:26px;height:27px;}
 
 @media(min-width:651px){body.personal-daily .mission{margin-top:clamp(32px,4vw,52px);}}
 
-/* Result distribution: each full row is a filter; All holes always clears it. */
-.personal-distribution{display:grid;grid-template-columns:1fr;gap:3px;margin-top:10px;}
-.personal-distribution>button{display:grid;grid-template-columns:110px minmax(0,1fr) 28px;align-items:center;gap:12px;text-align:left;padding:9px 10px;}
-.personal-distribution>button>span{margin:0;font-size:12px;}
-.personal-distribution>button>strong{font-size:18px;text-align:right;}
-.personal-distribution>button>i{height:6px;}
-.personal-distribution>button:hover,.personal-distribution>button:active{filter:none;}
-.personal-filter-reset{margin-left:auto;padding:4px 7px;background:transparent;box-shadow:none;color:#6f8266;font-size:11px;font-weight:500;}
-.personal-filter-reset[aria-pressed=true]{color:#31553a;text-decoration:underline;text-underline-offset:3px;}
-@media(max-width:650px){.personal-distribution>button{grid-template-columns:94px minmax(0,1fr) 24px;gap:9px;padding:9px 7px;}.personal-distribution>button>span{font-size:11px;}}
-
-.personal-distribution>button{grid-template-columns:110px minmax(0,1fr) 28px 76px;}
-.personal-distribution .result-cleverness{font-size:16px;text-align:right;color:#31553a;}
-.personal-distribution .result-cleverness span{font-size:9px;margin:2px 0 0;color:#71846a;}
-@media(max-width:650px){.personal-distribution>button{grid-template-columns:85px minmax(0,1fr) 22px 63px;gap:7px;}}
+/* Keep the finish history control with its heading. Result counts are text. */
+.personal-finishes-scope{margin:0;padding:4px 0;background:transparent;border:0;box-shadow:none;color:#31553a;font-size:12px;text-decoration:underline;text-underline-offset:3px;}
+.personal-finishes-scope:hover,.personal-finishes-scope:active{filter:none;color:#21432e;}
+.personal-distribution{display:grid;gap:3px;margin:10px 0 0;}
+.personal-distribution>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center;padding:9px 10px;}
+.personal-distribution dt{font-size:12px;color:#5e7257;}
+.personal-distribution dd{display:grid;grid-template-columns:minmax(0,1fr) 28px 76px;gap:12px;align-items:center;margin:0;text-align:right;}
+.personal-distribution i{height:6px;border-radius:3px;background:linear-gradient(to right,#879f70 var(--share),#e7ecdf var(--share));}
+.personal-distribution strong{font:500 18px/1.2 'Space Grotesk',sans-serif;color:#31553a;}
+.personal-distribution .result-cleverness{font-size:16px;color:#31553a;}
+.personal-distribution .result-cleverness span{display:block;margin-top:2px;font-size:9px;color:#71846a;}
+@media(max-width:650px){
+ .personal-distribution>div{grid-template-columns:78px minmax(0,1fr);gap:7px;padding:9px 7px;}
+ .personal-distribution dd{grid-template-columns:minmax(0,1fr) 22px 63px;gap:7px;}
+ .personal-distribution dt{font-size:11px;}
+}
 
 /* Keep the resting input gap while the keyboard fit tolerates tiny shortfalls
    at the bottom of the layout. */
@@ -1017,6 +992,23 @@ body.personal-daily .hole-tools{width:26px;height:27px;}
 .personal-utilities{display:flex;align-items:flex-start;gap:20px;max-width:1020px;margin:20px auto;}
 .personal-utilities .personal-testing{flex:1;min-width:0;margin:0;}
 .personal-utilities #shot-context-help{flex:none;margin:10px 0;font:500 13px/1.5 'DM Sans',sans-serif;visibility:visible;}
+@media(min-width:651px){
+ .personal-utilities{max-width:var(--desktop-course-max);justify-content:space-between;}
+ .personal-utilities .personal-testing{flex:0 1 360px;}
+ .personal-testing>summary{display:inline-flex;align-items:center;gap:12px;max-width:100%;min-height:38px;
+  padding:7px 12px;color:#365d3e;background:#f3f6ed;border:1px solid #d3dbc7;border-radius:7px;
+  list-style:none;font:600 13px/1.4 'DM Sans',sans-serif;}
+ .personal-testing>summary::-webkit-details-marker{display:none;}
+ .personal-testing>summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;
+  transform:translateY(-2px) rotate(45deg);}
+ .personal-testing[open]>summary::after{transform:translateY(1px) rotate(225deg);}
+ .personal-testing>summary:hover{background:#eaf0e3;}
+ .personal-testing>summary:focus-visible,#personal-hole-picker:focus-visible{outline:2px solid #69886b;outline-offset:2px;}
+ .hole-picker-panel{margin-top:8px;padding:8px;border:1px solid #d3dbc7;border-radius:8px;background:#fffdf4;}
+ .hole-picker-panel>label{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+ #personal-hole-picker{display:block;min-height:38px;padding:7px 12px;background:#fffefa;color:#31553a;
+  border-color:#d3dbc7;font:500 13px/1.4 'DM Sans',sans-serif;text-overflow:ellipsis;}
+}
 body.typing .personal-utilities{display:none;}
 body.developer-mode .personal-utilities{justify-content:flex-end;}
 body.personal-daily .hole-tools{display:none;}
@@ -1159,3 +1151,20 @@ body:not(.admin-mode) .personal-data #personal-data-status{font-size:12px;}
 .hole-feedback{margin:16px 0;text-align:left;border-top:1px solid #cbd6c3;padding-top:12px;font-size:14px}
 .hole-feedback summary{cursor:pointer;font-weight:600}.hole-feedback summary span,.hole-feedback label span{font-weight:400;opacity:.7}
 .hole-feedback label{display:block;margin:10px 0;font-size:13px}.hole-feedback select,.hole-feedback textarea{display:block;width:100%;max-width:100%;box-sizing:border-box;margin-top:4px;padding:8px;font:inherit;color:inherit;background:#f5f7ef;border:1px solid #a9b9a0;border-radius:6px}.hole-feedback [role="status"]{font-size:12px;margin:8px 0;min-height:1em}
+
+/* Keep the divider for each scorecard section on its leading edge. */
+body.personal-daily #arrival-banner :is(.scorecard-grid,#result-route-section,#cleverness-playtest){border-bottom:0;}
+#example-route-card{padding:12px 0 3px;border-top:1px solid #cbd4be;text-align:left;font-size:14px;}
+#example-route-title{margin:0 0 5px;}
+#example-route-card summary{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;cursor:pointer;list-style:none;}
+#example-route-card summary::-webkit-details-marker{display:none;}
+#example-route-card [data-example-outcome]{font-weight:600;}
+.example-route-action{display:inline-flex;align-items:center;gap:6px;padding-inline-end:2px;color:#45684e;font-size:12px;white-space:nowrap;}
+.example-route-action::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 1px 1px 0;transform:translateY(-1px) rotate(45deg);}
+#example-route-card details[open] .example-route-action::after{transform:translateY(1px) rotate(225deg);}
+.example-route-hide,#example-route-card details[open] .example-route-view{display:none;}
+#example-route-card details[open] .example-route-hide{display:inline;}
+.example-route-details{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:4px 10px;margin-top:7px;padding:8px 10px;border-radius:6px;background:#eff3e6;}
+#example-route-card [data-example-words]{margin:0;min-width:0;color:#294b35;font-size:12px;font-weight:600;overflow-wrap:anywhere;}
+@media(max-width:355px){.example-route-details{grid-template-columns:minmax(0,1fr);}}
+.example-route-details [data-example-score]{color:#53694d;font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;}

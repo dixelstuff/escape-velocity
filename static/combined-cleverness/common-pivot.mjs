@@ -1,4 +1,4 @@
-import {unifiedPair} from '../unified-pairs.mjs?v=wg19-combined-v13';
+import {unifiedPair} from '../unified-pairs.mjs?v=wg20-faster-startup-v1';
 
 const clampUnit = value => Math.max(0, Math.min(1, value));
 

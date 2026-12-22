@@ -1,12 +1,13 @@
-import {activeHoleSelection,usesStandardSelection,hasActiveHoleSelection} from './hole-selection-policy.mjs?v=dec22-twenty-v1';
+import {usesStandardSelection,hasActiveHoleSelection} from './hole-selection-policy.mjs?v=dec22-twenty-v1';
 import {upgradeClevernessStorage} from './cleverness-storage-upgrade.mjs?v=wg20-recognition-combined-v16';
 import {currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=wg20-recognition-combined-v16';
-import {certifiedCollection,certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=dec22-twenty-v1';
-import {HYBRID_POLICY_VERSION,hybridSettings,pairHybridSettings} from './hybrid-arrival-policy.mjs?v=wg19-combined-v13';
-import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=wg19-combined-v13';
+import {certifiedDefinition,hybridCatalogue} from './hybrid-arrival-collection.mjs?v=wg20-course-first-v1';
+import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=wg20-player-scorecard-v1';
+import {HYBRID_POLICY_VERSION,hybridSettings,pairHybridSettings} from './hybrid-arrival-policy.mjs?v=wg20-faster-startup-v1';
+import {migrateHybridPlay} from './hybrid-arrival-migration.mjs?v=wg20-faster-startup-v1';
 import {bunkerExamples} from './bunker-examples.mjs?v=wg19-combined-v13';
 import {mountBunkerPrototype} from './bunker-prototype.mjs?v=wg19-combined-v13';
-import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=wg19-combined-v13';
+import {semanticBunkerArt,semanticBunkerPosition} from './semantic-bunker-map.mjs?v=wg20-desktop-course-v1';
 import {SPELLING_EQUIVALENCE,stateSpelling} from './spelling-equivalence.mjs?v=wg19-combined-v13';
 import {createResultMapCamera} from './result-map-camera.mjs?v=wg19-combined-v13';
 import {mountSimulationPanel,SIMULATION_HOLE_IDS} from './simulation-panel.mjs?v=wg20-recognition-combined-v16';
@@ -16,13 +17,12 @@ import {scoreVersionFor,activeClevernessKey as playtestKey} from './active-cleve
 import {bestResultState,recoverBestState} from './daily-results.mjs?v=wg19-combined-v13';
 import {howToPlay} from './how-to-play.mjs?v=wg19-combined-v13';
 import {animateLabelBody} from './label-motion.mjs?v=wg19-combined-v13';
-import {openPlayArchive} from './play-archive.mjs?v=wg20-recognition-combined-v16';
 import {featuredRoutes} from './best-route-selection.mjs?v=wg20-recognition-combined-v16';
 import {PersonalPlayStorage,PERSONAL_BATCH_KEY,personalPlayExport} from './personal-play-storage.mjs?v=wg19-combined-v13';
-import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=dec22-twenty-v1';
-import {DailyGame,golfResult} from './daily-game.mjs?v=dec22-twenty-v1';
+import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=wg20-overall-averages-v1';
+import {DailyGame,golfResult} from './daily-game.mjs?v=wg20-admin-review-v1';
 import {isNewBestFinish} from './new-best-finish.mjs?v=wg20-recognition-combined-v16';
-import {mountDailyUI} from './daily-ui.mjs?v=dec22-twenty-v1';
+import {mountDailyUI} from './daily-ui.mjs?v=wg20-finish-history-v1';
 import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=wg20-recognition-combined-v16';
 import {completedPlaytests} from './cleverness-playtest-data.mjs?v=wg19-combined-v13';
 import {openCourseDialog} from './course-dialog.mjs?v=wg19-combined-v13';
@@ -35,33 +35,34 @@ import {holeAttemptLog,remainingHoleAttempts} from './hole-attempt-log.mjs?v=wg1
 import {wordLieKey,currentLieKey} from './word-lies.mjs?v=wg19-combined-v13';
 import {collectSavedHoles} from './saved-holes.mjs?v=wg19-combined-v13';
 import {STROKE_PLAY,attemptLimit as baseAttemptLimit,maximumStrokes,isStrokePlay,exhausted,retryLieThrough,returnsToOriginalLie} from './stroke-play.mjs?v=wg19-combined-v13';
-import {waypointLayout,waypointLake,waypointAnchors,waypointPosition,waypointLandscape,waypointGreen,waypointZone,waypointLabelObstacle,waypointChipGuide} from './waypoint-map.mjs?v=wg19-combined-v13';
-import {CourseRounds,bestAttempt,postedAttempt,attemptResult,roundTotal,scoreText,resultText} from './course-round.mjs?v=wg19-combined-v13';
+import {waypointAnchors,waypointPosition,waypointZone,waypointLabelObstacle,waypointChipGuide} from './waypoint-map.mjs?v=wg20-desktop-course-v1';
+import {CourseRounds,bestAttempt,postedAttempt,attemptResult,roundTotal,scoreText,resultText} from './course-round.mjs?v=wg20-desktop-course-v1';
 import {typingCourseWidth,typingCourseFit,stableTypingViewport,shouldReturnHoleHeader,keyboardLayoutVisible,keyboardRestingHeight} from './typing-layout.mjs?v=wg19-combined-v13';
-import {courseSurrounds,courseTrees,par3PathArt,courseBunkers,courseLake,courseArtDefs,approachLandscape,courseContinuation} from './course-art.mjs?v=wg19-combined-v13';
-import { pinPlacement, greenPath, greenContains, courseStyle, lakeGeometry } from './course-appearance.mjs?v=wg19-combined-v13';
+import {courseContinuation} from './course-art.mjs?v=wg19-combined-v13';
+import {COURSE_HEIGHT,courseDimensions,courseScene,courseBall} from './course-scene.mjs?v=wg20-taller-course-v1';
+import { greenContains } from './course-appearance.mjs?v=wg19-combined-v13';
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=wg19-combined-v13';
 import { hubWarningText } from './hub-warning.mjs?v=wg19-combined-v13';
-import { createBrowserClient } from './engine.mjs?v=wg20-recognition-combined-v16';
-import { mapLayout, par3CentreTrace, projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=wg19-combined-v13';
+import { createBrowserClient } from './engine.mjs?v=wg20-faster-startup-v1';
+import { projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=wg20-desktop-course-v1';
 import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=wg19-combined-v13';
-import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=wg20-recognition-combined-v16';
+import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=wg20-faster-startup-v1';
+import {mountExampleRouteCard,shortestRouteResult} from './example-route-card.mjs?v=wg20-player-scorecard-v1';
 import {mountHoleFeedback} from './hole-feedback-ui.mjs?v=wg19-combined-v13';
 import { bridgeKey, openingGreenShots } from './bridge-feedback.mjs?v=wg19-combined-v13';
-import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=wg19-combined-v13';
+import {previousAttempts,previousWordLabels,showPreviousLabels,waypointRetryDisplay,waypointTargetLie} from './attempt-ghosts.mjs?v=wg20-desktop-course-v1';
 import {attemptNotice,usefulForwardMiss,entryNotice,shortSecondShot} from './play-feedback.mjs?v=wg19-combined-v13';
 import {nearestWordTarget} from './word-taps.mjs?v=wg19-combined-v13';
 const $=id=>document.getElementById(id);
-const publicCollection=activeHoleSelection(certifiedCollection((await import('./public-manifest.mjs?v=dec22-twenty-v1')).dailyManifest));
 const customSelectionEnabled=!hasActiveHoleSelection(publicCollection);
 const rollingParams=new URLSearchParams(location.search),adminMode=rollingParams.get('admin')==='1',simpleDaily=usesStandardSelection(rollingParams,publicCollection),competitiveMode=!simpleDaily&&rollingParams.get('mode')==='competitive',tourMode=!simpleDaily&&(competitiveMode||rollingParams.get('mode')==='tour'),rollingMode=!simpleDaily&&(tourMode||rollingParams.get('mode')==='rolling');
 
-const dailyManifest=adminMode?(await import('./admin-hole-order.mjs?v=dec22-twenty-v1')).adminHoleOrder((await import('./daily-manifest.mjs?v=dec22-twenty-v1')).dailyManifest,publicCollection):publicCollection;
+const dailyManifest=adminMode?adminCollection:publicCollection;
 document.body.classList.toggle('admin-mode',adminMode);
 document.body.classList.toggle('personal-daily',simpleDaily);document.body.classList.toggle('developer-mode',!simpleDaily);
 const rollingTestDay=rollingParams.get('date'),rollingSimulation=rollingMode&&/^\d{4}-\d{2}-\d{2}$/.test(rollingTestDay??'')&&Number.isFinite(Date.parse(rollingTestDay+'T00:00:00Z'));
-const [{RollingCourse,scopedStorage,utcDay,holeBest,endedAttempts},{rollingManifest},{mountRollingUI}]=rollingMode?await Promise.all([import('./rolling-course.mjs?v=wg19-combined-v13'),import('./rolling-manifest.mjs?v=wg19-combined-v13'),import('./rolling-ui.mjs?v=wg19-combined-v13')]):[{},{},{}];
-const [{TourCourse},{tourManifest},{mountTourUI}]=tourMode?await Promise.all([import(competitiveMode?'./competitive-course.mjs?v=wg19-combined-v13':'./tour-course.mjs?v=wg19-combined-v13').then(m=>({TourCourse:competitiveMode?m.CompetitiveCourse:m.TourCourse})),import('./tour-manifest.mjs?v=wg19-combined-v13'),import('./tour-ui.mjs?v=wg19-combined-v13')]):[{},{},{}];
+const [{RollingCourse,scopedStorage,utcDay,holeBest,endedAttempts},{rollingManifest},{mountRollingUI}]=rollingMode?await Promise.all([import('./rolling-course.mjs?v=wg20-desktop-course-v1'),import('./rolling-manifest.mjs?v=wg19-combined-v13'),import('./rolling-ui.mjs?v=wg20-desktop-course-v1')]):[{},{},{}];
+const [{TourCourse},{tourManifest},{mountTourUI}]=tourMode?await Promise.all([import(competitiveMode?'./competitive-course.mjs?v=wg20-desktop-course-v1':'./tour-course.mjs?v=wg20-desktop-course-v1').then(m=>({TourCourse:competitiveMode?m.CompetitiveCourse:m.TourCourse})),import('./tour-manifest.mjs?v=wg19-combined-v13'),import('./tour-ui.mjs?v=wg20-desktop-course-v1')]):[{},{},{}];
 let rollingUI;
 function attemptLimit(par){if(simpleDaily)return Infinity;if(tourMode)return Infinity;return rollingMode&&rounds?.hole?rounds.hole.allowance:baseAttemptLimit(par);}
 const windKey=p=>JSON.stringify(p.headwind??null);
@@ -102,7 +103,7 @@ let showChipRange=false;
 $('show-chip-range').checked=showChipRange;
 $('chip-range-note').hidden=!showChipRange||!!state?.waypoint&&state.stage===0;
 $('show-chip-range').addEventListener('change',()=>{showChipRange=$('show-chip-range').checked;$('chip-range-note').hidden=!showChipRange||!!state?.waypoint&&state.stage===0;if(state)map();});
-const personalStorage=simpleDaily&&storage?new PersonalPlayStorage(await openPlayArchive(storage)):storage;
+const personalStorage=simpleDaily&&storage?new PersonalPlayStorage(await openPublicPlayArchive(storage)):storage;
 if(simpleDaily)await upgradeClevernessStorage(personalStorage);
 const flightLog=new FlightLog(personalStorage);
 if(simpleDaily&&personalStorage?.root?.backend){
@@ -284,7 +285,8 @@ const daily=simpleDaily?new DailyGame(personalStorage,dailyManifest):null;
 if(daily)daily.recoverResults(flightLog.data.journeys);
 let dailyUI,bunkerPrototype;
 const simulationPanel=mountSimulationPanel($('simulation-comparison'));
-const holeFeedbackPanel=mountHoleFeedback($('hole-feedback'),flightLog);
+const holeFeedbackPanel=adminMode?mountHoleFeedback($('hole-feedback'),flightLog):null;
+const exampleRouteCard=!adminMode&&simpleDaily?mountExampleRouteCard($('example-route-card'),{scoreVersion:scoreVersionFor()}):null;
 function dailyBestState(kind='bestStrokes'){const best=daily?.current()?.[kind];return best?.state??flightLog.data.journeys.find(j=>j.id===best?.journeyId)?.state;}
 function renderDailyBests(){
  if(!simpleDaily||!state)return;
@@ -293,7 +295,9 @@ function renderDailyBests(){
  labels[0].textContent='BEST STROKES';labels[1].textContent='BEST CLEVERNESS';
  $('arrival-skill').hidden=!holeResult();$('arrival-attempt-cell').hidden=false;
  renderStrokeScore($('arrival-skill-value'),5,best?.bestStrokes?best.bestStrokes.strokes-5:null);
- $('arrival-attempt').textContent=currentBestCleverness(best)?currentBestCleverness(best).score+'/100':'—/100';
+ const cleverness=currentBestCleverness(best)?.score;
+ $('arrival-attempt').textContent=cleverness==null?'—/100':cleverness+'/100';
+ exampleRouteCard?.show(holeResult()?{id:daily.selected()?.id,...shortestRouteResult(best)}:null);
  dailyUI?.render();renderDailyResult();renderResultContext();renderSimulationResult();
 }
 function renderDailyResult(){
@@ -373,8 +377,15 @@ function lock(value){if(!value&&rollingMode&&rollingUI&&!checkRollingDay())retur
 const narrow=()=>matchMedia('(max-width:650px)').matches;
 const desktopInteraction=()=>matchMedia('(hover: hover) and (pointer: fine)').matches;
 let appearanceKey,appearanceLayout,backdropLayout;
-function dimensions(){const seed=state?.bunker_experiment?.source_id??(state?.challenge?state.challenge.id:flightLog.active?.id??'opening');const key=`${narrow()}:${seed}:${!!state?.waypoint}`;if(key!==appearanceKey){appearanceKey=key;const style=courseStyle(seed);const placement=pinPlacement(seed),base=mapLayout(narrow(),{...placement,...(!state?.waypoint?{greenHeight:222,par3:true}:{}),teeY:state?.waypoint?style.teeY:style.par3TeeY,greenCentreY:style.greenCentreY});appearanceLayout={...(state?.waypoint?waypointLayout(base,state,placement,style):base),style,sceneryPadding:simpleDaily?base.width:0};}return appearanceLayout;}
-const COURSE_HEIGHT=430,TEE_MARKER_OFFSET=78;
+function dimensions(){
+ const seed=state?.bunker_experiment?.source_id??(state?.challenge?state.challenge.id:flightLog.active?.id??'opening');
+ const compact=narrow(),key=`${compact}:${seed}:${!!state?.waypoint}`;
+ if(key!==appearanceKey){
+  appearanceKey=key;
+  appearanceLayout=courseDimensions(state,seed,compact,simpleDaily);
+ }
+ return appearanceLayout;
+}
 const x=similarity=>projectX(similarity,state.baseline,state.threshold,dimensions());
 function goldenLanding(a,b,d){let lo=0,hi=1;for(let i=0;i<32;i++){const t=(lo+hi)/2;if(greenContains({x:a.x+(b.x-a.x)*t,y:a.y+(b.y-a.y)*t},d))hi=t;else lo=t;}const fraction=hi+(1-hi)*.22;return {fraction,x:a.x+(b.x-a.x)*fraction,y:a.y+(b.y-a.y)*fraction};}
 function position(word,event=null,aimState=state){const landed=event??state.history.findLast(e=>e.word===word);if(landed?.bunker)return semanticBunkerPosition(dimensions(),landed.stage??0);if(landed?.golden_holed){const d=dimensions();return goldenLanding(position(landed.origin),{x:d.right,y:d.holeY},d);}if(state.waypoint)return waypointPosition(state,word,dimensions(),event,event?client.doglegProjection(aimState,event):undefined);if(word===state.start)return {x:dimensions().left,y:dimensions().teeY};if(word===state.target)return {x:dimensions().right,y:dimensions().holeY};const h=event??state.history.findLast(e=>e.word===word);return projectPoint(h.destination,state.baseline,state.threshold,dimensions(),.88*[-62,54,-104,97,-28,15][(h.attempt-1)%6]);}
@@ -559,17 +570,12 @@ function previousGhostProjection(saved,shot){
  return aim;
 }
 function map(preview=null,aimState=state){
- const d=dimensions(),previousLabels=captureWordLabels(d);$('map').setAttribute('viewBox',`0 0 ${d.width} ${COURSE_HEIGHT}`);
- const zone=d.zoneLeft,lake=state.waypoint?waypointLake(d,d.style):lakeGeometry(d,d.style),scale=d.artScale??1,teeOffset=state.waypoint?44:d.par3?64:TEE_MARKER_OFFSET;
+ const d=dimensions(),previousLabels=captureWordLabels(d);delete $('map').dataset.openingScene;$('map').setAttribute('viewBox',`0 0 ${d.width} ${COURSE_HEIGHT}`);
+ const {lake,landscape,green,worldTransform,teeMarkers,teeOffset}=courseScene(state,d),scale=d.artScale??1;
  const retry=preview?null:retrySource(),reference=retryPreview?.source.state??(retry?.referenceBest?retry.state:null),previousEntry=(retry?.state??reference)?.history.find(h=>h.waypoint_reached),waypointDisplay=waypointRetryDisplay(state,previousEntry,document.activeElement===$('word'),!!retryPreview);$('retry-guidance').hidden=true;
- const chipArt=chipShading(d,zone),waypointArt=state.waypoint?waypointZone(state,d,waypointDisplay.occupied):'';
- let svg=`<defs><radialGradient id="ball-shade" cx="30%" cy="25%" r="75%"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#f4f5ed"/><stop offset="1" stop-color="#cbd6bd"/></radialGradient><pattern id="fairway-mown" width="${100*scale}" height="${COURSE_HEIGHT}" patternUnits="userSpaceOnUse"><rect width="${100*scale}" height="${COURSE_HEIGHT}" fill="#d8e7c4"/><rect width="${50*scale}" height="${COURSE_HEIGHT}" fill="#e1edcf"/></pattern><pattern id="green-mown" width="${22*scale}" height="${22*scale}" patternUnits="userSpaceOnUse"><rect width="${22*scale}" height="${22*scale}" fill="#95c87b"/><rect width="${11*scale}" height="${22*scale}" fill="#a5d18d"/></pattern>${courseArtDefs}</defs><g class="course-scenery">${state.waypoint?waypointLandscape(state,d,d.style):courseSurrounds(d,d.style,lake)}</g>${chipArt}<g class="course-scenery">${state.waypoint?waypointGreen(d,d.style):`${courseBunkers(d,d.style)}<path id="green-fringe" d="${greenPath(d,7)}" fill="#b8cf94"/><path id="putting-green" d="${greenPath(d)}" fill="url(#green-mown)" stroke="#70a35d" stroke-width="2"/>`}${state.waypoint?'':`<path d="${par3CentreTrace(d)}" stroke="#a7bb9b" fill="none" stroke-dasharray="3 8"/>`}${state.waypoint?'':courseLake(d,d.style,lake)+approachLandscape(d,d.style)}${d.par3?par3PathArt(d,d.style):''}${courseTrees(d,d.style,lake)}</g>${waypointArt}`;
- svg+=semanticBunkerArt(state,d);
- const worldTransform=`rotate(${state.waypoint?d.style.rotation??0:0} ${d.width/2} 215)`;
- const worldArt=`<g transform="${worldTransform}">${svg.replace(chipArt,'').replace(waypointArt,'')}</g>`;
- for(const offset of [-teeOffset,teeOffset])svg+=`<g class="tee-marker" aria-label="Tee marker"><ellipse cx="${d.left}" cy="${d.teeY+offset+5*scale}" rx="${6*scale}" ry="${2*scale}" fill="#a9bf8d" opacity=".18"/><circle cx="${d.left}" cy="${d.teeY+offset}" r="${4.5*scale}" fill="#b8cf94" stroke="#aec58f" stroke-width="1.2"/></g>`;
-
-
+ const chipArt=chipShading(d,d.zoneLeft),waypointArt=state.waypoint?waypointZone(state,d,waypointDisplay.occupied):'';
+ const bunkerArt=semanticBunkerArt(state,d);
+ let svg=landscape+chipArt+green+waypointArt+bunkerArt+teeMarkers;
 
  const previousNodes=new Map();
  if(!retry?.referenceBest&&!flightLog.active?.previous_labels_dismissed&&showPreviousLabels(state,preview))for(const attempt of previousAttempts(flightLog.data.journeys,state,flightLog.active?.id)){
@@ -600,9 +606,13 @@ function map(preview=null,aimState=state){
  for(const p of planets)svg+=`<text data-word-label="${esc(p.word)}" visibility="hidden" x="${p.pos.x}" y="${p.pos.y+35}" text-anchor="middle" class="planet-label">${esc(p.word.toUpperCase())}</text>`;
 
  const r=ballPosition(state.current);
- svg+=`<g id="golf-ball" transform="translate(${r.x},${r.y})" aria-label="Your golf ball" opacity="${state.won&&state.current===state.target?0:1}" aria-hidden="${state.won&&state.current===state.target}"><g id="ball-size" transform="scale(${scale})"><ellipse id="ball-shadow" cy="18" rx="17" ry="4" fill="#45663e" opacity=".2"/><g id="ball-body"><circle r="16" fill="url(#ball-shade)" stroke="#728363" stroke-width="1"/><g id="ball-dimples">${[[-4,-5],[3,-6],[-7,1],[0,0],[6,1],[-3,6],[4,6]].map(([cx,cy])=>`<circle cx="${cx}" cy="${cy}" r="1.2" fill="#d4ddc8"/>`).join('')}</g></g></g></g>`;
+ svg+=courseBall(r,scale,state.won&&state.current===state.target);
  $('map').innerHTML=`<rect class="course-scenery" x="${-d.width}" y="${-COURSE_HEIGHT*2}" width="${d.width*3}" height="${COURSE_HEIGHT*5}" fill="#c4d3a7"/><g id="course-world" transform="${worldTransform}">${svg}</g>`;
- if(backdropLayout!==d){document.querySelector('.map-card').style.backgroundImage=`url("data:image/svg+xml,${encodeURIComponent(courseContinuation(d,d.style,{foreground:worldArt,lake,sidePadding:simpleDaily?d.width:0}))}")`;backdropLayout=d;}
+ if(backdropLayout!==d){
+  const worldArt=`<g transform="${worldTransform}">${landscape+green+bunkerArt}</g>`;
+  document.querySelector('.map-card').style.backgroundImage=`url("data:image/svg+xml,${encodeURIComponent(courseContinuation(d,d.style,{foreground:worldArt,lake,sidePadding:simpleDaily?d.width:0}))}")`;
+  backdropLayout=d;
+ }
  const textNodes=[...$('map').querySelectorAll('[data-word-label]')];
  const needsBallSpace=p=>p.key!==finalKey&&(p.key===currentKey||state.waypoint&&p.key===waypointKey||preview?.success&&p.key===wordKey(preview.word,preview));
  const obstacles=planets.filter(p=>!p.previous&&!p.waypointReference).map(p=>{if(needsBallSpace(p)||p.resumeThrough!==undefined){const b=p.key===currentKey?ballPosition(p.word,preview):{x:p.pos.x,y:p.pos.y-(p.key===teeKey?16*scale:0)};return {x:b.x-17,y:b.y-17,width:34,height:40};}const radius=p.key===targetKey?10:8;return {x:p.pos.x-radius,y:p.pos.y-radius,width:2*radius,height:2*radius};});
@@ -811,7 +821,7 @@ function update(){
  recordCourseState();map();telemetry();renderLog();updateArrivalSkill();
  if(!inCourse()){$('round-scorecard').hidden=true;$('replay-hole').hidden=false;$('replay-hole').textContent='TRY AGAIN';$('next-hole').textContent='NEXT HOLE';}
  renderScoringStatus();
- holeFeedbackPanel.show({definition:daily?.selected(),state:state?.won?state:dailyBestState(),visible:simpleDaily&&holeResult()});
+ holeFeedbackPanel?.show({definition:daily?.selected(),state:state?.won?state:dailyBestState(),visible:simpleDaily&&holeResult()});
  styleResultButtonLabels();
  if(rollingMode&&rollingUI){rollingUI.render(!inCourse());renderRollingResult();rollingUI.renderSubmissionResult?.(roundSummary());}
  renderResultContext();
@@ -1447,13 +1457,15 @@ if(simpleDaily){
   dailyUI=mountDailyUI(daily,{storageWarning:()=>({message:flightLog.warning||personalStorage?.root?.archiveWarning||'',detail:flightLog.saveError}),onNavigate:navigateDaily,onToday:()=>navigateDaily(daily.latest().date)});
   if((daily.data.hybridMigration!==HYBRID_POLICY_VERSION||flightLog.data.hybridMigration!==HYBRID_POLICY_VERSION)){
    lock(true);$('status').textContent='Updating saved routes…';
-   // Paint a certified tee before loading any additional rows needed for migration.
-   const preview=daily.latest();state=(await api('new',{...preview.settings,challenge:{id:preview.id,version:STROKE_PLAY,par:5,attempt:1,unlimited:true}})).state;
-   for(const label of document.querySelectorAll('[data-current-word]'))label.textContent=state.current.toUpperCase();
-   for(const label of document.querySelectorAll('[data-target-word]'))label.textContent=state.target.toUpperCase();
-   map();dailyUI.render();await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
-   const archive=(await import('./daily-manifest.mjs?v=dec22-twenty-v1')).dailyManifest;
-   await migrateHybridPlay(daily,flightLog,api,archive.holes.map(certifiedDefinition).filter(Boolean),{certifyCustom:async h=>{const c=await api('hybrid-legacy-eligibility',h.settings);return c.allowed?{...h,settings:{...hybridSettings(h.settings),dogleg_finish_rule:c.rule,hybrid_certificate:c}}:null;}});
+   await migrateHybridPlay(daily,flightLog,api,async()=>{
+    // Paint a certified tee before loading the archive for existing saves.
+    const preview=daily.latest();state=(await api('new',{...preview.settings,challenge:{id:preview.id,version:STROKE_PLAY,par:5,attempt:1,unlimited:true}})).state;
+    for(const label of document.querySelectorAll('[data-current-word]'))label.textContent=state.current.toUpperCase();
+    for(const label of document.querySelectorAll('[data-target-word]'))label.textContent=state.target.toUpperCase();
+    map();dailyUI.render();await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+    const archive=(await import('./daily-manifest.mjs?v=dec22-twenty-v1')).dailyManifest;
+    return archive.holes.map(certifiedDefinition).filter(Boolean);
+   },{certifyCustom:async h=>{const c=await api('hybrid-legacy-eligibility',h.settings);return c.allowed?{...h,settings:{...hybridSettings(h.settings),dogleg_finish_rule:c.rule,hybrid_certificate:c}}:null;}});
    state=null;lock(false);$('status').textContent='';
   }
   if(adminMode&&customSelectionEnabled)bunkerPrototype=mountBunkerPrototype({examples:bunkerExamples(dailyManifest),onExample:async example=>{const definitions=bunkerExamples(dailyManifest).map(e=>daily.addCustom(e.settings));await navigateDaily(definitions[example.number-1].date);if(daily.selected()?.id!==definitions[example.number-1].id)throw Error('The example hole could not open.');},parent:$('personal-testing'),isBusy:()=>busy,getCurrent:()=>daily.selected(),getSource:()=>{const selected=daily.selected();return daily.available().find(h=>h.id===selected?.settings.bunker_experiment?.source_id)??selected;},onTest:async(source,settings)=>{

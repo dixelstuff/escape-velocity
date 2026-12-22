@@ -1,27 +1,43 @@
 import {hasCurrentCleverness,currentBestCleverness} from './current-cleverness.mjs?v=wg20-recognition-combined-v16';
 import {isRetiredHole} from './hole-retirement.mjs?v=wg19-combined-v13';
-import {golfResult} from './daily-game.mjs?v=dec22-twenty-v1';
+import {golfResult} from './daily-game.mjs?v=wg20-admin-review-v1';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const dateLabel=day=>day?.startsWith('custom-')?'Your hole':new Intl.DateTimeFormat('en',{day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(day+'T00:00:00Z'));
 export function holeNumber(game,hole){const i=game.available().findIndex(h=>h.id===hole?.id);return i<0?'#—':'#'+(i+1);}
-export function resultGroup(h){const s=h.bestStrokes?.strokes;return s<=3?'Eagle':s===4?'Birdie':s===5?'Par':s===6?'Bogey':'Double bogey+';}
+const RECENT_FINISH_LIMIT=9;
 export function completedHoles(game){const active=game.manifest?.selectionPolicy?new Set(game.available().map(h=>h.id)):null;return (game.visibleRecords?.()??Object.values(game.data.holes)).filter(h=>hasCurrentCleverness(h)&&!isRetiredHole(h)&&(!active||active.has(h.id))).map(h=>({...h,bestCleverness:currentBestCleverness(h)})).sort((a,b)=>String(b.completedAt??b.bestStrokes.completedAt??b.updatedAt).localeCompare(String(a.completedAt??a.bestStrokes.completedAt??a.updatedAt)));}
-export function topHoles(game,by='ingenuity'){return completedHoles(game).sort((a,b)=>by==='strokes'?a.bestStrokes.strokes-b.bestStrokes.strokes||(b.bestCleverness?.unrounded??-1)-(a.bestCleverness?.unrounded??-1):(b.bestCleverness?.unrounded??-1)-(a.bestCleverness?.unrounded??-1)||a.bestStrokes.strokes-b.bestStrokes.strokes).slice(0,3);}
 export function mountDailyUI(game,{onNavigate,onToday,storageWarning=()=>({})}){
- const root=document.getElementById('personal-scorecard'),statsRoot=document.getElementById('personal-stats');let filter=null,ranking='ingenuity',pickerOptions=null;
- root.addEventListener('click',e=>{const b=e.target.closest('[data-daily-date]');if(b)onNavigate(b.dataset.dailyDate);const rank=e.target.closest('[data-best-order]');if(rank){ranking=rank.dataset.bestOrder;render();}});
- statsRoot.addEventListener('click',e=>{const b=e.target.closest('[data-result-filter]');if(b){filter=b.dataset.resultFilter==='all'||filter===b.dataset.resultFilter?null:b.dataset.resultFilter;render();root.scrollIntoView?.({block:"start",behavior:globalThis.matchMedia?.("(prefers-reduced-motion:reduce)")?.matches?"instant":"smooth"});}});
+ const root=document.getElementById('personal-scorecard'),statsRoot=document.getElementById('personal-stats');
+ const finishTitle=document.getElementById('personal-finishes-title');
+ const finishScope=document.getElementById('personal-finishes-scope');
+ const finishList=document.getElementById('personal-finishes-list');
+ let showAll=false,pickerOptions=null;
+ const pending=new Set(game.manifest?.reviewHoleIds);
+ root.addEventListener('click',event=>{
+  const hole=event.target.closest('[data-daily-date]');
+  if(hole)onNavigate(hole.dataset.dailyDate);
+ });
+ finishScope.onclick=()=>{showAll=!showAll;render();};
  document.getElementById('header-today').onclick=onToday;
  const picker=document.getElementById('personal-hole-picker');if(picker)picker.onchange=()=>onNavigate(picker.value);
  // Number against one snapshot: calling holeNumber for every option filters the archive N times.
  // Compare option markup so shot/save refreshes keep the existing select nodes.
- function render(){const available=game.available(),numbers=new Map(available.map((h,i)=>[h.id,'#'+(i+1)])),number=h=>numbers.get(h?.id)??'#—';const def=game.selected(),completed=completedHoles(game),recent=completed.filter(h=>!filter||resultGroup(h)===filter).slice(0,9),stats=game.stats();if(!def)return;
+ function render(){const available=game.available(),numbers=new Map(available.map((h,i)=>[h.id,'#'+(i+1)])),number=h=>numbers.get(h?.id)??'#—';const def=game.selected(),completed=completedHoles(game),stats=game.stats({parPlus:true,includeAverageStrokes:true});if(!def)return;
   document.getElementById('hole-number').textContent=number(def);document.getElementById('hole-title').title='Hole '+number(def);document.getElementById('hole-title').setAttribute('aria-level','1');document.getElementById('hole-par').textContent='';
   const index=available.findIndex(h=>h.id===def.id);document.getElementById('header-prev-hole').disabled=index<=0;document.getElementById('header-next-hole').disabled=index>=available.length-1;document.getElementById('header-today').hidden=def.id===game.latest()?.id;
-  const picker=document.getElementById('personal-hole-picker');if(picker){const options=available.map(h=>`<option value="${esc(h.date)}">${number(h)} · ${esc(h.settings.start.toUpperCase())} → ${esc(h.settings.waypoint.word.toUpperCase())} → ${esc(h.settings.target.toUpperCase())}</option>`).join('');if(options!==pickerOptions){picker.innerHTML=options;pickerOptions=options;}picker.value=def.date;}
-  root.innerHTML=`<div class="personal-card-heading"><h2>${filter?esc(filter)+' finishes':'Recent finishes'}</h2><span>Your latest completed holes</span></div>${recent.length?`<table><thead><tr><th>Hole</th><th>Tee → flag</th><th>Strokes</th><th>Cleverness</th></tr></thead><tbody>${recent.map(h=>`<tr class="${h.id===def.id?'current-hole':''}"><th><button type="button" data-daily-date="${esc(h.date)}">${esc(number(h))}</button></th><td><button type="button" data-daily-date="${esc(h.date)}">${esc(h.tee.toUpperCase())} <span>→</span> ${esc(h.flag.toUpperCase())}</button></td><td><strong>${h.bestStrokes.strokes}</strong><small>${esc(golfResult(h.bestStrokes.strokes))}</small></td><td>${h.bestCleverness?`<strong>${h.bestCleverness.score}<small class="out-of">/100</small></strong>`:'—'}</td></tr>`).join('')}</tbody></table>`:'<p class="personal-empty">'+(filter?'No '+esc(filter.toLowerCase())+' finishes yet.':'Your completed holes will appear here.')+'</p>'}
-  ${completed.length?`<section class="personal-highlights"><div class="personal-card-heading"><h2>Your best three</h2><div class="personal-switch" aria-label="Rank best holes by">${[['ingenuity','Cleverness'],['strokes','Strokes']].map(([key,label])=>`<button type="button" data-best-order="${key}" aria-pressed="${ranking===key}">${label}</button>`).join('')}</div></div><div class="personal-best-grid">${topHoles(game,ranking).map((h,i)=>`<article><span class="best-rank">${i+1}</span><button type="button" class="best-hole-name" data-daily-date="${esc(h.date)}">${esc(h.tee.toUpperCase())} → ${esc(h.flag.toUpperCase())}</button><p><strong>${h.bestStrokes.strokes}</strong> strokes <span>·</span> <strong>${h.bestCleverness?.score??'—'}</strong> cleverness</p></article>`).join('')}</div></section>`:''}`;
-  statsRoot.innerHTML=`<div class="personal-card-heading"><h2>Your game</h2><button type="button" class="personal-filter-reset" data-result-filter="all" aria-pressed="${filter===null}">All holes</button><span>${stats.completed} ${stats.completed===1?'hole':'holes'} completed</span></div><div class="personal-distribution">${Object.entries(stats.counts).map(([name,count])=>`<button type="button" data-result-filter="${esc(name)}" aria-pressed="${filter===name}"><span>${esc(name)}</span><i aria-hidden="true" style="--share:${stats.completed?100*count/stats.completed:0}%"></i><strong>${count}</strong><small class="result-cleverness" aria-label="Average Cleverness">${stats.clevernessByResult?.[name]??'—'}<span>Cleverness</span></small></button>`).join('')}</div><p class="personal-stat-hint">Tap a result to filter. Tap it again or choose All holes to clear.</p>${stats.averageBestCleverness===null?'':`<p class="personal-average">Overall Cleverness <strong>${stats.averageBestCleverness}/100</strong></p>`}`;
+  if(picker){
+   const option=h=>`<option value="${esc(h.date)}">${number(h)} · ${esc(h.settings.start.toUpperCase())} → ${esc(h.settings.waypoint.word.toUpperCase())} → ${esc(h.settings.target.toUpperCase())}</option>`;
+   const group=(label,holes)=>holes.length?`<optgroup label="${label}">${holes.map(option).join('')}</optgroup>`:'';
+   const options=pending.size?group('Awaiting review',available.filter(h=>pending.has(h.id)))+group('Approved holes',available.filter(h=>!pending.has(h.id))):available.map(option).join('');
+   if(options!==pickerOptions){picker.innerHTML=options;pickerOptions=options;}picker.value=def.date;
+  }
+  finishScope.hidden=completed.length<=RECENT_FINISH_LIMIT;
+  if(finishScope.hidden)showAll=false;
+  finishTitle.textContent=showAll?'All completed holes':'Recent finishes';
+  finishScope.textContent=showAll?'Recent finishes':'All completed holes';
+  const finishes=showAll?completed:completed.slice(0,RECENT_FINISH_LIMIT);
+  finishList.innerHTML=finishes.length?`<table><thead><tr><th>Hole</th><th>Tee → flag</th><th>Strokes</th><th>Cleverness</th></tr></thead><tbody>${finishes.map(h=>`<tr class="${h.id===def.id?'current-hole':''}"><th><button type="button" data-daily-date="${esc(h.date)}">${esc(number(h))}</button></th><td><button type="button" data-daily-date="${esc(h.date)}">${esc(h.tee.toUpperCase())} <span>→</span> ${esc(h.flag.toUpperCase())}</button></td><td><strong>${h.bestStrokes.strokes}</strong><small>${esc(golfResult(h.bestStrokes.strokes))}</small></td><td>${h.bestCleverness?`<strong>${h.bestCleverness.score}<small class="out-of">/100</small></strong>`:'—'}</td></tr>`).join('')}</tbody></table>`:'<p class="personal-empty">Your completed holes will appear here.</p>';
+  statsRoot.innerHTML=`<div class="personal-card-heading"><h2>Your game</h2><span>${stats.completed} ${stats.completed===1?'hole':'holes'} completed</span></div><dl class="personal-averages"><div><dt>Average strokes</dt><dd>${stats.averageStrokes?.toFixed(1)??'—'}</dd></div><div><dt>Average Cleverness</dt><dd>${stats.averageBestCleverness===null?'—':`${stats.averageBestCleverness}<small class="out-of">/100</small>`}</dd></div></dl><dl class="personal-distribution">${Object.entries(stats.counts).map(([name,count])=>`<div><dt>${esc(name)}</dt><dd><i aria-hidden="true" style="--share:${stats.completed?100*count/stats.completed:0}%"></i><strong>${count}</strong><small class="result-cleverness">${stats.clevernessByResult?.[name]??'—'}<span>Cleverness</span></small></dd></div>`).join('')}</dl>`;
   const extra=storageWarning();document.getElementById('personal-storage-warning').textContent=game.warning||extra.message||'';document.getElementById('personal-storage-warning').title=game.saveError||extra.detail||'';
  }return {render};
 }

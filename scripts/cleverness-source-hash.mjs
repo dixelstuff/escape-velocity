@@ -1,11 +1,42 @@
 import {createHash} from 'node:crypto';
 
+// These scorer imports were given a common cache key when gameplay and
+// assessment stopped loading duplicate copies. Only restore these exact
+// published dependency URLs for the source hash. File paths and logic still
+// participate in the frozen scorer binding.
+const startupImportVersions=new Map([
+  ['../../../finishing-role.mjs','wg19-combined-v13'],
+  ['../../engine.mjs','wg19-combined-v13'],
+  ['../../finishing-role.mjs','wg19-combined-v13'],
+  ['../../unified-pairs.mjs','wg19-combined-v13'],
+  ['../cleverness-live-score.mjs','wg19-combined-v13'],
+  ['../dogleg-continuation.mjs','wg19-combined-v13'],
+  ['../engine.mjs','wg19-combined-v13'],
+  ['../unified-pairs.mjs','wg19-combined-v13'],
+  ['../vector-cleverness/index.mjs','wg19-combined-v13'],
+  ['./candidate.mjs','wg19-combined-v13'],
+  ['./common-pivot.mjs','wg19-common-pivot-v15'],
+  ['./dogleg-continuation.mjs','wg19-combined-v13'],
+  ['./dogleg-strategy-bonus.mjs','wg19-combined-v13'],
+  ['./incoming-dogleg-credit.mjs','wg19-combined-v13'],
+  ['./linguistic-plans.mjs','wg19-combined-v13'],
+  ['./recognition/scoring.mjs','wg20-recognition-combined-v16'],
+  ['./removable-ceiling.mjs','wg20-recognition-combined-v16'],
+  ['./scorer/vector-cleverness/index.mjs','wg19-combined-v13'],
+]);
+
 // The mechanics release refreshes module URLs so replay and gameplay use the
 // same engine. Keep the frozen scorer identity bound to its executable source.
 export function clevernessSourceHash(bytes) {
   const source = bytes.toString('utf8').replace(/(\.mjs\?v=)cc12-/g, '$1').replace(
     /(from ['"]\.{1,2}\/[\w./-]+\.mjs\?v=)(?:authored-breadth-v1|outgoing-contact-v1)(?=['"])/g,
     '$1watched28-nr02-v11',
+  ).replace(
+    /(from ['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=wg20-faster-startup-v1(?=['"])/g,
+    (specifier,prefix,path)=>{
+      const version=startupImportVersions.get(path);
+      return version?`${prefix}${path}?v=${version}`:specifier;
+    },
   );
   return createHash('sha256').update(source).digest('hex');
 }

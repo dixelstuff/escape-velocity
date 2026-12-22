@@ -1,6 +1,6 @@
 /** Actual-occurrence linguistic evidence, using already loaded native resources. */
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
-import {unifiedPair} from '../unified-pairs.mjs?v=wg19-combined-v13';
+import {unifiedPair} from '../unified-pairs.mjs?v=wg20-faster-startup-v1';
 import {watchedOccurrences} from './generic-word-policy.mjs?v=wg19-combined-v13';
 const key=(a,b)=>[a,b].map(spellingIdentity).sort().join('|'),clip=x=>Math.max(0,Math.min(1,x));
 export async function linguisticPlans(state,native,{expressions,index,contextFor,pairVersion}){

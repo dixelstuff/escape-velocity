@@ -1,4 +1,4 @@
-import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=wg19-combined-v13';
+import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=wg20-faster-startup-v1';
 import {bunkerExperimentId} from './semantic-bunker.mjs?v=wg19-combined-v13';
 import {mergeDailyRecords} from './play-record-merge.mjs?v=wg20-recognition-combined-v16';
 import {isRetiredHole} from './hole-retirement.mjs?v=wg19-combined-v13';
@@ -10,9 +10,15 @@ export const DAILY_KEY='word-golf.personal-daily.v1';
 export const dayUTC=(date=new Date())=>date.toISOString().slice(0,10);
 export const addDay=(day,n)=>new Date(Date.parse(day+'T00:00:00Z')+n*86400000).toISOString().slice(0,10);
 export function golfResult(strokes){const diff=strokes-5;return diff<=-3?'Albatross':diff===-2?'Eagle':diff===-1?'Birdie':diff===0?'Par':diff===1?'Bogey':diff===2?'Double bogey':`${diff} over par`;}
+export function strokeResultGroup(strokes,parPlus=false){
+ if(strokes<=3)return 'Eagle';
+ if(strokes===4)return 'Birdie';
+ if(parPlus)return 'Par+';
+ return strokes===5?'Par':strokes===6?'Bogey':'Double bogey+';
+}
 export class DailyGame{
  constructor(storage,manifest,{today=()=>dayUTC(),now=()=>new Date().toISOString()}={}){
-  this.storage=storage;this.manifest=manifest;this.today=today;this.now=now;this.warning='';this.data={version:1,selected:null,holes:{}};
+  this.storage=storage;this.manifest=manifest;this.hiddenStatsIds=new Set(manifest.hideFromStats);this.today=today;this.now=now;this.warning='';this.data={version:1,selected:null,holes:{}};
   try{const raw=storage?.getItem(DAILY_KEY);this.savedRaw=raw;if(raw){const saved=JSON.parse(raw);if(saved.version!==1||!saved.holes||typeof saved.holes!=='object'||Array.isArray(saved.holes))throw Error('Invalid daily history');this.data=saved;}}
   catch(error){this.saveError=error.name+': '+error.message;this.warning='Saved daily progress could not be read. Export your play data before closing this page.';this.unreadable=true;}
   this.migrateDisplayScores();
@@ -35,7 +41,7 @@ export class DailyGame{
  }
  published(){return this.manifest.holes.filter(h=>h.date<=this.today()&&!isRetiredHole(h)&&(!hasActiveHoleSelection(this.manifest)||isActiveHole(h)));}
  available(){const active=hasActiveHoleSelection(this.manifest);return this.manifest.holes.concat(active||this.manifest.includeCustom===false?[]:this.data.customHoles??[]).filter(h=>!isRetiredHole(h)&&(!active||isActiveHole(h)));}
- visibleRecords(){const ids=this.manifest.scopeToManifest?new Set(this.available().map(h=>h.id)):null;return Object.values(this.data.holes).filter(h=>!h.id.startsWith('custom-bunker-')&&!isRetiredHole(h)&&(!ids||ids.has(h.id)));}
+ visibleRecords(){const ids=this.manifest.scopeToManifest?new Set(this.available().map(h=>h.id)):null;return Object.values(this.data.holes).filter(h=>!h.id.startsWith('custom-bunker-')&&!isRetiredHole(h)&&!this.hiddenStatsIds.has(h.id)&&(!ids||ids.has(h.id)));}
  definition(day){return this.available().find(h=>h.date===day);}
  addCustom(settings){if(hasActiveHoleSelection(this.manifest))throw Error('Custom holes are no longer available.');if(this.manifest.hybridPolicy&&settings.waypoint&&!settings.semantic_bunker&&!settings.bunker_experiment&&!validHybridCertificate(settings.hybrid_certificate,settings))throw Error('This hole needs a passing hybrid finishing check.');if(isRetiredHole(settings))throw Error('This hole has been retired. Choose a different combination.');const key=settings.bunker_experiment?bunkerExperimentId(settings):'custom-'+[settings.start,settings.waypoint.word,settings.target].map(encodeURIComponent).join('~');this.data.customHoles??=[];let def=this.data.customHoles.find(h=>h.id===key);if(!def){def={id:key,date:key,custom:true,settings:{...settings,par:5,continuous_play:true,golden_paths:[]}};this.data.customHoles.push(def);this.save();}return def;}
  latest(){return this.manifest.entryHoleId?this.available().find(h=>h.id===this.manifest.entryHoleId):this.published().at(-1);}
@@ -103,14 +109,20 @@ export class DailyGame{
  }
  current(){return this.data.holes[this.selected()?.id];}
  recent(){return this.visibleRecords().sort((a,b)=>String(b.lastPlayedAt).localeCompare(String(a.lastPlayedAt))||b.date.localeCompare(a.date)).slice(0,9);}
- stats(){
-  const completed=this.visibleRecords().filter(hasCurrentCleverness),counts={Eagle:0,Birdie:0,Par:0,Bogey:0,'Double bogey+':0};
-  const group=h=>{const s=h.bestStrokes.strokes;return s<=3?'Eagle':s===4?'Birdie':s===5?'Par':s===6?'Bogey':'Double bogey+';};
+ stats({parPlus=false,includeAverageStrokes=false}={}){
+  const completed=this.visibleRecords().filter(hasCurrentCleverness);
+  const counts=parPlus?{Eagle:0,Birdie:0,'Par+':0}:{Eagle:0,Birdie:0,Par:0,Bogey:0,'Double bogey+':0};
+  const group=h=>strokeResultGroup(h.bestStrokes.strokes,parPlus);
   for(const h of completed)counts[group(h)]++;
   const clever=completed.map(currentBestCleverness).filter(Boolean);
   // Result averages use the route that earned that stroke result, not a longer route's score.
   const routeScore=h=>Number.isFinite(h.bestStrokes.cleverness)?h.bestStrokes.cleverness:h.bestCleverness?.journeyId===h.bestStrokes.journeyId?h.bestCleverness?.unrounded??h.bestCleverness?.score:null;
   const clevernessByResult=Object.fromEntries(Object.keys(counts).map(name=>{const scores=completed.filter(h=>group(h)===name).map(routeScore).filter(Number.isFinite);return [name,scores.length?Math.round(scores.reduce((sum,n)=>sum+n,0)/scores.length):null];}));
-  return {completed:completed.length,counts,clevernessByResult,averageBestCleverness:clever.length?Math.round(clever.reduce((n,b)=>n+b.score,0)/clever.length):null};
+  const summary={completed:completed.length,counts,clevernessByResult,averageBestCleverness:clever.length?Math.round(clever.reduce((n,b)=>n+b.score,0)/clever.length):null};
+  if(includeAverageStrokes){
+   const strokes=completed.map(h=>h.bestStrokes.strokes).filter(Number.isFinite);
+   summary.averageStrokes=strokes.length?strokes.reduce((sum,n)=>sum+n,0)/strokes.length:null;
+  }
+  return summary;
  }
 }

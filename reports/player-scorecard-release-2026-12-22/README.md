@@ -1,0 +1,9 @@
+# Word Golf release candidate
+
+This candidate is based on Pages release 26fa9cba7137a3f8c69e6fa2d6c4c0a5eaa56252. It paints the correct scenery before the full game starts, keeps desktop course proportions, and adds recent and full finish history, overall averages, and the compact Example Route comparison. Strokes decide the example comparison, with Cleverness at the same stroke count breaking ties.
+
+The public selector contains the 812 previously approved holes and the ten promotions in [the latest curation](../dec22-twenty/curation.json), in its approved order. Each has a verified example. The ten added examples come from 15 recorded finishes replayed on the current engine and scored with the official v16 release. Fourteen owner selections are kept in the example build inputs. The admin picker shows those 822 holes plus the 36 current playtests, keeps the active playtest as its fresh entry, and enables ratings. The public and admin views still share saved play.
+
+The Pages test suite passed all 207 test files. Arrival, entry, and combined Cleverness asset gates passed. The saved score identity is `combined-swow-monotone-target-norm-v16` with release hash `6bd94b7aaf6b17aaa120259f042750ace3b528fd353c2b44c930ee77d6c82913`. The cache key refresh preserves the exact published scorer binding. The complete certification covers 32,713,824 word checks across the 858 selectable holes, with saved thresholds preserved and zero direct finishes. Both breadth comparisons reproduced the published results.
+
+A disposable Chrome profile verified the Pages path, early scenery with the game script held, a live word submission and finish, the matched example and its disclosure, and a rating that survived reload. iPhone emulation matched the desktop course proportions and painted the expected admin playtest during startup.

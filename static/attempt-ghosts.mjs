@@ -1,6 +1,6 @@
 import {wordLieKey} from './word-lies.mjs?v=wg19-combined-v13';
-import {waypointPosition} from './waypoint-map.mjs?v=wg19-combined-v13';
-import {projectPoint} from './map.mjs?v=wg19-combined-v13';
+import {waypointPosition} from './waypoint-map.mjs?v=wg20-desktop-course-v1';
+import {projectPoint} from './map.mjs?v=wg20-desktop-course-v1';
 import {usefulForwardMiss} from './play-feedback.mjs?v=wg19-combined-v13';
 /** Compare only retries in this challenge, including a completed attempt replayed within the same challenge. */
 export function previousAttempts(journeys,state,activeId){
