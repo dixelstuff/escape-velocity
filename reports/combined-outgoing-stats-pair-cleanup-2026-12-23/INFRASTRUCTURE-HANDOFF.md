@@ -25,4 +25,4 @@ node scripts/build-combined-dec23-evidence.mjs
 node scripts/verify-combined-dec23-release.mjs
 ```
 
-The first three and base/historical breadth jobs have already passed against main's frozen combined cache; current breadth is running when this handoff is committed. Logs/results are in the main combined clone. The coordinator owns all static/cache/example changes and final receipt assembly. No publication was requested or performed by this worker.
+All certification, entry and three breadth jobs passed against main's frozen combined cache. Current17 breadth lost284hits/1777arrivals; historical15 lost290/1783. Each enumerated32,713,824 words. The scope-only check also passed against the combined cached runtime. The scope builder uses Git tree/blob identities to avoid8000 subprocesses, then hashes every runtime byte. The gate pins the original213 regression command list by a fixed digest and does not need historical Git objects in a shallow CI checkout. Logs/results are in the main combined clone. The coordinator owns all static/cache/example changes and final receipt assembly. No publication was requested or performed by this worker.
