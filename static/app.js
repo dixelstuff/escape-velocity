@@ -35,16 +35,17 @@ import {holeAttemptLog,remainingHoleAttempts} from './hole-attempt-log.mjs?v=wg1
 import {wordLieKey,currentLieKey} from './word-lies.mjs?v=wg19-combined-v13';
 import {collectSavedHoles} from './saved-holes.mjs?v=wg19-combined-v13';
 import {STROKE_PLAY,attemptLimit as baseAttemptLimit,maximumStrokes,isStrokePlay,exhausted,retryLieThrough,returnsToOriginalLie} from './stroke-play.mjs?v=wg19-combined-v13';
-import {waypointAnchors,waypointPosition,waypointZone,waypointLabelObstacle,waypointChipGuide} from './waypoint-map.mjs?v=wg22-player-pairs-v17';
+import {waypointAnchors,waypointPosition,waypointZone,waypointChipGuide} from './waypoint-map.mjs?v=wg22-player-pairs-v17';
 import {CourseRounds,bestAttempt,postedAttempt,attemptResult,roundTotal,scoreText,resultText} from './course-round.mjs?v=wg22-player-pairs-v17';
 import {typingCourseWidth,typingCourseFit,stableTypingViewport,shouldReturnHoleHeader,keyboardLayoutVisible,keyboardRestingHeight} from './typing-layout.mjs?v=wg19-combined-v13';
 import {courseContinuation} from './course-art.mjs?v=wg19-combined-v13';
+import {courseRouteLabelNodes,addCourseTargetLabels,packCourseLabels,courseLabelMarkup,takeOpeningLabelLayout,courseMapBounds} from './course-labels.mjs?v=wg23-refresh-labels-v1';
 import {COURSE_HEIGHT,courseDimensions,courseScene,courseBall} from './course-scene.mjs?v=wg22-player-pairs-v17';
 import { greenContains } from './course-appearance.mjs?v=wg19-combined-v13';
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=wg19-combined-v13';
 import { hubWarningText } from './hub-warning.mjs?v=wg19-combined-v13';
 import { createBrowserClient } from './engine.mjs?v=wg22-player-pairs-v17';
-import { projectX, projectPoint, chipArcBands, visibleAttempts, layoutLabels } from './map.mjs?v=wg20-desktop-course-v1';
+import { projectX, projectPoint, chipArcBands, visibleAttempts } from './map.mjs?v=wg23-refresh-labels-v1';
 import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=wg19-combined-v13';
 import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=wg22-player-pairs-v17';
 import {mountExampleRouteCard,shortestRouteResult} from './example-route-card.mjs?v=wg22-player-pairs-v17';
@@ -584,27 +585,21 @@ function map(preview=null,aimState=state){
  for(const h of [...visibleAttempts(state).filter(h=>h.success||usefulForwardMiss(h,state)),...(state.automatic_shots??[])]){const origin=state.history.findLast(e=>e.success&&e.word===h.origin&&e.attempt<h.attempt),a=position(h.origin,origin),b=position(h.word,h);svg+=`<path data-shot-path="${h.attempt}" d="${h.golden_holed?shotTrail('golden',a,{x:d.right,y:d.holeY},{tee:h.origin===state.start,landingFraction:goldenLanding(a,{x:d.right,y:d.holeY},d).fraction}):h.automatic&&automaticFinishMotion(a,d)==='putt'?`M ${a.x},${a.y} L ${b.x},${b.y}`:path(a,b)}" fill="none" stroke="${h.success?'#7d9f73':'#b7bfb1'}" stroke-width="1.4" ${h.success?'':'stroke-dasharray="3 5"'} opacity=".6"/>`;}
  const wordKey=(word,eventOrStage=0)=>wordLieKey(word,eventOrStage,state);
  const currentKey=currentLieKey(state),targetKey=wordKey(state.target,state.stage??0),teeKey=wordKey(state.start),finalKey=wordKey(state.final_target??state.target,state.waypoint?1:0),waypointKey=wordKey(state.waypoint?.word);
- const nodes=new Map([[teeKey,{key:teeKey,word:state.start,pos:state.waypoint?waypointAnchors(d).tee:position(state.start),...(state.challenge?{resumeThrough:0}:{})}]]);
- for(const h of visibleAttempts(state).filter(h=>h.success||usefulForwardMiss(h,state))){const key=wordKey(h.word,h);if(key===targetKey)continue;const old=nodes.get(key);if(!old)nodes.set(key,{key,word:h.word,pos:position(h.word,h),failed:!h.success,...(h.success&&!h.won?{resumeThrough:h.attempt}:{})});else if(h.success)Object.assign(old,{pos:position(h.word,h),failed:false,...(!h.won?{resumeThrough:h.attempt}:{})});}
+ const nodes=courseRouteLabelNodes(state,d,position);
  if(reference)for(const h of reference.history.filter(h=>h.success&&!h.automatic)){
   const key=wordKey(h.word,h);if(nodes.has(key)||key===targetKey)continue;
   const source=reference,pos=source.waypoint?waypointPosition(source,h.word,d,h):projectPoint(h.destination,source.baseline,source.threshold,d,.88*[-62,54,-104,97,-28,15][(h.attempt-1)%6]);
   nodes.set(key,{key,word:h.word,pos,...(!h.won?{resumeThrough:h.attempt}:{}),retryFuture:true});
  }
- if(!state.waypoint||state.stage!==0||waypointDisplay.showTarget)nodes.set(targetKey,{key:targetKey,word:state.target,pos:position(state.target,state.waypoint&&state.stage===1?{stage:1}:null),...(waypointDisplay.reference?{waypointReference:true}:{})});
- if(state.waypoint){nodes.set(finalKey,{key:finalKey,word:state.final_target,pos:position(state.final_target,{stage:1})});if(!nodes.has(waypointKey)&&((state.stage===0&&!previousEntry)||state.won))nodes.set(waypointKey,{key:waypointKey,word:state.waypoint.word,pos:waypointAnchors(d).bend,...(state.won?{waypointReference:true}:{})});}
+ addCourseTargetLabels(nodes,state,d,position,waypointDisplay,previousEntry);
  if(preview&&(preview.success||usefulForwardMiss(preview,state))){const key=wordKey(preview.word,preview),old=nodes.get(key);if(old)old.preview=true;else nodes.set(key,{key,word:preview.word,pos:position(preview.word,preview,aimState),preview:true});}
  for(const [key,node] of previousNodes){if(!nodes.has(key))nodes.set(key,node);else if(retry&&node.resumeThrough!==undefined)nodes.get(key).resumeThrough=node.resumeThrough;}
  const targetLie=waypointTargetLie(state,reference??retry?.state);if(targetLie&&nodes.has(waypointKey))nodes.get(waypointKey).resumeThrough=targetLie.attempt;
- if(state.won){const last=state.history.at(-1);if(last?.success&&stateSpelling(state,last.word)===stateSpelling(state,state.final_target??state.target)){const flag=nodes.get(finalKey);if(flag)flag.word=last.word;}}
  const planets=[...nodes.values()];
  for(const p of planets){if(p.waypointReference)continue;const active=p.key===currentKey;
  const ball=p.key===finalKey?`<g transform="translate(${p.pos.x},${p.pos.y}) scale(${scale})"><ellipse rx="10" ry="5" fill="#294d35"/><path d="M0 0 v-48" stroke="#f9fff2" stroke-width="3"/><path d="M2 -48 l25 9 -25 9Z" fill="#d66a4c"/></g>`:`<circle cx="${p.pos.x}" cy="${p.pos.y}" r="${(p.preview?9:6)*scale}" fill="${p.preview?'#fff7df':'#d5e3c5'}" stroke="${p.preview?'#a89965':active?'#25715a':'#63845a'}" stroke-width="2"/>`;
  svg+=`<g data-lie-dot="${esc(p.word)}" data-lie-key="${esc(p.key)}" ${active&&p.key===teeKey?'visibility="hidden"':''} ${p.previous?`class="previous-word-dot previous-attempt-element" data-previous-word="${esc(p.word)}"`:''} opacity="${p.retryFuture?.65:p.failed?.4:1}">${ball}</g>`;
  }
- // Measure the actual font before packing labels; semantic ball positions never move.
- for(const p of planets)svg+=`<text data-word-label="${esc(p.word)}" visibility="hidden" x="${p.pos.x}" y="${p.pos.y+35}" text-anchor="middle" class="planet-label">${esc(p.word.toUpperCase())}</text>`;
-
  const r=ballPosition(state.current);
  svg+=courseBall(r,scale,state.won&&state.current===state.target);
  $('map').innerHTML=`<rect class="course-scenery" x="${-d.width}" y="${-COURSE_HEIGHT*2}" width="${d.width*3}" height="${COURSE_HEIGHT*5}" fill="#c4d3a7"/><g id="course-world" transform="${worldTransform}">${svg}</g>`;
@@ -613,25 +608,18 @@ function map(preview=null,aimState=state){
   document.querySelector('.map-card').style.backgroundImage=`url("data:image/svg+xml,${encodeURIComponent(courseContinuation(d,d.style,{foreground:worldArt,lake,sidePadding:simpleDaily?d.width:0}))}")`;
   backdropLayout=d;
  }
- const textNodes=[...$('map').querySelectorAll('[data-word-label]')];
- const needsBallSpace=p=>p.key!==finalKey&&(p.key===currentKey||state.waypoint&&p.key===waypointKey||preview?.success&&p.key===wordKey(preview.word,preview));
- const obstacles=planets.filter(p=>!p.previous&&!p.waypointReference).map(p=>{if(needsBallSpace(p)||p.resumeThrough!==undefined){const b=p.key===currentKey?ballPosition(p.word,preview):{x:p.pos.x,y:p.pos.y-(p.key===teeKey?16*scale:0)};return {x:b.x-17,y:b.y-17,width:34,height:40};}const radius=p.key===targetKey?10:8;return {x:p.pos.x-radius,y:p.pos.y-radius,width:2*radius,height:2*radius};});
- obstacles.push(...lake.obstacles,{x:d.right-3,y:d.holeY-51,width:33,height:52},...[-teeOffset,teeOffset].map(offset=>({x:d.left-7,y:d.teeY+offset-7,width:14,height:16})));
- const measured=textNodes.map((node,i)=>{const p=planets[i],box=node.getBBox();return {word:p.key,optional:!!p.previous,failed:!!p.failed,...p.pos,avoid:waypointArt?waypointLabelObstacle(d,p.pos):undefined,...(state.waypoint&&(d.waypointTurn==='up'?p.pos.y<215:p.pos.y>215)?{preferAbove:d.waypointTurn==='down'}:{}),radius:(needsBallSpace(p)?16:p.key===finalKey?10:6)*scale,gap:needsBallSpace(p)?(p.key===teeKey?8:12):5,width:box.width,height:box.height,priority:p.previous?-1:p.key===teeKey?5:p.key===currentKey?4:p.key===targetKey?3:p.failed?0:1};});
- if(labelLayoutKey!==appearanceKey){labelLayoutKey=appearanceKey;labelLayout=new Map();}
- const layout=layoutLabels(measured,obstacles,d.width,COURSE_HEIGHT,labelLayout);
- labelLayout=layout.labels;
- for(const node of textNodes)node.remove();
- let labels='';
- for(const p of planets){const box=layout.labels.get(p.key);if(!box)continue;const endX=Math.max(box.x,Math.min(box.x+box.width,p.pos.x)),endY=Math.max(box.y,Math.min(box.y+box.height,p.pos.y));const length=Math.hypot(endX-p.pos.x,endY-p.pos.y)||1;const markerRadius=(p.key===currentKey?16:p.key===finalKey?10:6)*scale;const startX=p.pos.x+markerRadius*(endX-p.pos.x)/length,startY=p.pos.y+markerRadius*(endY-p.pos.y)/length;
- labels+=`<g class="word-label${!p.previous&&(state.won?(p.key===teeKey||p.key===finalKey||stateSpelling(state,p.word)===stateSpelling(state,state.waypoint?.word)&&state.history.some(h=>h.waypoint_reached&&h.word===p.word)):(p.key===currentKey||p.key===targetKey))?' active-word-label':''}${p.previous?' previous-word-label previous-attempt-element':''}${p.waypointReference?' waypoint-reference-label':''}" ${p.waypointReference?'data-waypoint-reference="true"':''} data-label-word="${esc(p.word)}" data-lie-key="${esc(p.key)}" ${state.waypoint&&state.stage===0&&p.key===waypointKey&&!p.previous?'data-dogleg-target="true"':''} ${p.key===currentKey?'data-focus-entry="true"':''} ${p.resumeThrough!==undefined?`data-resume-through="${p.resumeThrough}" role="button" tabindex="0" aria-label="Retry from ${esc(p.word.toUpperCase())}"`: p.key===currentKey?`role="button" tabindex="0" aria-label="${state.current===state.start?'Play your first word':'Play your next word'}"`:''} opacity="${p.retryFuture?.7:p.failed?.72:1}">${p.previous||p.waypointReference?'':`<path d="M${startX} ${startY} L${endX} ${endY}" stroke="#8ba17e" stroke-width="1"/>`}<g class="label-body"><g class="label-upright" transform="rotate(${state.waypoint?-(d.style.rotation??0):0} ${box.x+box.width/2} ${box.y+box.height/2})"><rect x="${box.x}" y="${box.y}" width="${box.width}" height="${box.height}" rx="5" fill="#f4f7ee" fill-opacity=".96"/><text x="${box.textX}" y="${box.textY}" dominant-baseline="central" text-anchor="middle" class="planet-label">${esc(p.word.toUpperCase())}</text></g></g></g>`;
+ if(labelLayoutKey!==appearanceKey){
+  labelLayoutKey=appearanceKey;
+  labelLayout=takeOpeningLabelLayout($('map'),state.challenge?.id,d.width)??new Map();
  }
+ const layout=packCourseLabels($('map'),planets,state,d,{lake,teeOffset,waypointArt,ballPosition:word=>ballPosition(word,preview),previous:labelLayout,
+  previewKey:preview?.success?wordKey(preview.word,preview):null});
+ labelLayout=layout.labels;
+ const labels=courseLabelMarkup(planets,layout.labels,state,d);
  $('map').querySelector('#course-world').insertAdjacentHTML('beforeend',labels);
  $('map').setAttribute('viewBox',`0 0 ${d.width} ${layout.height}`);
  $('map').style.minHeight='';$('map').dataset.teeWord=state.start;
- const routeBounds=[...$('map').querySelectorAll('[data-shot-path]')].map(node=>node.getBBox());
- const rotationPad=Math.abs(Math.sin((state.waypoint?d.style.rotation??0:0)*Math.PI/180))*d.width/2;
- const highest=Math.min(d.holeY-52*scale,d.teeY-teeOffset-6*scale,...[...layout.labels.values()].map(box=>box.y),...routeBounds.map(box=>box.y))-rotationPad,lowest=Math.max(d.teeY+teeOffset+6*scale,...[...layout.labels.values()].map(box=>box.y+box.height),...routeBounds.map(box=>box.y+box.height))+rotationPad;
+ const {highest,lowest}=courseMapBounds($('map'),d,layout.labels,teeOffset);
  const screenScale=$('map').clientWidth/d.width,lift=completedCourseLift(state.won,highest,screenScale),card=document.querySelector('.map-card');
  card.style.setProperty('--result-course-lift',`${lift}px`);
  card.style.setProperty('--completed-map-height',`${completedMapHeight($('map').clientHeight,lowest,screenScale,lift)}px`);

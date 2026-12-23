@@ -96,7 +96,7 @@ export function layoutLabels(labels, obstacles, width, minimumHeight=360, previo
   for(const label of ordered) {
     if(result.has(label.word)||label.optional&&retain(label))continue;
     const w=Math.min(width-16,label.width+10),h=label.height+6;
-    const candidates=[];
+    let box;
     const radius=label.radius??16,below=label.y+radius+(label.gap??5),above=label.y-radius-5-h;
     const peers=(label.priority??0)<5?labels.filter(other=>other!==label&&(!other.optional||label.optional)&&(other.priority??0)<5&&Math.abs(other.x-label.x)<(other.width+label.width)/2+12&&Math.abs(other.y-label.y)<Math.max(60,(other.height+label.height)/2+radius+(other.radius??16)+16)):[];
     const cluster=[label,...peers].sort((a,b)=>a.y-b.y||a.x-b.x||String(a.word).localeCompare(String(b.word)));
@@ -106,18 +106,28 @@ export function layoutLabels(labels, obstacles, width, minimumHeight=360, previo
     const rows=[preferredTop,preferAbove?below:above,label.y-h/2,
       ...blocked.flatMap(o=>[o.y-h-4,o.y+o.height+4])];
     for(let y=24;y+h<=minimumHeight-10;y+=h+7)rows.push(y);
-    for(const y of rows.filter(y=>y>=24&&y+h<=minimumHeight-10)) {
-      for(const desiredX of [label.x-w/2,label.x-radius-5-w,label.x+radius+5,
-        ...blocked.flatMap(o=>[o.x-w-4,o.x+o.width+4]),
-        ...[-28,28,-64,64,-112,112,-180,180].map(shift=>label.x-w/2+shift)]) {
-        const x=Math.max(8,Math.min(width-w-8,desiredX));
-        const dx=Math.max(x-label.x,0,label.x-x-w),dy=Math.max(y-label.y,0,label.y-y-h);
-        const sidePenalty=(preferAbove?y+h>label.y:y<label.y)?220:0;
-        candidates.push({x,y,width:w,height:h,cost:dx*dx+dy*dy+.12*(x+w/2-label.x)**2+sidePenalty});
+    // Repeated obstacle edges and clamping produce identical candidates.
+    // Keep their first occurrence so equal-cost ordering stays unchanged.
+    const columns=[...new Set([label.x-w/2,label.x-radius-5-w,label.x+radius+5,
+      ...blocked.flatMap(o=>[o.x-w-4,o.x+o.width+4]),
+      ...[-28,28,-64,64,-112,112,-180,180].map(shift=>label.x-w/2+shift)]
+      .map(x=>Math.max(8,Math.min(width-w-8,x))))];
+    for(const y of new Set(rows.filter(y=>y>=24&&y+h<=minimumHeight-10))) {
+      const dy=Math.max(y-label.y,0,label.y-y-h);
+      const sidePenalty=(preferAbove?y+h>label.y:y<label.y)?220:0;
+      // Every x adds non-negative cost; this row cannot improve the winner.
+      if(box&&dy*dy+sidePenalty>=box.cost)continue;
+      for(const x of columns) {
+        const dx=Math.max(x-label.x,0,label.x-x-w);
+        const cost=dx*dx+dy*dy+.12*(x+w/2-label.x)**2+sidePenalty;
+        // A running minimum selects the same first valid cheapest candidate
+        // as a stable sort, without sorting thousands of rejected positions.
+        if(!box||cost<box.cost){
+          const candidate={x,y,width:w,height:h,cost};
+          if(!blocked.some(other=>overlaps(candidate,other)))box=candidate;
+        }
       }
     }
-    candidates.sort((a,b)=>a.cost-b.cost);
-    let box=candidates.find(box=>!blocked.some(other=>overlaps(box,other)));
     if(!box&&label.optional)continue;
     if(!box){box={x:Math.max(8,Math.min(width-w-8,label.x-w/2)),y:height+8,width:w,height:h};height=box.y+h+12;}
     remember(label,box);

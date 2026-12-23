@@ -337,7 +337,8 @@ for(const narrow of [true,false]){
  const d=waypointLayout(mapLayout(narrow),currentBefore),ball=runInNewContext('('+ballSource+')',{state:currentBefore,dimensions:()=>d,position:(word,event)=>waypointPosition(currentBefore,word,d,event)});
  assert.deepEqual({...ball('bacteria',backward)},{...ball('bacteria')},'hidden backward shot leaves the current ball obstacle exactly where it was');
 }
-assert.match(appSource,/state\.waypoint&&p\.key===waypointKey/,'reserve future ball clearance at the waypoint label before it is played');
+const labelSource=readFileSync(new URL('../static/course-labels.mjs',import.meta.url),'utf8');
+assert.match(labelSource,/state\.waypoint&&node\.key===waypointKey/,'reserve future ball clearance at the waypoint label before it is played');
 console.log('Sponge regression passed: fixed destination membership, honest weak-hit ghosts, stable named dogleg, and no obstacle teleport on hidden backward shots.');
 
 // Same destination word: intended zone and coordinates are independent of shot number/contact.
@@ -349,7 +350,7 @@ for(const narrow of [true,false])for(const turn of ['up','down']){
  assert.deepEqual(waypointPosition(directPathology.state(),'pathology',d,legacy),a,'old events infer stage and membership from leg target/destination, never contact success');
 }
 assert.match(appSource,/labelSceneKey!==currentLabelScene\(\)/,'retry branches do not animate from unrelated old label positions');
-assert.match(appSource,/data-word-label=.*visibility="hidden"/,'measurement-only labels cannot flash on screen');
+assert.match(labelSource,/context\.measureText\(word\)/,'font measurement creates no visible SVG placeholders');
 const mapperVersion=appSource.match(/waypoint-map\.mjs\?v=([A-Za-z0-9_.-]+)/)?.[1];assert(mapperVersion,'Current lies use a versioned mapper');assert(readFileSync(new URL('../static/attempt-ghosts.mjs',import.meta.url),'utf8').includes('waypoint-map.mjs?v='+mapperVersion),'Faded misses use the same versioned mapper as current lies');
 console.log('Stable lies passed: identical weak/successful intended waypoint positions, legacy event inference, hidden measurements, retry-scene motion guard and unified ghost cache version.');
 

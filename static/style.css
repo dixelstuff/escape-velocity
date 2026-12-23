@@ -47,7 +47,8 @@
 .lower{grid-template-columns:1fr;}
 @media(max-width:650px){.journey-picker{grid-template-columns:1fr;gap:24px;}.journey-picker h2{font-size:23px;}.custom-words{grid-template-columns:1fr;gap:10px;}#custom-form>button{width:100%;}}
 
-.planet-label{font-size:12px;fill:#344e37;}
+/* Map labels must not reflow when the decorative web fonts arrive. */
+.planet-label{font-family:Arial,sans-serif;font-size:12px;fill:#344e37;}
 .arrival-label{font-weight:700;letter-spacing:1px;fill:#355d32;}
 @media(max-width:650px){.planet-label{font-size:18px;}}
 
