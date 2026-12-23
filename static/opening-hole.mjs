@@ -2,7 +2,7 @@ import {publicCollection,adminCollection,openPublicPlayArchive} from './public-c
 import {PersonalPlayStorage} from './personal-play-storage.mjs?v=wg19-combined-v13';
 import {courseDimensions,courseScene,courseBall,COURSE_HEIGHT} from './course-scene.mjs?v=wg22-player-pairs-v17';
 import {waypointZone,waypointPosition} from './waypoint-map.mjs?v=wg22-player-pairs-v17';
-import {courseRouteLabelNodes,addCourseTargetLabels,packCourseLabels,courseLabelMarkup,courseLabelKeys,rememberOpeningLabelLayout,courseMapBounds} from './course-labels.mjs?v=wg23-refresh-labels-v1';
+import {courseRouteLabelNodes,addCourseTargetLabels,packCourseLabels,courseLabelMarkup,courseLabelKeys,rememberOpeningLabelLayout,courseMapBounds} from './course-labels.mjs?v=wg24-original-label-font-v1';
 import {waypointRetryDisplay,previousAttempts,previousWordLabels,showPreviousLabels} from './attempt-ghosts.mjs?v=wg22-player-pairs-v17';
 import {visibleAttempts} from './map.mjs?v=wg23-refresh-labels-v1';
 import {usefulForwardMiss} from './play-feedback.mjs?v=wg19-combined-v13';
@@ -43,7 +43,10 @@ function openingState(settings,id,record,journeys){
 async function showOpeningHole(){
  const params=new URLSearchParams(location.search);
  const collection=params.get('admin')==='1'?adminCollection:publicCollection;
+ // Embedded face: decoding can run beside archive opening, with no extra request.
+ const labelsReady=document.fonts?.load('600 12px "Word Golf Labels"','ABCDEFGHIJKLMNOPQRSTUVWXYZ');
  const stored=await savedSelection(),saved=stored?.daily;
+ await labelsReady;
  const holes=collection.holes.filter(hole=>!isRetiredHole(hole));
  const today=new Date().toISOString().slice(0,10);
  const selected=saved?.lastOpenedDay===today?holes.find(hole=>hole.date===saved.selected):null;
@@ -136,4 +139,4 @@ if(document.getElementById('map')?.dataset.openingScene&&!document.hidden){
   requestAnimationFrame(()=>requestAnimationFrame(()=>{clearTimeout(fallback);resolve();}));
  });
 }
-await import('./app.js?v=wg23-refresh-labels-v1');
+await import('./app.js?v=wg24-original-label-font-v1');

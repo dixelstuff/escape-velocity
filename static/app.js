@@ -39,7 +39,7 @@ import {waypointAnchors,waypointPosition,waypointZone,waypointChipGuide} from '.
 import {CourseRounds,bestAttempt,postedAttempt,attemptResult,roundTotal,scoreText,resultText} from './course-round.mjs?v=wg22-player-pairs-v17';
 import {typingCourseWidth,typingCourseFit,stableTypingViewport,shouldReturnHoleHeader,keyboardLayoutVisible,keyboardRestingHeight} from './typing-layout.mjs?v=wg19-combined-v13';
 import {courseContinuation} from './course-art.mjs?v=wg19-combined-v13';
-import {courseRouteLabelNodes,addCourseTargetLabels,packCourseLabels,courseLabelMarkup,takeOpeningLabelLayout,courseMapBounds} from './course-labels.mjs?v=wg23-refresh-labels-v1';
+import {courseRouteLabelNodes,addCourseTargetLabels,packCourseLabels,courseLabelMarkup,takeOpeningLabelLayout,courseMapBounds} from './course-labels.mjs?v=wg24-original-label-font-v1';
 import {COURSE_HEIGHT,courseDimensions,courseScene,courseBall} from './course-scene.mjs?v=wg22-player-pairs-v17';
 import { greenContains } from './course-appearance.mjs?v=wg19-combined-v13';
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=wg19-combined-v13';

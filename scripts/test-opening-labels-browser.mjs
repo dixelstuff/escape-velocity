@@ -34,7 +34,8 @@ async function inspect(page){
   const svg=document.querySelector('#map'),frame=svg.getBoundingClientRect();
   return {viewBox:svg.getAttribute('viewBox'),labels:[...svg.querySelectorAll('.word-label')].map(g=>{
    const rect=g.querySelector('rect'),text=g.querySelector('text'),box=text.getBoundingClientRect();
-   return {word:text.textContent,fill:getComputedStyle(rect).fill,textFill:getComputedStyle(text).fill,
+   const type=getComputedStyle(text);
+   return {word:text.textContent,fontFamily:type.fontFamily,fontWeight:type.fontWeight,fontSize:type.fontSize,fill:getComputedStyle(rect).fill,textFill:type.fill,
     geometry:['x','y','width','height'].map(k=>Number(rect.getAttribute(k))),
     screen:[box.x-frame.x,box.y-frame.y,box.width,box.height]};
   })};
@@ -42,7 +43,7 @@ async function inspect(page){
 }
 function sameScene(a,b,name){
  assert.equal(b.viewBox,a.viewBox,name+' camera');
- assert.deepEqual(b.labels.map(l=>[l.word,l.fill,l.textFill,l.geometry]),a.labels.map(l=>[l.word,l.fill,l.textFill,l.geometry]),name+' label colours and geometry');
+ assert.deepEqual(b.labels.map(l=>[l.word,l.fontFamily,l.fontWeight,l.fontSize,l.fill,l.textFill,l.geometry]),a.labels.map(l=>[l.word,l.fontFamily,l.fontWeight,l.fontSize,l.fill,l.textFill,l.geometry]),name+' label colours and geometry');
  for(let i=0;i<a.labels.length;i++)for(let j=0;j<4;j++)assert(Math.abs(a.labels[i].screen[j]-b.labels[i].screen[j])<.08,name+' label screen movement');
 }
 try{
@@ -63,6 +64,26 @@ try{
   await page.goto(base,{waitUntil:'commit'});
   await page.waitForSelector('#map[data-opening-scene]');
   const opening=await inspect(page);
+  for(const label of opening.labels){
+   assert.match(label.fontFamily,/Word Golf Labels/,'original DM Sans face used from the first frame');
+   assert.equal(label.fontWeight,'600','original label weight');
+   assert.equal(label.fontSize,mobile?'18px':'12px','original label size');
+  }
+  if(!saved&&process.env.WORD_GOLF_REFERENCE_FONT){
+   const matches=await page.evaluate(async data=>{
+    const original=new FontFace('Original Label Reference',`url(data:font/woff2;base64,${data})`,{weight:'600'});
+    document.fonts.add(original);await original.load();
+    const text=document.querySelector('.word-label text'),style=getComputedStyle(text);
+    const render=font=>{
+     const canvas=document.createElement('canvas');canvas.width=1000;canvas.height=80;
+     const ctx=canvas.getContext('2d');ctx.font=font;ctx.fillText('CHARACTER COURT FRAME IDEA SHARE',2,35);
+     return [...ctx.getImageData(0,0,1000,80).data];
+    };
+    const actual=render(style.font),expected=render(`600 ${style.fontSize} "Original Label Reference"`);
+    return actual.every((value,i)=>value===expected[i]);
+   },fs.readFileSync(process.env.WORD_GOLF_REFERENCE_FONT).toString('base64'));
+   assert(matches,'visible label lettering exactly matches the original DM Sans 600 font');
+  }
   // Optional deterministic delayed-font probe. This font is test-only, never added to the app.
   if(!saved&&process.env.WORD_GOLF_TEST_FONT){
    await page.evaluate(async data=>{const face=new FontFace('DM Sans',`url(data:font/ttf;base64,${data})`,{weight:'600'});document.fonts.add(face);await face.load();},fs.readFileSync(process.env.WORD_GOLF_TEST_FONT).toString('base64'));

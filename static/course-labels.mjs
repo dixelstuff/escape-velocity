@@ -14,7 +14,7 @@ function measureCourseWords(svg,words){
   let context;try{context=doc.createElement('canvas').getContext('2d');}catch{}
   saved={context,boxes:new Map()};labelMetrics.set(doc,saved);
  }
- const font=`600 ${size}px Arial`,context=saved.context;
+ const font=`600 ${size}px "Word Golf Labels", "DM Sans", sans-serif`,context=saved.context;
  if(context)context.font=font;
  return words.map(word=>{
   const key=font+':'+word;
@@ -105,9 +105,9 @@ export function packCourseLabels(svg,planets,state,d,{lake,teeOffset,waypointArt
  const {currentKey,finalKey,teeKey,waypointKey,targetKey}=courseLabelKeys(state);
  const needsBallSpace=node=>node.key!==finalKey&&(
   node.key===currentKey||state.waypoint&&node.key===waypointKey||node.key===previewKey);
- // Installed-font canvas metrics avoid forcing layout of the entire SVG
+ // Embedded original-font canvas metrics avoid forcing layout of the entire SVG
  // before the opening scene can be painted. Keep these values aligned with
- // .planet-label: 600 Arial, 12px desktop / 18px mobile, .6px tracking.
+ // .planet-label: 600 DM Sans (Word Golf Labels), 12px desktop / 18px mobile, .6px tracking.
  const boxes=measureCourseWords(svg,planets.map(node=>node.word.toUpperCase()));
  const measurements=planets.map((node,i)=>{
   const box=boxes[i];
