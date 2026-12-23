@@ -1,3 +1,4 @@
+import {pairMembershipExcluded} from '../../pair-membership-exclusions.mjs';
 import {spellingIdentity} from '../../spelling-equivalence.mjs?v=wg19-combined-v13';
 import {unifiedPair} from '../../unified-pairs.mjs?v=wg22-player-pairs-v17';
 
@@ -9,12 +10,15 @@ export function recognitionScoring({base,index,pairVersion,catalogue,approvedGra
   for(const share of [predictedShare,variantShare]){
     if(!Number.isFinite(share)||share<0||share>1)throw Error('Invalid recognition experiment share');
   }
-  const expressions={...base},overrides=new Map();
+  const allowed=key=>!pairMembershipExcluded(...key.split('|'),pairVersion);
+  const expressions=Object.fromEntries(Object.entries(base).filter(([key])=>allowed(key))),overrides=new Map();
   const set=(key,grade,weight,evidence)=>{
+    if(!allowed(key))return;
     expressions[key]={grade,weight};
     overrides.set(key,{pair:key,grade,weight,...evidence});
   };
   for(const [key,grade] of Object.entries(approvedGrades)){
+    if(!allowed(key))continue;
     const row=catalogue.lookup(...key.split('|'));
     if(!row||row.grade!==grade||row.editorialFlag)continue;
     if(base[key]?.grade===grade&&base[key].weight>0)continue;

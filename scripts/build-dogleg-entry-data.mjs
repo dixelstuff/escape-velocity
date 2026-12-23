@@ -3,6 +3,13 @@ import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'no
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
 import {UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from '../static/unified-pairs.mjs';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
+if(UNIFIED_PAIR_VERSION==='unified-pairs-v10'){
+ const removal=JSON.parse(fs.readFileSync('reports/pair-cleanup-runtime-2026-12-23/approved-removals.json')),excluded=new Set(removal.keys);
+ const old=(await import('../static/dogleg-entry-data-v8.mjs')).default,data=(await import('../static/dogleg-entry-data.mjs')).default;
+ const payload={...old,version:'setup-earned-entry-data-v9',source:UNIFIED_PAIR_ID,pairs:old.pairs.filter(([key])=>!excluded.has(key)),bindings:{...old.bindings,cleanup_manifest_sha256:removal.manifest_sha256}};delete payload.id;
+ const id=crypto.createHash('sha256').update(JSON.stringify(payload)).digest('hex');
+ assert.deepEqual(data,{...payload,id});console.log('Exact 146 cleanup entry subtraction checked; historical v8 retained.');process.exit(0);
+}
 if(UNIFIED_PAIR_VERSION==='unified-pairs-v9'){
  const intake=JSON.parse(fs.readFileSync('reports/approved-external-pairs-release-2026-12-21/gameplay-intake.json'));
  const old=(await import('../static/dogleg-entry-data-v7.mjs')).default;

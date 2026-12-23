@@ -18,7 +18,7 @@ import {withWordModel} from './word-model.mjs?v=wg19-combined-v13';
 import {localScalingModel} from './local-scaling.mjs?v=wg19-combined-v13';
 import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=smooth-outgoing-v1';
 import {successSettings,parUnreachable,challengeFailure} from './success-mode.mjs?v=wg19-combined-v13';
-import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,ACTIVE_OUTGOING_CONTACT_VERSION,SMOOTH_OUTGOING_CONTACT_VERSION,contactWithoutOutgoingCut,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=smooth-outgoing-v1';
+import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,ACTIVE_OUTGOING_CONTACT_VERSION,SMOOTH_OUTGOING_CONTACT_VERSION,isSmoothOutgoingContactVersion,contactWithoutOutgoingCut,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=smooth-outgoing-v1';
 import {REACH_PROFILES} from './breadth-profiles-v1.mjs?v=wg19-combined-v13';
 /** GloVe cosine scoring, independent of the map and animations. */
 export class Embeddings {
@@ -153,7 +153,7 @@ export class Game {
     const arrival=activeArrivalRule(this.pair_arrival,through);
     const selective=Number.isFinite(cutoff)&&this.e.cosine(word,this.target)<=cutoff+1e-7&&!(arrival&&arrivalPair(word,this.target,arrival.version)>=4);
     let outgoing=terms.outgoing*(selective ? .75 : 1);
-    if(version===SMOOTH_OUTGOING_CONTACT_VERSION)outgoing*=outgoingSupportForShot(this,word);
+    if(isSmoothOutgoingContactVersion(version))outgoing*=outgoingSupportForShot(this,word);
     if(outgoing===terms.outgoing)return terms;
     return {...terms,outgoing,net:terms.net-terms.outgoing+outgoing};
   }

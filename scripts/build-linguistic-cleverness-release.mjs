@@ -6,7 +6,7 @@ import fs from 'node:fs';import path from 'node:path';import crypto from 'node:c
 const base='static/combined-cleverness/',file=base+'release.mjs',text=fs.readFileSync(file,'utf8'),release=JSON.parse(text.slice(text.indexOf('Object.freeze(')+14,text.lastIndexOf(');'))),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 const pairText=fs.readFileSync('static/unified-pair-data.mjs','utf8'),pairs=JSON.parse(pairText.slice(pairText.indexOf('export default ')+15).trim().replace(/;$/,''));
 assert.equal(pairs.id,release.pair_catalogue_id,'Pair data and release must be combined before binding scorer');
-const sourceFiles=['index.mjs','candidate.mjs','hooks.mjs','generic-word-policy.mjs','target-moment.mjs','bounded-head.mjs','linguistic-plans.mjs'];
+const sourceFiles=['catalogue.mjs','index.mjs','candidate.mjs','hooks.mjs','generic-word-policy.mjs','target-moment.mjs','bounded-head.mjs','linguistic-plans.mjs'];
 function visit(folder){for(const entry of fs.readdirSync(base+folder,{withFileTypes:true})){const name=path.posix.join(folder,entry.name);if(entry.isDirectory())visit(name);else if(name.endsWith('.mjs'))sourceFiles.push(name);}}
 if(release.route_reuse_policy){
  assert.deepEqual(release.route_reuse_policy,{cross_leg_repeat_points:4,named_dogleg_second_leg_points:4,cross_leg_repeat_taper:{start_score:75,end_score:95,max_points:10}});
@@ -17,11 +17,12 @@ if(release.common_pivot_policy){
  assert.deepEqual(release.common_pivot_policy,{score_floor:90,hub_start:.9,hub_full:.975,contrast_full:.15,share:.75});
  sourceFiles.push('common-pivot.mjs');
 }
+const cleanupRelease=release.score_version==='combined-swow-monotone-target-norm-v18';
 const externalPairRelease=release.score_version==='combined-swow-monotone-target-norm-v17';
-const recognitionRelease=externalPairRelease||release.score_version==='combined-swow-monotone-target-norm-v16';
+const recognitionRelease=cleanupRelease||externalPairRelease||release.score_version==='combined-swow-monotone-target-norm-v16';
 if(recognitionRelease){
  const priorPolicyFile='reports/cleverness-v16-combined-2026-12-20/policy.json';
- const policyFile=externalPairRelease?'reports/approved-external-pairs-release-2026-12-21/policy.json':priorPolicyFile;
+ const policyFile=cleanupRelease?'reports/pair-cleanup-runtime-2026-12-23/policy.json':externalPairRelease?'reports/approved-external-pairs-release-2026-12-21/policy.json':priorPolicyFile;
  const intake=JSON.parse(fs.readFileSync('reports/cleverness-v16-combined-2026-12-20/pair-intake.json'));
  const pinnedBytes=fs.readFileSync('reports/recognition-scoring-integration-2026-12-20/policy-50.json');
  assert.equal(sha(pinnedBytes),intake.pinned_pr02_sha256);
@@ -36,14 +37,22 @@ if(recognitionRelease){
  assert.equal(Object.keys(overlay).length,660);
  assert(Object.keys(overlay).every(key=>!Object.hasOwn(priors,key)));
  const previous={...priors,...overlay};
- if(externalPairRelease){
+ if(externalPairRelease||cleanupRelease){
   const external=JSON.parse(fs.readFileSync('reports/approved-external-pairs-release-2026-12-21/intake.json'));
   const priorBytes=fs.readFileSync(priorPolicyFile);
   assert.equal(sha(priorBytes),external.priorPolicySha256);
   assert.deepEqual(JSON.parse(priorBytes).recognitionExperiment.approvedGrades,previous);
   assert.equal(Object.keys(external.effectiveOverlay).length,236);
   assert(Object.keys(external.effectiveOverlay).every(key=>!Object.hasOwn(previous,key)));
-  assert.deepEqual(policy.recognitionExperiment.approvedGrades,{...previous,...external.effectiveOverlay});
+  const approved={...previous,...external.effectiveOverlay};
+  if(cleanupRelease){
+   const removal=JSON.parse(fs.readFileSync('reports/pair-cleanup-runtime-2026-12-23/approved-removals.json'));
+   assert.equal(removal.keys.length,146);
+   assert.equal(policy.pairExclusionPolicy.manifest_sha256,removal.manifest_sha256);
+   for(const key of removal.keys)delete approved[key];
+   release.pair_exclusion_policy={...policy.pairExclusionPolicy,reader_sha256:sha(fs.readFileSync('static/pair-membership-exclusions.mjs'))};
+  }
+  assert.deepEqual(policy.recognitionExperiment.approvedGrades,approved);
   assert.deepEqual(policy.recognitionExperiment.binding,external.asset);
  }else{
   assert.deepEqual(policy.recognitionExperiment.approvedGrades,previous);
@@ -64,7 +73,7 @@ if(recognitionRelease){
 visit('scorer');sourceFiles.sort();
 const singletonRelease=release.swow_singleton_presence!==undefined;
 if(singletonRelease)assert.equal(release.swow_singleton_presence,0.5,'Expected the reviewed SWOW singleton weight');
-Object.assign(release,{candidate_id:externalPairRelease?'combined-linguistic-v16-approved-external-pairs-v17':recognitionRelease?'combined-linguistic-predicted-recognition50-removable90-v16':release.common_pivot_policy?'combined-linguistic-common-pivot-route-reuse-v15':release.route_reuse_policy?'combined-linguistic-route-reuse-taper-v14':singletonRelease?'combined-linguistic-swow-singleton50-v1':'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
+Object.assign(release,{candidate_id:cleanupRelease?'combined-linguistic-approved146-pair-cleanup-v18':externalPairRelease?'combined-linguistic-v16-approved-external-pairs-v17':recognitionRelease?'combined-linguistic-predicted-recognition50-removable90-v16':release.common_pivot_policy?'combined-linguistic-common-pivot-route-reuse-v15':release.route_reuse_policy?'combined-linguistic-route-reuse-taper-v14':singletonRelease?'combined-linguistic-swow-singleton50-v1':'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
  linguistic_policy:{version:'watched-generic-target-soft6-v2',generic_max:.08,target_soft_max:6},
  linguistic_code:Object.fromEntries(sourceFiles.map(f=>[f,clevernessSourceHash(fs.readFileSync(base+f),f)]))});
 delete release.release_sha256;release.release_sha256=sha(JSON.stringify(release));

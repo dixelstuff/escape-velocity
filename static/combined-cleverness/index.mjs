@@ -25,12 +25,12 @@ export class CombinedClevernessAnalyser{
  async resources(){
   const RELEASE=this.release;
   if(!this.loading)this.loading=(async()=>{
-   const model=JSON.parse(new TextDecoder().decode(await checkedBytes(new URL(RELEASE.model.file,this.base),RELEASE.model.sha256,this.fetcher))),store=await new SharedEvidenceStore(new URL(RELEASE.catalogue.file,this.base),{fetcher:this.fetcher,manifestSha:RELEASE.catalogue.sha256}).init(this.e.words);
+   const model=JSON.parse(new TextDecoder().decode(await checkedBytes(new URL(RELEASE.model.file,this.base),RELEASE.model.sha256,this.fetcher))),store=await new SharedEvidenceStore(new URL(RELEASE.catalogue.file,this.base),{fetcher:this.fetcher,manifestSha:RELEASE.catalogue.sha256,pairVersion:RELEASE.pair_version}).init(this.e.words);
    const policy=RELEASE.recognition_experiment;
    if(!policy)return {model,store,expressions:await store.promotions()};
    if(!policy.binding)throw Error('Recognition experiment requires a bound catalogue');
    const [base,catalogue]=await Promise.all([
-    store.promotions(),loadRecognitionPredictions({fetcher:this.fetcher,binding:policy.binding}),
+    store.promotions(),loadRecognitionPredictions({fetcher:this.fetcher,binding:policy.binding,pairVersion:RELEASE.pair_version}),
    ]);
    const {expressions,overrides}=recognitionScoring({...policy,base,index:store.index,pairVersion:RELEASE.pair_version,catalogue});
    return {model,store,expressions,recognitionOverrides:overrides};

@@ -1,3 +1,4 @@
+import {pairMembershipExcluded} from '../pair-membership-exclusions.mjs';
 /** Shared, versioned evidence catalogue. Gameplay allowances remain frozen in their existing view. */
 import {AssociationStore as BaseStore} from './association-store.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
@@ -27,6 +28,9 @@ export class GameplayEvidence{
  recognizedContactPairFlags(a,b,words){return this.rolesFor(a,b,words)>>>5;}
 }
 export class SharedEvidenceStore extends BaseStore{
+ constructor(url,options={}){super(url,options);this.pairVersion=options.pairVersion??null;}
+ excluded(a,b){return pairMembershipExcluded(a,b,this.pairVersion);}
+ excludedNumeric(key){return this.excluded(this.words[Math.floor(key/this.manifest.vocabulary)],this.words[key%this.manifest.vocabulary]);}
  async inflate(asset){
   let bytes;if(typeof DecompressionStream==='function'){
    const compressed=await this.bytes(new URL(asset.gzip,this.url),asset.gzip_sha256);bytes=await new Response(new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();if(await hash(bytes)!==asset.sha256)throw Error('Shared evidence decoded hash mismatch');
@@ -43,7 +47,7 @@ export class SharedEvidenceStore extends BaseStore{
  async gameplay(){return this.gameplayTask??=(async()=>new GameplayEvidence(await this.inflate(this.manifest.gameplay_asset),this.manifest.contact_bindings))();}
  async promotions(){return this.promotionTask??=(async()=>{
   const bytes=await this.inflate(this.manifest.promotion_asset),v=new DataView(bytes);magic(v,'WPP1');const n=v.getUint32(4,true);if(bytes.byteLength!==8+13*n)throw Error('Invalid promotion view');const rows={};
-  for(let i=0;i<n;i++){const at=8+13*i,key=v.getUint32(at,true),a=this.words[Math.floor(key/this.manifest.vocabulary)],b=this.words[key%this.manifest.vocabulary];rows[[a,b].sort().join('|')]={grade:v.getUint8(at+4)||null,weight:v.getFloat64(at+5,true)};}return rows;
+  for(let i=0;i<n;i++){const at=8+13*i,key=v.getUint32(at,true),a=this.words[Math.floor(key/this.manifest.vocabulary)],b=this.words[key%this.manifest.vocabulary];if(!this.excluded(a,b))rows[[a,b].sort().join('|')]={grade:v.getUint8(at+4)||null,weight:v.getFloat64(at+5,true)};}return rows;
  })().catch(error=>{this.promotionTask=null;throw error;});}
  async pairEvidence(a,b){const x=this.id(a),y=this.id(b);if(x===undefined||y===undefined)return undefined;const key=Math.min(x,y)*this.manifest.vocabulary+Math.max(x,y);return (await this.chunk(Math.min(x,y)%this.manifest.shards)).pairs.get(key);}
  async chunk(id){
@@ -72,8 +76,8 @@ export class SharedEvidenceStore extends BaseStore{
    const locate=key=>find(key,n,i=>keys[i]);
    const direct={get:key=>{const i=locate(key);if(i<0||!(masks[i]&1))return undefined;const offset=so[i],view=offset<0?this.common:v,at=offset<0?12+8*(-offset-2):offset;return {r1:view.getUint8(at),r123:view.getUint8(at+1),secondary:view.getUint8(at+2),p1:view.getUint8(at+3)/view.getUint8(at+4),p123:view.getUint8(at+5)/view.getUint16(at+6,true)};}};
    const normAt=i=>{const mask=masks[i],at=ho[i];if(!(mask&26))return undefined;return {flags:Number(!!(mask&24))+2*Number(!!(mask&2)),known:at<0?0:v.getUint16(at,true),total:at<0?0:v.getUint16(at+2,true),wilson:at<0?0:v.getFloat64(at+4,true)};};
-   const norms={get:key=>{const i=locate(key);return i<0?undefined:normAt(i);}};
-   const pairs={get:key=>{const i=locate(key);if(i<0)return undefined;const mask=masks[i],p=po[i];return {swow:direct.get(key),recognition:(mask&2)?normAt(i):undefined,promotion:p<0?undefined:{grade:v.getUint8(p)||null,weight:v.getFloat64(p+1,true)},baseContactFlags:(mask&8)?base[i]:undefined,supplementContactFlags:(mask&16)?supplement[i]:undefined,arrivalPermission:undefined};}};
+   const norms={get:key=>{if(this.excludedNumeric(key))return undefined;const i=locate(key);return i<0?undefined:normAt(i);}};
+   const pairs={get:key=>{const i=locate(key);if(i<0)return undefined;if(this.excludedNumeric(key))return {swow:direct.get(key),recognition:undefined,promotion:undefined,baseContactFlags:undefined,supplementContactFlags:undefined,arrivalPermission:undefined};const mask=masks[i],p=po[i];return {swow:direct.get(key),recognition:(mask&2)?normAt(i):undefined,promotion:p<0?undefined:{grade:v.getUint8(p)||null,weight:v.getFloat64(p+1,true)},baseContactFlags:(mask&8)?base[i]:undefined,supplementContactFlags:(mask&16)?supplement[i]:undefined,arrivalPermission:undefined};}};
    this.metrics.parse_ms+=performance.now()-started;return {profiles,direct,norms,pairs};
   })();this.cache.set(id,task);while(this.cache.size>this.maxChunks)this.cache.delete(this.cache.keys().next().value);
   try{return await task;}catch(error){if(this.cache.get(id)===task)this.cache.delete(id);throw error;}

@@ -1,3 +1,5 @@
+import {pairMembershipExcluded} from '../../pair-membership-exclusions.mjs';
+import {UNIFIED_PAIR_VERSION} from '../../unified-pairs.mjs';
 import {checkedBytes} from '../geometry-store.mjs';
 import {spellingIdentity} from '../../spelling-equivalence.mjs';
 import {RECOGNITION_PREDICTIONS} from './binding.mjs?v=wg22-player-pairs-v17';
@@ -9,7 +11,7 @@ function pairKey(left, right) {
   return words[0] === words[1] ? null : words.sort().join('|');
 }
 
-function decode(bytes, binding) {
+function decode(bytes, binding, pairVersion) {
   const {version, scale, rows} = JSON.parse(new TextDecoder().decode(bytes));
   if (version !== binding.version || scale !== 1_000_000 || !Array.isArray(rows) || rows.length !== binding.rows) {
     throw new Error('Recognition prediction catalogue format mismatch');
@@ -54,36 +56,39 @@ function decode(bytes, binding) {
 
   return Object.freeze({
     version,
-    size: catalogue.size,
+    sourceSize: catalogue.size,
+    size: [...catalogue.keys()].filter(key=>!pairMembershipExcluded(...key.split('|'),pairVersion)).length,
+    *entries(){for(const [key,value]of catalogue)if(!pairMembershipExcluded(...key.split('|'),pairVersion))yield [key,value];},
     lookup(left, right) {
-      return catalogue.get(pairKey(left, right)) ?? null;
+      return pairMembershipExcluded(left,right,pairVersion)?null:catalogue.get(pairKey(left, right)) ?? null;
     },
   });
 }
 
-async function openCatalogue(fetcher, binding, base) {
+async function openCatalogue(fetcher, binding, base, pairVersion) {
   const url = name => new URL(name, base);
   if (typeof DecompressionStream !== 'function') {
     const bytes = await checkedBytes(url(binding.file), binding.sha256, fetcher);
-    return decode(bytes, binding);
+    return decode(bytes, binding, pairVersion);
   }
 
   const compressed = await checkedBytes(url(binding.gzip), binding.gzip_sha256, fetcher);
   const stream = new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'));
   const bytes = await new Response(stream).arrayBuffer();
   if (bytes.byteLength !== binding.bytes) throw new Error('Recognition prediction catalogue length mismatch');
-  return decode(bytes, binding);
+  return decode(bytes, binding, pairVersion);
 }
 
-let defaultCatalogue;
+const defaultCatalogues=new Map();
 
 /** Fetch the versioned sidecar on demand. Its values are before any scoring policy. */
-export function loadRecognitionPredictions({fetcher, binding, base} = {}) {
+export function loadRecognitionPredictions({fetcher, binding, base, pairVersion=UNIFIED_PAIR_VERSION} = {}) {
   if (fetcher || binding || base) {
-    return openCatalogue(fetcher ?? fetch, binding ?? RECOGNITION_PREDICTIONS, base ?? import.meta.url);
+    return openCatalogue(fetcher ?? fetch, binding ?? RECOGNITION_PREDICTIONS, base ?? import.meta.url,pairVersion);
   }
-  return defaultCatalogue ??= openCatalogue(fetch, RECOGNITION_PREDICTIONS, import.meta.url).catch(error => {
-    defaultCatalogue = undefined;
+  if(!defaultCatalogues.has(pairVersion))defaultCatalogues.set(pairVersion,openCatalogue(fetch, RECOGNITION_PREDICTIONS, import.meta.url,pairVersion).catch(error => {
+    defaultCatalogues.delete(pairVersion);
     throw error;
-  });
+  }));
+  return defaultCatalogues.get(pairVersion);
 }

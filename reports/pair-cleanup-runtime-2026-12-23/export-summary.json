@@ -1,0 +1,56 @@
+{
+  "before": {
+    "path": "/tmp/pair-cleanup-before.json",
+    "sha256": "f8ba2b9cc2996d620fd925b0d32aa5a09cd387ec08338001f2557f92d9c16a73",
+    "bytes": 33763118,
+    "release": {
+      "pair": "unified-pairs-v9",
+      "id": "caa23930a261a489cd8121ab1be8b36b548844c8a0ac49a19456938552fca94e",
+      "contact": "frequency-phrases-v15",
+      "arrival": "graded-recognised-arrival-v10",
+      "entry": "setup-earned-entry-v8",
+      "score": "combined-swow-monotone-target-norm-v17"
+    },
+    "coverage": {
+      "finite_keys": 51750,
+      "prediction_source_rows": 9798,
+      "source": "Union of all packed runtime membership/contact/breadth/entry keys, complete static prediction rows, expression rows and every non-SWOW evidence shard mask. Raw SWOW-only semantic evidence is deliberately not a recognised-pair permission."
+    },
+    "rows": 50946,
+    "surfaces": {
+      "contact_incoming": 51045,
+      "contact_outgoing": 51045,
+      "arrival": 8494,
+      "cleverness": 51748,
+      "generic_word_pair_exemptions": 50946,
+      "recognition_predictions": 9798
+    }
+  },
+  "after": {
+    "path": "/tmp/pair-cleanup-after.json",
+    "sha256": "19f4db1fac50d07f7d23151e0bf399bf80f1716575f6c71efc64e586ecfb91a9",
+    "bytes": 33682538,
+    "release": {
+      "pair": "unified-pairs-v10",
+      "id": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+      "contact": "frequency-phrases-v17",
+      "arrival": "graded-recognised-arrival-v11",
+      "entry": "setup-earned-entry-v9",
+      "score": "combined-swow-monotone-target-norm-v18"
+    },
+    "coverage": {
+      "finite_keys": 51750,
+      "prediction_source_rows": 9798,
+      "source": "Union of all packed runtime membership/contact/breadth/entry keys, complete static prediction rows, expression rows and every non-SWOW evidence shard mask. Raw SWOW-only semantic evidence is deliberately not a recognised-pair permission."
+    },
+    "rows": 50800,
+    "surfaces": {
+      "contact_incoming": 50899,
+      "contact_outgoing": 50899,
+      "arrival": 8475,
+      "cleverness": 51602,
+      "generic_word_pair_exemptions": 50800,
+      "recognition_predictions": 9775
+    }
+  }
+}

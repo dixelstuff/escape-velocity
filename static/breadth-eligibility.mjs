@@ -1,5 +1,6 @@
+import {pairMembershipExcluded} from './pair-membership-exclusions.mjs';
 import {ARRIVAL_ALLOWANCE} from './arrival-pairs.mjs?v=wg22-player-pairs-v17';
-import {bindContactModel} from './contact-adjustments.mjs?v=smooth-outgoing-v1';
+import {bindContactModel,activeContactVersion,contactPairVersion} from './contact-adjustments.mjs?v=smooth-outgoing-v1';
 import {doglegEntryEligible} from './dogleg-entry.mjs?v=smooth-outgoing-v1';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
 import {unifiedPair} from './unified-pairs.mjs?v=wg22-player-pairs-v17';
@@ -28,7 +29,9 @@ export function newBreadthEligibility(after) {
   return {version: BREADTH_ELIGIBILITY_VERSION, data: PROFILE_ID, after};
 }
 
-function recognisedPair(a, b, index) {
+export function breadthRecognisedPair(a, b, index, game) {
+  const version=contactPairVersion(activeContactVersion(game?.contact_adjustment,game?.history?.length??0));
+  if(pairMembershipExcluded(a,b,version))return false;
   const pair = unifiedPair(a, b, index, PAIR_VERSION);
   return pair?.basic || pair?.high;
 }
@@ -49,7 +52,7 @@ function reachPressure(weight, median, enteredLink, increment) {
 
 function clearDoglegMargin(game, word, destination, {weight, profile, index}) {
   const {e, target, threshold} = game;
-  if (recognisedPair(word, target, index)) return true;
+  if (breadthRecognisedPair(word, target, index, game)) return true;
   const enteredLink = e.cosine(word, target);
   const pressure = reachPressure(weight, profile?.dogleg, enteredLink, 0.005);
   // Direct geometric arrivals take half the pressure.
@@ -71,7 +74,7 @@ export function applyBreadthEligibility(game, word, shot) {
   const {e, current, target, threshold, stage} = game;
   const {weight, profile, index} = context;
 
-  if (weight > 0 && shot.forward && !recognisedPair(current, word, index)) {
+  if (weight > 0 && shot.forward && !breadthRecognisedPair(current, word, index, game)) {
     // The extra scrutiny fades out as the raw connection approaches the
     // requirement for a full-length shot at the ordinary maximum hub charge.
     const rawIncoming = e.cosine(current, word);
@@ -93,7 +96,7 @@ export function applyBreadthEligibility(game, word, shot) {
   }
 
   const checksFinish = stage === 1 && shot.won && !shot.inside && !shot.backward_finish_rescue;
-  if (!checksFinish || recognisedPair(word, target, index)) return shot;
+  if (!checksFinish || breadthRecognisedPair(word, target, index, game)) return shot;
   const enteredLink = e.cosine(word, target);
   const pressure = reachPressure(weight, profile?.flag, enteredLink, profile?.flagExtra);
   if (pressure === 0) return shot;
