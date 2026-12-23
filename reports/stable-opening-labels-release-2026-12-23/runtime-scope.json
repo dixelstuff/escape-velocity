@@ -1,0 +1,602 @@
+{
+  "base": "3211b41f6667810c8b97a12821100e39b32ef855",
+  "approvedUiCommit": "de8440f656868bdd79573e971538eaf8d6dce8a3",
+  "previousRuntimeScope": "reports/player-scorecard-approved-pairs-release-2026-12-22/runtime-scope.json",
+  "scopes": {
+    "scripts/approved-pair-cache-bindings.json": {
+      "before": "9795e4ca399e547627795d105ccbe85a23b981f786da97e8469321cb03ac070d",
+      "after": "9795e4ca399e547627795d105ccbe85a23b981f786da97e8469321cb03ac070d",
+      "scope": "Preserve previously certified release source"
+    },
+    "scripts/build-dogleg-entry-data.mjs": {
+      "before": "89541ac6555d8ea3f0a26815697120d7abcea6d6c38bb08038414a6a9e31d57f",
+      "after": "89541ac6555d8ea3f0a26815697120d7abcea6d6c38bb08038414a6a9e31d57f",
+      "scope": "Preserve previously certified release source"
+    },
+    "scripts/build-example-routes.mjs": {
+      "before": "09ca8d7750346b9bed5649f81268a82da5423a0266136aba62f9d18ae8f0b720",
+      "after": "09ca8d7750346b9bed5649f81268a82da5423a0266136aba62f9d18ae8f0b720",
+      "scope": "Preserve previously certified release source"
+    },
+    "scripts/build-linguistic-cleverness-release.mjs": {
+      "before": "4eb0750fd715d53f0dcc7db5aaff16f379ce75215ec231a034b8f6d5a09136a8",
+      "after": "4eb0750fd715d53f0dcc7db5aaff16f379ce75215ec231a034b8f6d5a09136a8",
+      "scope": "Preserve previously certified release source"
+    },
+    "scripts/certify-authored-breadth.mjs": {
+      "before": "e9dc287cde5050b6a90f9a17822613701145fbb7c09d5f30da8b717608f7c1db",
+      "after": "e9dc287cde5050b6a90f9a17822613701145fbb7c09d5f30da8b717608f7c1db",
+      "scope": "Preserve previously certified release source"
+    },
+    "scripts/check-cleverness-release-assets.mjs": {
+      "before": "642b4afe2b1a47de7a65f337b8a46997c8d560c791e1143a764b3bc07b0a2ea4",
+      "after": "642b4afe2b1a47de7a65f337b8a46997c8d560c791e1143a764b3bc07b0a2ea4",
+      "scope": "Preserve previously certified release source"
+    },
+    "scripts/cleverness-source-hash.mjs": {
+      "before": "a3fb644078c1809749aa7c6e4e109e1a2afada2eb9e6ed2cb63e3978b068fcb9",
+      "after": "a3fb644078c1809749aa7c6e4e109e1a2afada2eb9e6ed2cb63e3978b068fcb9",
+      "scope": "Preserve previously certified release source"
+    },
+    "scripts/example-route-picks.json": {
+      "before": "5fa5a6a12bb1cdb8d96a53ae6212abc98569fb65932fa7b3833d9b7573ef0dfa",
+      "after": "5fa5a6a12bb1cdb8d96a53ae6212abc98569fb65932fa7b3833d9b7573ef0dfa",
+      "scope": "Preserve previously certified release source"
+    },
+    "scripts/test-opening-labels-browser.mjs": {
+      "before": null,
+      "after": "0de5f0c36458f40390daf5429ab68a029550d72e242a6e48aa29728586b95a3c",
+      "scope": "Approved opening-label rendering and its regression checks"
+    },
+    "static/active-cleverness.mjs": {
+      "before": "f92be7d74d612de1726d69341bdd8147b3d44b659f6ee805f1fe66d01f1513e8",
+      "after": "f92be7d74d612de1726d69341bdd8147b3d44b659f6ee805f1fe66d01f1513e8",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/admin-hole-order.mjs": {
+      "before": "7413121b46ab42ea197844843ac3f7c3f21d5f3e61a5a1576871a3a1473ee821",
+      "after": "7413121b46ab42ea197844843ac3f7c3f21d5f3e61a5a1576871a3a1473ee821",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/app.js": {
+      "before": "5067dfec425efa81e460bf738ed0662c3e33e52f44baf1834637160c6430fb71",
+      "after": "30ffa12a0af80c4a32f1d2a166125d101009eb033bcf4e1183427ce0dfc6bd87",
+      "scope": "Approved stable opening-label renderer"
+    },
+    "static/arrival-pairs.mjs": {
+      "before": "9537a17c2798809bad56922bd47372d3de68e0d573db6286ee6782f960f0245d",
+      "after": "9537a17c2798809bad56922bd47372d3de68e0d573db6286ee6782f960f0245d",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/assessment-worker.mjs": {
+      "before": "c3e0b452a07427df40e8153587617b5144b2330e0b4fa4162edd4819aa0cc435",
+      "after": "c3e0b452a07427df40e8153587617b5144b2330e0b4fa4162edd4819aa0cc435",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/assessment.mjs": {
+      "before": "672538a7a04979b3756fe0dbd48d34132ace9d4968c0ddeda84ba3346b60c6db",
+      "after": "672538a7a04979b3756fe0dbd48d34132ace9d4968c0ddeda84ba3346b60c6db",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/association-core.mjs": {
+      "before": "3259d843cfe9ffe2a71fdf064806bfe3a01ecc49706f2ede367682f3a80cae47",
+      "after": "3259d843cfe9ffe2a71fdf064806bfe3a01ecc49706f2ede367682f3a80cae47",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/association-key.mjs": {
+      "before": "43630a907937042af8ddf4f81e0e6b980c6005c63aef771a41ab852bfccbeef9",
+      "after": "43630a907937042af8ddf4f81e0e6b980c6005c63aef771a41ab852bfccbeef9",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/association-panel.mjs": {
+      "before": "21854216d8d9543deace33f9f21b3874f4a54e0d830b0c82c23382bf629f42f1",
+      "after": "21854216d8d9543deace33f9f21b3874f4a54e0d830b0c82c23382bf629f42f1",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/association.mjs": {
+      "before": "c37b37ea64693763f2d45839ed1f8d8b9b526d58e50860fdd0d68802e9d28c83",
+      "after": "c37b37ea64693763f2d45839ed1f8d8b9b526d58e50860fdd0d68802e9d28c83",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/attempt-ghosts.mjs": {
+      "before": "ea5655d0480d5f942cfa8f0040e22fee1dbd8dea4cc9b9884d43710b278a917d",
+      "after": "ea5655d0480d5f942cfa8f0040e22fee1dbd8dea4cc9b9884d43710b278a917d",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/best-route-card.mjs": {
+      "before": "c7d05aada824f337632ec9f61ff658b94ea214db0bc9422313da44951f3b3ce2",
+      "after": "c7d05aada824f337632ec9f61ff658b94ea214db0bc9422313da44951f3b3ce2",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/best-route-selection.mjs": {
+      "before": "308b1bd3853395a55986ab0b4997977d85bf7e8c0e006cf2777df3c8148bc8ce",
+      "after": "308b1bd3853395a55986ab0b4997977d85bf7e8c0e006cf2777df3c8148bc8ce",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/breadth-eligibility.mjs": {
+      "before": "217f6665020304d108681d48561fa97c4619224a14ca2392ccc2798b40faef7c",
+      "after": "217f6665020304d108681d48561fa97c4619224a14ca2392ccc2798b40faef7c",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-key.mjs": {
+      "before": "949b1c5720dab3f9069daf6ee07ae0fd3ed00efdcc29c47d1669f191a21d1d90",
+      "after": "949b1c5720dab3f9069daf6ee07ae0fd3ed00efdcc29c47d1669f191a21d1d90",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-live-score.mjs": {
+      "before": "8f26ef1dfe1297ef7e550986d4ffc2d4a42f40bdb52f62596507209fefcafaea",
+      "after": "8f26ef1dfe1297ef7e550986d4ffc2d4a42f40bdb52f62596507209fefcafaea",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-panel.mjs": {
+      "before": "bb7e63b86f21b99dfd3522cc0fef3d72504716701ea0a97aa678713caf770f10",
+      "after": "bb7e63b86f21b99dfd3522cc0fef3d72504716701ea0a97aa678713caf770f10",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-playtest-panel.mjs": {
+      "before": "598286824ec5484d84d0092764fb72ee1590bd2fd1f407257fc8451d3a7172a3",
+      "after": "598286824ec5484d84d0092764fb72ee1590bd2fd1f407257fc8451d3a7172a3",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-storage-upgrade.mjs": {
+      "before": "020385c0a0c7c7c3df8b70900dd6d62a9639c696650d6dcf33eced1211b49494",
+      "after": "020385c0a0c7c7c3df8b70900dd6d62a9639c696650d6dcf33eced1211b49494",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-v4-key.mjs": {
+      "before": "8393b5576207d1e6e4d3d7d6b9e15c80a5bacf6193fd8683d14df287e64f0721",
+      "after": "8393b5576207d1e6e4d3d7d6b9e15c80a5bacf6193fd8683d14df287e64f0721",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-v4-panel.mjs": {
+      "before": "e17fe45e1c31dde589894689fb42f295dd5f4d9657460c28dc4cdce3112d5845",
+      "after": "e17fe45e1c31dde589894689fb42f295dd5f4d9657460c28dc4cdce3112d5845",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-v4.mjs": {
+      "before": "0b6bd9424018fc8f8f28c38419d8d6128e36660ea3cfb9780dad6e2a1eb43e0a",
+      "after": "0b6bd9424018fc8f8f28c38419d8d6128e36660ea3cfb9780dad6e2a1eb43e0a",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-v5-key.mjs": {
+      "before": "bfcb1ca8356ad3003a7a2cea3d00843107e9f8d71a1ef14acbbbbc013bd9e9b0",
+      "after": "bfcb1ca8356ad3003a7a2cea3d00843107e9f8d71a1ef14acbbbbc013bd9e9b0",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-v5-panel.mjs": {
+      "before": "3330500b361f9f93605a8e167506eb55015bcf2821c7e3234cb7850b9fcc4412",
+      "after": "3330500b361f9f93605a8e167506eb55015bcf2821c7e3234cb7850b9fcc4412",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness-v5.mjs": {
+      "before": "ac65199341e9bc62fdf830548ca830fa60d03ff1e2094b827e952abe84db5405",
+      "after": "ac65199341e9bc62fdf830548ca830fa60d03ff1e2094b827e952abe84db5405",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/cleverness.mjs": {
+      "before": "9c2e349ebbd2883926f754ad352b67d2a9d57b20e9c3754e31639949d7dd1a71",
+      "after": "9c2e349ebbd2883926f754ad352b67d2a9d57b20e9c3754e31639949d7dd1a71",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/candidate.mjs": {
+      "before": "5dccbb97ec12542c4a4d960382fae9f6758e71035b239b4fc23c551977022557",
+      "after": "5dccbb97ec12542c4a4d960382fae9f6758e71035b239b4fc23c551977022557",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/common-pivot.mjs": {
+      "before": "772ceb6d54f118d81e749ef4a573f0fa2ee783afaeea362aa58a2813fca192aa",
+      "after": "772ceb6d54f118d81e749ef4a573f0fa2ee783afaeea362aa58a2813fca192aa",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/index.mjs": {
+      "before": "6cf1b87ef908df07e78d8f723e51683e90314dd9ca98698ef07f797d8c317801",
+      "after": "6cf1b87ef908df07e78d8f723e51683e90314dd9ca98698ef07f797d8c317801",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/linguistic-plans.mjs": {
+      "before": "e266d69f028fac571ae891cabc6f6c0bc877e2a3966e5efc3215b78eef1c5555",
+      "after": "e266d69f028fac571ae891cabc6f6c0bc877e2a3966e5efc3215b78eef1c5555",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/recognition/binding.mjs": {
+      "before": "e75e62130e68a4a3be2092f5b98f893616df5f772acfba9168992f02c2b05fe3",
+      "after": "e75e62130e68a4a3be2092f5b98f893616df5f772acfba9168992f02c2b05fe3",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/recognition/catalogue.mjs": {
+      "before": "6a97db1d973a253aa93c4ff90a1595ef4515aed66445182ee699bf82626747ca",
+      "after": "6a97db1d973a253aa93c4ff90a1595ef4515aed66445182ee699bf82626747ca",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/recognition/predictions-v1-e3831bb50a89852f.json": {
+      "before": "e3831bb50a89852fd80baf40fc83e20884baf6085b4ba3ee99c274f2cf3740c1",
+      "after": "e3831bb50a89852fd80baf40fc83e20884baf6085b4ba3ee99c274f2cf3740c1",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/recognition/predictions-v1-e3831bb50a89852f.json.gz": {
+      "before": "4dd2261007733095c7ec1fa15bc790ff804e57cb14c4a5d59af97cadd7172124",
+      "after": "4dd2261007733095c7ec1fa15bc790ff804e57cb14c4a5d59af97cadd7172124",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/recognition/scoring.mjs": {
+      "before": "2003563582cf61a57a35183faa6523803b7fafbfe8e70a61ca256d1c897ae763",
+      "after": "2003563582cf61a57a35183faa6523803b7fafbfe8e70a61ca256d1c897ae763",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/release-v16.mjs": {
+      "before": "dbd8bb10fb506593ec8159232308728a897df68b2a2aafbe69aa36016d73ecbc",
+      "after": "dbd8bb10fb506593ec8159232308728a897df68b2a2aafbe69aa36016d73ecbc",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/release.mjs": {
+      "before": "974c6293c41a787e6a6951a61c0475b146a44a647e71bb12518594a01a7a90fb",
+      "after": "974c6293c41a787e6a6951a61c0475b146a44a647e71bb12518594a01a7a90fb",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/removable-ceiling.mjs": {
+      "before": "1cf4cf9b2222379a0efbbca6e450c43ba3b1eb2ad5a0ca90396cb964501720e2",
+      "after": "1cf4cf9b2222379a0efbbca6e450c43ba3b1eb2ad5a0ca90396cb964501720e2",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/scorer/cleverness-live-score.mjs": {
+      "before": "c2452279d2d0022a5de6cc507329810d4038b60feb73c4428d53247a7cf4a636",
+      "after": "c2452279d2d0022a5de6cc507329810d4038b60feb73c4428d53247a7cf4a636",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/scorer/dogleg-continuation.mjs": {
+      "before": "0ea9cdaedf0684b174b163cc66bfda3513a6b4a4d502231e1374abd2bda6ba52",
+      "after": "0ea9cdaedf0684b174b163cc66bfda3513a6b4a4d502231e1374abd2bda6ba52",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/scorer/dogleg-strategy-bonus.mjs": {
+      "before": "3fe5ac7bd52ddc1a7aa488b878718bb442350eb591ea36a58c089862ba86cd18",
+      "after": "3fe5ac7bd52ddc1a7aa488b878718bb442350eb591ea36a58c089862ba86cd18",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/scorer/incoming-dogleg-credit.mjs": {
+      "before": "5f894fc5f01016e898368b8e9ad84f5926b1f60b6672b1f7556f95eecb1b7c46",
+      "after": "5f894fc5f01016e898368b8e9ad84f5926b1f60b6672b1f7556f95eecb1b7c46",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/combined-cleverness/scorer/vector-cleverness/index.mjs": {
+      "before": "367fc09f8c090e1d8ed455e3226e7ef74c35805c1a09c5de6eb57db753325bec",
+      "after": "367fc09f8c090e1d8ed455e3226e7ef74c35805c1a09c5de6eb57db753325bec",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/competitive-course.mjs": {
+      "before": "fbc2a4c08e42875b25d6e601c6fdb568003af153f7fad21d7dca968c9c12875b",
+      "after": "fbc2a4c08e42875b25d6e601c6fdb568003af153f7fad21d7dca968c9c12875b",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/contact-adjustments.mjs": {
+      "before": "f17ab39da409de2206d38da010d15759a521cf89658faaa60295f4d0416288a3",
+      "after": "f17ab39da409de2206d38da010d15759a521cf89658faaa60295f4d0416288a3",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/course-labels.mjs": {
+      "before": null,
+      "after": "f45630e9399c4e1abd107a52090c01ca288055e158465e2246d815cee3213035",
+      "scope": "Approved opening-label rendering and its regression checks"
+    },
+    "static/course-round.mjs": {
+      "before": "11c286fddf0ca5c54bc807d069aa6a82d0c666d35678c958f25f0eb1c29c7102",
+      "after": "11c286fddf0ca5c54bc807d069aa6a82d0c666d35678c958f25f0eb1c29c7102",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/course-scene.mjs": {
+      "before": "f0e6ad5fc2f38615037e14d38b4b2c6682bdcf7ad23d4635a8627f8f8e3631be",
+      "after": "f0e6ad5fc2f38615037e14d38b4b2c6682bdcf7ad23d4635a8627f8f8e3631be",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/current-cleverness.mjs": {
+      "before": "0f7410bde70f2eefd991cc20cd06460876182149e0c2ed91f2f3f400cc78e591",
+      "after": "0f7410bde70f2eefd991cc20cd06460876182149e0c2ed91f2f3f400cc78e591",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/daily-cleverness-panel.mjs": {
+      "before": "94c04107f376af251df8583d9d865deac896fe1c2038e36888cb12b5d366adf3",
+      "after": "94c04107f376af251df8583d9d865deac896fe1c2038e36888cb12b5d366adf3",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/daily-game.mjs": {
+      "before": "b8dfd9c900be7f1454451e988cd9116bec4cd4198e627760706b93715c4ad7f6",
+      "after": "b8dfd9c900be7f1454451e988cd9116bec4cd4198e627760706b93715c4ad7f6",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/daily-manifest.mjs": {
+      "before": "0fc53bc1c0dfd9778a2d4b42f5604b867cbdd1649aa8f0a05439b9d92237d132",
+      "after": "0fc53bc1c0dfd9778a2d4b42f5604b867cbdd1649aa8f0a05439b9d92237d132",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/daily-ui.mjs": {
+      "before": "f744ef2b65ebbba72f7848e4f8c1af57f56a9992391ed303d7a05aad33695bcb",
+      "after": "f744ef2b65ebbba72f7848e4f8c1af57f56a9992391ed303d7a05aad33695bcb",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/dogleg-continuation.mjs": {
+      "before": "fa56ce651c8e195f08f017bca7595dc15f4c251795aff75f9f158a0efe939e82",
+      "after": "fa56ce651c8e195f08f017bca7595dc15f4c251795aff75f9f158a0efe939e82",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/dogleg-entry-data-v7.mjs": {
+      "before": "b9fa14b38c3589559a4aab5dee60d64e372ae6d795b59b920243cd33760e9b86",
+      "after": "b9fa14b38c3589559a4aab5dee60d64e372ae6d795b59b920243cd33760e9b86",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/dogleg-entry-data.mjs": {
+      "before": "8abcab817cc4ef838fc2d78d4aab695063fb9bb152e11ffc376173860e007d8f",
+      "after": "8abcab817cc4ef838fc2d78d4aab695063fb9bb152e11ffc376173860e007d8f",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/dogleg-entry.mjs": {
+      "before": "b9a046f2b5b107131ffbf3c5461e4c97a7ced87adf9d9ec244349a11ddcda74f",
+      "after": "b9a046f2b5b107131ffbf3c5461e4c97a7ced87adf9d9ec244349a11ddcda74f",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/dogleg-strategy-bonus.mjs": {
+      "before": "d8a0567ac0b890649c1c0533ffc7ce84534a118dd7eb0117de1af70a9fe1d8fc",
+      "after": "d8a0567ac0b890649c1c0533ffc7ce84534a118dd7eb0117de1af70a9fe1d8fc",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/engine.mjs": {
+      "before": "12ea2dba787c119420b4011ceb7a5fe604383103cd128a33fa1927dd502a17b8",
+      "after": "12ea2dba787c119420b4011ceb7a5fe604383103cd128a33fa1927dd502a17b8",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/example-route-card.mjs": {
+      "before": "6f4f6ce9961b27269eaa2b21c999e1760659319a5d10d747382e32f139698be6",
+      "after": "6f4f6ce9961b27269eaa2b21c999e1760659319a5d10d747382e32f139698be6",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/example-routes.mjs": {
+      "before": "e3d15ab64e75613999833377bdb1d21e234a9d50bc1d08e4a46496d70eb129af",
+      "after": "e3d15ab64e75613999833377bdb1d21e234a9d50bc1d08e4a46496d70eb129af",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/finishing-role.mjs": {
+      "before": "ed82c4418485e01994d64778b343db45851490008ef65421fe5f4da5dbf2d1ec",
+      "after": "ed82c4418485e01994d64778b343db45851490008ef65421fe5f4da5dbf2d1ec",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/flag-contact-curve.mjs": {
+      "before": "1506ee05d7d8e7ce5bdbb64fce79b07a82f88c0997d3a63b7a57a6e19d2a6ae0",
+      "after": "1506ee05d7d8e7ce5bdbb64fce79b07a82f88c0997d3a63b7a57a6e19d2a6ae0",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/flight-log.mjs": {
+      "before": "4c00aea697bb6299339e70215e4cf92c511abdd94c25555456fde6cf00a10e54",
+      "after": "4c00aea697bb6299339e70215e4cf92c511abdd94c25555456fde6cf00a10e54",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/hole-review-queue.mjs": {
+      "before": "b792a73a91a3655f2fed82dcf88c82974ef867fab4c01284aa6ed0bce9b226e4",
+      "after": "b792a73a91a3655f2fed82dcf88c82974ef867fab4c01284aa6ed0bce9b226e4",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/hole-selection-policy.mjs": {
+      "before": "cd57fed7556eee116c1e1c0924720373d1b3e6eb71d7d9baba4317b12e8b130d",
+      "after": "cd57fed7556eee116c1e1c0924720373d1b3e6eb71d7d9baba4317b12e8b130d",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/hybrid-arrival-catalogue.mjs": {
+      "before": "065a284bbac25469feabcdb115134443fdfebf92276a2f65e56fe3e4fc876937",
+      "after": "065a284bbac25469feabcdb115134443fdfebf92276a2f65e56fe3e4fc876937",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/hybrid-arrival-certificate.mjs": {
+      "before": "8c1d7175a5f4a4a917e98c6c23e054df35453417a9c0997af478221f423b7729",
+      "after": "8c1d7175a5f4a4a917e98c6c23e054df35453417a9c0997af478221f423b7729",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/hybrid-arrival-collection.mjs": {
+      "before": "1ea1492d0db83db6d2c36557edc17268329874b76ac25ffd1ba3d417553e7f72",
+      "after": "1ea1492d0db83db6d2c36557edc17268329874b76ac25ffd1ba3d417553e7f72",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/hybrid-arrival-evaluator.mjs": {
+      "before": "b2de9926f36177f04ac1ad43dda04d450cff88c24b340e682b96e762ba052de3",
+      "after": "b2de9926f36177f04ac1ad43dda04d450cff88c24b340e682b96e762ba052de3",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/hybrid-arrival-migration.mjs": {
+      "before": "deb11ee781fd3970c6fe3db36d4b9ff30d7e9eee613f8e1d83f8690eb98b8733",
+      "after": "deb11ee781fd3970c6fe3db36d4b9ff30d7e9eee613f8e1d83f8690eb98b8733",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/hybrid-arrival-policy.mjs": {
+      "before": "df397bd23f8f1bf1b0d6f75d24519263a5f025e70eb70c45921fa847cfe81ede",
+      "after": "df397bd23f8f1bf1b0d6f75d24519263a5f025e70eb70c45921fa847cfe81ede",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/incoming-dogleg-credit.mjs": {
+      "before": "5f894fc5f01016e898368b8e9ad84f5926b1f60b6672b1f7556f95eecb1b7c46",
+      "after": "5f894fc5f01016e898368b8e9ad84f5926b1f60b6672b1f7556f95eecb1b7c46",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/index.html": {
+      "before": "63e7e194d47beda85cbfdfb7c38602de296456d4883473ae0d18c474291b5497",
+      "after": "8f627dd344ca54027708fb00b3297b064ce346bdb28c180a43fa04f08bf83e68",
+      "scope": "Approved stable opening-label renderer"
+    },
+    "static/map.mjs": {
+      "before": "2bf1a61e2f589a25b96aa4abc37b44daa7eeda291db15bd75b02733fd101a9d7",
+      "after": "801535ba21e177d70650be25175f6d36e6fbfcffa969373c194b8d6516e660b8",
+      "scope": "Approved opening-label rendering and its regression checks"
+    },
+    "static/model/config.json": {
+      "before": "ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628",
+      "after": "ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/new-best-finish.mjs": {
+      "before": "250966c984117d35a9c64b0e0cca45cb950457f48e73f7dc830cdcf534dbc6b0",
+      "after": "250966c984117d35a9c64b0e0cca45cb950457f48e73f7dc830cdcf534dbc6b0",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/opening-hole.mjs": {
+      "before": "5638be03c80dad9f7989c818d36e4b3c93d8e750056315c32ee6329ec66ff257",
+      "after": "145b334ca9b9a16182f9cdc788a25d55021cf9541c30a2a27f40945868da1af7",
+      "scope": "Approved stable opening-label renderer"
+    },
+    "static/personal-play-storage.mjs": {
+      "before": "9363d8894eb174cce527e81fcc97862b6432ebee8cb4d4ef78cf6a2eb573b9a1",
+      "after": "9363d8894eb174cce527e81fcc97862b6432ebee8cb4d4ef78cf6a2eb573b9a1",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/play-archive.mjs": {
+      "before": "e4d255564cbd66aa9e2d01254cd3723839c68f755622c3de26f58f92e3354be9",
+      "after": "e4d255564cbd66aa9e2d01254cd3723839c68f755622c3de26f58f92e3354be9",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/play-record-merge.mjs": {
+      "before": "b1f14db8e97217b8648f15af4fcccb114ce6d09ef44c7b9f26180e977db8e1a3",
+      "after": "b1f14db8e97217b8648f15af4fcccb114ce6d09ef44c7b9f26180e977db8e1a3",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/playable-vocabulary.mjs": {
+      "before": "21218d98c0dd1f88c756e23e90d4fd9dcb3fa8bbd3cbf085ab25d0f3f3031240",
+      "after": "21218d98c0dd1f88c756e23e90d4fd9dcb3fa8bbd3cbf085ab25d0f3f3031240",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/public-course.mjs": {
+      "before": "c387ed3b82fbbcb4b44730ec5ca74e576251a85b6586762996d3df917355d185",
+      "after": "c387ed3b82fbbcb4b44730ec5ca74e576251a85b6586762996d3df917355d185",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/public-manifest.mjs": {
+      "before": "acc2c5db339509ec5dde1c29244d98e1caf7eb03464b851c6eccee15937e847c",
+      "after": "acc2c5db339509ec5dde1c29244d98e1caf7eb03464b851c6eccee15937e847c",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/reset-personal-play.mjs": {
+      "before": "5a30ec2fa129f29df99f4171dbb1087a07cbf1f2e8d2bb6be8aac0619fe037c7",
+      "after": "5a30ec2fa129f29df99f4171dbb1087a07cbf1f2e8d2bb6be8aac0619fe037c7",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/rolling-course.mjs": {
+      "before": "48906246654370a4455f20039e610619a1e368f10e73c6c46716fe3bcb010103",
+      "after": "48906246654370a4455f20039e610619a1e368f10e73c6c46716fe3bcb010103",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/rolling-ui.mjs": {
+      "before": "3aec2219500685208ed666780dbcd125694ae8a11e018e4d82f67d0cc9ef1b53",
+      "after": "3aec2219500685208ed666780dbcd125694ae8a11e018e4d82f67d0cc9ef1b53",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/route-review.mjs": {
+      "before": "14acb29ce41ae796cdc8cf1a0694b805b9500cecc2a4dfba6e68fcd81f421d0f",
+      "after": "14acb29ce41ae796cdc8cf1a0694b805b9500cecc2a4dfba6e68fcd81f421d0f",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/semantic-analysis.mjs": {
+      "before": "6ec643d17bc159885594a8f9aaef493a5e9e711909a3e2e9a8520d9fd7154970",
+      "after": "6ec643d17bc159885594a8f9aaef493a5e9e711909a3e2e9a8520d9fd7154970",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/semantic-bunker-map.mjs": {
+      "before": "3aa0dec19e2edff515cb34b856809ae6d9c88d31f12411fba521663c156bcc61",
+      "after": "3aa0dec19e2edff515cb34b856809ae6d9c88d31f12411fba521663c156bcc61",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/semantic-panel.mjs": {
+      "before": "87e661ae2c77af73fa99a98a1437f9d9c6928989006a4ec7052e72ffe842e9cf",
+      "after": "87e661ae2c77af73fa99a98a1437f9d9c6928989006a4ec7052e72ffe842e9cf",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/short-leg-recovery.mjs": {
+      "before": "0067368e05bb8a798e8c8f475cb1ed38c1704db8b924a0ca68cc4d436237b19e",
+      "after": "0067368e05bb8a798e8c8f475cb1ed38c1704db8b924a0ca68cc4d436237b19e",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/simulation-panel.mjs": {
+      "before": "8f2fb9385803dd7cbc339abd192e19ee89ca27c24c50c100e1244881d51067bd",
+      "after": "8f2fb9385803dd7cbc339abd192e19ee89ca27c24c50c100e1244881d51067bd",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/skill.mjs": {
+      "before": "344554a606d095912fc58f9a0c01066cfd1317590b37f891ac24616c75c23c83",
+      "after": "344554a606d095912fc58f9a0c01066cfd1317590b37f891ac24616c75c23c83",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/style.css": {
+      "before": "3476c056ba1ab197239f97f81bda7652f67ccc680b53593886d3d3a20ba1af66",
+      "after": "55e8cedcd8581d291ff25c49a97b979c69be46aae988d3a90ac8648ce07f826e",
+      "scope": "Approved stable opening-label renderer"
+    },
+    "static/tour-course.mjs": {
+      "before": "73815d9426f2b65fd55b976492fb2fd586b45f734b066e02ba820fce07aac1bb",
+      "after": "73815d9426f2b65fd55b976492fb2fd586b45f734b066e02ba820fce07aac1bb",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/tour-schedule.mjs": {
+      "before": "03da9bd8ef6fe6ef564e7009360e7c29067097693dd3b87cbb60df166328bdfb",
+      "after": "03da9bd8ef6fe6ef564e7009360e7c29067097693dd3b87cbb60df166328bdfb",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/tour-ui.mjs": {
+      "before": "32915226d3b259871990a3824ae54b47e9d105052f1097312f9b1d80871d912e",
+      "after": "32915226d3b259871990a3824ae54b47e9d105052f1097312f9b1d80871d912e",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/unified-pair-data-v8.mjs": {
+      "before": "788a638b1c0042a6de9136b652b0e9b5bcad79011aacbfaf5758e264f60124c9",
+      "after": "788a638b1c0042a6de9136b652b0e9b5bcad79011aacbfaf5758e264f60124c9",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/unified-pair-data.mjs": {
+      "before": "fefcac712cc1e455779b186a28f3f7b173657c12bc77f6777a6de4b7edb8afbb",
+      "after": "fefcac712cc1e455779b186a28f3f7b173657c12bc77f6777a6de4b7edb8afbb",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/unified-pairs.mjs": {
+      "before": "c266624877189a3df13fb8ab3e0ad0542255eea07d3908c9aba9cca6f2ac67c2",
+      "after": "c266624877189a3df13fb8ab3e0ad0542255eea07d3908c9aba9cca6f2ac67c2",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/vector-cleverness/association-core.mjs": {
+      "before": "b88073183beb35433fb6e9db611f498bab8521f43e6c0e2d8d88cd47587f1857",
+      "after": "b88073183beb35433fb6e9db611f498bab8521f43e6c0e2d8d88cd47587f1857",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/vector-cleverness/cleverness-v4.mjs": {
+      "before": "a702004ea41882fbf1e2713e7fb06867003113006615f4873904a5ab45b88e89",
+      "after": "a702004ea41882fbf1e2713e7fb06867003113006615f4873904a5ab45b88e89",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/vector-cleverness/cleverness-v5.mjs": {
+      "before": "9bbf7e98e2f1b61eaa238baff9d39bee6ee1d1d0ccf2cab1f59c0e4d91f9087d",
+      "after": "9bbf7e98e2f1b61eaa238baff9d39bee6ee1d1d0ccf2cab1f59c0e4d91f9087d",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/vector-cleverness/cleverness.mjs": {
+      "before": "c6261589b883daff9e30f4796def6883950ffba5a98be6129a4c2b0f355e7a6b",
+      "after": "c6261589b883daff9e30f4796def6883950ffba5a98be6129a4c2b0f355e7a6b",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/vector-cleverness/evidence.mjs": {
+      "before": "3dc18e3d806e6db9adcd923f79f7ad7936bb9cdb6388f7771cbed7e34600de88",
+      "after": "3dc18e3d806e6db9adcd923f79f7ad7936bb9cdb6388f7771cbed7e34600de88",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/vector-cleverness/index.mjs": {
+      "before": "01ea8a7e2c3b7fcd359f5f47dceade80accaff376cd0f50a5134e363b96fe569",
+      "after": "01ea8a7e2c3b7fcd359f5f47dceade80accaff376cd0f50a5134e363b96fe569",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/waypoint-assessment.mjs": {
+      "before": "9116bb32abd181ef63c84b6742c58dcb1bf3bb37b3845cef9f1f5ca246d8b10f",
+      "after": "9116bb32abd181ef63c84b6742c58dcb1bf3bb37b3845cef9f1f5ca246d8b10f",
+      "scope": "Preserve previously certified release source"
+    },
+    "static/waypoint-map.mjs": {
+      "before": "bea84a991a2015ea9e5dcf38c775049c10ad9e05aac5d4c140d6daf09e863409",
+      "after": "bea84a991a2015ea9e5dcf38c775049c10ad9e05aac5d4c140d6daf09e863409",
+      "scope": "Preserve previously certified release source"
+    },
+    "tests/test_waypoint.mjs": {
+      "before": "c354973fe88828689e0a1440964563d239386804485bfaf13447060c1059ca09",
+      "after": "4ab4feea42d8e48a344749ad71950af51009800322855780a9782f316db72702",
+      "scope": "Approved opening-label rendering and its regression checks"
+    }
+  }
+}
