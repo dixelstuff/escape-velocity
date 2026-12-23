@@ -1,3 +1,6 @@
+import {RELEASE as FROZEN_V17} from '../static/combined-cleverness/release-v17.mjs';
+import {SharedEvidenceStore} from '../static/combined-cleverness/catalogue.mjs';
+import {PAIR_EXCLUSION_KEYS,PAIR_EXCLUSION_MANIFEST_SHA256} from '../static/pair-membership-exclusions.mjs';
 /** Public release gate: complete asset integrity and frozen model bindings; no private research files needed. */
 import {clevernessSourceHash} from './cleverness-source-hash.mjs';
 import fs from 'node:fs';import zlib from 'node:zlib';import crypto from 'node:crypto';import assert from 'node:assert/strict';
@@ -6,15 +9,15 @@ import {fileURLToPath} from 'node:url';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
 const base='static/combined-cleverness/',sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
 function bound(binding){const bytes=fs.readFileSync(base+binding.file);assert.equal(sha(bytes),binding.sha256,binding.file);return JSON.parse(bytes);}
-if(['combined-swow-monotone-target-norm-v13','combined-swow-monotone-target-norm-v14','combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17'].includes(RELEASE.score_version)){
+if(['combined-swow-monotone-target-norm-v13','combined-swow-monotone-target-norm-v14','combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17','combined-swow-monotone-target-norm-v18'].includes(RELEASE.score_version)){
  assert.equal(RELEASE.swow_singleton_presence,0.5);
- assert.equal(RELEASE.outgoing_contact_rule,RELEASE.pair_version==='unified-pairs-v9'?'frequency-phrases-v14':'frequency-phrases-v12');
+ assert.equal(RELEASE.outgoing_contact_rule,RELEASE.pair_version==='unified-pairs-v10'?'frequency-phrases-v17':RELEASE.pair_version==='unified-pairs-v9'?'frequency-phrases-v14':'frequency-phrases-v12');
 }
-if(['combined-swow-monotone-target-norm-v14','combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17'].includes(RELEASE.score_version)){
+if(['combined-swow-monotone-target-norm-v14','combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17','combined-swow-monotone-target-norm-v18'].includes(RELEASE.score_version)){
  assert.deepEqual(RELEASE.route_reuse_policy,{cross_leg_repeat_points:4,named_dogleg_second_leg_points:4,cross_leg_repeat_taper:{start_score:75,end_score:95,max_points:10}});
  assert(RELEASE.linguistic_code['route-reuse.mjs']);
 }
-if(['combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17'].includes(RELEASE.score_version)){
+if(['combined-swow-monotone-target-norm-v15','combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17','combined-swow-monotone-target-norm-v18'].includes(RELEASE.score_version)){
  assert.deepEqual(RELEASE.common_pivot_policy,{score_floor:90,hub_start:.9,hub_full:.975,contrast_full:.15,share:.75});
  assert(RELEASE.linguistic_code['common-pivot.mjs']);
 }
@@ -31,9 +34,15 @@ let assets=0,compressed=0;function check(a,folder=''){
  const raw=fs.readFileSync(base+folder+a.file),gz=fs.readFileSync(base+folder+a.gzip);assert.equal(raw.length,a.bytes);assert.equal(gz.length,a.gzip_bytes);assert.equal(sha(raw),a.sha256,a.file);if(a.gzip_sha256)assert.equal(sha(gz),a.gzip_sha256);assert.deepEqual(zlib.gunzipSync(gz),raw);assets++;compressed+=gz.length;
 }
 for(const a of [m.common_tuple_asset,m.promotion_asset,...m.assets])check(a,'data/');
-const promotion=fs.readFileSync(base+'data/'+m.promotion_asset.file),n=promotion.readUInt32LE(4);assert.equal(n,RELEASE.reviewed_pairs);let positive=0;for(let i=0;i<n;i++){const at=8+13*i;assert.ok(promotion[at+4]>=0&&promotion[at+4]<=5);const w=promotion.readDoubleLE(at+5);assert.ok(w>=0&&w<=1);if(promotion[at+4]===0)assert.equal(w,0);positive+=w>0;}assert.equal(positive,RELEASE.positive_pairs);
+const promotion=fs.readFileSync(base+'data/'+m.promotion_asset.file),n=promotion.readUInt32LE(4);const cleanup=RELEASE.pair_version==='unified-pairs-v10',rawRelease=cleanup?FROZEN_V17:RELEASE;assert.equal(n,rawRelease.reviewed_pairs);let positive=0;for(let i=0;i<n;i++){const at=8+13*i;assert.ok(promotion[at+4]>=0&&promotion[at+4]<=5);const w=promotion.readDoubleLE(at+5);assert.ok(w>=0&&w<=1);if(promotion[at+4]===0)assert.equal(w,0);positive+=w>0;}assert.equal(positive,rawRelease.positive_pairs);
+if(cleanup){
+ assert.equal(PAIR_EXCLUSION_KEYS.length,146);assert.equal(RELEASE.pair_exclusion_policy.manifest_sha256,PAIR_EXCLUSION_MANIFEST_SHA256);assert.equal(sha(fs.readFileSync('static/pair-membership-exclusions.mjs')),RELEASE.pair_exclusion_policy.reader_sha256);
+ const store=await new SharedEvidenceStore(new URL('../static/combined-cleverness/'+RELEASE.catalogue.file,import.meta.url),{fetcher:async url=>new Response(fs.readFileSync(fileURLToPath(url))),manifestSha:RELEASE.catalogue.sha256,pairVersion:RELEASE.pair_version}).init(words),effective=await store.promotions(),excluded=new Set(PAIR_EXCLUSION_KEYS);
+ assert.equal(Object.keys(effective).length,RELEASE.reviewed_pairs);assert.equal(Object.values(effective).filter(r=>r.weight>0).length,RELEASE.positive_pairs);
+ for(let i=0;i<n;i++){const at=8+13*i,key=promotion.readUInt32LE(at),pair=[words[Math.floor(key/m.vocabulary)],words[key%m.vocabulary]].sort().join('|');assert.deepEqual(effective[pair],excluded.has(pair)?undefined:{grade:promotion[at+4]||null,weight:promotion.readDoubleLE(at+5)},pair);}
+}
 for(const binding of Object.values(RELEASE.geometry)){const geometry=bound(binding);assert.equal(geometry.model_sha,binding.model_sha);assert.equal(geometry.word_order_sha256,sha(Buffer.from(words.slice(0,geometry.vocabulary).join('\0'))));for(const a of geometry.files)check(a,'geometry/');}
-if(['combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17'].includes(RELEASE.score_version)){
+if(['combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm-v17','combined-swow-monotone-target-norm-v18'].includes(RELEASE.score_version)){
  const policy=RELEASE.recognition_experiment;
  assert.equal(RELEASE.removable_ceiling,90);
  assert.equal(policy.predictedShare,.5);
@@ -43,7 +52,7 @@ if(['combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm
  assert.deepEqual(policy,JSON.parse(policyBytes).recognitionExperiment);
  for(const name of ['removable-ceiling.mjs','recognition/binding.mjs','recognition/catalogue.mjs','recognition/scoring.mjs'])assert(RELEASE.linguistic_code[name]);
  check(policy.binding,'recognition/');
- const evidence=await loadRecognitionPredictions({binding:policy.binding,fetcher:async url=>new Response(fs.readFileSync(fileURLToPath(url)))});
+ const evidence=await loadRecognitionPredictions({binding:policy.binding,pairVersion:'unified-pairs-v9',fetcher:async url=>new Response(fs.readFileSync(fileURLToPath(url)))});
  assert.deepEqual(evidence.lookup('mating','call'),{grade:5,predictedSupport:.733537,measuredSupport:null,editorialFlag:false,variantEvidence:null});
  assert.equal(evidence.lookup('cut','sugar'),null);
  const intake=JSON.parse(fs.readFileSync('reports/cleverness-v16-combined-2026-12-20/pair-intake.json'));
@@ -66,6 +75,12 @@ if(['combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm
   assert.equal(row.grade,grade,key);
   assert.equal(row.editorialFlag,false,key);
  }
+ if(RELEASE.pair_version==='unified-pairs-v10'){
+  const active=await loadRecognitionPredictions({binding:policy.binding,pairVersion:RELEASE.pair_version,fetcher:async url=>new Response(fs.readFileSync(fileURLToPath(url)))}),excluded=new Set(PAIR_EXCLUSION_KEYS),raw=JSON.parse(fs.readFileSync(base+'recognition/'+policy.binding.file));let retained=0;
+  assert.equal(evidence.size,policy.binding.rows);
+  for(const [key]of raw.rows){const pair=key.split('|'),expected=excluded.has(key)?null:evidence.lookup(...pair);assert.deepEqual(active.lookup(...pair),expected,key);assert.deepEqual(active.lookup(...pair.reverse()),expected,key+' reverse');retained+=expected!==null;}
+  assert.equal(active.size,retained);assert.equal(active.sourceSize,policy.binding.rows);
+ }
  for(const key of intake.measured_only){
   const row=evidence.lookup(...key.split('|'));
   assert.equal(row.predictedSupport,null,key);
@@ -73,4 +88,4 @@ if(['combined-swow-monotone-target-norm-v16','combined-swow-monotone-target-norm
  }
 
 }
-console.log(`Combined Cleverness asset gate passed: ${assets} losslessly packed assets; ${compressed} gzip bytes across both geometry models and the full lazy evidence pack; ${n} reviewed / ${positive} promoted pairs; all vocabulary, model and hash bindings exact.`);
+console.log(`Combined Cleverness asset gate passed: ${assets} losslessly packed assets; ${compressed} gzip bytes across both geometry models and the full lazy evidence pack; ${n} raw reviewed / ${positive} raw promoted pairs; ${RELEASE.reviewed_pairs} effective reviewed / ${RELEASE.positive_pairs} effective promoted; all vocabulary, model and hash bindings exact.`);

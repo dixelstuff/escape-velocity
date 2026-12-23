@@ -26,3 +26,11 @@ node scripts/verify-combined-dec23-release.mjs
 ```
 
 All certification, entry and three breadth jobs passed against main's frozen combined cache. Current17 breadth lost284hits/1777arrivals; historical15 lost290/1783. Each enumerated32,713,824 words. The scope-only check also passed against the combined cached runtime. The scope builder uses Git tree/blob identities to avoid8000 subprocesses, then hashes every runtime byte. The gate pins the original213 regression command list by a fixed digest and does not need historical Git objects in a shallow CI checkout. Logs/results are in the main combined clone. The coordinator owns all static/cache/example changes and final receipt assembly. No publication was requested or performed by this worker.
+
+## Raw versus effective source fixtures
+
+The first final regression attempt was deliberately interrupted after39 completed checks (38passed, one obsolete dispatcher failure); its receipt/logs remain verbatim under main's `attempt1/`. The four generated historical arrival reports were restored by the runner's finally block and the exact child/runner processes were independently confirmed absent. No runtime bytes changed.
+
+Current unified-v10 now dispatches its dedicated146-reader check; the external-compound test still independently certifies historical-v9. The asset gate validates all1097 raw assets and their lossless compressed/hash bindings unchanged, including the frozen8855promotion records and6651positive source weights against frozen release-v17. It separately reads the effective-v10 promotion view (8832records/6650positive), verifies every record equals the raw view minus exactly the whitelist, and checks every9798prediction record through both raw-v9 and effective-v10 readers. Thus the9775effective prediction rows are not mistaken for a rewritten raw sidecar. New-v18 policy/route-reuse/common-pivot checks are included; no raw-byte or historical-reader verification was dropped. Both repaired checks passed narrowly.
+
+The gate additionally requires final rebuilt-example public browser smoke and controlled baseline/candidate startup-map receipts. Both have no page exceptions and finite completed maps; two transient SVG initialization console warnings are explicitly compared with the published baseline rather than silently deleted.
