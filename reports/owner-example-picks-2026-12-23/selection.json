@@ -1,0 +1,417 @@
+{
+  "passed": true,
+  "scoreVersion": "combined-swow-monotone-target-norm-v18",
+  "total": 822,
+  "replaced": 6,
+  "untouched": 816,
+  "rows": [
+    {
+      "number": 9,
+      "id": "daily-2031-05-24",
+      "hole": [
+        "dig",
+        "label",
+        "key"
+      ],
+      "requested": [
+        "dig",
+        "big",
+        "name",
+        "code",
+        "key"
+      ],
+      "actual": [
+        "dig",
+        "big",
+        "name",
+        "code",
+        "key"
+      ],
+      "won": true,
+      "strokes": 4,
+      "dogleg": "name",
+      "shots": [
+        {
+          "word": "big",
+          "hit": true,
+          "outcome": "landed",
+          "dogleg": false,
+          "origin": "dig",
+          "target": "label",
+          "raw": 0.24759424967851373,
+          "required": 0.24179980344763624,
+          "destination": 0.2547949382333172,
+          "stage": 0
+        },
+        {
+          "word": "name",
+          "hit": true,
+          "outcome": "waypoint",
+          "dogleg": true,
+          "origin": "big",
+          "target": "label",
+          "raw": 0.3217035990223849,
+          "required": 0,
+          "destination": 0.4147261444063588,
+          "stage": 0
+        },
+        {
+          "word": "code",
+          "hit": true,
+          "outcome": "green",
+          "dogleg": false,
+          "origin": "name",
+          "target": "key",
+          "raw": 0.3652717970053345,
+          "required": 0,
+          "destination": 0.2243131798259128,
+          "stage": 1
+        }
+      ],
+      "score": 87,
+      "route": [
+        "dig",
+        "big",
+        "name",
+        "code",
+        "key"
+      ],
+      "unrounded": 87.1536812909374
+    },
+    {
+      "number": 589,
+      "id": "daily-2032-02-17",
+      "hole": [
+        "silver",
+        "twist",
+        "flour"
+      ],
+      "requested": [
+        "silver",
+        "hair",
+        "twist",
+        "flavour",
+        "flour"
+      ],
+      "actual": [
+        "silver",
+        "hair",
+        "twist",
+        "flavour",
+        "flour"
+      ],
+      "won": true,
+      "strokes": 4,
+      "dogleg": "twist",
+      "shots": [
+        {
+          "word": "hair",
+          "hit": true,
+          "outcome": "landed",
+          "dogleg": false,
+          "origin": "silver",
+          "target": "twist",
+          "raw": 0.2803681145742303,
+          "required": 0.17968102060621538,
+          "destination": 0.20328728778349614,
+          "stage": 0
+        },
+        {
+          "word": "twist",
+          "hit": true,
+          "outcome": "waypoint",
+          "dogleg": true,
+          "origin": "hair",
+          "target": "twist",
+          "raw": 0.20328728778349614,
+          "required": 0.13071897939378463,
+          "destination": 0.9999924118458239,
+          "stage": 0
+        },
+        {
+          "word": "flavour",
+          "hit": true,
+          "outcome": "green",
+          "dogleg": false,
+          "origin": "twist",
+          "target": "flour",
+          "raw": 0.31066243159648366,
+          "required": 0.20975,
+          "destination": 0.27555240351034627,
+          "stage": 1
+        }
+      ],
+      "score": 82,
+      "route": [
+        "silver",
+        "hair",
+        "twist",
+        "flavour",
+        "flour"
+      ],
+      "unrounded": 81.5305367652445
+    },
+    {
+      "number": 239,
+      "id": "daily-2032-05-31",
+      "hole": [
+        "remind",
+        "run",
+        "stir"
+      ],
+      "requested": [
+        "remind",
+        "now",
+        "eat",
+        "stir"
+      ],
+      "actual": [
+        "remind",
+        "now",
+        "eat",
+        "stir"
+      ],
+      "won": true,
+      "strokes": 3,
+      "dogleg": "now",
+      "shots": [
+        {
+          "word": "now",
+          "hit": true,
+          "outcome": "waypoint",
+          "dogleg": true,
+          "origin": "remind",
+          "target": "run",
+          "raw": 0.26644046870023885,
+          "required": 0.2534901960784314,
+          "destination": 0.3986421774734481,
+          "stage": 0
+        },
+        {
+          "word": "eat",
+          "hit": true,
+          "outcome": "green",
+          "dogleg": false,
+          "origin": "now",
+          "target": "stir",
+          "raw": 0.2736885252261345,
+          "required": 0.2159217608704603,
+          "destination": 0.23745167800461786,
+          "stage": 1
+        }
+      ],
+      "score": 85,
+      "route": [
+        "remind",
+        "now",
+        "eat",
+        "stir"
+      ],
+      "unrounded": 84.69514947178774
+    },
+    {
+      "number": 743,
+      "id": "daily-2032-03-24",
+      "hole": [
+        "plain",
+        "register",
+        "hush"
+      ],
+      "requested": [
+        "plain",
+        "paper",
+        "notice",
+        "silence",
+        "hush"
+      ],
+      "actual": [
+        "plain",
+        "paper",
+        "notice",
+        "silence",
+        "hush"
+      ],
+      "won": true,
+      "strokes": 4,
+      "dogleg": "notice",
+      "shots": [
+        {
+          "word": "paper",
+          "hit": true,
+          "outcome": "landed",
+          "dogleg": false,
+          "origin": "plain",
+          "target": "register",
+          "raw": 0.24190740766425733,
+          "required": 0.18993415970329844,
+          "destination": 0.21376917916404636,
+          "stage": 0
+        },
+        {
+          "word": "notice",
+          "hit": true,
+          "outcome": "waypoint",
+          "dogleg": true,
+          "origin": "paper",
+          "target": "register",
+          "raw": 0.2574692434445751,
+          "required": 0.12189486850447907,
+          "destination": 0.35713432951388313,
+          "stage": 0
+        },
+        {
+          "word": "silence",
+          "hit": true,
+          "outcome": "green",
+          "dogleg": false,
+          "origin": "notice",
+          "target": "hush",
+          "raw": 0.23487110812311585,
+          "required": 0.22869117647058823,
+          "destination": 0.3088909467023768,
+          "stage": 1
+        }
+      ],
+      "score": 90,
+      "route": [
+        "plain",
+        "paper",
+        "notice",
+        "silence",
+        "hush"
+      ],
+      "unrounded": 90.30302319300628
+    },
+    {
+      "number": 396,
+      "id": "daily-2031-02-10",
+      "hole": [
+        "pin",
+        "picture",
+        "rule"
+      ],
+      "requested": [
+        "pin",
+        "down",
+        "out",
+        "rule"
+      ],
+      "actual": [
+        "pin",
+        "down",
+        "out",
+        "rule"
+      ],
+      "won": true,
+      "strokes": 3,
+      "dogleg": "down",
+      "shots": [
+        {
+          "word": "down",
+          "hit": true,
+          "outcome": "waypoint",
+          "dogleg": true,
+          "origin": "pin",
+          "target": "picture",
+          "raw": 0.1903883319155284,
+          "required": 0.11506666666666665,
+          "destination": 0.27044193727897436,
+          "stage": 0
+        },
+        {
+          "word": "out",
+          "hit": true,
+          "outcome": "green",
+          "dogleg": false,
+          "origin": "down",
+          "target": "rule",
+          "raw": 0.658355077786382,
+          "required": 0.06,
+          "destination": 0.347257838016958,
+          "stage": 1
+        }
+      ],
+      "score": 92,
+      "route": [
+        "pin",
+        "down",
+        "out",
+        "rule"
+      ],
+      "unrounded": 91.57043604078872
+    },
+    {
+      "number": 763,
+      "id": "daily-2030-08-23",
+      "hole": [
+        "produce",
+        "tip",
+        "captain"
+      ],
+      "requested": [
+        "produce",
+        "meat",
+        "knife",
+        "sword",
+        "captain"
+      ],
+      "actual": [
+        "produce",
+        "meat",
+        "knife",
+        "sword",
+        "captain"
+      ],
+      "won": true,
+      "strokes": 4,
+      "dogleg": "knife",
+      "shots": [
+        {
+          "word": "meat",
+          "hit": true,
+          "outcome": "landed",
+          "dogleg": false,
+          "origin": "produce",
+          "target": "tip",
+          "raw": 0.3284639036091903,
+          "required": 0.1590848709537495,
+          "destination": 0.18321250784947551,
+          "stage": 0
+        },
+        {
+          "word": "knife",
+          "hit": true,
+          "outcome": "waypoint",
+          "dogleg": true,
+          "origin": "meat",
+          "target": "tip",
+          "raw": 0.3126397450191689,
+          "required": 0.027424121140183666,
+          "destination": 0.2831911134562688,
+          "stage": 0
+        },
+        {
+          "word": "sword",
+          "hit": true,
+          "outcome": "green",
+          "dogleg": false,
+          "origin": "knife",
+          "target": "captain",
+          "raw": 0.5202444347251003,
+          "required": 0.1716219281880125,
+          "destination": 0.20058135201497862,
+          "stage": 1
+        }
+      ],
+      "score": 85,
+      "route": [
+        "produce",
+        "meat",
+        "knife",
+        "sword",
+        "captain"
+      ],
+      "unrounded": 84.50533236708358
+    }
+  ]
+}

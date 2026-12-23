@@ -59,6 +59,15 @@ jobs:
         run: |
           node tests/test_top500_thirty.mjs
           node tests/test_unified_pair_release.mjs
+      - name: Check out the published combined release for its frozen evidence
+        uses: actions/checkout@v4
+        with:
+          ref: ebc1292ca0463470f58ca0a776e35fab7942c993
+          path: .published-combined-dec23
+          persist-credentials: false
+      - name: Verify the frozen combined release
+        working-directory: .published-combined-dec23
+        run: node scripts/verify-combined-dec23-release.mjs
       - name: Certify the current collection under both saved rule sets
         run: |
           node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
@@ -97,7 +106,7 @@ jobs:
           node tests/test_contact_adjustments.mjs
           node tests/test_outgoing_contact.mjs
           node tests/test_smooth_outgoing_support.mjs
-          node scripts/verify-combined-dec23-release.mjs "$RUNNER_TEMP/selection-certification"
+          node scripts/verify-owner-example-release.mjs "$RUNNER_TEMP/selection-certification"
           node tests/test_contact_pairs_v2.mjs
           node tests/test_contact_pairs_v3.mjs
           node tests/test_vocabulary_expansion.mjs

@@ -139,4 +139,4 @@ if(document.getElementById('map')?.dataset.openingScene&&!document.hidden){
   requestAnimationFrame(()=>requestAnimationFrame(()=>{clearTimeout(fallback);resolve();}));
  });
 }
-await import('./app.js?v=combined-dec23-v1');
+await import('./app.js?v=owner-examples-dec23-v1');

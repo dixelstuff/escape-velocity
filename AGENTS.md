@@ -4,6 +4,8 @@ Current context: 23 December 2026. Prefer the executable live paths below over h
 
 ## Product and architecture
 
+- Owner-selected examples, 23 December 2026: use the six exact owner routes for holes 9, 239, 396, 589, 743 and 763 in `scripts/example-route-picks.json`; there are now 20 durable picks. The other 816 compiled examples are preserved. Example selection must favor clear, familiar semantic links as well as mechanical validity; raw vector arrival alone does not establish a good example. No mechanics, pair grades, scorer, holes or save behavior changed. Evidence: `reports/owner-example-picks-2026-12-23/`.
+
 - Prepared 23 December 2026: Your stats appears above Recent finishes. Both cards remain hidden without reserved space until an eligible first finish. Recent finishes contains the latest nine distinct completed holes; overall stats uses all eligible completed holes. There is no all-completed switch. The existing selection remains 822 public approved holes and 858 admin holes including 36 unapproved review holes; agent play is evidence, not approval.
 
 - Standard Word Golf is a collection of numbered, three-word **Par 5 dogleg holes**, with unlimited strokes and attempts. Players explore and improve independently recorded fewest strokes and highest Cleverness. There are no standard-mode course submissions, attempt locks, golf-result score caps or leaderboards.

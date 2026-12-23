@@ -1,0 +1,29 @@
+/** Bind six owner choices to unchanged published mechanics and inherited safety evidence. */
+import fs from'node:fs';import assert from'node:assert/strict';import{createHash}from'node:crypto';import{execFileSync}from'node:child_process';
+const R='reports/owner-example-picks-2026-12-23',P='reports/combined-outgoing-stats-pair-cleanup-2026-12-23',BASE='ebc1292ca0463470f58ca0a776e35fab7942c993';
+const sha=b=>createHash('sha256').update(b).digest('hex'),hash=p=>sha(fs.readFileSync(p)),read=p=>JSON.parse(fs.readFileSync(p)),write=(p,d)=>fs.writeFileSync(p,JSON.stringify(d,null,2)+'\n'),git=p=>execFileSync('git',['show',BASE+':'+p],{maxBuffer:128*1024*1024});
+const allowed=new Set(['static/example-routes.mjs','static/example-route-card.mjs','static/opening-hole.mjs','static/app.js','static/index.html']),normal=b=>b.toString().replace(/\?v=(?:combined-dec23-v1|owner-examples-dec23-v1)/g,'?v=APPROVED-EXAMPLE-CACHE');
+const tree=new Map(execFileSync('git',['ls-tree','-rz',BASE,'static'],{maxBuffer:32*1024*1024}).toString().split('\0').filter(Boolean).map(l=>{const [meta,p]=l.split('\t');return[p,meta.split(' ')[2]];}));
+const statics=execFileSync('git',['ls-files','static']).toString().trim().split('\n'),changed=[];
+assert.equal(execFileSync('git',['ls-files','--others','--exclude-standard','static']).toString().trim(),'');
+for(const p of statics){const bytes=fs.readFileSync(p),blob=createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');assert(tree.has(p));if(blob!==tree.get(p)){assert(allowed.has(p),'Out-of-scope runtime change '+p);changed.push(p);if(p!=='static/example-routes.mjs')assert.equal(normal(bytes),normal(git(p)),'Non-cache logic change '+p);}}
+assert.deepEqual(changed.sort(),[...allowed].sort());
+const scoped=[...new Set([...statics,...execFileSync('git',['ls-files','scripts','tests','.github/workflows/pages.yml']).toString().trim().split('\n')])].sort();
+assert.deepEqual(fs.readFileSync(R+'/baseline/example-routes-v18.mjs'),git('static/example-routes.mjs'));assert.deepEqual(fs.readFileSync(R+'/baseline/example-route-picks.json'),git('scripts/example-route-picks.json'));
+assert.equal(hash(P+'/breadth-proof.json'),sha(git(P+'/breadth-proof.json')));
+const sourceProof=read(P+'/breadth-proof.json'),changedInputs={};
+for(const [p,old]of Object.entries(sourceProof.bindings)){const now=hash(p);if(now!==old){assert(['static/example-route-card.mjs','static/opening-hole.mjs'].includes(p),'Native input changed '+p);assert.equal(normal(fs.readFileSync(p)),normal(git(p)));changedInputs[p]={before:old,after:now};}}
+assert.deepEqual(Object.keys(changedInputs),['static/example-route-card.mjs','static/opening-hole.mjs']);
+const inherited=[];fs.mkdirSync(R+'/audits',{recursive:true});
+function inheritedJson(src,dest){assert.equal(hash(src),sha(git(src)),'Published proof changed '+src);const value=read(src);for(const[p,h]of Object.entries(value.bindings)){assert.equal(changedInputs[p]?.before??hash(p),h,'Unexpected stale source '+p);if(changedInputs[p])value.bindings[p]=changedInputs[p].after;}value.inheritedProof={base:BASE,source:src,sourceSha256:hash(src),basis:'All gameplay/scorer/model/vocabulary/hole bytes unchanged; only the example UI import cache URL differs in this intentionally broad dependency set. No new local enumeration is claimed; Pages re-enumerates the complete vocabulary.'};write(dest,value);inherited.push({source:src,sourceSha256:hash(src),copy:dest});}
+for(const file of ['certification.json','certification-archive.json','complete-audit.json'])inheritedJson(P+'/audits/'+file,R+'/audits/'+file);
+const proof=structuredClone(sourceProof);
+function rebind(d){for(const[p,h]of Object.entries(d.bindings??{})){assert.equal(changedInputs[p]?.before??hash(p),h);if(changedInputs[p])d.bindings[p]=changedInputs[p].after;}}
+rebind(proof);for(const key of['result','previousOutgoingResult','outgoingResult'])rebind(proof[key]);
+proof.inheritedProof={base:BASE,source:P+'/breadth-proof.json',sourceSha256:hash(P+'/breadth-proof.json'),cacheOnlyInputChanges:changedInputs,basis:'Identical native calculation inputs; proof reuse for example-only UI/data changes. Full native enumeration remains mandatory in Pages.'};
+write(R+'/breadth-proof.json',proof);for(const[file,key]of[['live-breadth.log','result'],['previous-outgoing.log','previousOutgoingResult'],['live-outgoing.log','outgoingResult']])fs.writeFileSync(R+'/audits/'+file,JSON.stringify(proof[key])+'\n');
+const baselineRegressionCommands=git('.github/workflows/pages.yml').toString().split('- name: Check browser scoring against Python fixtures')[1].split('\n      - ',1)[0].split('\n').map(l=>l.trim()).filter(l=>/^(node|python3) /.test(l)&&!l.includes('verify-combined-dec23-release.mjs'));
+const referenceFiles=Object.fromEntries(['owner-instruction.json','selection.json','replay.json','cache.json','baseline/example-routes-v18.mjs','baseline/example-route-picks.json','browser-verification.json'].map(p=>[R+'/'+p,hash(R+'/'+p)]));
+write(R+'/runtime-scope.json',{referenceFiles,baselineRegressionCommands,version:'owner-examples-six-v1',base:BASE,cacheOnlyFiles:changed.filter(p=>p!=='static/example-routes.mjs'),changedInputs,scopes:Object.fromEntries(scoped.map(p=>[p,{after:hash(p)}])),inherited,originalBreadthProof:{source:P+'/breadth-proof.json',sha256:hash(P+'/breadth-proof.json')}});
+write('reports/hole-certification/current.json',{version:1,mode:'breadth-selection-v1',certificationRoot:R+'/audits',runtimeScope:R+'/runtime-scope.json',breadthProof:R+'/breadth-proof.json',reason:'Six exact owner-selected public examples only; immutable published mechanics and model, explicit proof inheritance, full Pages recertification.'});
+console.log('Six-example scope bound; unchanged gameplay/grades/scorer/holes/model. Safety proof inheritance explicitly recorded; Pages still fully certifies.');
