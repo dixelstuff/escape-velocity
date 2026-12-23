@@ -1,9 +1,9 @@
-import {pairMembershipExcluded} from './pair-membership-exclusions.mjs';
+import {pairMembershipExcluded} from './pair-membership-exclusions.mjs?v=combined-dec23-v1';
 /** Versioned submitted-contact policy; never chooses a semantic destination. */
 import data from './contact-pair-table.mjs?v=wg19-combined-v13';
 import recognized from './contact-recognized-pairs.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
-import {unifiedPair,UNIFIED_PAIR_BINDING,PREVIOUS_UNIFIED_PAIR_ID,V2_UNIFIED_PAIR_ID,V3_UNIFIED_PAIR_ID,V4_UNIFIED_PAIR_ID,V5_UNIFIED_PAIR_ID,V6_UNIFIED_PAIR_ID,V7_UNIFIED_PAIR_ID,V8_UNIFIED_PAIR_ID,V9_UNIFIED_PAIR_ID,V10_UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=wg22-player-pairs-v17';
+import {unifiedPair,UNIFIED_PAIR_BINDING,PREVIOUS_UNIFIED_PAIR_ID,V2_UNIFIED_PAIR_ID,V3_UNIFIED_PAIR_ID,V4_UNIFIED_PAIR_ID,V5_UNIFIED_PAIR_ID,V6_UNIFIED_PAIR_ID,V7_UNIFIED_PAIR_ID,V8_UNIFIED_PAIR_ID,V9_UNIFIED_PAIR_ID,V10_UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=combined-dec23-v1';
 export const CONTACT_ADJUSTMENT_VERSION=({'unified-pairs-v1':'frequency-phrases-v4','unified-pairs-v2':'frequency-phrases-v5','unified-pairs-v3':'frequency-phrases-v6','unified-pairs-v4':'frequency-phrases-v7','unified-pairs-v5':'frequency-phrases-v8','unified-pairs-v6':'frequency-phrases-v9','unified-pairs-v7':'frequency-phrases-v10','unified-pairs-v8':'frequency-phrases-v11','unified-pairs-v9':'frequency-phrases-v13','unified-pairs-v10':'frequency-phrases-v16'})[UNIFIED_PAIR_VERSION];
 export const OUTGOING_CONTACT_BASE_VERSION='frequency-phrases-v11';
 export const OUTGOING_CONTACT_VERSION='frequency-phrases-v12';

@@ -1,6 +1,7 @@
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 
+const decemberCombinedImports=JSON.parse(readFileSync(new URL('./combined-dec23-cache-bindings.json',import.meta.url),'utf8'));
 const combinedReleaseImports=JSON.parse(readFileSync(new URL('./approved-pair-cache-bindings.json',import.meta.url),'utf8'));
 
 // These scorer imports were given a common cache key when gameplay and
@@ -34,7 +35,13 @@ export function clevernessSourceHash(bytes,file) {
   // Bind the combined build to the exact approved v17 scorer, while the
   // browser uses one fresh URL for each module shared with startup or play.
   const approvedImports=combinedReleaseImports[file];
+  const decemberImports=decemberCombinedImports[file];
   const source=bytes.toString('utf8').replace(
+    /(['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=combined-dec23-v1(?=['"])/g,
+    (match,quote,path)=>decemberImports&&Object.hasOwn(decemberImports,path)
+      ? quote+path+(decemberImports[path]?'?v='+decemberImports[path]:'')
+      : match,
+  ).replace(
     /(['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=(?:wg22-player-pairs-v17|smooth-outgoing-v1)(?=['"])/g,
     (match,quote,path)=>approvedImports&&Object.hasOwn(approvedImports,path)
       ? quote+path+(approvedImports[path]?'?v='+approvedImports[path]:'')

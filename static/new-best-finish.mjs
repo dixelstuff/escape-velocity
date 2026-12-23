@@ -1,4 +1,4 @@
-import {scoreVersionFor} from './active-cleverness.mjs?v=wg22-player-pairs-v17';
+import {scoreVersionFor} from './active-cleverness.mjs?v=combined-dec23-v1';
 /** Compare against the best retained BEFORE this completion, never its updated copy.
  * An equal-stroke improvement waits for comparable unrounded Cleverness evidence.
  */

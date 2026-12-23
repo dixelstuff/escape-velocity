@@ -1,4 +1,4 @@
-import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=wg22-player-pairs-v17';
+import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=combined-dec23-v1';
 import {PersonalPlayStorage} from './personal-play-storage.mjs?v=wg19-combined-v13';
 import {courseDimensions,courseScene,courseBall,COURSE_HEIGHT} from './course-scene.mjs?v=wg22-player-pairs-v17';
 import {waypointZone,waypointPosition} from './waypoint-map.mjs?v=wg22-player-pairs-v17';
@@ -139,4 +139,4 @@ if(document.getElementById('map')?.dataset.openingScene&&!document.hidden){
   requestAnimationFrame(()=>requestAnimationFrame(()=>{clearTimeout(fallback);resolve();}));
  });
 }
-await import('./app.js?v=wg27-first-finish-cards-v1');
+await import('./app.js?v=combined-dec23-v1');

@@ -1,0 +1,142 @@
+{
+  "release-v6.mjs": {},
+  "bounded-head.mjs": {},
+  "release-v7.mjs": {},
+  "candidate.mjs": {
+    "./scorer/vector-cleverness/index.mjs": "smooth-outgoing-v1",
+    "../cleverness-live-score.mjs": "smooth-outgoing-v1",
+    "./hooks.mjs": "wg19-combined-v13",
+    "./inference.mjs": "wg19-combined-v13",
+    "../spelling-equivalence.mjs": "wg19-combined-v13",
+    "../unified-pairs.mjs": "wg22-player-pairs-v17",
+    "./scorer/vector-cleverness/cleverness-v6.mjs": "wg19-combined-v13",
+    "./generic-word-policy.mjs": "wg19-combined-v13",
+    "./bounded-head.mjs": "wg19-combined-v13"
+  },
+  "release-v5.mjs": {},
+  "release-v4.mjs": {},
+  "linguistic-plans.mjs": {
+    "../spelling-equivalence.mjs": "wg19-combined-v13",
+    "../unified-pairs.mjs": "wg22-player-pairs-v17",
+    "./generic-word-policy.mjs": "wg19-combined-v13"
+  },
+  "association-store.mjs": {
+    "../spelling-equivalence.mjs": "wg19-combined-v13"
+  },
+  "removable-ceiling.mjs": {
+    "../engine.mjs": "smooth-outgoing-v1"
+  },
+  "release.mjs": {},
+  "route-reuse.mjs": {
+    "../spelling-equivalence.mjs": "wg19-combined-v13"
+  },
+  "common-pivot.mjs": {
+    "../unified-pairs.mjs": "wg22-player-pairs-v17"
+  },
+  "catalogue.mjs": {
+    "../pair-membership-exclusions.mjs": "",
+    "./association-store.mjs": "wg19-combined-v13",
+    "../spelling-equivalence.mjs": "wg19-combined-v13"
+  },
+  "release-v11.mjs": {},
+  "release-v10.mjs": {},
+  "release-v12.mjs": {},
+  "hooks.mjs": {
+    "../spelling-equivalence.mjs": "wg19-combined-v13",
+    "./target-moment.mjs": "wg19-combined-v13"
+  },
+  "release-v13.mjs": {},
+  "release-v17.mjs": {},
+  "release-v16.mjs": {},
+  "index.mjs": {
+    "../vector-cleverness/index.mjs": "smooth-outgoing-v1",
+    "../vocabulary-release.mjs": "wg19-combined-v13",
+    "../active-cleverness.mjs": "wg22-player-pairs-v17",
+    "./release.mjs": "wg22-player-pairs-v17",
+    "./geometry-store.mjs": "wg19-combined-v13",
+    "./catalogue.mjs": "wg19-combined-v13",
+    "./candidate.mjs": "smooth-outgoing-v1",
+    "./linguistic-plans.mjs": "wg22-player-pairs-v17",
+    "../spelling-equivalence.mjs": "wg19-combined-v13",
+    "./route-reuse.mjs": "wg19-repeat-taper-v14",
+    "./common-pivot.mjs": "wg22-player-pairs-v17",
+    "./removable-ceiling.mjs": "smooth-outgoing-v1",
+    "./recognition/catalogue.mjs": "wg22-player-pairs-v17",
+    "./recognition/scoring.mjs": "wg22-player-pairs-v17"
+  },
+  "inference.mjs": {},
+  "release-v15.mjs": {},
+  "generic-word-policy.mjs": {},
+  "release-v9.mjs": {},
+  "release-v8.mjs": {},
+  "geometry-store.mjs": {},
+  "target-moment.mjs": {},
+  "scorer/dogleg-continuation.mjs": {
+    "../../engine.mjs": "smooth-outgoing-v1",
+    "./vector-cleverness/cleverness-v6.mjs": "wg19-combined-v13"
+  },
+  "scorer/dogleg-strategy-bonus.mjs": {
+    "../../engine.mjs": "smooth-outgoing-v1",
+    "./vector-cleverness/band-free.mjs": "wg19-combined-v13"
+  },
+  "scorer/incoming-dogleg-credit.mjs": {
+    "./dogleg-strategy-bonus.mjs": "smooth-outgoing-v1",
+    "./vector-cleverness/band-free.mjs": "wg19-combined-v13"
+  },
+  "scorer/cleverness-live-score.mjs": {
+    "./dogleg-continuation.mjs": "smooth-outgoing-v1",
+    "./dogleg-strategy-bonus.mjs": "smooth-outgoing-v1",
+    "../../score-stretch.mjs": "wg19-combined-v13",
+    "../../finishing-role.mjs": "smooth-outgoing-v1",
+    "./incoming-dogleg-credit.mjs": "smooth-outgoing-v1",
+    "./vector-cleverness/band-free.mjs": "wg19-combined-v13",
+    "../../cleverness-score-config.mjs": "wg19-combined-v13"
+  },
+  "recognition/binding.mjs": {},
+  "recognition/catalogue.mjs": {
+    "../../pair-membership-exclusions.mjs": "",
+    "../../unified-pairs.mjs": "",
+    "../geometry-store.mjs": "",
+    "../../spelling-equivalence.mjs": "",
+    "./binding.mjs": "wg22-player-pairs-v17"
+  },
+  "recognition/scoring.mjs": {
+    "../../pair-membership-exclusions.mjs": "",
+    "../../spelling-equivalence.mjs": "wg19-combined-v13",
+    "../../unified-pairs.mjs": "wg22-player-pairs-v17"
+  },
+  "scorer/vector-cleverness/index.mjs": {
+    "../dogleg-continuation.mjs": "smooth-outgoing-v1",
+    "../cleverness-live-score.mjs": "smooth-outgoing-v1",
+    "./cleverness-v6.mjs": "wg19-combined-v13",
+    "./cleverness-v6.5.mjs": "wg19-combined-v13",
+    "./cleverness-v6.6.mjs": "wg19-combined-v13",
+    "./cleverness-v6.7.mjs": "wg19-combined-v13",
+    "../../../cleverness-playtest-data.mjs": "wg19-combined-v13",
+    "../../../finishing-role.mjs": "smooth-outgoing-v1"
+  },
+  "scorer/vector-cleverness/cleverness-v6.mjs": {
+    "../../hooks.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/cleverness-v6.4.mjs": {
+    "../../hooks.mjs": "wg19-combined-v13",
+    "./cleverness-v6.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/cleverness-v6.5.mjs": {
+    "./cleverness-v6.mjs": "wg19-combined-v13",
+    "./cleverness-v6.4.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/cleverness-v6.7.mjs": {
+    "./cleverness-v6.6.mjs": "wg19-combined-v13",
+    "./cleverness-v6.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/band-free.mjs": {
+    "./cleverness-v6.7.mjs": "wg19-combined-v13",
+    "../../../cleverness-score-config.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/cleverness-v6.6.mjs": {
+    "../../hooks.mjs": "wg19-combined-v13",
+    "./cleverness-v6.5.mjs": "wg19-combined-v13",
+    "./cleverness-v6.mjs": "wg19-combined-v13"
+  }
+}

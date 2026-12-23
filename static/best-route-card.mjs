@@ -1,4 +1,4 @@
-import {featuredRoutes} from './best-route-selection.mjs?v=wg22-player-pairs-v17';
+import {featuredRoutes} from './best-route-selection.mjs?v=combined-dec23-v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function bestRouteCard(hole){
  const routes=featuredRoutes(hole);

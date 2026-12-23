@@ -1,4 +1,4 @@
-import {currentBestCleverness} from './current-cleverness.mjs?v=wg22-player-pairs-v17';
+import {currentBestCleverness} from './current-cleverness.mjs?v=combined-dec23-v1';
 /** Presentation of independent stroke/Cleverness bests without duplicate routes. */
 export function featuredRoutes(hole){
  if(!hole?.bestStrokes)return [];

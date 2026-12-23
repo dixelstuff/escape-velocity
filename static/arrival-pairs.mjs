@@ -1,7 +1,7 @@
 /** Versioned arrival permissions; older tables and saved boundaries remain frozen. */
 import {ARRIVAL_PAIR_DATA as legacy} from './arrival-pair-data.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
-import {UNIFIED_PAIR_ID,unifiedArrivalGrade,PREVIOUS_UNIFIED_PAIR_ID,V2_UNIFIED_PAIR_ID,V3_UNIFIED_PAIR_ID,V4_UNIFIED_PAIR_ID,V5_UNIFIED_PAIR_ID,V6_UNIFIED_PAIR_ID,V7_UNIFIED_PAIR_ID,V8_UNIFIED_PAIR_ID,V9_UNIFIED_PAIR_ID,V10_UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=wg22-player-pairs-v17';
+import {UNIFIED_PAIR_ID,unifiedArrivalGrade,PREVIOUS_UNIFIED_PAIR_ID,V2_UNIFIED_PAIR_ID,V3_UNIFIED_PAIR_ID,V4_UNIFIED_PAIR_ID,V5_UNIFIED_PAIR_ID,V6_UNIFIED_PAIR_ID,V7_UNIFIED_PAIR_ID,V8_UNIFIED_PAIR_ID,V9_UNIFIED_PAIR_ID,V10_UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from './unified-pairs.mjs?v=combined-dec23-v1';
 export const LEGACY_ARRIVAL_VERSION=legacy.version;
 export const LEGACY_ARRIVAL_DATA_ID=legacy.id;
 export const ARRIVAL_VERSION=({'unified-pairs-v1':'graded-recognised-arrival-v2','unified-pairs-v2':'graded-recognised-arrival-v3','unified-pairs-v3':'graded-recognised-arrival-v4','unified-pairs-v4':'graded-recognised-arrival-v5','unified-pairs-v5':'graded-recognised-arrival-v6','unified-pairs-v6':'graded-recognised-arrival-v7','unified-pairs-v7':'graded-recognised-arrival-v8','unified-pairs-v8':'graded-recognised-arrival-v9','unified-pairs-v9':'graded-recognised-arrival-v10','unified-pairs-v10':'graded-recognised-arrival-v11'})[UNIFIED_PAIR_VERSION];

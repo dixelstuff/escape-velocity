@@ -1,7 +1,7 @@
-import previousV9 from './unified-pair-data-v9.mjs';
-import {RELEASE} from './combined-cleverness/release.mjs?v=wg22-player-pairs-v17';
+import previousV9 from './unified-pair-data-v9.mjs?v=combined-dec23-v1';
+import {RELEASE} from './combined-cleverness/release.mjs?v=combined-dec23-v1';
 /** Generated views of a single frozen source. No linguistic evidence is loaded here. */
-import data from './unified-pair-data.mjs?v=wg22-player-pairs-v17';
+import data from './unified-pair-data.mjs?v=combined-dec23-v1';
 import previous from './unified-pair-data-v1.mjs?v=wg19-combined-v13';
 import previousV2 from './unified-pair-data-v2.mjs?v=wg19-combined-v13';
 import previousV3 from './unified-pair-data-v3.mjs?v=wg19-combined-v13';

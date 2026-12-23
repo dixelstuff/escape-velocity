@@ -1,4 +1,4 @@
-import {pairMembershipExcluded} from '../pair-membership-exclusions.mjs';
+import {pairMembershipExcluded} from '../pair-membership-exclusions.mjs?v=combined-dec23-v1';
 /** Shared, versioned evidence catalogue. Gameplay allowances remain frozen in their existing view. */
 import {AssociationStore as BaseStore} from './association-store.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';

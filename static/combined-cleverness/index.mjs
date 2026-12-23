@@ -1,17 +1,17 @@
-import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=smooth-outgoing-v1';
+import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=combined-dec23-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=wg19-combined-v13';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=wg22-player-pairs-v17';
-import {RELEASE} from './release.mjs?v=wg22-player-pairs-v17';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=combined-dec23-v1';
+import {RELEASE} from './release.mjs?v=combined-dec23-v1';
 import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=wg19-combined-v13';
-import {SharedEvidenceStore} from './catalogue.mjs?v=wg19-combined-v13';
-import {scoreCandidate} from './candidate.mjs?v=smooth-outgoing-v1';
-import {linguisticPlans} from './linguistic-plans.mjs?v=wg22-player-pairs-v17';
+import {SharedEvidenceStore} from './catalogue.mjs?v=combined-dec23-v1';
+import {scoreCandidate} from './candidate.mjs?v=combined-dec23-v1';
+import {linguisticPlans} from './linguistic-plans.mjs?v=combined-dec23-v1';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
 import {routeReuseTreatment} from './route-reuse.mjs?v=wg19-repeat-taper-v14';
-import {commonPivotTreatment} from './common-pivot.mjs?v=wg22-player-pairs-v17';
-import {applyRemovableCeiling} from './removable-ceiling.mjs?v=smooth-outgoing-v1';
-import {loadRecognitionPredictions} from './recognition/catalogue.mjs?v=wg22-player-pairs-v17';
-import {recognitionScoring,routeRecognition} from './recognition/scoring.mjs?v=wg22-player-pairs-v17';
+import {commonPivotTreatment} from './common-pivot.mjs?v=combined-dec23-v1';
+import {applyRemovableCeiling} from './removable-ceiling.mjs?v=combined-dec23-v1';
+import {loadRecognitionPredictions} from './recognition/catalogue.mjs?v=combined-dec23-v1';
+import {recognitionScoring,routeRecognition} from './recognition/scoring.mjs?v=combined-dec23-v1';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */
