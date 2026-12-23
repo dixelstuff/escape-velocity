@@ -9,15 +9,13 @@ export function completedHoles(game){const active=game.manifest?.selectionPolicy
 export function mountDailyUI(game,{onNavigate,onToday,storageWarning=()=>({})}){
  const root=document.getElementById('personal-scorecard'),statsRoot=document.getElementById('personal-stats');
  const finishTitle=document.getElementById('personal-finishes-title');
- const finishScope=document.getElementById('personal-finishes-scope');
  const finishList=document.getElementById('personal-finishes-list');
- let showAll=false,pickerOptions=null;
+ let pickerOptions=null;
  const pending=new Set(game.manifest?.reviewHoleIds);
  root.addEventListener('click',event=>{
   const hole=event.target.closest('[data-daily-date]');
   if(hole)onNavigate(hole.dataset.dailyDate);
  });
- finishScope.onclick=()=>{showAll=!showAll;render();};
  document.getElementById('header-today').onclick=onToday;
  const picker=document.getElementById('personal-hole-picker');if(picker)picker.onchange=()=>onNavigate(picker.value);
  // Number against one snapshot: calling holeNumber for every option filters the archive N times.
@@ -31,13 +29,12 @@ export function mountDailyUI(game,{onNavigate,onToday,storageWarning=()=>({})}){
    const options=pending.size?group('Awaiting review',available.filter(h=>pending.has(h.id)))+group('Approved holes',available.filter(h=>!pending.has(h.id))):available.map(option).join('');
    if(options!==pickerOptions){picker.innerHTML=options;pickerOptions=options;}picker.value=def.date;
   }
-  finishScope.hidden=completed.length<=RECENT_FINISH_LIMIT;
-  if(finishScope.hidden)showAll=false;
-  finishTitle.textContent=showAll?'All completed holes':'Recent finishes';
-  finishScope.textContent=showAll?'Recent finishes':'All completed holes';
-  const finishes=showAll?completed:completed.slice(0,RECENT_FINISH_LIMIT);
+  root.hidden=completed.length===0;
+  statsRoot.hidden=stats.completed===0;
+  finishTitle.textContent='Recent finishes';
+  const finishes=completed.slice(0,RECENT_FINISH_LIMIT);
   finishList.innerHTML=finishes.length?`<table><thead><tr><th>Hole</th><th>Tee → flag</th><th>Strokes</th><th>Cleverness</th></tr></thead><tbody>${finishes.map(h=>`<tr class="${h.id===def.id?'current-hole':''}"><th><button type="button" data-daily-date="${esc(h.date)}">${esc(number(h))}</button></th><td><button type="button" data-daily-date="${esc(h.date)}">${esc(h.tee.toUpperCase())} <span>→</span> ${esc(h.flag.toUpperCase())}</button></td><td><strong>${h.bestStrokes.strokes}</strong><small>${esc(golfResult(h.bestStrokes.strokes))}</small></td><td>${h.bestCleverness?`<strong>${h.bestCleverness.score}<small class="out-of">/100</small></strong>`:'—'}</td></tr>`).join('')}</tbody></table>`:'<p class="personal-empty">Your completed holes will appear here.</p>';
-  statsRoot.innerHTML=`<div class="personal-card-heading"><h2>Your game</h2><span>${stats.completed} ${stats.completed===1?'hole':'holes'} completed</span></div><dl class="personal-averages"><div><dt>Average strokes</dt><dd>${stats.averageStrokes?.toFixed(1)??'—'}</dd></div><div><dt>Average Cleverness</dt><dd>${stats.averageBestCleverness===null?'—':`${stats.averageBestCleverness}<small class="out-of">/100</small>`}</dd></div></dl><dl class="personal-distribution">${Object.entries(stats.counts).map(([name,count])=>`<div><dt>${esc(name)}</dt><dd><i aria-hidden="true" style="--share:${stats.completed?100*count/stats.completed:0}%"></i><strong>${count}</strong><small class="result-cleverness">${stats.clevernessByResult?.[name]??'—'}<span>Cleverness</span></small></dd></div>`).join('')}</dl>`;
+  statsRoot.innerHTML=`<div class="personal-card-heading"><h2>Your stats</h2><span>${stats.completed} ${stats.completed===1?'hole':'holes'} completed</span></div><dl class="personal-averages"><div><dt>Average strokes</dt><dd>${stats.averageStrokes?.toFixed(1)??'—'}</dd></div><div><dt>Average Cleverness</dt><dd>${stats.averageBestCleverness===null?'—':`${stats.averageBestCleverness}<small class="out-of">/100</small>`}</dd></div></dl><dl class="personal-distribution">${Object.entries(stats.counts).map(([name,count])=>`<div><dt>${esc(name)}</dt><dd><i aria-hidden="true" style="--share:${stats.completed?100*count/stats.completed:0}%"></i><strong>${count}</strong><small class="result-cleverness">${stats.clevernessByResult?.[name]??'—'}<span>Cleverness</span></small></dd></div>`).join('')}</dl>`;
   const extra=storageWarning();document.getElementById('personal-storage-warning').textContent=game.warning||extra.message||'';document.getElementById('personal-storage-warning').title=game.saveError||extra.detail||'';
  }return {render};
 }

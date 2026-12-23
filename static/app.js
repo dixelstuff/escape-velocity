@@ -22,7 +22,7 @@ import {PersonalPlayStorage,PERSONAL_BATCH_KEY,personalPlayExport} from './perso
 import {resetPersonalPlay,restorePersonalPlay,clearResearchPlay} from './reset-personal-play.mjs?v=smooth-outgoing-v1';
 import {DailyGame,golfResult} from './daily-game.mjs?v=smooth-outgoing-v1';
 import {isNewBestFinish} from './new-best-finish.mjs?v=wg22-player-pairs-v17';
-import {mountDailyUI} from './daily-ui.mjs?v=smooth-outgoing-v1';
+import {mountDailyUI} from './daily-ui.mjs?v=wg27-first-finish-cards-v1';
 import {mountDailyCleverness} from './daily-cleverness-panel.mjs?v=wg22-player-pairs-v17';
 import {completedPlaytests} from './cleverness-playtest-data.mjs?v=wg19-combined-v13';
 import {openCourseDialog} from './course-dialog.mjs?v=wg19-combined-v13';
