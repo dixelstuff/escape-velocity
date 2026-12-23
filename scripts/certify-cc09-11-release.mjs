@@ -1,3 +1,5 @@
+import {certificationBindings} from './release-certification-bindings.mjs';
+import {V9_UNIFIED_PAIR_ID} from '../static/unified-pairs.mjs';
 /** Complete-vocabulary retained-hole audit; never adjusts a threshold or hole. */
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
 import {fullGameLegAccess} from './authoring-checks.mjs';
@@ -25,7 +27,7 @@ const rows=[],conflicts=[],endpointChanges=[],started=Date.now();let filterCross
 const paths=['static/outgoing-support-curve.mjs','static/combined-cleverness/release.mjs','static/engine.mjs','static/contact-adjustments.mjs','static/unified-pairs.mjs','static/unified-pair-data.mjs','static/unified-pair-data-v2.mjs','static/dogleg-entry.mjs','static/dogleg-entry-data.mjs','static/dogleg-entry-data-v1.mjs','static/arrival-pairs.mjs','static/arrival-pair-data.mjs',
   'static/hole-selection-exclusions.mjs','static/hole-selection-policy.mjs','static/hybrid-arrival-policy.mjs','static/admin-hole-order.mjs','static/hybrid-arrival-collection.mjs','static/hole-retirement.mjs','static/hybrid-arrival-catalogue.mjs','static/public-manifest.mjs','static/daily-manifest.mjs','static/spelling-equivalence.mjs','static/word-families.mjs',
   'static/flag-contact-curve.mjs','static/short-leg-recovery.mjs','scripts/authoring-checks.mjs','scripts/certify-cc09-11-release.mjs','static/model/config.json',...['vector_fallback','words_file','hub_file'].map(k=>'static/model/'+config[k])];
-const bindings=Object.fromEntries(paths.map(p=>[p,sha(p)]));
+const bindings=certificationBindings(paths);
 for(const [i,h]of holes.entries()){
  const original=hybridCatalogue.holes[h.id];assert(original,'Missing retained certificate '+h.id);
  const s={...pairHybridSettings(h.settings),dogleg_finish_rule:{...original.rule}};
@@ -33,7 +35,7 @@ for(const [i,h]of holes.entries()){
  active=[...new Set([resolve(s.start),resolve(s.waypoint.word),resolve(s.target)])].map(w=>[w,column(w)]);
  assert.equal(base.stage,0);assert.equal(base.waypoint_rescue.version,WAYPOINT_RESCUE_GEOMETRY);assert.equal(base.waypoint_rescue.after,0);
  const initialState=JSON.stringify(base.state());
- const beforeAccess=fullGameLegAccess(model,{...s,contact_adjustment:{version:'frequency-phrases-v10',data:'3803b38ec54d3b452dcf591ea55f5e3517cd7a415590a445d9c0a4659700cedd',after:0},pair_arrival:{version:'graded-recognised-arrival-v8',data:'3803b38ec54d3b452dcf591ea55f5e3517cd7a415590a445d9c0a4659700cedd',allowance:.025,after:0}}),afterAccess=fullGameLegAccess(model,s);
+ const beforeAccess=fullGameLegAccess(model,{...s,contact_adjustment:{version:'frequency-phrases-v13',data:V9_UNIFIED_PAIR_ID,after:0},pair_arrival:{version:'graded-recognised-arrival-v10',data:V9_UNIFIED_PAIR_ID,allowance:.025,after:0}}),afterAccess=fullGameLegAccess(model,s);
  const newEndpointLegs=afterAccess.legs.filter((l,j)=>l.direct&&!beforeAccess.legs[j].direct).map(l=>({start:l.start,target:l.target,screen:l.screen,event:l.event}));
  if(newEndpointLegs.length)endpointChanges.push({id:h.id,start:s.start,dogleg:s.waypoint.word,flag:s.target,legs:newEndpointLegs});
  let maximum=null,witness=null,arrivals=0,submitted=0,blocked=0,sameLie=0,geometryRejected=0;

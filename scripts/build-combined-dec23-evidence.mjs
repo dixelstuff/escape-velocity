@@ -1,0 +1,21 @@
+/** Bind the approved combined components and final evidence; never changes runtime assets. */
+import fs from'node:fs';import assert from'node:assert/strict';import{createHash}from'node:crypto';import{execFileSync}from'node:child_process';
+import{dailyManifest}from'../static/public-manifest.mjs';import{publicCollection,adminCollection}from'../static/public-course.mjs';
+const R='reports/combined-outgoing-stats-pair-cleanup-2026-12-23',BASE='696ec356f8a1ed9645f691cd0828edc15edfc887',COMPONENTS='c00a92f33868d2e015c98350e26310df93b5b44d',sha=b=>createHash('sha256').update(b).digest('hex'),hash=p=>sha(fs.readFileSync(p));
+const git=(ref,p)=>execFileSync('git',['show',ref+':'+p],{maxBuffer:128*1024*1024,stdio:['ignore','pipe','pipe']}),normal=b=>b.toString().replace(/\?v=[A-Za-z0-9_.-]+/g,'');
+const files=execFileSync('git',['ls-files','static']).toString().trim().split('\n').filter(Boolean),changed=[];
+for(const p of files){let before;try{before=git(COMPONENTS,p);}catch{throw Error('Runtime addition outside approved components: '+p);}const actual=fs.readFileSync(p);if(!actual.equals(before)){changed.push(p);if(p==='static/example-routes.mjs')continue;if(/\.(?:mjs|js|html)$/.test(p))assert.equal(normal(actual),normal(before),'Unapproved non-cache runtime change: '+p);else assert.deepEqual(actual,before,'Unapproved asset change: '+p);}}
+for(const p of ['static/public-manifest.mjs','static/daily-manifest.mjs','static/hybrid-arrival-catalogue.mjs','static/model/config.json'])assert.equal(normal(fs.readFileSync(p)),normal(git(BASE,p)),'Frozen holes/model declaration changed '+p);
+const config=JSON.parse(fs.readFileSync('static/model/config.json'));for(const k of['vector_fallback','words_file','hub_file']){const p='static/model/'+config[k];assert.deepEqual(fs.readFileSync(p),git(BASE,p),'Frozen model bytes changed '+p);}
+for(const [old,now]of [['static/unified-pair-data.mjs','static/unified-pair-data-v9.mjs'],['static/dogleg-entry-data.mjs','static/dogleg-entry-data-v8.mjs'],['static/combined-cleverness/release.mjs','static/combined-cleverness/release-v17.mjs']])assert.deepEqual(fs.readFileSync(now),git(BASE,old),'Historical reader bytes changed '+now);
+if(process.argv.includes('--scope-only-check')){console.log('Approved combined runtime scope and frozen historical/model/holes checks passed.');process.exit(0);}
+const scoped=[...new Set([...files,...execFileSync('git',['ls-files','scripts','tests','.github/workflows/pages.yml']).toString().trim().split('\n')])].filter(Boolean).sort();
+const scopes=Object.fromEntries(scoped.map(p=>{let before=null;try{before=sha(git(BASE,p));}catch{}return[p,{before,after:hash(p)}];}));
+const write=(p,d)=>fs.writeFileSync(p,JSON.stringify(d,null,2)+'\n'),read=p=>JSON.parse(fs.readFileSync(p)),last=p=>JSON.parse(fs.readFileSync(p,'utf8').trim().split('\n').at(-1));fs.mkdirSync(R,{recursive:true});
+assert.equal(dailyManifest.holes.length,858);assert.equal(publicCollection.holes.length,822);assert.equal(adminCollection.holes.length,858);
+write(R+'/runtime-scope.json',{version:'combined-dec23-runtime-scope-v1',base:BASE,approvedComponents:COMPONENTS,scopes,cacheOnlyFiles:changed.filter(p=>p!=='static/example-routes.mjs'),editorialExamples:'static/example-routes.mjs',activeHoles:858,publicHoles:822,adminHoles:858});
+const result=last(R+'/audits/live-breadth.log'),previousOutgoingResult=last(R+'/audits/previous-outgoing.log'),outgoingResult=last(R+'/audits/live-outgoing.log');
+const bindings={...result.bindings,...previousOutgoingResult.bindings,...outgoingResult.bindings};for(const[p,h]of Object.entries(bindings))assert.equal(hash(p),h,'Stale breadth '+p);
+write(R+'/breadth-proof.json',{bindings,result,previousOutgoingResult,outgoingResult});
+write('reports/hole-certification/current.json',{version:1,mode:'breadth-selection-v1',certificationRoot:R+'/audits',runtimeScope:R+'/runtime-scope.json',breadthProof:R+'/breadth-proof.json',reason:'Approved smooth outgoing support, personal stats UI and exact146 pair cleanup; frozen thresholds/model and historical readers; current17 and historical15 complete proofs.'});
+console.log('Bound combined scope:858 active/admin,822 public; approved component logic and frozen model/holes verified.');

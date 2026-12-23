@@ -11,8 +11,8 @@ import {newDoglegEntry} from '../static/dogleg-entry.mjs';
 import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
 import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
 
-assert.equal(ACTIVE_OUTGOING_CONTACT_VERSION,'frequency-phrases-v15');
-assert.equal(contactWithoutOutgoingCut(ACTIVE_OUTGOING_CONTACT_VERSION),'frequency-phrases-v13');
+assert.equal(ACTIVE_OUTGOING_CONTACT_VERSION,'frequency-phrases-v17');
+assert.equal(contactWithoutOutgoingCut(ACTIVE_OUTGOING_CONTACT_VERSION),'frequency-phrases-v16');
 for(const h of [0,.5,1]){
   assert.equal(outgoingSupportMultiplier(0,h),1);
   assert.equal(outgoingSupportMultiplier(1/3,h),1);
@@ -24,7 +24,7 @@ assert(Math.abs(outgoingSupportMultiplier(1,0)-.575)<1e-12);
 assert(Math.abs(outgoingSupportMultiplier(1,1)-.475)<1e-12);
 const {e}=loadResearchModel();
 function settings(id){const h=[...dailyManifest.holes,...permanentArchive.holes].find(h=>h.id===id);assert(h,id);return {...pairHybridSettings(h.settings),dogleg_finish_rule:h.settings.dogleg_finish_rule,dogleg_entry:newDoglegEntry(0),breadth_eligibility:newBreadthEligibility(0),short_leg_recovery:newShortLegRecovery(0),challenge:{version:'stroke-play-v1',par:5,id:h.id,attempt:1,unlimited:true}};}
-function prior(number,prefix){const s=settings(number),g=new Game(e,s.start,s.target,s.threshold,{...s,contact_adjustment:newContactRule(0,null,PREVIOUS_OUTGOING_CONTACT_VERSION)});for(const w of prefix)assert(g.submit(w).success,w);return g;}
+function prior(number,prefix){const s=settings(number),g=new Game(e,s.start,s.target,s.threshold,{...s,contact_adjustment:newContactRule(0,null,'frequency-phrases-v14')});for(const w of prefix)assert(g.submit(w).success,w);return g;}
 for(const [number,prefix,word,success] of [['daily-2032-09-01',['friend'],'boat',false],['daily-2032-08-25',[],'movie',false],['daily-2031-05-24',['look','designer'],'home',false],['daily-2031-02-10',[],'wall',false]]){
   const old=prior(number,prefix),saved=old.state(),updated=restoreGame(e,saved);
   updated.contact_adjustment=newContactRule(updated.history.length,updated.contact_adjustment,ACTIVE_OUTGOING_CONTACT_VERSION);

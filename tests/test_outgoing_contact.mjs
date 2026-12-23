@@ -5,6 +5,8 @@ import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
 import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
 import {newContactRule,ACTIVE_OUTGOING_CONTACT_VERSION,PREVIOUS_OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
 import {newDoglegEntry} from '../static/dogleg-entry.mjs';
+import oldEntry from '../static/dogleg-entry-data-v8.mjs';
+import {V9_UNIFIED_PAIR_ID} from '../static/unified-pairs.mjs';
 import {createBrowserClient,Game,restoreGame} from '../static/engine.mjs';
 import {pairHybridSettings} from '../static/hybrid-arrival-policy.mjs';
 import {dailyManifest} from '../static/public-manifest.mjs';
@@ -13,14 +15,15 @@ import {activeClevernessKey} from '../static/active-cleverness.mjs';
 
 const {e,config}=loadResearchModel();
 // Freeze the original selective-cut examples under their historical rule.
-const rule=(after=0,previous=null)=>newContactRule(after,previous,PREVIOUS_OUTGOING_CONTACT_VERSION);
+const rule=(after=0,previous=null)=>newContactRule(after,previous,'frequency-phrases-v14');
 const liveRule=(after=0,previous=null)=>newContactRule(after,previous,ACTIVE_OUTGOING_CONTACT_VERSION);
 function settings(id){
   const hole=dailyManifest.holes.find(candidate=>candidate.id===id);
   assert(hole,id);
   const {settings:definition}=hole;
   return {...pairHybridSettings(definition),dogleg_finish_rule:definition.dogleg_finish_rule,
-    short_leg_recovery:newShortLegRecovery(0),dogleg_entry:newDoglegEntry(0),breadth_eligibility:newBreadthEligibility(0),
+    short_leg_recovery:newShortLegRecovery(0),dogleg_entry:{version:'setup-earned-entry-v8',data:oldEntry.id,after:0},breadth_eligibility:newBreadthEligibility(0),
+    pair_arrival:{version:'graded-recognised-arrival-v10',data:V9_UNIFIED_PAIR_ID,allowance:.025,after:0},contact_adjustment:newContactRule(0,null,'frequency-phrases-v13'),
     challenge:{version:'stroke-play-v1',id,par:5,attempt:1,unlimited:true}};
 }
 function opener(id,updated){
@@ -81,7 +84,7 @@ try{
   assert.deepEqual(result.state.history[0],old.history[0]);
   assert.deepEqual(result.state.contact_adjustment,liveRule(1,old.contact_adjustment));
   assert.deepEqual(restoreGame(e,result.state).state(),result.state);
-  assert.equal(client.retryNow(result.state,0,3).state.contact_adjustment,undefined);
+  assert.deepEqual(client.retryNow(result.state,0,3).state.contact_adjustment,old.contact_adjustment,'Tee retry retains the original rule; only a committed suffix adopts latest');
   const next=await client.request('submit',{word:'writing'});
   assert.deepEqual(next.state.contact_adjustment,liveRule());
 }finally{

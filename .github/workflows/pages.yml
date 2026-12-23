@@ -66,10 +66,10 @@ jobs:
           node scripts/verify-setup-entry-release.mjs --out "$RUNNER_TEMP/selection-certification"
           set -o pipefail
           node scripts/certify-authored-breadth.mjs | tee "$RUNNER_TEMP/selection-certification/live-breadth.log"
-          node scripts/certify-authored-breadth.mjs --outgoing-contact --contact-version frequency-phrases-v14 | tee "$RUNNER_TEMP/selection-certification/previous-outgoing.log"
+          node scripts/certify-authored-breadth.mjs --outgoing-contact --contact-version frequency-phrases-v15 | tee "$RUNNER_TEMP/selection-certification/previous-outgoing.log"
           node scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"
           node scripts/verify-breadth-selection.mjs "$RUNNER_TEMP/selection-certification"
-          node scripts/verify-smooth-outgoing-finishes.mjs .
+          node scripts/verify-combined-finish-witnesses.mjs --out "$RUNNER_TEMP/selection-certification/finish-witnesses.json"
       - name: Check browser scoring against Python fixtures
         run: |
           node tests/test_fresh_top300_thirty.mjs
@@ -97,7 +97,7 @@ jobs:
           node tests/test_contact_adjustments.mjs
           node tests/test_outgoing_contact.mjs
           node tests/test_smooth_outgoing_support.mjs
-          node scripts/verify-smooth-outgoing-release.mjs
+          node scripts/verify-combined-dec23-release.mjs "$RUNNER_TEMP/selection-certification"
           node tests/test_contact_pairs_v2.mjs
           node tests/test_contact_pairs_v3.mjs
           node tests/test_vocabulary_expansion.mjs
@@ -129,6 +129,8 @@ jobs:
           node tests/test_personal_completed_ui.mjs
           node tests/test_example_routes.mjs
           node tests/test_external_pair_gameplay_release.mjs
+          node tests/test_pair_cleanup_146.mjs
+          node tests/test_pair_cleanup_entry_provenance.mjs
           node tests/test_admin_ui_work.mjs
           node tests/test_semantic_warm.mjs
           node tests/test_personal_reset.mjs

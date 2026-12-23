@@ -1,6 +1,10 @@
+import {certificationBindings,verifyCertificationBindings} from './release-certification-bindings.mjs';
+import {newArrivalRule} from '../static/arrival-pairs.mjs';
+import oldEntry from '../static/dogleg-entry-data-v8.mjs';
+import {V9_UNIFIED_PAIR_ID} from '../static/unified-pairs.mjs';
 /** Exhaustive opening-shot check against the current approved rules. */
 import assert from 'node:assert/strict';
-import {newContactRule,ACTIVE_OUTGOING_CONTACT_VERSION,SMOOTH_OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
+import {newContactRule,ACTIVE_OUTGOING_CONTACT_VERSION,SMOOTH_OUTGOING_CONTACT_VERSION,isSmoothOutgoingContactVersion,contactWithoutOutgoingCut} from '../static/contact-adjustments.mjs';
 import {Game} from '../static/engine.mjs';
 import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
 import {newDoglegEntry} from '../static/dogleg-entry.mjs';
@@ -10,6 +14,7 @@ import {certifiedCollection} from '../static/hybrid-arrival-collection.mjs';
 import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
 import {loadResearchModel} from './cleverness-research-utils.mjs';
 
+const bindings=certificationBindings(['scripts/certify-authored-breadth.mjs']);
 const {e} = loadResearchModel();
 const outgoing = process.argv.includes('--outgoing-contact');
 const versionArg=process.argv.indexOf('--contact-version');
@@ -25,6 +30,9 @@ for (const hole of collection.holes) {
   const s = {...pairHybridSettings(hole.settings), dogleg_finish_rule:hole.settings.dogleg_finish_rule,
     dogleg_entry:newDoglegEntry(0), no_direct_completion:false,
     challenge:{version:'stroke-play-v1', id:hole.id, par:5, attempt:1, unlimited:true}};
+  const historical=outgoing&&['frequency-phrases-v14','frequency-phrases-v15'].includes(contactVersion);
+  if(historical){s.contact_adjustment=newContactRule(0,null,'frequency-phrases-v13');s.pair_arrival={version:'graded-recognised-arrival-v10',data:V9_UNIFIED_PAIR_ID,allowance:.025,after:0};s.dogleg_entry={version:'setup-earned-entry-v8',data:oldEntry.id,after:0};}
+  else if(outgoing)s.contact_adjustment=newContactRule(0,null,contactWithoutOutgoingCut(contactVersion));
   const before = new Game(e,s.start,s.target,s.threshold,s);
   const after = new Game(e,s.start,s.target,s.threshold,{...s,breadth_eligibility:rule,
     ...(outgoing ? {contact_adjustment:newContactRule(0,null,contactVersion)} : {})});
@@ -47,7 +55,7 @@ for (const hole of collection.holes) {
       // A stricter contact requirement can activate/deactivate the unchanged
       // narrow rescue. Its contact representation may differ; its fixed
       // semantic destination and scoring identity above must still match.
-      assert(outgoing&&contactVersion===SMOOTH_OUTGOING_CONTACT_VERSION,hole.id+' unexpected historical contact change');
+      assert(outgoing&&isSmoothOutgoingContactVersion(contactVersion),hole.id+' unexpected historical contact change');
       for(const candidate of [shot.contact_word,oldShot.contact_word].filter(Boolean))assert(after.e.cosine(word,candidate)>.65,hole.id+' invalid rescue representation');
       inspected.contactRescuesChanged++;
     }
@@ -70,4 +78,5 @@ for (const hole of collection.holes) {
 }
 assert.equal(inspected.words,collection.holes.length*e.words.length);
 assert.ok(inspected.lostHits>0 && inspected.lostArrivals>0);
-console.log(JSON.stringify(inspected));
+verifyCertificationBindings(bindings);
+console.log(JSON.stringify({...inspected,contactVersion:outgoing?contactVersion:null,bindings}));

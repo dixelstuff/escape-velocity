@@ -1,0 +1,6 @@
+/** Reproduce one finishing route per active hole using the final bundled examples. */
+import fs from'node:fs';import assert from'node:assert/strict';import{execFileSync}from'node:child_process';import{certificationBindings,certificationSha,verifyCertificationBindings}from'./release-certification-bindings.mjs';
+const arg=process.argv.indexOf('--out'),out=arg<0?'reports/combined-outgoing-stats-pair-cleanup-2026-12-23/finish-witnesses.json':process.argv[arg+1];
+const bindings=certificationBindings(['scripts/verify-smooth-outgoing-finishes.mjs','scripts/verify-combined-finish-witnesses.mjs','static/example-routes.mjs']);
+const raw=execFileSync(process.execPath,['scripts/verify-smooth-outgoing-finishes.mjs','.'],{maxBuffer:64*1024*1024,stdio:['ignore','pipe','inherit']}),proof=JSON.parse(raw);verifyCertificationBindings(bindings);assert.equal(proof.holes,858);assert.equal(proof.routes.length,858);assert.deepEqual(proof.unresolved,[]);
+fs.mkdirSync(new URL('.',new URL(out,'file://'+process.cwd()+'/')),{recursive:true});fs.writeFileSync(out,JSON.stringify({...proof,passed:true,bindings},null,2)+'\n');console.log('Verified858 complete-vocabulary-native finish witnesses; bound final examples:',certificationSha('static/example-routes.mjs'));
