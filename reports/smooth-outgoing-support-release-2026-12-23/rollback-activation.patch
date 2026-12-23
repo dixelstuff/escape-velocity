@@ -1,0 +1,11 @@
+--- a/static/contact-adjustments.mjs
++++ b/static/contact-adjustments.mjs
+@@ -9,7 +9,7 @@
+ const V9_OUTGOING_CONTACT_VERSION='frequency-phrases-v14';
+ export const PREVIOUS_OUTGOING_CONTACT_VERSION=V9_OUTGOING_CONTACT_VERSION;
+ export const SMOOTH_OUTGOING_CONTACT_VERSION='frequency-phrases-v15';
+-export const ACTIVE_OUTGOING_CONTACT_VERSION=UNIFIED_PAIR_VERSION==='unified-pairs-v9'?SMOOTH_OUTGOING_CONTACT_VERSION:OUTGOING_CONTACT_VERSION;
++export const ACTIVE_OUTGOING_CONTACT_VERSION=UNIFIED_PAIR_VERSION==='unified-pairs-v9'?PREVIOUS_OUTGOING_CONTACT_VERSION:OUTGOING_CONTACT_VERSION;
+ /** Rebase the reach-policy variant to the corresponding uncut data version. */
+ export function contactWithoutOutgoingCut(version){
+  if(version===OUTGOING_CONTACT_VERSION)return OUTGOING_CONTACT_BASE_VERSION;

@@ -1,0 +1,1931 @@
+{
+  "complete": true,
+  "total": 213,
+  "passed": 213,
+  "results": [
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_top300_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 20.593,
+      "log": "regression-logs/000-test_fresh_top300_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_forward_opening_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 20.518,
+      "log": "regression-logs/001-test_forward_opening_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_familiar_forward_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 20.238,
+      "log": "regression-logs/002-test_familiar_forward_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_superlative_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 20.571,
+      "log": "regression-logs/003-test_superlative_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_pair_selection_scope.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.177,
+      "log": "regression-logs/004-test_pair_selection_scope.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_synonyms.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.002,
+      "log": "regression-logs/005-test_authoring_synonyms.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_synonym_opening_refresh.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.047,
+      "log": "regression-logs/006-test_synonym_opening_refresh.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_directions.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.219,
+      "log": "regression-logs/007-test_authoring_directions.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_colours.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.453,
+      "log": "regression-logs/008-test_authoring_colours.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_direct_legs.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.833,
+      "log": "regression-logs/009-test_authoring_direct_legs.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_checks.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 4.326,
+      "log": "regression-logs/010-test_authoring_checks.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_editorial_review.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.573,
+      "log": "regression-logs/011-test_authoring_editorial_review.log"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/build-arrival-pairs.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.181,
+      "log": "regression-logs/012-build-arrival-pairs.log"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/build-dogleg-entry-data.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.238,
+      "log": "regression-logs/013-build-dogleg-entry-data.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_setup_earned_entry.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.871,
+      "log": "regression-logs/014-test_setup_earned_entry.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_breadth_eligibility.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.167,
+      "log": "regression-logs/015-test_breadth_eligibility.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_pair_refresh_compatibility.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.966,
+      "log": "regression-logs/016-test_pair_refresh_compatibility.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_arrival_pairs.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.755,
+      "log": "regression-logs/017-test_arrival_pairs.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_arrival_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.712,
+      "log": "regression-logs/018-test_arrival_cleverness.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_arrival.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.825,
+      "log": "regression-logs/019-test_hybrid_arrival.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_migration.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.521,
+      "log": "regression-logs/020-test_hybrid_migration.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_collection.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.348,
+      "log": "regression-logs/021-test_hybrid_collection.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_contact_adjustments.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.534,
+      "log": "regression-logs/022-test_contact_adjustments.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_outgoing_contact.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.219,
+      "log": "regression-logs/023-test_outgoing_contact.log",
+      "revalidatedAfter": "Explicit preservation of the old contact rule when selecting a tee retry."
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_smooth_outgoing_support.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.082,
+      "log": "regression-logs/024-test_smooth_outgoing_support.log",
+      "revalidatedAfter": "Explicit preservation of the old contact rule when selecting a tee retry.",
+      "permanentHoleFixtures": true
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_contact_pairs_v2.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.773,
+      "log": "regression-logs/025-test_contact_pairs_v2.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_contact_pairs_v3.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.746,
+      "log": "regression-logs/026-test_contact_pairs_v3.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_vocabulary_expansion.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 6.857,
+      "log": "regression-logs/027-test_vocabulary_expansion.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_finishing_role82.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 9.845,
+      "log": "regression-logs/028-test_finishing_role82.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_revisit.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.225,
+      "log": "regression-logs/029-test_cleverness_revisit.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_unified_pair_release.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.316,
+      "log": "regression-logs/030-test_unified_pair_release.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_unified_removals.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.989,
+      "log": "regression-logs/031-test_unified_removals.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_combined_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 7.44,
+      "log": "regression-logs/032-test_combined_cleverness.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_predicted_recognition.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.859,
+      "log": "regression-logs/033-test_predicted_recognition.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_removable_ceiling.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 6.547,
+      "log": "regression-logs/034-test_removable_ceiling.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_linguistic_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 12.052,
+      "log": "regression-logs/035-test_linguistic_cleverness.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_watched28_nr02.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.026,
+      "log": "regression-logs/036-test_watched28_nr02.log",
+      "revalidatedAfter": "Explicit preservation of the old contact rule when selecting a tee retry."
+    },
+    {
+      "command": [
+        "node",
+        "scripts/build-linguistic-cleverness-release.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.186,
+      "log": "regression-logs/037-build-linguistic-cleverness-release.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reviewed_catalogue_497.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 8.884,
+      "log": "regression-logs/038-test_reviewed_catalogue_497.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reviewed_catalogue_737.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 7.944,
+      "log": "regression-logs/039-test_reviewed_catalogue_737.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reviewed_catalogue_846.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 15.548,
+      "log": "regression-logs/040-test_reviewed_catalogue_846.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_storage_upgrade.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.181,
+      "log": "regression-logs/041-test_cleverness_storage_upgrade.log"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/check-cleverness-release-assets.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.568,
+      "log": "regression-logs/042-check-cleverness-release-assets.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_live_opportunity08.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 6.351,
+      "log": "regression-logs/043-test_live_opportunity08.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_one_stroke_bonus.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 4.199,
+      "log": "regression-logs/044-test_one_stroke_bonus.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_best_route_selection.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.236,
+      "log": "regression-logs/045-test_best_route_selection.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_interface_repairs.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.46,
+      "log": "regression-logs/046-test_interface_repairs.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_play_storage.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.236,
+      "log": "regression-logs/047-test_personal_play_storage.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_play_archive.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.233,
+      "log": "regression-logs/048-test_play_archive.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_shared_play_storage.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.236,
+      "log": "regression-logs/049-test_shared_play_storage.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_bunker.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.403,
+      "log": "regression-logs/050-test_semantic_bunker.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bunker_examples.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.891,
+      "log": "regression-logs/051-test_bunker_examples.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bunker_hit_only.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.471,
+      "log": "regression-logs/052-test_bunker_hit_only.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_completed_ui.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.234,
+      "log": "regression-logs/053-test_personal_completed_ui.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_example_routes.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.347,
+      "log": "regression-logs/054-test_example_routes.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_external_pair_gameplay_release.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.266,
+      "log": "regression-logs/055-test_external_pair_gameplay_release.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_admin_ui_work.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.397,
+      "log": "regression-logs/056-test_admin_ui_work.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_warm.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.079,
+      "log": "regression-logs/057-test_semantic_warm.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_reset.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.24,
+      "log": "regression-logs/058-test_personal_reset.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_daily.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.406,
+      "log": "regression-logs/059-test_personal_daily.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_selection_cleanup.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.67,
+      "log": "regression-logs/060-test_selection_cleanup.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_retirement.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.347,
+      "log": "regression-logs/061-test_hole_retirement.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_first_review.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.406,
+      "log": "regression-logs/062-test_word_first_review.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_first_20.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.834,
+      "log": "regression-logs/063-test_word_first_20.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_landscape_30.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.0,
+      "log": "regression-logs/064-test_word_landscape_30.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_dogleg_choice_30.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.428,
+      "log": "regression-logs/065-test_dogleg_choice_30.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_simulation_pilot.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 5.193,
+      "log": "regression-logs/066-test_simulation_pilot.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_open_landscapes_30.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 5.446,
+      "log": "regression-logs/067-test_open_landscapes_30.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_open_landscapes_30_v2.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 8.399,
+      "log": "regression-logs/068-test_open_landscapes_30_v2.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_public_fifty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 17.232,
+      "log": "regression-logs/069-test_public_fifty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_public_selection.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.947,
+      "log": "regression-logs/070-test_public_selection.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_public_fifty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.588,
+      "log": "regression-logs/071-test_fresh_public_fifty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_discovery_public_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.995,
+      "log": "regression-logs/072-test_discovery_public_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_novel_public_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.0,
+      "log": "regression-logs/073-test_novel_public_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_clear_public_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.893,
+      "log": "regression-logs/074-test_clear_public_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_rich_associations_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.944,
+      "log": "regression-logs/075-test_rich_associations_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_everyday_contexts_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.938,
+      "log": "regression-logs/076-test_everyday_contexts_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_grounded_exploration_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.938,
+      "log": "regression-logs/077-test_grounded_exploration_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_light_exploration_ten.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.893,
+      "log": "regression-logs/078-test_light_exploration_ten.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_specific_words_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.88,
+      "log": "regression-logs/079-test_specific_words_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_concept_transitions_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.882,
+      "log": "regression-logs/080-test_concept_transitions_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_discovery_replacement_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.887,
+      "log": "regression-logs/081-test_discovery_replacement_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_inviting_discovery_ten.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.895,
+      "log": "regression-logs/082-test_inviting_discovery_ten.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_concepts_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.892,
+      "log": "regression-logs/083-test_fresh_concepts_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_vivid_discovery_ten.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.879,
+      "log": "regression-logs/084-test_vivid_discovery_ten.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_four_styles_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.985,
+      "log": "regression-logs/085-test_four_styles_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_everyday_transitions_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.926,
+      "log": "regression-logs/086-test_everyday_transitions_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_landing_opportunities_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.936,
+      "log": "regression-logs/087-test_landing_opportunities_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_meaningful_discovery_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.884,
+      "log": "regression-logs/088-test_meaningful_discovery_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_grounded_discoveries_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.94,
+      "log": "regression-logs/089-test_grounded_discoveries_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_landing_choice_ten.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.885,
+      "log": "regression-logs/090-test_landing_choice_ten.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_varied_contexts_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.886,
+      "log": "regression-logs/091-test_varied_contexts_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_public_forty_and_new_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.889,
+      "log": "regression-logs/092-test_public_forty_and_new_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_random_replacement_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.0,
+      "log": "regression-logs/093-test_random_replacement_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_familiar_replacement_nineteen.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.032,
+      "log": "regression-logs/094-test_familiar_replacement_nineteen.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reviewed_ten_and_new_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.041,
+      "log": "regression-logs/095-test_reviewed_ten_and_new_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_feedback_promotions_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.986,
+      "log": "regression-logs/096-test_feedback_promotions_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_append_twenty_379.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.993,
+      "log": "regression-logs/097-test_append_twenty_379.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_played_regression_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.996,
+      "log": "regression-logs/098-test_played_regression_twenty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_append_ten_414.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.997,
+      "log": "regression-logs/099-test_append_ten_414.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_promotions_and_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.153,
+      "log": "regression-logs/100-test_promotions_and_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top_seventy_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.113,
+      "log": "regression-logs/101-test_top_seventy_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top_hundred_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.099,
+      "log": "regression-logs/102-test_top_hundred_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top_one_twenty_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.103,
+      "log": "regression-logs/103-test_top_one_twenty_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_inviting_access_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.098,
+      "log": "regression-logs/104-test_inviting_access_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_familiar_discovery_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.035,
+      "log": "regression-logs/105-test_familiar_discovery_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top140_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.103,
+      "log": "regression-logs/106-test_top140_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top160_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.104,
+      "log": "regression-logs/107-test_top160_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_broad_access_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.161,
+      "log": "regression-logs/108-test_broad_access_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_partial_broad_review.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.351,
+      "log": "regression-logs/109-test_partial_broad_review.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_everyday_pool_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.163,
+      "log": "regression-logs/110-test_everyday_pool_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_watched_bridges_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.258,
+      "log": "regression-logs/111-test_watched_bridges_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_onward_discovery_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.261,
+      "log": "regression-logs/112-test_onward_discovery_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_broad_watch_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.305,
+      "log": "regression-logs/113-test_broad_watch_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_discovery_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.322,
+      "log": "regression-logs/114-test_hybrid_discovery_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_family_discovery_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.47,
+      "log": "regression-logs/115-test_family_discovery_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_five_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.263,
+      "log": "regression-logs/116-test_december_five_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_seven_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 14.836,
+      "log": "regression-logs/117-test_december_seven_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_eight_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 14.902,
+      "log": "regression-logs/118-test_december_eight_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_eight_second_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 18.97,
+      "log": "regression-logs/119-test_december_eight_second_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_six_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.27,
+      "log": "regression-logs/120-test_december_six_thirty.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_completed_december_six_curation.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.351,
+      "log": "regression-logs/121-test_completed_december_six_curation.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_feedback.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.238,
+      "log": "regression-logs/122-test_hole_feedback.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_one_replacement.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.838,
+      "log": "regression-logs/123-test_hole_one_replacement.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_new_best_finish.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.128,
+      "log": "regression-logs/124-test_new_best_finish.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_tap_dogleg.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.932,
+      "log": "regression-logs/125-test_tap_dogleg.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_dogleg_strategy_bonus.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.835,
+      "log": "regression-logs/126-test_dogleg_strategy_bonus.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_dogleg_continuation.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 17.471,
+      "log": "regression-logs/127-test_dogleg_continuation.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_incoming_dogleg_credit.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 40.932,
+      "log": "regression-logs/128-test_incoming_dogleg_credit.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_playable_vocabulary.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.487,
+      "log": "regression-logs/129-test_playable_vocabulary.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_spelling_equivalence.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.83,
+      "log": "regression-logs/130-test_spelling_equivalence.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_spelling_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 16.341,
+      "log": "regression-logs/131-test_spelling_cleverness.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_future_daily_proposals.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.828,
+      "log": "regression-logs/132-test_future_daily_proposals.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_daily_30.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.836,
+      "log": "regression-logs/133-test_fresh_daily_30.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_daily_50.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.828,
+      "log": "regression-logs/134-test_fresh_daily_50.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_discovery_daily_50.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.841,
+      "log": "regression-logs/135-test_discovery_daily_50.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_daily_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.126,
+      "log": "regression-logs/136-test_personal_daily_panel.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_band_free.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.188,
+      "log": "regression-logs/137-test_band_free.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_relaxed_leg_factors.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.403,
+      "log": "regression-logs/138-test_relaxed_leg_factors.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_vector_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 11.391,
+      "log": "regression-logs/139-test_vector_cleverness.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_progressive.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.166,
+      "log": "regression-logs/140-test_progressive.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_progressive_recovery.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 4.238,
+      "log": "regression-logs/141-test_progressive_recovery.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_browser.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.886,
+      "log": "regression-logs/142-test_browser.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_round_summary.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.288,
+      "log": "regression-logs/143-test_round_summary.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_log.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.293,
+      "log": "regression-logs/144-test_log.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_map.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.348,
+      "log": "regression-logs/145-test_map.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course_appearance.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.665,
+      "log": "regression-logs/146-test_course_appearance.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_shot_motion.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.183,
+      "log": "regression-logs/147-test_shot_motion.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_typing_layout.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.176,
+      "log": "regression-logs/148-test_typing_layout.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_label_motion.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.131,
+      "log": "regression-logs/149-test_label_motion.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_taps.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.129,
+      "log": "regression-logs/150-test_word_taps.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_chip_range.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.886,
+      "log": "regression-logs/151-test_chip_range.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_startup.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.133,
+      "log": "regression-logs/152-test_startup.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_new_discoveries.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.777,
+      "log": "regression-logs/153-test_new_discoveries.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 5.328,
+      "log": "regression-logs/154-test_course.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_auto_finish.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.621,
+      "log": "regression-logs/155-test_auto_finish.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_short_second_leg_finish.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.531,
+      "log": "regression-logs/156-test_short_second_leg_finish.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_short_leg_recovery.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.062,
+      "log": "regression-logs/157-test_short_leg_recovery.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_flag_contact_curve.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.557,
+      "log": "regression-logs/158-test_flag_contact_curve.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_plural_rescue.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.731,
+      "log": "regression-logs/159-test_plural_rescue.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_families.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.056,
+      "log": "regression-logs/160-test_word_families.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_waypoint.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.434,
+      "log": "regression-logs/161-test_waypoint.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_waypoint_contact_geometry.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.454,
+      "log": "regression-logs/162-test_waypoint_contact_geometry.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_strong_dogleg_finish.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.191,
+      "log": "regression-logs/163-test_strong_dogleg_finish.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_waypoint_assessment.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.766,
+      "log": "regression-logs/164-test_waypoint_assessment.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_headwind.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.468,
+      "log": "regression-logs/165-test_headwind.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_model.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 6.546,
+      "log": "regression-logs/166-test_word_model.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_local_scaling.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 7.986,
+      "log": "regression-logs/167-test_local_scaling.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_daily_discoveries.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.773,
+      "log": "regression-logs/168-test_daily_discoveries.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course_dialog.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.131,
+      "log": "regression-logs/169-test_course_dialog.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_tour_course.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.787,
+      "log": "regression-logs/170-test_tour_course.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_competitive_course.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.183,
+      "log": "regression-logs/171-test_competitive_course.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_analysis.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.797,
+      "log": "regression-logs/172-test_semantic_analysis.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_journey.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.589,
+      "log": "regression-logs/173-test_semantic_journey.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.608,
+      "log": "regression-logs/174-test_cleverness.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.286,
+      "log": "regression-logs/175-test_cleverness_panel.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_worker.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.263,
+      "log": "regression-logs/176-test_cleverness_worker.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_association.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 6.314,
+      "log": "regression-logs/177-test_association.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_association_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.292,
+      "log": "regression-logs/178-test_association_panel.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_association_worker.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.374,
+      "log": "regression-logs/179-test_association_worker.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v4.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 7.91,
+      "log": "regression-logs/180-test_cleverness_v4.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v4_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.349,
+      "log": "regression-logs/181-test_cleverness_v4_panel.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v4_worker.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.639,
+      "log": "regression-logs/182-test_cleverness_v4_worker.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v5.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 9.7,
+      "log": "regression-logs/183-test_cleverness_v5.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v5_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.35,
+      "log": "regression-logs/184-test_cleverness_v5_panel.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v5_worker.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.644,
+      "log": "regression-logs/185-test_cleverness_v5_worker.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_solution_landscape.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 7.808,
+      "log": "regression-logs/186-test_hole_solution_landscape.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.241,
+      "log": "regression-logs/187-test_semantic_panel.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_rolling_course.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.343,
+      "log": "regression-logs/188-test_rolling_course.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_actions.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.293,
+      "log": "regression-logs/189-test_result_actions.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_map_retry.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.129,
+      "log": "regression-logs/190-test_result_map_retry.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_review.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.124,
+      "log": "regression-logs/191-test_result_review.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cubic_stretch.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.291,
+      "log": "regression-logs/192-test_cubic_stretch.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_durable_results.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.234,
+      "log": "regression-logs/193-test_durable_results.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_completed_map_frame.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.127,
+      "log": "regression-logs/194-test_completed_map_frame.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_map_camera.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.13,
+      "log": "regression-logs/195-test_result_map_camera.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_how_to_play.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.72,
+      "log": "regression-logs/196-test_how_to_play.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_overlay_presentation.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.129,
+      "log": "regression-logs/197-test_overlay_presentation.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bag_play.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.295,
+      "log": "regression-logs/198-test_bag_play.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_stroke_play.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.319,
+      "log": "regression-logs/199-test_stroke_play.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_success_mode.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.293,
+      "log": "regression-logs/200-test_success_mode.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course_round.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.184,
+      "log": "regression-logs/201-test_course_round.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_practice_scorecard.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.129,
+      "log": "regression-logs/202-test_practice_scorecard.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_attempt_ghosts.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.183,
+      "log": "regression-logs/203-test_attempt_ghosts.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_play_feedback.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.128,
+      "log": "regression-logs/204-test_play_feedback.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hubs.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.651,
+      "log": "regression-logs/205-test_hubs.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hub_warning.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.128,
+      "log": "regression-logs/206-test_hub_warning.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_skill.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.955,
+      "log": "regression-logs/207-test_skill.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_skill_connections.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.288,
+      "log": "regression-logs/208-test_skill_connections.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_specificity.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.297,
+      "log": "regression-logs/209-test_specificity.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_route_review.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.728,
+      "log": "regression-logs/210-test_route_review.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bridge_feedback.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.208,
+      "log": "regression-logs/211-test_bridge_feedback.log"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_skill_feedback.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.129,
+      "log": "regression-logs/212-test_skill_feedback.log"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 /** Experimental explanations only. Never consulted by gameplay or ranking. */
-import {Game} from './engine.mjs?v=wg22-player-pairs-v17';
-import {SemanticAnalyser,semanticRouteKey} from './semantic-analysis.mjs?v=wg22-player-pairs-v17';
+import {Game} from './engine.mjs?v=smooth-outgoing-v1';
+import {SemanticAnalyser,semanticRouteKey} from './semantic-analysis.mjs?v=smooth-outgoing-v1';
 import {lexicalRelation} from './lexical-relations.mjs?v=wg19-combined-v13';
-import {clevernessKey,CLEVERNESS_VERSION} from './cleverness-key.mjs?v=wg22-player-pairs-v17';
+import {clevernessKey,CLEVERNESS_VERSION} from './cleverness-key.mjs?v=smooth-outgoing-v1';
 export {clevernessKey,CLEVERNESS_VERSION};
 const positive=x=>Math.max(0,x),EPS=1e-12;
 const lexical=(a,b)=>a<b?-1:a>b?1:0;

@@ -1,5 +1,5 @@
-import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=wg22-player-pairs-v17';
-import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=wg22-player-pairs-v17';
+import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=smooth-outgoing-v1';
+import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=smooth-outgoing-v1';
 import {research} from './hooks.mjs?v=wg19-combined-v13';
 import {infer} from './inference.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';

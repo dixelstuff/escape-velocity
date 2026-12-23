@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
 import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
-import {newContactRule,ACTIVE_OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
+import {newContactRule,ACTIVE_OUTGOING_CONTACT_VERSION,PREVIOUS_OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
 import {newDoglegEntry} from '../static/dogleg-entry.mjs';
 import {createBrowserClient,Game,restoreGame} from '../static/engine.mjs';
 import {pairHybridSettings} from '../static/hybrid-arrival-policy.mjs';
@@ -12,7 +12,9 @@ import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
 import {activeClevernessKey} from '../static/active-cleverness.mjs';
 
 const {e,config}=loadResearchModel();
-const rule=(after=0,previous=null)=>newContactRule(after,previous,ACTIVE_OUTGOING_CONTACT_VERSION);
+// Freeze the original selective-cut examples under their historical rule.
+const rule=(after=0,previous=null)=>newContactRule(after,previous,PREVIOUS_OUTGOING_CONTACT_VERSION);
+const liveRule=(after=0,previous=null)=>newContactRule(after,previous,ACTIVE_OUTGOING_CONTACT_VERSION);
 function settings(id){
   const hole=dailyManifest.holes.find(candidate=>candidate.id===id);
   assert(hole,id);
@@ -68,7 +70,7 @@ globalThis.fetch=fileFetch;globalThis.caches=undefined;
 try{
   const client=await createBrowserClient({progressive:false});
   const fresh=(await client.request('new',settings(authorPracticeFeather))).state;
-  assert.deepEqual(fresh.contact_adjustment,rule());
+  assert.deepEqual(fresh.contact_adjustment,liveRule());
   assert.deepEqual((await client.request('restore',{state:saved})).state,saved);
   assert.deepEqual((await client.request('restore',{state:old})).state,old);
   assert.deepEqual(client.retryNow(old,1,2).state.contact_adjustment,old.contact_adjustment);
@@ -77,11 +79,11 @@ try{
   const result=await client.request('submit',{word:'white'});
   assert.equal(result.event.success,false);
   assert.deepEqual(result.state.history[0],old.history[0]);
-  assert.deepEqual(result.state.contact_adjustment,rule(1,old.contact_adjustment));
+  assert.deepEqual(result.state.contact_adjustment,liveRule(1,old.contact_adjustment));
   assert.deepEqual(restoreGame(e,result.state).state(),result.state);
   assert.equal(client.retryNow(result.state,0,3).state.contact_adjustment,undefined);
   const next=await client.request('submit',{word:'writing'});
-  assert.deepEqual(next.state.contact_adjustment,rule());
+  assert.deepEqual(next.state.contact_adjustment,liveRule());
 }finally{
   globalThis.fetch=originalFetch;globalThis.caches=originalCaches;
 }

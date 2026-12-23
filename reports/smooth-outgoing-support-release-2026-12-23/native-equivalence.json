@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "comparedOutgoingContexts": 607,
+  "historicalReplayMismatches": 0,
+  "eligibleSavedAttempts": 9277,
+  "currentContexts": 8143,
+  "result": {
+    "lostCompletions": 11,
+    "alteredCompletions": 0,
+    "latestLost": 1,
+    "affectedHoles": 9,
+    "holesWithoutRecordedAlternative": [
+      9,
+      130,
+      239,
+      396,
+      589,
+      743
+    ]
+  },
+  "baselineContactRule": "frequency-phrases-v14",
+  "nativeContactRule": "frequency-phrases-v15",
+  "bindings": {
+    "static/engine.mjs": "4871037aa578dd93bf2e89f92a4b42153ee070655d937f82208a5889dcd0e2f5",
+    "static/contact-adjustments.mjs": "eef0bd194bedaf97086cd2515697e2b6d6bfeb2d79e773b234cd5b12910d201e",
+    "static/outgoing-support-curve.mjs": "25f10a1d3c39708192fa6fe88d2f0f1af11f39321c512b39f904583c6e0ade2c",
+    "static/public-manifest.mjs": "acc2c5db339509ec5dde1c29244d98e1caf7eb03464b851c6eccee15937e847c",
+    "static/combined-cleverness/release.mjs": "974c6293c41a787e6a6951a61c0475b146a44a647e71bb12518594a01a7a90fb"
+  }
+}

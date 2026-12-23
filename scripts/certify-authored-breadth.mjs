@@ -1,6 +1,6 @@
 /** Exhaustive opening-shot check against the current approved rules. */
 import assert from 'node:assert/strict';
-import {newContactRule,ACTIVE_OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
+import {newContactRule,ACTIVE_OUTGOING_CONTACT_VERSION,SMOOTH_OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
 import {Game} from '../static/engine.mjs';
 import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
 import {newDoglegEntry} from '../static/dogleg-entry.mjs';
@@ -12,11 +12,13 @@ import {loadResearchModel} from './cleverness-research-utils.mjs';
 
 const {e} = loadResearchModel();
 const outgoing = process.argv.includes('--outgoing-contact');
+const versionArg=process.argv.indexOf('--contact-version');
+const contactVersion=versionArg<0?ACTIVE_OUTGOING_CONTACT_VERSION:process.argv[versionArg+1];
 const rule = newBreadthEligibility(0);
 const collection = certifiedCollection(dailyManifest);
 assert.equal(collection.holes.length, dailyManifest.holes.length);
-const inspected = { holes: 0, words: 0, exact: 0, directChecks: 0, lostHits: 0, lostArrivals: 0 };
-const fields = ['origin','destination','trip_fraction','scoring_word','destination_word','contact_word'];
+const inspected = { holes: 0, words: 0, exact: 0, directChecks: 0, lostHits: 0, lostArrivals: 0, contactRescuesChanged: 0 };
+const fields = ['origin','destination','trip_fraction','scoring_word','destination_word'];
 const playable = e.words.map(word => !isBlockedPlayWord(word));
 
 for (const hole of collection.holes) {
@@ -25,7 +27,7 @@ for (const hole of collection.holes) {
     challenge:{version:'stroke-play-v1', id:hole.id, par:5, attempt:1, unlimited:true}};
   const before = new Game(e,s.start,s.target,s.threshold,s);
   const after = new Game(e,s.start,s.target,s.threshold,{...s,breadth_eligibility:rule,
-    ...(outgoing ? {contact_adjustment:newContactRule(0,null,ACTIVE_OUTGOING_CONTACT_VERSION)} : {})});
+    ...(outgoing ? {contact_adjustment:newContactRule(0,null,contactVersion)} : {})});
   let maximum = null;
   for (const [i,word] of e.words.entries()) {
     inspected.words++;
@@ -41,6 +43,14 @@ for (const hole of collection.holes) {
     const oldShot = launch(before), shot = launch(after);
     inspected.exact++;
     for (const field of fields) assert.equal(shot[field],oldShot[field],hole.id+' '+word+' '+field);
+    if(shot.contact_word!==oldShot.contact_word){
+      // A stricter contact requirement can activate/deactivate the unchanged
+      // narrow rescue. Its contact representation may differ; its fixed
+      // semantic destination and scoring identity above must still match.
+      assert(outgoing&&contactVersion===SMOOTH_OUTGOING_CONTACT_VERSION,hole.id+' unexpected historical contact change');
+      for(const candidate of [shot.contact_word,oldShot.contact_word].filter(Boolean))assert(after.e.cosine(word,candidate)>.65,hole.id+' invalid rescue representation');
+      inspected.contactRescuesChanged++;
+    }
     assert.ok(!shot.success || oldShot.success,hole.id+' '+word+' gained contact');
     assert.ok(!shot.waypoint_reached || oldShot.waypoint_reached,hole.id+' '+word+' gained arrival');
     assert.ok(!shot.waypoint_reached || canArrive,hole.id+' '+word+' failed geometry filter');

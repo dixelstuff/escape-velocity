@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "freshRollbackRule": "frequency-phrases-v14",
+  "restoredRule": "frequency-phrases-v15",
+  "teeRetryPreservesSavedVersion": true,
+  "prefixPreserved": true,
+  "continuedToFinish": true,
+  "route": [
+    "character",
+    "judge",
+    "evidence",
+    "frame"
+  ],
+  "scope": "Native browser-client compatible reader test. This is not a rendered rollback deployment; fresh cache URLs and release bindings must be prepared for a real rollback."
+}

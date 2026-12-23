@@ -9,7 +9,7 @@ import data from './dogleg-entry-data.mjs?v=wg22-player-pairs-v17';
 import previous from './dogleg-entry-data-v1.mjs?v=wg19-combined-v13';
 import previousV2 from './dogleg-entry-data-v2.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
-import {standardContactEligible} from './contact-adjustments.mjs?v=wg22-player-pairs-v17';
+import {standardContactEligible} from './contact-adjustments.mjs?v=smooth-outgoing-v1';
 export const DOGLEG_ENTRY_VERSION=UNIFIED_PAIR_VERSION==='unified-pairs-v9'?'setup-earned-entry-v8':UNIFIED_PAIR_VERSION==='unified-pairs-v8'?'setup-earned-entry-v7':UNIFIED_PAIR_VERSION==='unified-pairs-v7'?'setup-earned-entry-v6':UNIFIED_PAIR_VERSION==='unified-pairs-v6'?'setup-earned-entry-v5':UNIFIED_PAIR_VERSION==='unified-pairs-v5'?'setup-earned-entry-v4':UNIFIED_PAIR_VERSION==='unified-pairs-v4'?'setup-earned-entry-v3':UNIFIED_PAIR_VERSION==='unified-pairs-v3'?'setup-earned-entry-v2':'setup-earned-entry-v1';
 export const PREVIOUS_DOGLEG_ENTRY_VERSION='setup-earned-entry-v1';
 export const DOGLEG_ENTRY_DATA_ID=DOGLEG_ENTRY_VERSION==='setup-earned-entry-v8'?data.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v7'?previousV7.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v6'?previousV6.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v5'?previousV5.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v4'?previousV4.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v3'?previousV3.id:DOGLEG_ENTRY_VERSION==='setup-earned-entry-v2'?previousV2.id:previous.id;

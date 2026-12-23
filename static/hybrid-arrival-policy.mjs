@@ -1,6 +1,6 @@
-import {newFlagContactCurve} from './flag-contact-curve.mjs?v=wg22-player-pairs-v17';
+import {newFlagContactCurve} from './flag-contact-curve.mjs?v=smooth-outgoing-v1';
 import {newArrivalRule,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=wg22-player-pairs-v17';
-import {newContactRule} from './contact-adjustments.mjs?v=wg22-player-pairs-v17';
+import {newContactRule} from './contact-adjustments.mjs?v=smooth-outgoing-v1';
 import {hybridSettings} from './hybrid-arrival-certificate.mjs?v=wg22-player-pairs-v17';
 export * from './hybrid-arrival-certificate.mjs?v=wg22-player-pairs-v17';
 

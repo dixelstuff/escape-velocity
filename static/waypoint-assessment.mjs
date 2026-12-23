@@ -1,4 +1,4 @@
-import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=wg22-player-pairs-v17';
+import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=smooth-outgoing-v1';
 export const WAYPOINT_PAR_VERSION='waypoint-par-v1';
 const caches=new WeakMap();
 function similarityRow(e,word){

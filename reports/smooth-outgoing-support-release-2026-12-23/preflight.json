@@ -1,0 +1,31 @@
+{
+  "baseline": "696ec356f8a1ed9645f691cd0828edc15edfc887",
+  "workflow": "https://github.com/dixelstuff/escape-velocity/actions/runs/51222544634",
+  "publicSourceMatches": [
+    {
+      "path": "index.html",
+      "bytes": 23421,
+      "sha256": "b31032bf1cea51181326d2a851df54130a3c180e8cbec2ab57ff8506a3c1ae99",
+      "matchesBaseline": true
+    },
+    {
+      "path": "engine.mjs",
+      "bytes": 68676,
+      "sha256": "12ea2dba787c119420b4011ceb7a5fe604383103cd128a33fa1927dd502a17b8",
+      "matchesBaseline": true
+    },
+    {
+      "path": "public-manifest.mjs",
+      "bytes": 1095255,
+      "sha256": "acc2c5db339509ec5dde1c29244d98e1caf7eb03464b851c6eccee15937e847c",
+      "matchesBaseline": true
+    },
+    {
+      "path": "combined-cleverness/release.mjs",
+      "bytes": 20079,
+      "sha256": "974c6293c41a787e6a6951a61c0475b146a44a647e71bb12518594a01a7a90fb",
+      "matchesBaseline": true
+    }
+  ],
+  "publication": "No production write performed."
+}

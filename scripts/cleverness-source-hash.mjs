@@ -35,7 +35,7 @@ export function clevernessSourceHash(bytes,file) {
   // browser uses one fresh URL for each module shared with startup or play.
   const approvedImports=combinedReleaseImports[file];
   const source=bytes.toString('utf8').replace(
-    /(['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=wg22-player-pairs-v17(?=['"])/g,
+    /(['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=(?:wg22-player-pairs-v17|smooth-outgoing-v1)(?=['"])/g,
     (match,quote,path)=>approvedImports&&Object.hasOwn(approvedImports,path)
       ? quote+path+(approvedImports[path]?'?v='+approvedImports[path]:'')
       : match,

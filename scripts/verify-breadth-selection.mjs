@@ -49,6 +49,12 @@ if (saved.outgoingResult) {
   const file=path.join(dir,'live-outgoing.log');
   if(fs.existsSync(file)) assert.deepEqual(JSON.parse(fs.readFileSync(file,'utf8').trim().split('\n').at(-1)),saved.outgoingResult);
 }
+if(saved.previousOutgoingResult){
+  assert.equal(saved.previousOutgoingResult.holes,count);
+  assert.equal(saved.previousOutgoingResult.words,count*wordCount);
+  const file=path.join(dir,'previous-outgoing.log');
+  if(fs.existsSync(file))assert.deepEqual(JSON.parse(fs.readFileSync(file,'utf8').trim().split('\n').at(-1)),saved.previousOutgoingResult);
+}
 assert.equal(saved.result.holes,count);
 assert.equal(saved.result.words,count*wordCount);
 assert(saved.result.lostArrivals>0&&saved.result.lostHits>0);

@@ -1,4 +1,4 @@
-import {Game} from '../engine.mjs?v=wg22-player-pairs-v17';
+import {Game} from '../engine.mjs?v=smooth-outgoing-v1';
 
 async function* shorterFinishes(embeddings,state,strokes){
   const words=state.history.map(shot=>shot.word);

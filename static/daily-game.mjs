@@ -1,4 +1,4 @@
-import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=wg22-player-pairs-v17';
+import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=smooth-outgoing-v1';
 import {bunkerExperimentId} from './semantic-bunker.mjs?v=wg19-combined-v13';
 import {mergeDailyRecords} from './play-record-merge.mjs?v=wg22-player-pairs-v17';
 import {isRetiredHole} from './hole-retirement.mjs?v=wg19-combined-v13';

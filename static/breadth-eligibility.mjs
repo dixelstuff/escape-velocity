@@ -1,6 +1,6 @@
 import {ARRIVAL_ALLOWANCE} from './arrival-pairs.mjs?v=wg22-player-pairs-v17';
-import {bindContactModel} from './contact-adjustments.mjs?v=wg22-player-pairs-v17';
-import {doglegEntryEligible} from './dogleg-entry.mjs?v=wg22-player-pairs-v17';
+import {bindContactModel} from './contact-adjustments.mjs?v=smooth-outgoing-v1';
+import {doglegEntryEligible} from './dogleg-entry.mjs?v=smooth-outgoing-v1';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
 import {unifiedPair} from './unified-pairs.mjs?v=wg22-player-pairs-v17';
 import {PROFILE_ID, REACH_PROFILES} from './breadth-profiles-v1.mjs?v=wg19-combined-v13';
