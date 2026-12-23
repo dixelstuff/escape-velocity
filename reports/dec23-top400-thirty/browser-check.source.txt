@@ -1,0 +1,90 @@
+import {chromium} from './wg-top400-browser-tools/node_modules/playwright-core/index.mjs';
+import {createServer} from 'node:http';
+import {createReadStream,readFileSync,writeFileSync} from 'node:fs';
+import {stat} from 'node:fs/promises';
+import {extname,join} from 'node:path';
+import assert from 'node:assert/strict';
+import {publicCollection,adminCollection} from './wg-dec23-top400-thirty/static/public-course.mjs';
+const dir='/private/tmp/wg-dec23-top400-thirty/reports/dec23-top400-thirty';
+const curation=JSON.parse(readFileSync(dir+'/curation.json'));
+const owners=JSON.parse(readFileSync(dir+'/owner-example-verification.json')).results;
+let target=process.argv[2],server;
+if(!target){
+ const root='/private/tmp/wg-dec23-top400-thirty/static';
+ const mime={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.json':'application/json','.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp'};
+ server=createServer(async(req,res)=>{
+  try{
+   const pathname=new URL(req.url,'http://localhost').pathname;
+   const path=join(root,pathname==='/'?'index.html':pathname);
+   const file=await stat(path);
+   if(!file.isFile())throw Error('Not a file');
+   res.writeHead(200,{'Content-Type':mime[extname(path)]??'application/octet-stream','Content-Length':file.size});
+   createReadStream(path).pipe(res);
+  }catch{res.writeHead(404).end();}
+ });
+ await new Promise((ok,fail)=>server.listen(0,'127.0.0.1',ok).once('error',fail));
+ target='http://127.0.0.1:'+server.address().port+'/';
+}
+const browser=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
+const rows=[];
+try{
+ for(const [admin,mobile] of [[false,false],[false,true],[true,false]]){
+  console.error('Checking selector',admin?'admin':'public',mobile?'mobile':'desktop');
+  const collection=admin?adminCollection:publicCollection;
+  const entryNumber=collection.holes.findIndex(h=>h.id===collection.entryHoleId)+1;
+  const view=mobile?{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:3}:{viewport:{width:1280,height:900}};
+  const context=await browser.newContext(view);
+  const page=await context.newPage(),errors=[];
+  page.on('pageerror',error=>errors.push(error.message));
+  const url=new URL(target);
+  if(admin)url.searchParams.set('admin','1');
+  await page.goto(url.href,{waitUntil:'domcontentloaded'});
+  const picker=page.locator('#personal-hole-picker');
+  await page.waitForFunction(n=>document.querySelector('#personal-hole-picker')?.options.length===n,collection.holes.length,{timeout:90000});
+  await page.waitForFunction(n=>document.querySelector('#hole-number')?.textContent==='#'+n,entryNumber);
+  const optionRows=await picker.locator('option').evaluateAll(options=>options.map(o=>[o.value,o.textContent]));
+  const pending=new Set(collection.reviewHoleIds??[]);
+  const pickerOrder=admin?[...collection.holes.filter(h=>pending.has(h.id)),...collection.holes.filter(h=>!pending.has(h.id))]:collection.holes;
+  assert.deepEqual(optionRows.map(([date])=>date),pickerOrder.map(h=>h.date));
+  const labels=new Map(optionRows);
+  for(const [i,hole] of collection.holes.entries()){
+   const settings=hole.settings;
+   const words=[settings.start,settings.waypoint.word,settings.target].map(w=>w.toUpperCase());
+   assert.equal(labels.get(hole.date),'#'+(i+1)+' · '+words.join(' → '));
+  }
+  assert(optionRows.every(([date])=>!curation.withdrawals.some(h=>h.id==='daily-'+date)));
+  if(admin)assert.deepEqual(collection.holes.slice(0,845).map(h=>h.id),curation.retainedOrder);
+  const ready=()=>page.waitForFunction(()=>document.querySelector('#word')&&!document.querySelector('#word').disabled,{},{timeout:180000});
+  await ready();
+  const proof=[];
+  for(const i of [...new Set([0,1,2,3,4,9,15,399,collection.holes.length-1,...(admin?[845]:[])])]){
+   const h=collection.holes[i];console.error('Opening',admin?'admin':'public',i+1);
+   assert(labels.get(h.date).includes('#'+(i+1)));
+   await picker.evaluate((el,date)=>{el.value=date;el.dispatchEvent(new Event('change',{bubbles:true}));},h.date);
+   await page.waitForFunction(n=>document.querySelector('#hole-number')?.textContent==='#'+n,i+1);
+   await ready();
+   const check={number:i+1,id:h.id};
+   if(!admin&&[4,15].includes(i)){
+    const owner=owners.find(r=>r.id===h.id);assert(owner);
+    for(const word of owner.words){console.error('Replaying owner shot',i+1,owner.words.indexOf(word)+1);
+     await ready();await page.locator('#word').fill(word);await page.locator('#launch-form').evaluate(form=>form.requestSubmit());
+     await page.waitForFunction(()=>!document.querySelector('#word').disabled||!document.querySelector('#arrival-banner').hidden,{},{timeout:90000});
+    }
+    console.error('Checking owner example card',i+1);
+    const expected=owner.route.map(w=>w.toUpperCase()).join(' → ');
+    await page.waitForFunction(text=>document.querySelector('[data-example-words]')?.textContent===text,expected,{timeout:180000});
+    assert.equal(await page.locator('[data-example-score]').textContent(),owner.strokes+' strokes · '+owner.score+'/100 Cleverness');
+    check.ownerExampleMatched=true;check.strokes=owner.strokes;check.score=owner.score;
+   }
+   proof.push(check);
+  }
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.waitForFunction(n=>document.querySelector('#hole-number')?.textContent==='#'+n,proof.at(-1).number,{timeout:90000});
+  await ready();
+  assert.deepEqual(errors,[]);
+  rows.push({admin,mobile,selector:optionRows.length,retainedMatched:collection.holes.length,proof,reload:true});
+  console.error('Passed selector',admin?'admin':'public',optionRows.length);
+  await context.close();
+ }
+ const result={target,isolatedContexts:true,rows};writeFileSync(dir+(process.argv[2]?'/live-browser.json':'/local-browser.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));
+}finally{await browser.close();server?.close();}

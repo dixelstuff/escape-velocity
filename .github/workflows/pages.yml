@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - name: Check out the published release for its frozen evidence checks
         uses: actions/checkout@v4
         with:
@@ -68,6 +70,15 @@ jobs:
       - name: Verify the frozen combined release
         working-directory: .published-combined-dec23
         run: node scripts/verify-combined-dec23-release.mjs
+      - name: Check out the previous owner-example release for its frozen evidence
+        uses: actions/checkout@v4
+        with:
+          ref: a18549bbfe530049b222912a25db411bfc2a86e2
+          path: .published-owner-examples
+          persist-credentials: false
+      - name: Verify the frozen owner-example release
+        working-directory: .published-owner-examples
+        run: node scripts/verify-owner-example-release.mjs
       - name: Certify the current collection under both saved rule sets
         run: |
           node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
@@ -78,7 +89,7 @@ jobs:
           node scripts/certify-authored-breadth.mjs --outgoing-contact --contact-version frequency-phrases-v15 | tee "$RUNNER_TEMP/selection-certification/previous-outgoing.log"
           node scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"
           node scripts/verify-breadth-selection.mjs "$RUNNER_TEMP/selection-certification"
-          node scripts/verify-combined-finish-witnesses.mjs --out "$RUNNER_TEMP/selection-certification/finish-witnesses.json"
+          node scripts/verify-dec23-top400-thirty.mjs --out "$RUNNER_TEMP/selection-certification/finish-witnesses.json"
       - name: Check browser scoring against Python fixtures
         run: |
           node tests/test_fresh_top300_thirty.mjs
@@ -106,7 +117,8 @@ jobs:
           node tests/test_contact_adjustments.mjs
           node tests/test_outgoing_contact.mjs
           node tests/test_smooth_outgoing_support.mjs
-          node scripts/verify-owner-example-release.mjs "$RUNNER_TEMP/selection-certification"
+          node reports/dec23-top400-thirty/release.mjs --verify
+          node tests/test_authoring_pool_feedback.mjs
           node tests/test_contact_pairs_v2.mjs
           node tests/test_contact_pairs_v3.mjs
           node tests/test_vocabulary_expansion.mjs

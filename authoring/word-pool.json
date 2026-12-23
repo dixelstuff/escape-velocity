@@ -1,6 +1,6 @@
 {
-  "version": "shared-authoring-pool-v1",
-  "updated": "2026-12-20",
+  "version": "shared-authoring-pool-v2",
+  "updated": "2026-12-23",
   "editorialBrief": "LEVEL_DESIGN.md",
   "source": {
     "path": "reports/visible-reading-thirty-2026-12-16/fixed-word-associations.json",
@@ -8,11 +8,19 @@
   },
   "sampling": {
     "method": "shared pool across all three slots; seeded weighted sampling without replacement inside each triple",
-    "weightFormula": "1 / (1 + 0.015 * wholeArchiveUses + 0.05 * recent90ArchiveHoleUses)",
+    "weightFormula": "nominationMultiplier * (1 / (1 + 0.5 * recentRejectedHoles / (1 + recentKeptHoles))) / (1 + 0.015 * wholeArchiveUses + 0.05 * recent90ArchiveHoleUses)",
     "wholeArchiveCoefficient": 0.015,
     "recent90Coefficient": 0.05,
     "countIdentity": "current spellingIdentity; all three slots, including withdrawn definitions",
-    "countRefresh": "Recompute from the actual current permanent archive before nomination; no frozen usage counts in this bank."
+    "countRefresh": "Recompute from the actual current permanent archive before nomination; no frozen usage counts in this bank.",
+    "feedback": {
+      "version": "owner-enjoyment-v1",
+      "catalogue": "reports/hole-enjoyment/current-catalogue.json",
+      "archiveWindow": 90,
+      "rejectionCoefficient": 0.5,
+      "countIdentity": "Distinct permanent hole IDs; latest effective enjoyment1\u20133 rejected,4\u20135 kept; withdrawn holes retained, unrated omitted. Each word counts once per hole.",
+      "interpretation": "A gentle nomination reduction, not an attribution of every failed combination to every endpoint. Fresh unrated words start without a feedback penalty. Successful uses temper negative feedback. Ordinary candidate mechanical rejections do not count as disliked play."
+    }
   },
   "pool": [
     "act",
@@ -49,7 +57,6 @@
     "bar",
     "barber",
     "bark",
-    "barrel",
     "base",
     "basin",
     "batter",
@@ -88,7 +95,6 @@
     "bow",
     "bowl",
     "box",
-    "bracket",
     "brake",
     "branch",
     "brave",
@@ -112,6 +118,7 @@
     "burn",
     "burst",
     "business",
+    "button",
     "cabinet",
     "cage",
     "call",
@@ -154,7 +161,6 @@
     "chisel",
     "chop",
     "chord",
-    "chute",
     "circle",
     "circuit",
     "claim",
@@ -208,7 +214,6 @@
     "court",
     "cover",
     "crack",
-    "cradle",
     "craft",
     "crane",
     "crash",
@@ -238,7 +243,6 @@
     "dampen",
     "dance",
     "dare",
-    "dart",
     "dash",
     "date",
     "dawn",
@@ -272,7 +276,6 @@
     "ditch",
     "dive",
     "dock",
-    "dodge",
     "dome",
     "donkey",
     "door",
@@ -294,7 +297,6 @@
     "drum",
     "dry",
     "dust",
-    "dwell",
     "earn",
     "earth",
     "echo",
@@ -308,7 +310,6 @@
     "engine",
     "enjoy",
     "entry",
-    "errand",
     "escape",
     "even",
     "exchange",
@@ -333,7 +334,6 @@
     "feed",
     "fence",
     "ferry",
-    "fetch",
     "fever",
     "fiddle",
     "field",
@@ -441,7 +441,6 @@
     "heat",
     "heave",
     "heavy",
-    "hedge",
     "help",
     "hero",
     "hesitate",
@@ -467,7 +466,6 @@
     "ink",
     "invite",
     "issue",
-    "ivy",
     "jam",
     "jar",
     "joke",
@@ -610,7 +608,6 @@
     "part",
     "party",
     "pasture",
-    "pat",
     "patch",
     "path",
     "patient",
@@ -648,9 +645,9 @@
     "play",
     "plot",
     "plough",
-    "pluck",
     "plug",
     "plunge",
+    "pocket",
     "poem",
     "point",
     "poison",
@@ -698,7 +695,6 @@
     "rage",
     "rain",
     "raise",
-    "rake",
     "rally",
     "ranch",
     "rash",
@@ -747,7 +743,6 @@
     "role",
     "roll",
     "roof",
-    "rook",
     "room",
     "root",
     "rope",
@@ -1089,6 +1084,7 @@
     "bakery",
     "balcony",
     "bandage",
+    "barrel",
     "bathe",
     "beacon",
     "beetle",
@@ -1097,6 +1093,7 @@
     "blink",
     "blush",
     "bonnet",
+    "bracket",
     "broom",
     "broth",
     "canyon",
@@ -1105,12 +1102,14 @@
     "chart",
     "chatter",
     "chuckle",
+    "chute",
     "clasp",
     "clatter",
     "clove",
     "cobweb",
     "cough",
     "courtyard",
+    "cradle",
     "crease",
     "cringe",
     "crouch",
@@ -1118,16 +1117,21 @@
     "custard",
     "dairy",
     "dangle",
+    "dart",
     "dimple",
     "diner",
+    "dodge",
     "doorway",
     "doze",
     "drizzle",
     "droop",
     "dune",
+    "dwell",
     "eager",
     "ember",
+    "errand",
     "faucet",
+    "fetch",
     "fidget",
     "flannel",
     "flinch",
@@ -1149,11 +1153,13 @@
     "gulp",
     "hallway",
     "hammock",
+    "hedge",
     "hiss",
     "hover",
     "huddle",
     "hunger",
     "itch",
+    "ivy",
     "jetty",
     "jingle",
     "jog",
@@ -1182,6 +1188,7 @@
     "oasis",
     "orchard",
     "parchment",
+    "pat",
     "patio",
     "pebble",
     "peep",
@@ -1190,6 +1197,7 @@
     "pier",
     "plait",
     "pleat",
+    "pluck",
     "polish",
     "pore",
     "porridge",
@@ -1198,10 +1206,12 @@
     "quarrel",
     "quilt",
     "quiver",
+    "rake",
     "recoil",
     "reed",
     "reservoir",
     "rivet",
+    "rook",
     "rosette",
     "rustle",
     "saucer",
@@ -1996,8 +2006,14 @@
         "cask",
         "drum"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "base": {
       "ideas": [
@@ -2805,8 +2821,14 @@
         "support",
         "brace"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "brake": {
       "ideas": [
@@ -4052,8 +4074,14 @@
         "slide",
         "channel"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "circle": {
       "ideas": [
@@ -5047,8 +5075,14 @@
         "cot",
         "bed"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "craft": {
       "ideas": [
@@ -5684,13 +5718,19 @@
         "dash",
         "missile"
       ],
-      "status": "active",
+      "status": "reserve",
       "origin": "flow-pool-repair-2026-12-17",
       "ordinaryContexts": [
         "throwing game",
         "sudden movement",
         "a sewn fold"
-      ]
+      ],
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "dash": {
       "ideas": [
@@ -6280,8 +6320,14 @@
         "evade",
         "avoid"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "dome": {
       "ideas": [
@@ -6742,8 +6788,14 @@
         "reside",
         "live"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "eager": {
       "ideas": [
@@ -7007,8 +7059,14 @@
         "task",
         "chore"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "escape": {
       "ideas": [
@@ -7427,8 +7485,14 @@
         "bring",
         "retrieve"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "fever": {
       "ideas": [
@@ -9626,8 +9690,14 @@
         "fence",
         "barrier"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "help": {
       "ideas": [
@@ -10145,8 +10215,14 @@
         "vine",
         "creeper"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "jam": {
       "ideas": [
@@ -13021,8 +13097,14 @@
         "tap",
         "stroke"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "patch": {
       "ideas": [
@@ -13801,8 +13883,13 @@
         "pick",
         "pull"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "owner-excluded",
+        "basis": "Owner requested removal after the completed playtest review. Exclude from every new endpoint position; reintroduce only with explicit owner direction. Preserve existing definitions and gameplay vocabulary.",
+        "source": "reports/dec23-rest-assessment/assessment.json"
+      }
     },
     "plug": {
       "ideas": [
@@ -14276,7 +14363,12 @@
         "first"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "nominationMultiplier": 0.25,
+      "nominationReview": {
+        "basis": "Owner explicitly requested sparing use on23 December2026. Quarter ordinary nomination weight before usage and playtest-feedback factors.",
+        "source": "reports/authoring-interest-feedback-2026-12-23/README.md"
+      }
     },
     "print": {
       "ideas": [
@@ -14797,8 +14889,14 @@
         "scrape",
         "gather"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "rally": {
       "ideas": [
@@ -15686,8 +15784,14 @@
         "crow",
         "castle"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "prior_reviews": [],
+      "review": {
+        "group": "dogleg-breadth-rest",
+        "basis": "Six fixed familiar guesses gave no in-zone or close placement. Fresh endpoint-hidden guesses still concentrated usable access in one narrow reading or a single cue. Rest for this batch without changing existing holes.",
+        "source": "reports/dec23-top400-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "room": {
       "ideas": [
@@ -17336,7 +17440,7 @@
       "origin": "visible-reading-bank-2026-12-16",
       "review": {
         "group": "playtest-breadth",
-        "basis": "Removed from active nomination at the player’s request after BALANCE–RASH–SKIM felt too restricted on the second leg."
+        "basis": "Removed from active nomination at the player\u2019s request after BALANCE\u2013RASH\u2013SKIM felt too restricted on the second leg."
       }
     },
     "skin": {
@@ -20035,7 +20139,12 @@
       "ordinaryContexts": [
         "looking after something",
         "being inclined toward a result"
-      ]
+      ],
+      "nominationMultiplier": 0.25,
+      "nominationReview": {
+        "basis": "Owner explicitly requested sparing use on23 December2026. Quarter ordinary nomination weight before usage and playtest-feedback factors.",
+        "source": "reports/authoring-interest-feedback-2026-12-23/README.md"
+      }
     },
     "tender": {
       "ideas": [
@@ -22591,7 +22700,7 @@
       "origin": "top450-pool-refresh-2026-12-18",
       "review": {
         "group": "playtest-breadth",
-        "basis": "Give YARN a rest after LIVE–YARN–FRONT. The ordinary storytelling guess STORY fell outside, while several textile guesses shared one reading."
+        "basis": "Give YARN a rest after LIVE\u2013YARN\u2013FRONT. The ordinary storytelling guess STORY fell outside, while several textile guesses shared one reading."
       },
       "prior_review": "Craft and storytelling."
     },
@@ -22644,7 +22753,12 @@
         "concede"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "nominationMultiplier": 0.25,
+      "nominationReview": {
+        "basis": "Owner explicitly requested sparing use on23 December2026. Quarter ordinary nomination weight before usage and playtest-feedback factors.",
+        "source": "reports/authoring-interest-feedback-2026-12-23/README.md"
+      }
     },
     "zest": {
       "ideas": [
@@ -22661,6 +22775,58 @@
       ],
       "status": "active",
       "origin": "visible-reading-bank-2026-12-16"
+    },
+    "pocket": {
+      "ideas": [
+        "money",
+        "trousers",
+        "coat",
+        "billiards",
+        "air",
+        "hand"
+      ],
+      "synonyms": [
+        "pouch",
+        "compartment"
+      ],
+      "ordinaryContexts": [
+        "clothing compartment and money",
+        "billiards pocket",
+        "a pocket of air"
+      ],
+      "status": "active",
+      "origin": "dec23-interest-pool-refresh",
+      "review": {
+        "group": "new-familiar-breadth",
+        "basis": "POCKET supports ordinary clothing/money and billiards cues. BUTTON supports clothing and familiar push/switch control cues. Review actual contextual landings and flag approaches in each nominated hole.",
+        "source": "reports/dec23-top400-thirty/word-breadth-refresh.json"
+      }
+    },
+    "button": {
+      "ideas": [
+        "shirt",
+        "press",
+        "fasten",
+        "coat",
+        "push",
+        "switch"
+      ],
+      "synonyms": [
+        "fastener",
+        "knob"
+      ],
+      "ordinaryContexts": [
+        "clothing fastener",
+        "a control pressed to operate something"
+      ],
+      "status": "active",
+      "origin": "dec23-interest-pool-refresh",
+      "review": {
+        "group": "new-familiar-breadth",
+        "basis": "POCKET supports ordinary clothing/money and billiards cues. BUTTON supports clothing and familiar push/switch control cues. Review actual contextual landings and flag approaches in each nominated hole.",
+        "source": "reports/dec23-top400-thirty/word-breadth-refresh.json"
+      }
     }
-  }
+  },
+  "reviewQueue": []
 }

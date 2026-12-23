@@ -1,9 +1,9 @@
-import {activeHoleSelection} from './hole-selection-policy.mjs?v=dec22-twenty-v1';
-import {certifiedCollection} from './hybrid-arrival-collection.mjs?v=combined-dec23-v1';
-import {dailyManifest} from './public-manifest.mjs?v=dec22-twenty-v1';
+import {activeHoleSelection} from './hole-selection-policy.mjs?v=dec23-top400-v1';
+import {certifiedCollection} from './hybrid-arrival-collection.mjs?v=dec23-top400-v1';
+import {dailyManifest} from './public-manifest.mjs?v=dec23-top400-v1';
 import {openPlayArchive} from './play-archive.mjs?v=combined-dec23-v1';
 
-import {isApprovedHole,approvedEntryHoleId} from './hole-review-queue.mjs?v=wg22-player-pairs-v17';
+import {isApprovedHole,approvedEntryHoleId} from './hole-review-queue.mjs?v=dec23-top400-v1';
 
 const active=activeHoleSelection(certifiedCollection(dailyManifest));
 const approved=active.holes.filter(isApprovedHole);
