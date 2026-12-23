@@ -1,0 +1,38 @@
+{
+  "status": "prepared-tested-not-published",
+  "baseMechanicsCandidate": "55ea31ba2ec60e2b2ee455b60fb65bf59878e432",
+  "publishedParent": "696ec356f8a1ed9645f691cd0828edc15edfc887",
+  "uiIntegration": "b38fc1a",
+  "pairManifestSha256": "44a628bf8a1f4997c295ef3bb231ca4cca588b94d127c83749b9a453bf9c4608",
+  "scope": [
+    "approved smooth outgoing support",
+    "Your stats / nine recent finishes / first-finish card visibility",
+    "exact 146 approved pair exclusions and no outside-scope data changes",
+    "actually agent-played replacements for invalid public examples; admin witnesses remain review-only"
+  ],
+  "publication": "No push, main merge, Pages publication or live-player storage change. Earlier standalone55ea publication line is superseded. Exact final candidate commit is recorded in the external workspace STATUS.json after committing evidence.",
+  "readyForReview": true,
+  "sourceFreezeCommit": "8c7e7b7442f7cd23c7161b00b65698dded64a093",
+  "staticTree": "20c81a19febcc44537e6cfd49013fe25da121fa0",
+  "checks": {
+    "regressionCommands": 215,
+    "certifiedHoles": 858,
+    "publicHoles": 822,
+    "vocabulary": 38128,
+    "enumeratedWords": 32713824,
+    "originalRuleSavedAttempts": 9277,
+    "savedReplayMismatches": 0,
+    "browserMechanicalCases": 12,
+    "genuineScorerUpgradeCases": 4,
+    "actualAgentPlayedHoles": 44,
+    "publicExamples": 822,
+    "publicExamplesReplaced": 8,
+    "publicExamplesRetained": 814,
+    "exampleScoresChanged": 14
+  },
+  "limits": [
+    "Physical iPhone Safari not tested; Chrome iPhone13 emulation passed.",
+    "Compatible rollback reader tested natively; rendered/deployed rollback package not exercised.",
+    "Known transient SVG console warnings reproduce on frozen production and candidate; final maps are finite, with no JavaScript page exceptions."
+  ]
+}

@@ -1,0 +1,5111 @@
+{
+  "passed": true,
+  "total": 822,
+  "retained": 814,
+  "replaced": 8,
+  "bindings": {
+    "scripts/rebuild-combined-example-routes.mjs": "6ee9b6696cfee28161a3c9751f2a4626d1e4766f73437545f6ce786f30da571e",
+    "scripts/build-example-routes.mjs": "09ca8d7750346b9bed5649f81268a82da5423a0266136aba62f9d18ae8f0b720",
+    "static/example-routes.mjs": "fa9899e0734b19ba0f1c483bcd1c3ee595c8705ef47577477693b85b6b5c7d4e",
+    "static/engine.mjs": "efac2edd79cbe73e1dc5f23260606494ee96e55702b6c71a08ccefc4caee71f8",
+    "static/combined-cleverness/release.mjs": "89488ad749e88964be894ef3bfc1f4173cd4537b877dd9cd2308940c0bf1d335",
+    "static/public-manifest.mjs": "acc2c5db339509ec5dde1c29244d98e1caf7eb03464b851c6eccee15937e847c"
+  },
+  "status": "passed",
+  "scorer": "combined-swow-monotone-target-norm-v18",
+  "publicExamples": 822,
+  "retainedRouteCount": 814,
+  "replacedRouteCount": 8,
+  "displayedScoresChanged": 14,
+  "changes": [
+    {
+      "id": "daily-2031-05-24",
+      "before": [
+        "dig",
+        "look",
+        "designer",
+        "home",
+        "key"
+      ],
+      "after": [
+        "dig",
+        "rock",
+        "music",
+        "note",
+        "key"
+      ],
+      "agent": "/root/example_route_play",
+      "browserEvidence": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/public-example-play/play-evidence.json"
+    },
+    {
+      "id": "daily-2032-07-08",
+      "before": [
+        "shave",
+        "thin",
+        "grab",
+        "pen",
+        "ink"
+      ],
+      "after": [
+        "shave",
+        "cut",
+        "hand",
+        "pen",
+        "ink"
+      ],
+      "agent": "/root/example_route_play",
+      "browserEvidence": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/public-example-play/play-evidence.json"
+    },
+    {
+      "id": "daily-2029-11-30",
+      "before": [
+        "broker",
+        "deal",
+        "push",
+        "average",
+        "mean"
+      ],
+      "after": [
+        "broker",
+        "deal",
+        "push",
+        "mean"
+      ],
+      "agent": "/root/example_route_play",
+      "browserEvidence": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/public-example-play/play-evidence.json"
+    },
+    {
+      "id": "daily-2032-05-31",
+      "before": [
+        "remind",
+        "time",
+        "cooking",
+        "stir"
+      ],
+      "after": [
+        "remind",
+        "prompt",
+        "action",
+        "move",
+        "shake",
+        "stir"
+      ],
+      "agent": "/root/example_route_play",
+      "browserEvidence": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/public-example-play/play-evidence.json"
+    },
+    {
+      "id": "daily-2031-02-10",
+      "before": [
+        "pin",
+        "wall",
+        "strong",
+        "rule"
+      ],
+      "after": [
+        "pin",
+        "board",
+        "drawing",
+        "line",
+        "rule"
+      ],
+      "agent": "/root/example_route_play",
+      "browserEvidence": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/public-example-play/play-evidence.json"
+    },
+    {
+      "id": "daily-2032-02-17",
+      "before": [
+        "silver",
+        "screen",
+        "plot",
+        "plain",
+        "flour"
+      ],
+      "after": [
+        "silver",
+        "spoon",
+        "stir",
+        "mix",
+        "flour"
+      ],
+      "agent": "/root/example_route_play",
+      "browserEvidence": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/public-example-play/play-evidence.json"
+    },
+    {
+      "id": "daily-2032-03-24",
+      "before": [
+        "plain",
+        "simple",
+        "vote",
+        "quiet",
+        "hush"
+      ],
+      "after": [
+        "plain",
+        "language",
+        "formal",
+        "register",
+        "voice",
+        "silence",
+        "hush"
+      ],
+      "agent": "/root/example_route_play",
+      "browserEvidence": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/public-example-play/play-evidence.json"
+    },
+    {
+      "id": "daily-2030-08-23",
+      "before": [
+        "produce",
+        "top",
+        "leader",
+        "captain"
+      ],
+      "after": [
+        "produce",
+        "make",
+        "point",
+        "lead",
+        "captain"
+      ],
+      "agent": "/root/example_route_play",
+      "browserEvidence": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/public-example-play/play-evidence.json"
+    }
+  ],
+  "scores": [
+    {
+      "id": "daily-2032-06-12",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-24",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-30",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-23",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-18",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-28",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-12",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-19",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-13",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-21",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-22",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-12",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-03",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-13",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-01",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-27",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-28",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-05",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-25",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-25",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-04",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-28",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-15",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-21",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-13",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-22",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-14",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-28",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-31",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-01",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-17",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-20",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-08",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-11",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-07",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-04",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-21",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-03",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-12",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-12",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-10",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-22",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-10",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-10",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-17",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-09",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-04",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-07-08",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-28",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-26",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-08",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-27",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-30",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-27",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-05",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-26",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-26",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-30",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-30",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-22",
+      "before": 71,
+      "after": 71,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-03",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-13",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-18",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-27",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-07",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-16",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-01",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-23",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-06",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-08",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-19",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-22",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-22",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-13",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-29",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-12",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-07",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-16",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-13",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-10",
+      "before": 85,
+      "after": 85,
+      "routeChanged": true
+    },
+    {
+      "id": "daily-2029-07-10",
+      "before": 100,
+      "after": 100,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-08",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-04",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-02",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-12",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-02",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-22",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-07",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-08",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-01",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-13",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-20",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-12",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-26",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-29",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-01",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-25",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-13",
+      "before": 72,
+      "after": 72,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-14",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-26",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-21",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-20",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-26",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-16",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-21",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-23",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-15",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-03",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-16",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-22",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-08",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2028-12-25",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-26",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-25",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-29",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-05",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-02",
+      "before": 85,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-20",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-20",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-14",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-19",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-20",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-04",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-26",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-10",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-21",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-11",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-12",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-20",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2028-12-31",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-30",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-23",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-07-05",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-20",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-27",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-17",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-20",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-20",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-25",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-19",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-21",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-19",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-21",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-07",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-25",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-05",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-13",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-29",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-18",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-29",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-27",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-12",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-16",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-04",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-04",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-18",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-03",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-29",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-11",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-03",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-28",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-03",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-29",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-04-13",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-17",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-09",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-01",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-01",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-26",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-28",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-11",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-07",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-19",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-23",
+      "before": 64,
+      "after": 64,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-16",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-07",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-28",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-30",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-02",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-18",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-05",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-09",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-17",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-25",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-23",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-14",
+      "before": 100,
+      "after": 100,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-16",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-06",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-22",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-08",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-06",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-01",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-06-22",
+      "before": 85,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-11-08",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-27",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-02",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-06-21",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-19",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-07",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-28",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-28",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-20",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-07",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-20",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-17",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-12",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-10",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-09",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-13",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-29",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-27",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-22",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-19",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-26",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-04",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-01",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-21",
+      "before": 83,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-02",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-30",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-24",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-31",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-05",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-16",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-03",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-09",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-28",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-22",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-09",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-27",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-10",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-18",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-28",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-27",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-24",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-08",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-22",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-23",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-06-25",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-01",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-25",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-07",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-04-09",
+      "before": 69,
+      "after": 69,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-10",
+      "before": 91,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-30",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-12",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-15",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-21",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-11-09",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-24",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-18",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-18",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-09",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-19",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-21",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-01",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-02",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-15",
+      "before": 75,
+      "after": 75,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-14",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-29",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-17",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-07",
+      "before": 76,
+      "after": 76,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-24",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-30",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-02",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-31",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-13",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-31",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-13",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-11",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-29",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-14",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-21",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-04",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-06",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-15",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-23",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-12",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2028-12-24",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-30",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-22",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-04",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-27",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-15",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-13",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-03",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-06",
+      "before": 74,
+      "after": 74,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-17",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-16",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-04",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-04",
+      "before": 76,
+      "after": 76,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-12",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-29",
+      "before": 80,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-18",
+      "before": 72,
+      "after": 72,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-15",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-30",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-30",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-05",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-27",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-17",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-21",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-20",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-09",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-22",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-11",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-28",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-07-06",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-05",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-15",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-05",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-09",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-20",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-27",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-17",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-12",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-06",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-26",
+      "before": 64,
+      "after": 64,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-18",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-18",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-28",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-24",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-10",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-23",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-26",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-17",
+      "before": 99,
+      "after": 100,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-10",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-31",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-06",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-26",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-09",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-15",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-23",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-09",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-15",
+      "before": 100,
+      "after": 100,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-18",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-09",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-13",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-15",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-01",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-06",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-16",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-16",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-24",
+      "before": 76,
+      "after": 76,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-14",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-26",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-05",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-10",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-04-11",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-05",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-14",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-02",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-16",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-09",
+      "before": 66,
+      "after": 66,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-01",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-14",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-29",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-13",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-26",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-28",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-07",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-24",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-29",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-21",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-22",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-06",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-31",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-28",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-14",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-14",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-26",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-03",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-04",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-07",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-29",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-28",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-12",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-03",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-28",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-12",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-03",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-03",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-17",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-23",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-05",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-23",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-23",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-03",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-09",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-19",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-27",
+      "before": 69,
+      "after": 69,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-29",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-26",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-08",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-06",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-31",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-09",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-18",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-29",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-12",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-10",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-15",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-01",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-16",
+      "before": 67,
+      "after": 67,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-04",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-13",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-17",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-25",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-01",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-04",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-30",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-09",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-17",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-19",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-15",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-31",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-13",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-25",
+      "before": 65,
+      "after": 65,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-06",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-21",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-11",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-29",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-13",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-22",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-19",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-25",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-26",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-05",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-02",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-20",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-01",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-14",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-20",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-02",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-09",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-15",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-13",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-04-04",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-29",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-03",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-31",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-15",
+      "before": 72,
+      "after": 72,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-30",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-02",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-30",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-26",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-26",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-22",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-11-03",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-21",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-12",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-01",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-24",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-18",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-02",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-10",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-11",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-29",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-06",
+      "before": 75,
+      "after": 75,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-06",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-30",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-19",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-20",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-21",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-25",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-21",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-21",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-02",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-09",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-12",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-23",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-04-14",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-06",
+      "before": 74,
+      "after": 74,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-11",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-01",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-08",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-19",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-22",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-16",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-05",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-24",
+      "before": 82,
+      "after": 49,
+      "routeChanged": true
+    },
+    {
+      "id": "daily-2031-01-03",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-27",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-02",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-23",
+      "before": 88,
+      "after": 88,
+      "routeChanged": true
+    },
+    {
+      "id": "daily-2030-03-12",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-16",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-28",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-24",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-25",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-18",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-08",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-05",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-11-05",
+      "before": 75,
+      "after": 75,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-11",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-02",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-14",
+      "before": 100,
+      "after": 100,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-24",
+      "before": 83,
+      "after": 92,
+      "routeChanged": true
+    },
+    {
+      "id": "daily-2030-05-07",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-10",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-15",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-15",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-15",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-06",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-01",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-21",
+      "before": 76,
+      "after": 76,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-16",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-14",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-10",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-19",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-25",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-22",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-21",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-14",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-05",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-10",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-24",
+      "before": 72,
+      "after": 72,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-08",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-25",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-16",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-26",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-18",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-23",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-02",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-07",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-26",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-11",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-11",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-06",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-12",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-03",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-02",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-09",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-03",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-08",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-19",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-07-11",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-08",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-28",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-08",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-03",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-30",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-20",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-31",
+      "before": 87,
+      "after": 66,
+      "routeChanged": true
+    },
+    {
+      "id": "daily-2030-04-25",
+      "before": 70,
+      "after": 70,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-15",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-16",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-21",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-09",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-29",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-13",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-16",
+      "before": 69,
+      "after": 69,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-06",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-15",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-18",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-23",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-09",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-23",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-05",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-04-16",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-03",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-11-07",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-18",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-02",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-14",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-23",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-10",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-02",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-19",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-06",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-17",
+      "before": 73,
+      "after": 73,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-03",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-11",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-13",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-31",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-12",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-05",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-28",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-25",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-05",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-18",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-25",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-26",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-21",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-12",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-22",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-12",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-27",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-24",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-18",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-31",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-24",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-10",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-02",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-30",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-17",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-23",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-24",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-23",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-20",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-12",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-07",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-07",
+      "before": 100,
+      "after": 100,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-10",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-06",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-10",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-26",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-29",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-07-10",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-17",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-06",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-08",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-11",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-17",
+      "before": 86,
+      "after": 73,
+      "routeChanged": true
+    },
+    {
+      "id": "daily-2029-02-02",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-30",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-17",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-01",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-14",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-27",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-06-20",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-06",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-03",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-21",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-08",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-28",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-16",
+      "before": 76,
+      "after": 76,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-21",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-23",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-07",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-09",
+      "before": 100,
+      "after": 100,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-03",
+      "before": 67,
+      "after": 67,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-14",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-15",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-29",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-28",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-17",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-27",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-22",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-16",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-11-06",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-27",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-01",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-21",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-29",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-12",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-23",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-19",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-16",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-17",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-19",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-13",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-14",
+      "before": 73,
+      "after": 73,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-09",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-12",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-07-02",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-27",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-06",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-26",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-25",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-05",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-16",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-22",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-07",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-13",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-04",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-23",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-12",
+      "before": 75,
+      "after": 75,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-19",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-03",
+      "before": 72,
+      "after": 73,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-27",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-18",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-08-06",
+      "before": 81,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-21",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-20",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-27",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-17",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-03",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-18",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-20",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-24",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-04",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-02",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-29",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-14",
+      "before": 100,
+      "after": 100,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-08",
+      "before": 81,
+      "after": 91,
+      "routeChanged": true
+    },
+    {
+      "id": "daily-2031-01-23",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-30",
+      "before": 86,
+      "after": 86,
+      "routeChanged": true
+    },
+    {
+      "id": "daily-2030-08-21",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-30",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-06",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-11",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-23",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-05",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-11",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-18",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-27",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-30",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-10",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-07-04",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-27",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-29",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-11",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-12",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-11",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-20",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-07-25",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-08",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-19",
+      "before": 91,
+      "after": 91,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-26",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-01",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-29",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-03-03",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-09-14",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-17",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-13",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-11-18",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-25",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-12",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-04-22",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-07",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-16",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-28",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-08-02",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-27",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-19",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-03",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-14",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-04",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-19",
+      "before": 79,
+      "after": 79,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-04-10",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-26",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-06-20",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-25",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-21",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-14",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-01",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-13",
+      "before": 100,
+      "after": 100,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-05",
+      "before": 83,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-25",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-13",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-01",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-07",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-04",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-12",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-05-04",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-27",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-24",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-09",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-04",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-11",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-16",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-16",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-16",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-14",
+      "before": 77,
+      "after": 77,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-22",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-15",
+      "before": 65,
+      "after": 65,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-06-22",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-15",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-01-08",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-23",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-08",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-15",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-23",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-19",
+      "before": 93,
+      "after": 93,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-14",
+      "before": 84,
+      "after": 84,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-01-16",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-23",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-20",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-14",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-06",
+      "before": 76,
+      "after": 76,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-22",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-10",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-09",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-11",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-04",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-28",
+      "before": 82,
+      "after": 82,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-10",
+      "before": 81,
+      "after": 81,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-18",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-27",
+      "before": 98,
+      "after": 98,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-09",
+      "before": 94,
+      "after": 94,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-25",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-08-19",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-04",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-09-16",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-10-25",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-14",
+      "before": 75,
+      "after": 75,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-12-08",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-09",
+      "before": 90,
+      "after": 90,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-19",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-07-22",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-03-11",
+      "before": 86,
+      "after": 86,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-10-25",
+      "before": 100,
+      "after": 100,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-24",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-18",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-08",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-29",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-03-17",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-06-13",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-24",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-01-07",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-04",
+      "before": 89,
+      "after": 89,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-08-06",
+      "before": 92,
+      "after": 92,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-04-15",
+      "before": 80,
+      "after": 80,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-05-24",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-28",
+      "before": 95,
+      "after": 95,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-09-24",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-01-05",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-02-25",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-31",
+      "before": 96,
+      "after": 96,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-04-15",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-02-06",
+      "before": 83,
+      "after": 83,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-08",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-03-05",
+      "before": 74,
+      "after": 74,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-11-01",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-07-26",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-02-08",
+      "before": 75,
+      "after": 75,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-10-24",
+      "before": 88,
+      "after": 88,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-04-19",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2030-12-30",
+      "before": 97,
+      "after": 97,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-05-13",
+      "before": 85,
+      "after": 85,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2029-04-21",
+      "before": 87,
+      "after": 87,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2032-04-27",
+      "before": 78,
+      "after": 78,
+      "routeChanged": false
+    },
+    {
+      "id": "daily-2031-02-05",
+      "before": 99,
+      "after": 99,
+      "routeChanged": false
+    }
+  ],
+  "sourceReplacementManifest": "/private/tmp/wg-combined-outgoing-stats-pairs-20261223/reports/combined-outgoing-stats-pair-cleanup-2026-12-23/public-example-play/replacement-manifest.json",
+  "sourceReplacementSha256": "1583243338247fc3e9e19b6ab22450a872e598f05851ad420683a69318a7dc46",
+  "reviewExamplesAdded": false,
+  "originalOwnerPickSourcePreserved": true
+}

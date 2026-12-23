@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "label": "published-baseline",
+      "url": "http://127.0.0.1:8798/baseline/",
+      "errors": [],
+      "consoleErrors": [
+        "Error: <svg> attribute viewBox: Expected number, \"NaN -Infinity Na…\".",
+        "Error: <svg> attribute viewBox: Expected number, \"NaN -Infinity Na…\"."
+      ],
+      "postModelInvalidViewBoxes": []
+    },
+    {
+      "label": "combined-candidate",
+      "url": "http://127.0.0.1:8798/escape-velocity/",
+      "errors": [],
+      "consoleErrors": [
+        "Error: <svg> attribute viewBox: Expected number, \"NaN -Infinity Na…\".",
+        "Error: <svg> attribute viewBox: Expected number, \"NaN -Infinity Na…\"."
+      ],
+      "postModelInvalidViewBoxes": []
+    }
+  ],
+  "bindings": {
+    "scripts/check-combined-dec23-startup-map.mjs": "d02bc0b580029793bee0bdd1c1a79166d67db6b46e318bfb4261f628363a13e7",
+    "static/app.js": "7bad057eb127ed496fc64503599a269d34bac5d70af5dc1436f4418146a94a53",
+    "static/opening-hole.mjs": "8518dbdd46f03fe4c517192f008b3c1939bde0eb0e65b2246ffcaf9c6fb4adde"
+  }
+}

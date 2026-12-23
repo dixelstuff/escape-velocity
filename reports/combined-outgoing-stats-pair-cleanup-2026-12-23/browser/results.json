@@ -1,0 +1,185 @@
+{
+  "base": "http://127.0.0.1:8798/escape-velocity/",
+  "results": [
+    {
+      "mobile": false,
+      "admin": false,
+      "scenario": "fresh",
+      "miss": "designer|home",
+      "positiveFinish": [
+        "character",
+        "judge",
+        "evidence",
+        "frame"
+      ],
+      "strokes": 3,
+      "score": 82.91327205275343,
+      "scoreVersion": "combined-swow-monotone-target-norm-v18",
+      "rule": "frequency-phrases-v17",
+      "reload": true,
+      "errors": []
+    },
+    {
+      "mobile": false,
+      "admin": false,
+      "scenario": "old-completed",
+      "oldRule": "frequency-phrases-v14",
+      "historyPreserved": true,
+      "backupBytesPreserved": true,
+      "scoreKeyPreserved": true,
+      "commitOnlyAdoption": false,
+      "errors": []
+    },
+    {
+      "mobile": false,
+      "admin": false,
+      "scenario": "old-partial",
+      "oldRule": "frequency-phrases-v14",
+      "historyPreserved": true,
+      "backupBytesPreserved": true,
+      "scoreKeyPreserved": false,
+      "commitOnlyAdoption": true,
+      "errors": []
+    },
+    {
+      "mobile": false,
+      "admin": true,
+      "scenario": "fresh",
+      "miss": "friend|boat",
+      "positiveFinish": [
+        "character",
+        "judge",
+        "evidence",
+        "frame"
+      ],
+      "strokes": 3,
+      "score": 82.91327205275343,
+      "scoreVersion": "combined-swow-monotone-target-norm-v18",
+      "rule": "frequency-phrases-v17",
+      "reload": true,
+      "errors": []
+    },
+    {
+      "mobile": false,
+      "admin": true,
+      "scenario": "old-completed",
+      "oldRule": "frequency-phrases-v14",
+      "historyPreserved": true,
+      "backupBytesPreserved": true,
+      "scoreKeyPreserved": true,
+      "commitOnlyAdoption": false,
+      "errors": []
+    },
+    {
+      "mobile": false,
+      "admin": true,
+      "scenario": "old-partial",
+      "oldRule": "frequency-phrases-v14",
+      "historyPreserved": true,
+      "backupBytesPreserved": true,
+      "scoreKeyPreserved": false,
+      "commitOnlyAdoption": true,
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "admin": false,
+      "scenario": "fresh",
+      "miss": "designer|home",
+      "positiveFinish": [
+        "character",
+        "judge",
+        "evidence",
+        "frame"
+      ],
+      "strokes": 3,
+      "score": 82.91327205275343,
+      "scoreVersion": "combined-swow-monotone-target-norm-v18",
+      "rule": "frequency-phrases-v17",
+      "reload": true,
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "admin": false,
+      "scenario": "old-completed",
+      "oldRule": "frequency-phrases-v14",
+      "historyPreserved": true,
+      "backupBytesPreserved": true,
+      "scoreKeyPreserved": true,
+      "commitOnlyAdoption": false,
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "admin": false,
+      "scenario": "old-partial",
+      "oldRule": "frequency-phrases-v14",
+      "historyPreserved": true,
+      "backupBytesPreserved": true,
+      "scoreKeyPreserved": false,
+      "commitOnlyAdoption": true,
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "admin": true,
+      "scenario": "fresh",
+      "miss": "friend|boat",
+      "positiveFinish": [
+        "character",
+        "judge",
+        "evidence",
+        "frame"
+      ],
+      "strokes": 3,
+      "score": 82.91327205275343,
+      "scoreVersion": "combined-swow-monotone-target-norm-v18",
+      "rule": "frequency-phrases-v17",
+      "reload": true,
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "admin": true,
+      "scenario": "old-completed",
+      "oldRule": "frequency-phrases-v14",
+      "historyPreserved": true,
+      "backupBytesPreserved": true,
+      "scoreKeyPreserved": true,
+      "commitOnlyAdoption": false,
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "admin": true,
+      "scenario": "old-partial",
+      "oldRule": "frequency-phrases-v14",
+      "historyPreserved": true,
+      "backupBytesPreserved": true,
+      "scoreKeyPreserved": false,
+      "commitOnlyAdoption": true,
+      "errors": []
+    }
+  ],
+  "passed": true,
+  "bindings": {
+    "scripts/test-combined-dec23-browser.mjs": "94043acbbeb1be1c08b4648f0db1345becbf6d6639e029647cec7ca6ad067292",
+    "static/app.js": "7bad057eb127ed496fc64503599a269d34bac5d70af5dc1436f4418146a94a53",
+    "static/engine.mjs": "efac2edd79cbe73e1dc5f23260606494ee96e55702b6c71a08ccefc4caee71f8",
+    "static/contact-adjustments.mjs": "f66c3d0bcf831fbdb8da70d58f0c855bc18b70aa8341acb2262c4e1cb18e52a2",
+    "static/active-cleverness.mjs": "dc221cf010d5c5280f3769c445eb9cc506ab19c3d2a884ba10a99341bf0991c5",
+    "static/combined-cleverness/release.mjs": "89488ad749e88964be894ef3bfc1f4173cd4537b877dd9cd2308940c0bf1d335",
+    "static/public-course.mjs": "b3542b32ed189edf8b7c808c2c4c740705eb03aa93e673f9b27ea480a3090a11",
+    "static/daily-game.mjs": "48c42bd9dd795af984e6915233f893c1cc7961d2655be3c37ce66d03c8bdea90",
+    "static/flight-log.mjs": "03e6ba4e629226106e79dfb8ada762bc21dd169df6e416bd062398e903770963",
+    "static/outgoing-support-curve.mjs": "25f10a1d3c39708192fa6fe88d2f0f1af11f39321c512b39f904583c6e0ade2c",
+    "static/unified-pair-data.mjs": "f4c09a35d4e969f1d149cafb0942a7161cdb351649ccf867eb943f580071efe2",
+    "static/pair-membership-exclusions.mjs": "dbc7279ca45da433de6e9facc3e48606d209b79d4e4868007bafc465c917f7b5",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser/desktop-admin-finish.png": "9745cd4f70436e238cd200be52b619586d5cc3de300a4026de1fe2ed6153dd72",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser/desktop-public-finish.png": "28cb6b80ae05d7aa0639872e4734145a46391662b490a42d8a0e35fd808afad3",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser/mobile-admin-finish.png": "da89f7882963fa48ad2e6f4773343297d9dae6cfa4574da60d6c0b7d403bb9b1",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser/mobile-public-finish.png": "021ee3d0707942f49f5bb0b7c806a4306d62d57ba2de9e682252b83538b259a7"
+  },
+  "scope": "12 fresh/old-mechanical-save cases across desktop/mobile-emulated public/admin entry. Separate scorer-upgrade.json verifies genuine published-v17 score migration; final-example-check.json verifies the final rebuilt table."
+}

@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "bindings": {
+    "static/contact-adjustments.mjs": "f66c3d0bcf831fbdb8da70d58f0c855bc18b70aa8341acb2262c4e1cb18e52a2",
+    "static/engine.mjs": "efac2edd79cbe73e1dc5f23260606494ee96e55702b6c71a08ccefc4caee71f8",
+    "static/arrival-pairs.mjs": "b2624df55f65b029d356662d99c22d10511c37e0681897e2b86a5e80a202a7f4",
+    "static/dogleg-entry.mjs": "791d6ebd5b88a098033b8ccde9f912a5ea73780cbe668346079cc94e57aad155",
+    "static/unified-pairs.mjs": "767368353e01755a1c33cdad7a9ee3ce30db9f4865a222880e3c856e1788e82b",
+    "static/unified-pair-data.mjs": "f4c09a35d4e969f1d149cafb0942a7161cdb351649ccf867eb943f580071efe2",
+    "static/unified-pair-data-v9.mjs": "fefcac712cc1e455779b186a28f3f7b173657c12bc77f6777a6de4b7edb8afbb",
+    "static/pair-membership-exclusions.mjs": "dbc7279ca45da433de6e9facc3e48606d209b79d4e4868007bafc465c917f7b5",
+    "static/breadth-eligibility.mjs": "a4e3d67c7054e5069ed2b3fe5a43c87d1316aacf850c94b13fc9267c5eed18f7",
+    "static/combined-cleverness/catalogue.mjs": "2f1ae9f65f48a010284b8235704d63c21d6165b9f6b1c971a32ce1431b7c7518",
+    "static/combined-cleverness/index.mjs": "92bf63f01138fac4ff85a01d8e57208fb6b240de87651b9624bb792653141163",
+    "static/combined-cleverness/recognition/catalogue.mjs": "e38c296e3386f802974ca08a46d9642a7a72f2b6e770bb7f4a2ec602c0b8b9a6",
+    "static/combined-cleverness/recognition/scoring.mjs": "d721fb53f6087db09fd28db3cd5a63cc051b0807b84bba509b828ac747d53adb",
+    "static/combined-cleverness/release.mjs": "89488ad749e88964be894ef3bfc1f4173cd4537b877dd9cd2308940c0bf1d335",
+    "static/combined-cleverness/release-v17.mjs": "974c6293c41a787e6a6951a61c0475b146a44a647e71bb12518594a01a7a90fb",
+    "static/app.js": "7bad057eb127ed496fc64503599a269d34bac5d70af5dc1436f4418146a94a53",
+    "static/daily-ui.mjs": "e5a1828eced2577482f5e5f2f92857436dc6615d7fd93d1b83035f3e6716572e",
+    "static/index.html": "d375a032476faef5d3f5461b594d246117db2f9cc73333853e8458783e2e6a5c",
+    "static/style.css": "94b221965bc04936e4ee7c19b9bc96e9965782a4429567b730228e3b004b038e",
+    "static/opening-hole.mjs": "8518dbdd46f03fe4c517192f008b3c1939bde0eb0e65b2246ffcaf9c6fb4adde",
+    "scripts/cleverness-source-hash.mjs": "d98303b781ff1c26a1a80f85049f8074714ca471a7b974b56de5069151afff91",
+    "scripts/combined-dec23-cache-bindings.json": "cd295367f443adb3c0265c69fd9cdc72ff6507e4f1afafe70bb21ab027e67ad7"
+  },
+  "scorerCodeBindings": 25,
+  "scorerIdentity": "19d95e393d1e9a38024474d7ef08cfc07d6f68925d2cb82fb499df9836c1a904",
+  "exclusionReaderSha256": "dbc7279ca45da433de6e9facc3e48606d209b79d4e4868007bafc465c917f7b5",
+  "boundExclusionReaderSha256": "dbc7279ca45da433de6e9facc3e48606d209b79d4e4868007bafc465c917f7b5",
+  "uiLogicMatchesApprovedComponents": true,
+  "directProbes": {
+    "identities": 146,
+    "orders": 292,
+    "effective_contact_mask_context_probes": 8176,
+    "raw_semantic_and_rarity_frequency_terms": "unchanged",
+    "predictionsBefore": 9798,
+    "predictionsAfter": 9775,
+    "promotionsBefore": 8855,
+    "promotionsAfter": 8832,
+    "positiveBefore": 6651,
+    "positiveAfter": 6650
+  },
+  "exactSubtraction": {
+    "rows": {
+      "before": 50946,
+      "after": 50800,
+      "removed": 146
+    },
+    "contact_incoming": {
+      "before": 51045,
+      "after": 50899,
+      "removed": 146
+    },
+    "contact_outgoing": {
+      "before": 51045,
+      "after": 50899,
+      "removed": 146
+    },
+    "arrival": {
+      "before": 8494,
+      "after": 8475,
+      "removed": 19
+    },
+    "cleverness": {
+      "before": 51748,
+      "after": 51602,
+      "removed": 146
+    },
+    "generic_word_pair_exemptions": {
+      "before": 50946,
+      "after": 50800,
+      "removed": 146
+    },
+    "recognition_predictions": {
+      "before": 9798,
+      "after": 9775,
+      "removed": 23
+    }
+  },
+  "exports": {
+    "before": {
+      "path": "/tmp/pair-cleanup-before.json",
+      "sha256": "f8ba2b9cc2996d620fd925b0d32aa5a09cd387ec08338001f2557f92d9c16a73"
+    },
+    "after": {
+      "path": "/tmp/pair-cleanup-combined-after.json",
+      "sha256": "19f4db1fac50d07f7d23151e0bf399bf80f1716575f6c71efc64e586ecfb91a9"
+    }
+  },
+  "review": "Release-aware guards cover default and masked/wider contact, exact incoming floors, outgoing credits, arrival and setup-entry, frozen-v7 breadth exemptions, expressions/promotions, human/dictionary features, prediction lookup/caches and case-folded lookups. Frozen historical readers and raw SWOW semantic features stay intact. Cache normalization changes only approved URL imports;25 scorer hashes and the raw exclusion-reader hash match v18. All209 retained/outside-whitelist effective records are unchanged."
+}

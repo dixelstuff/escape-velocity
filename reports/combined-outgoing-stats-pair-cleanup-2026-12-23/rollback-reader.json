@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "freshRollbackRule": "frequency-phrases-v15",
+  "restoredRule": "frequency-phrases-v17",
+  "teeRetryPreservesSavedVersion": true,
+  "prefixPreserved": true,
+  "continuedToFinish": true,
+  "route": [
+    "character",
+    "judge",
+    "evidence",
+    "frame"
+  ],
+  "bindings": {
+    "static/engine.mjs": "efac2edd79cbe73e1dc5f23260606494ee96e55702b6c71a08ccefc4caee71f8",
+    "static/contact-adjustments.mjs": "f66c3d0bcf831fbdb8da70d58f0c855bc18b70aa8341acb2262c4e1cb18e52a2",
+    "static/outgoing-support-curve.mjs": "25f10a1d3c39708192fa6fe88d2f0f1af11f39321c512b39f904583c6e0ade2c",
+    "static/unified-pairs.mjs": "767368353e01755a1c33cdad7a9ee3ce30db9f4865a222880e3c856e1788e82b",
+    "static/unified-pair-data.mjs": "f4c09a35d4e969f1d149cafb0942a7161cdb351649ccf867eb943f580071efe2",
+    "static/unified-pair-data-v9.mjs": "fefcac712cc1e455779b186a28f3f7b173657c12bc77f6777a6de4b7edb8afbb",
+    "static/pair-membership-exclusions.mjs": "dbc7279ca45da433de6e9facc3e48606d209b79d4e4868007bafc465c917f7b5"
+  },
+  "disposableReaderSha256": "8dbaa158b48f5178f5d54cad4ca82f98120ac9bd67fcdbdfa7c150b3f522e615",
+  "scope": "Native browser-client compatible-reader preflight. Not a rendered or deployed rollback package; data/readers must remain available and caches/release bindings must be rebuilt for a production rollback."
+}

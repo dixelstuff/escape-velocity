@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "surfaces": [
+    "desktop Chrome",
+    "iPhone13 emulation in Chrome"
+  ],
+  "firstFinishVerified": true,
+  "emptyAndPartialCardsHiddenWithoutSpace": true,
+  "recentNineOverallAllTwelveVerified": true,
+  "physicalIPhoneTested": false,
+  "bindings": {
+    "static/app.js": "7bad057eb127ed496fc64503599a269d34bac5d70af5dc1436f4418146a94a53",
+    "static/daily-ui.mjs": "e5a1828eced2577482f5e5f2f92857436dc6615d7fd93d1b83035f3e6716572e",
+    "static/index.html": "d375a032476faef5d3f5461b594d246117db2f9cc73333853e8458783e2e6a5c",
+    "static/opening-hole.mjs": "8518dbdd46f03fe4c517192f008b3c1939bde0eb0e65b2246ffcaf9c6fb4adde",
+    "static/style.css": "94b221965bc04936e4ee7c19b9bc96e9965782a4429567b730228e3b004b038e",
+    "static/daily-game.mjs": "48c42bd9dd795af984e6915233f893c1cc7961d2655be3c37ce66d03c8bdea90",
+    "tests/test_personal_completed_ui.mjs": "b48b2ca325fd6824ac92d141df4ad506c48627d0b28622c9bb424a139c41046a",
+    "tests/test_personal_daily.mjs": "c4ed64e2107f534b5f7fab51a25c5ccac4c0b670614dd749a059055205b96fa3",
+    "tests/test_admin_ui_work.mjs": "0bcf6bbd6636ff71aa424f433883d9a9d048cbbde4127eaabda47eeb8aceec16",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui/check.mjs": "bd1377a9e453c80c7037e288e05a93aac6badd7c6ef17b0ad4847ff8821f0fd1",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui/results.json": "9ac61741b024a047db657d52b94e0f0bedd19d192a4d9353f389cbc811435202",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui/targeted-tests.json": "ca6da85d797458fc64a9d478a28f4d09bca4e2518ec37848136542175afbbf99",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui/browser.log": "ba2494b2b953f145eba93a3f0f298cac977fc545addc4617df6ac07779ef6297",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui/desktop.png": "b6c220e5a7ec44fae6bd3d1f40c876adb70f6341e6b1e60b7b3ec09d072bef6d",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui/mobile.png": "96bbc798dbe72f60d8bc33ef6e67e1fac96d41358bc3d31a974c603e31f81f59",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui/post-play-stats.json": "e98de80d1c8ad66101a72d42ad3763f38a013196dd61cf60f9bd56f554167b72",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui/post-play-stats.png": "3ac1f662a6fae75809cb057aa05fba8b01eb879c1a95d90f9b442a029195b355",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui/post-play-stats.mjs": "b1c62216f41712513f26c065c0104998e1c7ca2d61c3d418716ef40e0c6e5fb0"
+  },
+  "evidence": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui",
+  "actualCompletedHistory": {
+    "eligibleCompletions": 18,
+    "recentRows": 9,
+    "expectedRecentHoleNumbers": [
+      858,
+      857,
+      856,
+      855,
+      854,
+      853,
+      852,
+      851,
+      850
+    ],
+    "allHistoryAveragesVerified": true,
+    "readOnlyRestoreVerified": true,
+    "newShotsDuringReadOnlyCheck": 0,
+    "evidence": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/browser-ui/post-play-stats.json"
+  }
+}

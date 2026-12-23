@@ -1,0 +1,2858 @@
+{
+  "version": "combined-dec23-regressions-v1",
+  "complete": true,
+  "total": 215,
+  "passed": 215,
+  "bindings": {
+    ".github/workflows/pages.yml": "02e0fa03dd46d0faa25c259530099ab0ba5f31fa09734d895970d6330b00ce83",
+    "scripts/analyze.py": "b60bf1d012da5ae1a2797f03803e40e47ec77d95095b3b7b8e743a1cbf483845",
+    "scripts/analyze_distance.py": "893478c3e3f85fc1bb96c7996a51fa1214aeaa5c11f0a1e286ce37894c1ca503",
+    "scripts/analyze_forward.py": "bcfba9b10d04a9fb8f16e92b45ff1ff77443a71a22ed1f60b8549253bae83b71",
+    "scripts/analyze_llm_review.py": "0067c51792fd48ccd9db4dc3982a2968d377aae9b01bdaf50b6ed46dac154aef",
+    "scripts/analyze_quality.py": "cf1757bf6ee787c10801c7019d0a3fdbd7f002a957ce97ca5057ccc919073957",
+    "scripts/append_discovery_daily_50.mjs": "94dfc059c572a36669907d487e6d45f22cdedd5bbc4570a3e1c51631e8973b01",
+    "scripts/append_discovery_public_twenty.mjs": "f02b660b2799ef146a4a85e2567d141db23f649bafec993b5eda6162727e835d",
+    "scripts/append_dogleg_choice_30.mjs": "9cee378e86d19bc44b8265315981be8ecdf4710e630f85c60f586270b2d29ab7",
+    "scripts/append_fresh_daily_30.mjs": "de388ca1d65508a628eaa130093ce1cca91cdcf6196735f08dc694352949605a",
+    "scripts/append_fresh_daily_50.mjs": "c4855026f60478e2a60b415d44767812406bb75b009588807bf8bae63287d0f9",
+    "scripts/append_fresh_public_fifty.mjs": "6f602a4d43a6f143c72c57f7d3641d1a82878376c01bc4211ec0791514942342",
+    "scripts/append_novel_public_twenty.mjs": "722985e69075bb08480c4c1e0b668490eae4b482b877254395858bc082c15bdc",
+    "scripts/append_open_landscapes_30.mjs": "7600ebea7ddf2bacf6d4e1f0888b8a992e42d57dc4570e7206e7ffae806ed47f",
+    "scripts/append_open_landscapes_30_v2.mjs": "091d4083f199bf8aa029f02ec33feae49181e5d2764a294d29b7aee3902d01ec",
+    "scripts/append_public_fifty.mjs": "75e7b3f74134bc6d27319bf6cf3331530fac18d1329fd27efbe5b610624eb1c4",
+    "scripts/append_rich_associations_thirty.mjs": "e04447ce6b16c267f34efa9cc37627237438d139f2ab7c6b8912c455d7f8d923",
+    "scripts/append_simulation_pilot.mjs": "818ff71fc00c7ccbcfcf7e72249443d7e526fa972d8979a733fcf797ebbe8f52",
+    "scripts/append_word_first_20.mjs": "8877e3dca7ba072e5f26f263a6cb9fc7bba03f914bdd7954f7b19f81ccec4540",
+    "scripts/append_word_landscape_30.mjs": "2292068f30018f16cd5046ea0d2375a79674737dfd40241785228b06dc07362a",
+    "scripts/approved-pair-cache-bindings.json": "9795e4ca399e547627795d105ccbe85a23b981f786da97e8469321cb03ac070d",
+    "scripts/audit-arrival-played-impact.mjs": "f35a1e8b6f33493388132d7d319e9f1d62b0e60822a27750e43c8367ca734dfa",
+    "scripts/audit-authoring-batch.mjs": "6184d0dc24205d0985661cfa784a1202eab683a62ea608024f0326d69c87b269",
+    "scripts/audit_novel_twenty.mjs": "498b15116dae951470f22b408f1f623942f0a2effabf94ccb67bef0f9c7239f4",
+    "scripts/authoring-checks.mjs": "95286d17ef349c7383af03396d93feb177c084db721207171806afb6c5ccd639",
+    "scripts/authoring-editorial-review.mjs": "955b77dfb76a37278b84b0fd63afb312beff656a24d3e0cc0de5da8fa04ae85b",
+    "scripts/authoring-pool.mjs": "aa135cfb5ede3c2eda146ab092ce2e0c427009882ea60a86f28e24101701cbda",
+    "scripts/backfill_waypoint_pars.mjs": "1d625a3571365e5f1671b988ed8a6ffa0f1cb5a5511e0b36c9641020d551f2b9",
+    "scripts/benchmark_semantic_analysis.mjs": "b795201042a25c4eddc4af08c1830acec51d1f8fca577a47e651647c8f5c4dba",
+    "scripts/browser_fixtures.py": "f9d5f000321b208865e2711b3aa888bae14bda230b496d78b371aecaf704217a",
+    "scripts/build-arrival-pairs.mjs": "87ca93458320e6f8b171b4448c0d8fb917e61ae264cb34f9f24ec607d4ecef2f",
+    "scripts/build-cc-entry-pairs.mjs": "02581fe4b052e471eee9107f21571899541763aab514af7ed301463992d6e84c",
+    "scripts/build-cc-pair-data.mjs": "fe8c1f7cfe66a19455f2b88696583fe8b727e5d138145c6d6dec163ce844bd94",
+    "scripts/build-cc09-11-release.mjs": "8db54c9de6d2495f10160f2bd5dd7e224e5715dc88d21ec179c7bbdb7638e188",
+    "scripts/build-combined-dec23-evidence.mjs": "bee749f2312894da0c06468b2c59496b45e0536f8c75067f01ead03167d86301",
+    "scripts/build-contact-data.mjs": "0fd76a94359e358b1c2deddbb7e6daba7073136d29de9aaa7f2ded7b3d64fe7e",
+    "scripts/build-contact-pairs-v2.mjs": "b1a1bad4cd4685d7732445cba7a19ba6df99cd4b1d5f07deef14de5f3b9679ae",
+    "scripts/build-contact-pairs-v3.mjs": "31a81aefa36e9351aa71a6d9f947d6d505c5f3e6520c30e01f804656ec9ed575",
+    "scripts/build-dogleg-entry-data.mjs": "292695e3c80d57622e637c5096f473a38d01b826a1284d4846b4d07ee587254a",
+    "scripts/build-entry-pair-update.mjs": "ac360be84c09a5882e6a2c4b514a5574bc092ed332889169870f6eddb3537a18",
+    "scripts/build-example-routes.mjs": "09ca8d7750346b9bed5649f81268a82da5423a0266136aba62f9d18ae8f0b720",
+    "scripts/build-gp-entry-pairs.mjs": "27766fe4732b3faae4693090bebf0453c6b7749edeb8a435ac5b6a9f983c7329",
+    "scripts/build-gp-pair-data.mjs": "0fb12e0560713f54dba8925393fcc3abd19a1268d4a034a8324311b3aaa31f93",
+    "scripts/build-graded-pairs-refresh.mjs": "1e5d2901a7c2c3bc06695fb9a2449af590fd7c57b60b7235c429d5ff9d2af61c",
+    "scripts/build-hybrid-arrival.mjs": "00162fb1118181dcc4de269b389e6d60b6b7ae1a5bb8852a598638acae73ce39",
+    "scripts/build-joint-cleverness-pairs.mjs": "42f7854ef19a7c047a6e35c9d9020b0795818eeb2d96b3ac4c490def7e8ba4c3",
+    "scripts/build-linguistic-cleverness-release.mjs": "4ca5faca20a48b323a9768600513485614aced6520362051e84fd152511d4003",
+    "scripts/build-pair-cleanup-146.mjs": "876d83bb3ac73d3e9d6966d0a6d250c420a8e81453a1f83979cf7f4408fc963b",
+    "scripts/build-pair-data-update.mjs": "48da734c6a1a8ab48be380c474b3bd39b4acd047020e59be724369556b0a6dda",
+    "scripts/build-smooth-outgoing-evidence.mjs": "0ccdf38457c1d0814a0c459d847a6a1df3ddbc3697841c7c38d222f84022d295",
+    "scripts/build-unified-pairs-release.mjs": "4b11b79d6d5bdfb425b812481ad0b61eefe830a92d209f1db645c38959b36ba1",
+    "scripts/build-watched28-nr02-release.mjs": "53e38460b9f1128513c32b967fe521ea4d12df0aa439e9ec4a4aaf9911b3e0bc",
+    "scripts/build_abtt.py": "3c09fb3a92c5a9fa47491d4d5c4c8d829cfe99c35940c08d7a4ce0c522550b2b",
+    "scripts/build_catalogue_497_release.mjs": "dc89ad870c492b7429e093d5df80728f0e9a3945c36cfc515f9538deabd2bf40",
+    "scripts/build_catalogue_737_release.mjs": "8b7991073b1e6bdbf5b1c3ed571f0ab308d82d86a3e1d4cad7bd0e917dc173be",
+    "scripts/build_catalogue_846_release.mjs": "2406ab47c637ea388612b1fabcf18d57ecdfc66b165dcfecd7305da4c8c869d1",
+    "scripts/build_hubs.py": "7121d44656fac976cc50fa5a4e65489cd5b2efd73e348cb86a6aa2e5c700ef79",
+    "scripts/build_lexical_relations.py": "0375e0ec948be4914e34b2179a8f44d996b510034b5afda3b937aaef2a046cce",
+    "scripts/build_llm_review.mjs": "c432f1c11a5aed2da791d2832b6e88cce9dfc1203e4e403dbe4b5eb89ed64883",
+    "scripts/build_ls.py": "ddd156dec5c74f2d961e8f81039722969646457b10ef3e2fd842d357c816aeca",
+    "scripts/build_pages.py": "d2b00091ccf7b95dd9a5c0f36762f16377f0870c58f1df9a347cfae07f11d7a8",
+    "scripts/build_phrase_evidence.py": "7f39ca7d5f6d8ff9d3bef9529713419366ce6ab8b99cf7f3303fe6a06b827a9d",
+    "scripts/build_rolling_schedule.mjs": "7e6a43e6027af67ad95a367f205afecc8e0e4df041831dc57c03e5c003e22646",
+    "scripts/build_route_simulation_pilot.mjs": "999dfde3b8c64c5435115c4cbd7dd76a9b0f7abb3842896c327342f51e07d097",
+    "scripts/build_semantic_profiles.py": "62856d1fb3e83286308ff7f95950b79e6a7407df500823d361083e1a032dd1bf",
+    "scripts/build_tour_schedule.mjs": "4fc6854fa50a72ce3c6e7a815433bbe7d2d6f81feadc0bfb2ab068e5e7c6120b",
+    "scripts/build_vector_cleverness.mjs": "fac96fc97f995cfd3978fb2f1fb4122356605705025bb8485c6237d2b273ce39",
+    "scripts/build_word_families.py": "ff0cdca391714421a7a540434e61523763dceaef0f9da0d874137543494d0190",
+    "scripts/build_word_family_candidates.py": "4da250e83244821e98ca2b94182bf97b4ed32eac40816316ba9b2f0eb392225c",
+    "scripts/cc-pair-baseline.mjs": "ffc37ea3be1973c250bf056c343cfe4c1d803579d7983fac462f82d0948e4d6f",
+    "scripts/certify-authored-breadth.mjs": "16f0842d6078f7b53ced97804053726883e27233cfd0b15cc872dfc6445e3a17",
+    "scripts/certify-cc-pair-data.mjs": "afd9d5399d511f13c59e95f1b092fed0c5385063fbc90496ccb315eccf5f97af",
+    "scripts/certify-cc09-11-release.mjs": "08c8a19ce23fa59418e6a9db8cad59b5c3003a3b419645f3e347839a0f2f8a83",
+    "scripts/certify-gp-pair-data.mjs": "12a064cac30850e18ff7be60403603235f5a597d49cddbd21b9806147ea20c31",
+    "scripts/certify-graded-pair-refresh.mjs": "5fe998a9a2744319eaec3b071415672a08b7f04efc812b2f074bed2ad4bd0481",
+    "scripts/certify-pair-data-update.mjs": "4c89d8cd72bf1b4004dd2dc57d419368aa6b40f39b81c6a2dbd54d09d3dc7ae4",
+    "scripts/certify-unified-pair-holes.mjs": "be36ad02bfcd6b425820b92ef6d976e1bd8811a7747a5f3ce33d2eec7a442f69",
+    "scripts/certify-watched28-nr02.mjs": "9c33d981b606a60347dfa078fdab9d4a3e952edd84e2c5d5fde98889f53fb233",
+    "scripts/check-cc-pair-scope.mjs": "c71e7c57132bf4a81567bcaf6cf45b5d54fdfa4d0d2bea3ebc9f1ec245d0dca1",
+    "scripts/check-cleverness-release-assets.mjs": "41eb57f6c39e00ccc76eb64f9c7f62e33c6102a8b75bd63a2a4f13a6f1c4973c",
+    "scripts/check-combined-dec23-startup-map.mjs": "d02bc0b580029793bee0bdd1c1a79166d67db6b46e318bfb4261f628363a13e7",
+    "scripts/check-gp-pair-scope.mjs": "fca7f7fd2f78941095950e3cb9820d0b1c49668ac1a81db025e157eb775cf2ec",
+    "scripts/check-hybrid-hole.mjs": "803aafe41f50d104a50af663c69bf9459b0811ccbcc6c5f359dff0a692b98e28",
+    "scripts/check-pair-data-scope.mjs": "7717ac96fa0f532b949af0b185dd5cbbf1d63ba11b2a8cb7e7abbb40f3781700",
+    "scripts/check-unified-pairs-release.mjs": "9b3dc62b9aafbacf787ced8b071c25be6291c62fee48e05b386381a5e07ee5a9",
+    "scripts/check-watched28-nr02-scope.py": "ce49c6c92b93e998b3a5e5cda46821bf2ee73e65e3ed843ab9fba34affcb9405",
+    "scripts/check_discovery_choices.mjs": "2f163e27e741356f2dc8cd2cea11cf7256b3b63115282eb661cac3a4d248e59d",
+    "scripts/check_discovery_twenty.mjs": "1f6d23fef17d41bdf22a186d545e6825abf21eed8f3e69eeeea855eda8df2174",
+    "scripts/check_dogleg_choices.mjs": "cfc0bc43054bf249f7ca885b0f017a9aef62dc0f19da4baef3f31dbff829c39c",
+    "scripts/check_dogleg_continuation.mjs": "d3c9ef9140754fdde662d7bdf74a9e42af8000d25481bf16dda194ea29fdf271",
+    "scripts/check_fixed_waypoint_lies.mjs": "5f880054bdfe9338cb2120824563dd317c41daf114ae69c9a4d155181d767636",
+    "scripts/check_novel_choices.mjs": "79374878518cf57d186a6ae7ac819cdc9b7a5c16293436878d7aee8c8aa69c83",
+    "scripts/check_novel_twenty.mjs": "f270e82bafa2d72cf98a803059d2b4321c9a10965beb60f54d95c0f4a63ef63d",
+    "scripts/check_rich_openings.mjs": "dd82e741f21dc2aed42cb7839fae202d0b27fce98dfe0f0dc44b8a578bf00579",
+    "scripts/check_spelling_equivalence.mjs": "781e6034da52e47b309a60cabc4bcef67e6389bf310e8a66f07d2028cff4dbde",
+    "scripts/check_word_landscapes.mjs": "104b5d31fbbc44478a1d4cfda07edf7bcd7b7884892355314296864601dfb62b",
+    "scripts/cleverness-research-utils.mjs": "76d9437c1bb0bfb25e468295f9b86940bf231858e5b96a0c35b7961556baa95f",
+    "scripts/cleverness-source-hash.mjs": "d98303b781ff1c26a1a80f85049f8074714ca471a7b974b56de5069151afff91",
+    "scripts/cleverness-v6.4.mjs": "fe88fd5f298c369df1c4fbe6cd91cc65fa63d261fe2ac66f3c4e4b3319615e53",
+    "scripts/cleverness-v6.5.mjs": "47a7aedbbdffc3acabc9029c06b04ecee1c97448524a3e99b24e734686abdd70",
+    "scripts/cleverness-v6.6.mjs": "48cff9b6c1605b1619e1c03bf7d4d450941d38622ad4a7650714a88b9ca11200",
+    "scripts/cleverness-v6.7.mjs": "48ec414929c465fc0c12295806508601698f5d7bf8dde2e3d1800dce537cdaae",
+    "scripts/cleverness-v6.mjs": "2d6b4599ecda7329f92c08e96679fae5aeb0271c78edca2912368220a21910de",
+    "scripts/combined-dec23-cache-bindings.json": "cd295367f443adb3c0265c69fd9cdc72ff6507e4f1afafe70bb21ab027e67ad7",
+    "scripts/compare-combined-dec23-recorded-routes.mjs": "d81f0d2d767d1ac3c85f576e654d8fbe07e8e40d03f15959267272f309ed0c49",
+    "scripts/compare_band_free.mjs": "832a5add96dfd85ab656c4b35fc3b7bf7db1682883ae743ecb4fca24683d13e2",
+    "scripts/compare_discovery_shortcuts.mjs": "4a65a12704cfc9682903b539a248d21cc84a000ee86c26168c81edc092a41c1f",
+    "scripts/compare_novel_shortcuts.mjs": "63a9c534f3752606b3e826462b46fda9e988609e82bbf3e3bdcc69881e1d6f68",
+    "scripts/compare_one_stroke_bonus.mjs": "946488f1d051fe560435702d3cc0fde9754faead86cb68933f8aa515c31d3e12",
+    "scripts/compare_relaxed_leg_factors.mjs": "b1f886aa812223f70e99ff55f777895da1e715f388d3ccf3142efb39a5855494",
+    "scripts/curate_daily_october25.mjs": "f7fce4c71b67029d1c8cc1f027fa30c955e5e043c027b3002374c4f7e138ffaf",
+    "scripts/example-route-picks.json": "5fa5a6a12bb1cdb8d96a53ae6212abc98569fb65932fa7b3833d9b7573ef0dfa",
+    "scripts/expand_vocabulary.py": "587dac356ec74c84bb9443a023c5d6e7ef5c91ceb550c9be5c19e23ee799647e",
+    "scripts/export-active-pair-readers.mjs": "03bdb892aca3ec0d3baf1091cd126ef92da6f25dc9c4df47964670dc29f8ad32",
+    "scripts/extend_dictionary_vocabulary.py": "13a6df67165b5774c3850ac5be99d7f1e5fb105930aa5a0550e92982b21fed39",
+    "scripts/extend_play_vocabulary.py": "3b3444869d29c46dd5821ced19c9df2be10768fb4222b6c1b8b034ef6d2ec87d",
+    "scripts/gp-pair-baseline.mjs": "6cf20d5000b0bff03b97441d9432c384e76b5fbbac2f1fa4f1a7ee4377650625",
+    "scripts/hole-solution-landscape.mjs": "0f42e2f7388fbeb22b342fbddc97ec0c7626389073d046e4acf15aae96c2d309",
+    "scripts/import_scorecard_holes.py": "0f897b32ed3b1cfa9c286fa62977a1fa93b3be66088acc818bff1a16673cb3ca",
+    "scripts/investigate_incoming_dogleg_credit.mjs": "3f04ad1e66cbd337138ed0f728c5c97ae63a7ba637d27bb853317e401085ec4f",
+    "scripts/novel-dogleg-core.mjs": "a8e710538a599b7e9344741efa9e7c468c63d92eae27693c13ee6f340aa1dd78",
+    "scripts/novel-landscape-core.mjs": "4351601011d60082b5ca8d9067cb5c67d11c982f8d2df237178379f141616b66",
+    "scripts/pair-data-baseline.mjs": "a2c4803191e7f3f1f144e648e243103770533e1731d54fb9a29bb92f22a6ddca",
+    "scripts/pair-grading-editorial-policy.mjs": "3c4fadfdeda5e88b085c3a26cef440419da8cb613bf04bbc7229991b7859f337",
+    "scripts/pair-membership-policy.mjs": "6f0b0fb3e531894c2cc453b1ead3192eeb10a8b8e3d71ace523de91effb40b3c",
+    "scripts/pair-selection-scope.mjs": "7db5c7d5aaabd954798b56c29a83d2da55116175309e1b049e6d1bbc064f1c6c",
+    "scripts/prepare-cc-pair-rollback.py": "9af5866392e225e6814b8e1a205dec04f54d2fd8573963f344152842bc796217",
+    "scripts/prepare-gp-pair-rollback.py": "0845d1b6eaf49a89a8eda73b7e864dc30fedb8a45c8e4f6b1382d9ed9765283a",
+    "scripts/prepare-pair-data-rollback.mjs": "255b6bf2acbe83f987f5e94cc2b2ce80311c6725a6c29dc158ad5dba0e4274e7",
+    "scripts/prepare-unified-save-fixture.mjs": "f9d944455711d5f4f61652ef337a95165d11734c5811f5e4377d3bf3f7fdb8e8",
+    "scripts/prepare.py": "cfd1a1341b5fc04e5b80d043f0a93bf29939d573ebecc3ff4a475b71eded0405",
+    "scripts/prepare_catalogue_497_release.py": "1a914df7716ba1fa3fdd494127d4ae9227acf5fd68ac3e4d2efaebf84691e430",
+    "scripts/prepare_catalogue_737_release.py": "e60c3d83f17d56071faf8df88fa8584115c1ce987209e39d64ebe81c0382e700",
+    "scripts/prepare_catalogue_846_release.py": "fda0858ae812265773a63d59c342b7d5a41bfb61475ccebcbef3e85c85e3a8b4",
+    "scripts/project-gp-pair-source.mjs": "923b70715b66d6b410650ab536a9dbf55746b4848fe0c058d4c2f5daa7684af3",
+    "scripts/project-pair-data-source.mjs": "6f74bc514d464fdbacc90258deb8398ccf8081571bfb5d88542f1cb7b0c188a0",
+    "scripts/promote_daily_seed.mjs": "88ff5c5f92c038ac078c03e28a5536de240d413861dddf5e5bcacd44538ab6d2",
+    "scripts/rebalance_public_fifty.mjs": "c489b8d4bda294753020a23b98a2a84300106b4247450f18295cc0ccce43cb62",
+    "scripts/rebuild-combined-example-routes.mjs": "6ee9b6696cfee28161a3c9751f2a4626d1e4766f73437545f6ce786f30da571e",
+    "scripts/recheck_reviewed737_authoring.mjs": "d28f7bf06eeca1db184c4da03f5da3e965083bfab1ae2dbcfc6967f5d1e63b47",
+    "scripts/recheck_reviewed846_authoring.mjs": "01f7c4754ed314264d569076b5ceca430b0dbc722e8cad8b01d71fbedd82666e",
+    "scripts/release-certification-bindings.mjs": "9c2deb7024d2acf209a76daa040939401964124b77104adfbfdee5c2c51c5efc",
+    "scripts/replay-watched28-nr02.mjs": "8e4c9dbb4df898d55e2604f92a6397c4b6fc8c3f46a9675f2c0d16a55f170cc9",
+    "scripts/rescore_simulation_pilot.mjs": "ca0f525f5bba2a0588ccda0979c0ecf167dc0360515e00cd1afb0e83eaa0927e",
+    "scripts/retry-joint-release-checks.py": "174236300a10335a7d42ed110c748e2ce61a12a8a54fca4ff900bff1cc85a65f",
+    "scripts/review-extra-entry-penalty-words.mjs": "623b33752e4fd8599ca4ada2ff12e60ee87ab3ed33aa25607d48db21c08de0c7",
+    "scripts/review_curtain_opening.mjs": "9d66fcf439ae25ac8b493a6d959dd2f7b93e9c8f22244ded99b8e0df9381886f",
+    "scripts/route-simulation-core.mjs": "f5423c3e3b3b5d0a94693c80d4426197ef15edacc8ac67893bb263834e824a26",
+    "scripts/run-joint-release-checks.py": "df984a359baedd191afcf430c4de2dcacea880d061cc4d2d7dbfcf219783ee92",
+    "scripts/test-arrival-browser.mjs": "88e05b9b3baa95d3f954dcc49efce3c0587142be5d72681e1d7160e37653890b",
+    "scripts/test-cc-pair-browser.mjs": "be7f215b009df443e18e76b90fa0b91a0392e07cff8599c521dcf11361985ea9",
+    "scripts/test-cc09-11-browser.mjs": "a5535c821d0de5a93876534919a334a3b9407827cc391a3fb26a82be445cb1aa",
+    "scripts/test-cc09-11-rollback.mjs": "9176b2d105d0b0952972066203c4e286776a67989cc100b168049811161522e9",
+    "scripts/test-combined-dec19-browser.mjs": "40d739ce19414a447cd3c6a356a8a3ca548518213d893576d5a9c4dc0b6647fe",
+    "scripts/test-combined-dec19-rollback.mjs": "4ae7ac767ecea139a1b9350ebf6f794658c3d6653195c4c47d2fd57c1fb9991b",
+    "scripts/test-combined-dec23-browser.mjs": "94043acbbeb1be1c08b4648f0db1345becbf6d6639e029647cec7ca6ad067292",
+    "scripts/test-combined-dec23-rollback.mjs": "ca84a8f5a38b6767560108792166d71dbd47fb6c6a76445a48bcfd8e1806a19a",
+    "scripts/test-combined-dec23-scorer-upgrade.mjs": "b66c503cb35f3fef2ad73aceee25e8da381db9ee86474744166f5c1a90dc29d5",
+    "scripts/test-gp-pair-browser.mjs": "0a3790ce7fcf70771f691085d82111de0c705b2f9671a5e31a52238ad0ffc959",
+    "scripts/test-joint-cleverness-browser.mjs": "778a0a04710ccd2febb4414a51f1649f3efb4d3773917a0197eadc980e200721",
+    "scripts/test-opening-labels-browser.mjs": "15673978673f3ad4523802d39e4c8cb941dfa671822d5c60f39fe765d398f37d",
+    "scripts/test-pair-data-browser.mjs": "2278c706b27db222eb8b82d1c232a1efa8646fabf92fc8fa26755f7082fc74b0",
+    "scripts/test-setup-entry-browser.mjs": "ab7df9b86a620637bcde2fb6cb8fb8522953b171adc43f997be30b987e60010c",
+    "scripts/test-smooth-outgoing-browser.mjs": "552f6d427bce477053194687e87f8398ef7a103f8374239ed79adf8a6337b407",
+    "scripts/test-unified-browser-saves.mjs": "f0ad276eec336057c3f1a1902bc001325217bed5f76b5d99419750b93dc12117",
+    "scripts/test-unified-removals-browser.mjs": "1dd5ebef9efc5286ab530d8ec89c419f22b6ae649e7a4536661ea205750c5a7b",
+    "scripts/test-watched28-nr02-browser.mjs": "999fe496b2788b01948ed58f1c7a572ae2d9fb744223b780e7686509b7e0726e",
+    "scripts/test_c497_browser.mjs": "00f2d20a99091f9cb08941192d41291940118147b8d635b4c6980a58ff2ca4ce",
+    "scripts/test_c737_browser.mjs": "aee4dde6e63bee721522a3d65b8ddd0e0a4bf51ce9a2181467f8026b2f227385",
+    "scripts/test_c846_browser.mjs": "7d819fc0b1489dd398590540ae3f194f93e3847b3ae15dd7b5e423f1e7dd8525",
+    "scripts/test_unified_browser.mjs": "fa310ed040e9f6cf416e9184ff3e3bb8e9be4c91c4c332984d18f6d3f91068be",
+    "scripts/update-combined-dec23-cache.py": "203abbfdb10be865fbfa8e6122a25186532aa0a1fa2fc98aca19a92659d6d09f",
+    "scripts/update-outgoing-support-cache.py": "001bec19230823a9fa226f2d4aba445c3f9accac2d34ca9346c25b2d530f644d",
+    "scripts/validate-contact-pairs-v2.mjs": "365a70be8abd1e493ebdb04faff4286ccd42bca39a4c595ff88cd1a70278b92a",
+    "scripts/validate_association.mjs": "69f66ad97086441711525f4a763f747c697b8596f9911bc04c11eb6a8c845641",
+    "scripts/validate_cleverness.mjs": "bff4a309307f44395d56904769e25db33b8a2414d4e2601503d609ad3a65415c",
+    "scripts/validate_cleverness_v4.mjs": "4d10b414ec100d680b91940f044ac8d04e8a7a8a98e9aeb5d892d51fdb2c68c1",
+    "scripts/validate_cleverness_v5.mjs": "4d53b4e1a66ab1654cb6e2724d1fface97f16b5b79151e9a820912601a9c2a4e",
+    "scripts/verify-arrival-release.mjs": "0aa817463148d9e37eaa5fc9687a20affe8d945ed0953bef1935056bfb46955f",
+    "scripts/verify-authored-breadth-publication.mjs": "ffb56e84520738acee4bbffdb0d9ae5220f8fcc9d8b4b605d01876b1fd0ef2fe",
+    "scripts/verify-breadth-selection.mjs": "dbdf0896004a4663b36c8321ebdca3fdc17eb3720b70e11a080d4dad44cfcfcd",
+    "scripts/verify-cc-pair-rollback.mjs": "ec754ee5d5dfe8157667df3a54f56e3b6836ef8453e04fdb27734637479e3341",
+    "scripts/verify-combined-dec23-regressions.py": "4de765db0b0cde052f251b9e68b1052c27faef7af3f31d1aafcd52558d58547a",
+    "scripts/verify-combined-dec23-release.mjs": "a8249ccffd916aab6f2def78deb13ccbcaef28d8d274090ef9e9e6e64517038d",
+    "scripts/verify-combined-finish-witnesses.mjs": "e0be4dfd7873c4492ea02fb91fd23cc04ca7f4f21d501cb9a677d82fe8a5193d",
+    "scripts/verify-entry-played-regressions.mjs": "91e2d7bf404178342ce2ef0de3c83a5841e643cf23f99e8070e612e90d0ea447",
+    "scripts/verify-flag-contact-replay.mjs": "93e5c24e0962454950726cd69d7fc88733161510c20a00f67370388bf6302798",
+    "scripts/verify-gp-pair-rollback.mjs": "2a43078031b3cb5f5a639d37952cb91fbf08794e021a495690008b0c4c77049a",
+    "scripts/verify-joint-cleverness-release.mjs": "27fe9cdfe4e2dece88e10d1cc647f87df8fbbbc1a99180c18f045882ac519814",
+    "scripts/verify-pair-data-release.mjs": "b0680983ab816722471983191baec731e90f8565485cc26c9c49c5449c10f78e",
+    "scripts/verify-setup-entry-release.mjs": "8f38c587fd4925a2b4f6c58c4afe42693e9e1ac5a50c7f754c8ea9e29b0a83c7",
+    "scripts/verify-smooth-outgoing-finishes.mjs": "5095b65b511037b3e6a9324ae3b8ed122eae307f3810e8a73a83c8348a5bc3e9",
+    "scripts/verify-smooth-outgoing-regressions.py": "2e7fea1886f049438df761ec8bbae0eb894f77f3e573b10605e246756a9863e3",
+    "scripts/verify-smooth-outgoing-release.mjs": "1648943de4a75c104b9fd7082fa10883e53adb9e21dec28ac5655de27863940d",
+    "scripts/verify-watched28-nr02-release.mjs": "637e469c2488cedd76e027e485c233dbacf07754a53a94782418fcf3a25c956c",
+    "static/active-cleverness.mjs": "dc221cf010d5c5280f3769c445eb9cc506ab19c3d2a884ba10a99341bf0991c5",
+    "static/admin-hole-order.mjs": "c2e6f75c3b6d29777c775b969cf9df6e4d3651c91036517961ae1ddb4a5063a6",
+    "static/app.js": "7bad057eb127ed496fc64503599a269d34bac5d70af5dc1436f4418146a94a53",
+    "static/arrival-pair-data.mjs": "66befa8c5e29d43692d47d62ddeb53a4c7c55f9857be0bd9961318859fbfdbe2",
+    "static/arrival-pairs.mjs": "b2624df55f65b029d356662d99c22d10511c37e0681897e2b86a5e80a202a7f4",
+    "static/assessment-worker.mjs": "c32968b212b6b7f9fac950783476e078d30349b5ad262c2a4a45c17b05137cd1",
+    "static/assessment.mjs": "4cea41dfdf680bec3365c1bbc5d8a3654702a5d3e8e6cb9815e2694c5ee581bd",
+    "static/association-core.mjs": "1a0ebee1dad9c127bdb97f89a9ba39c0320b98215a6f51744c93163aab00d917",
+    "static/association-key.mjs": "1ac2517a73c073d2903a438475abffb8e13a1a045390d3c973fab01fd193b65e",
+    "static/association-panel.mjs": "7063b7daf1f97a40dbf5a3ee6a117ce9e5ae60b6ad0f2f39940424bbfa9477c1",
+    "static/association.mjs": "5524251b1195beb5edad3ea57f82516013280b823321a1837487e3427558e770",
+    "static/attempt-ghosts.mjs": "ea5655d0480d5f942cfa8f0040e22fee1dbd8dea4cc9b9884d43710b278a917d",
+    "static/best-route-card.mjs": "b22e0980fdf1783d14a2c8062f032a5430238cc4ca286019f9a13f6ffec90663",
+    "static/best-route-selection.mjs": "08726a43bf01a143d2b7fd2f1096d7627940c01d2edc7be52cb30b7802499a02",
+    "static/breadth-eligibility.mjs": "a4e3d67c7054e5069ed2b3fe5a43c87d1316aacf850c94b13fc9267c5eed18f7",
+    "static/breadth-profiles-v1.mjs": "59a9d93719ec9b3c0d7106b6ebb20c27f9f3c76e87997434bdcfc3af89c21632",
+    "static/bridge-feedback.mjs": "6b8ad4e82abfdf8fd71120c90fe852aaeffecc6d6e865589b31828faec35f51e",
+    "static/bunker-examples.mjs": "0c97230fb4ac2032d8a19b673d3578c0c086ca5d88e8fe26795d97a71c4d713e",
+    "static/bunker-prototype.mjs": "9a9a756dbbac660b3c4365fe0e73231f88596cee4b194af47db10487d7ad5034",
+    "static/chip-range.mjs": "722f4f47c56095856fd5e8c2044d9947f4ddfecb025b168bbb4f53d55cb1686e",
+    "static/cleverness-key.mjs": "2b5609564d7add63a55b18031f4be7bac03861332b40a30fbcd3fddaa8f4a74a",
+    "static/cleverness-live-score.mjs": "80ddaa8ff728759ef48ea562a2d94372fc5a8f9af4aa1e04f88710e83e511be1",
+    "static/cleverness-panel.mjs": "c4cf2e17ec26aa49eeeb544a56c9270a703ff595282de1c88ff8f44be8d797a9",
+    "static/cleverness-playtest-data.mjs": "fb523cc11d1bc29fa642a39d2dfb06ef6523fee891c6719337e99bcf78a5f620",
+    "static/cleverness-playtest-panel.mjs": "ebfc1aa0f7b181c8fc4e10986ce034b90414e708a89a6b6298fd000021b18cd4",
+    "static/cleverness-score-config.mjs": "e9102d683ab3dfe72fb17d83618d8a5ba19c08377c246fce2eb466c1b779298a",
+    "static/cleverness-storage-upgrade.mjs": "4ab17b752188ab15db1e2a952643eb06c00539f1ef818371b86652de90f1906c",
+    "static/cleverness-v4-key.mjs": "53e8f2905a3923008eeb801d5fded6f3e62444ac9fc1bb9e626e10820b90c50c",
+    "static/cleverness-v4-panel.mjs": "3dc670153af5841a41b1cc2789efbc4310f6918165e5204884fc8da331f17cab",
+    "static/cleverness-v4.mjs": "f9eb2f3bb6a125cf220df53db6bbc763fb73e392b22a1de5b471cf9af892aa05",
+    "static/cleverness-v5-key.mjs": "cdbb2c534bfd83f7fdc21acd7e742ab49af052a09054dfafaea2529fb0b9910c",
+    "static/cleverness-v5-panel.mjs": "1c09b658c3ae8081cc20674608858c0f9aeb042753ed6fced8cdf842476e084d",
+    "static/cleverness-v5.mjs": "57913cec38dc5b73d3345e3c91a80af380a921a6399036f7c77658b6609b7c12",
+    "static/cleverness.mjs": "ed3533ee691969fbd16c952663bffbaf2769148f84c6ac1d6c68900ae041ac04",
+    "static/combined-cleverness/association-store.mjs": "ef02e272c5632e8a35988090e86bc1b00a3f0b452e1409b225b2c3eeb981d8ed",
+    "static/combined-cleverness/bounded-head.mjs": "ed52a9c110e325b2759c7d09b0b0e6dbc030f9f12a28b85d2405e1fb4275f97a",
+    "static/combined-cleverness/candidate.mjs": "f4c6bea8dc889db68447c0ffa48811d9e6a71d96992186cc92a64016d930051a",
+    "static/combined-cleverness/catalogue.mjs": "2f1ae9f65f48a010284b8235704d63c21d6165b9f6b1c971a32ce1431b7c7518",
+    "static/combined-cleverness/common-pivot.mjs": "e75f1e48e019d216d82446e88a8f651ebaf8b3e397cc0c7a2af2628ab5880406",
+    "static/combined-cleverness/data/manifest-reviewed497-v2.json": "ef07ebf176dd0533f355e35862fc8d0e0190c633eb687db73a7586edfaaf9f56",
+    "static/combined-cleverness/data/manifest-reviewed737-v3.json": "a650f38e7b97d946b3cced297b47df1032800795a4877d3fb93494e8fb7c9db8",
+    "static/combined-cleverness/data/manifest-reviewed846-v4.json": "9c2e2ea4a451eec40394458d37044f268880708a032442b85639967e6ee639dc",
+    "static/combined-cleverness/data/manifest-unified-v10.json": "fff21bd97bd316aa8c01b84ec566668181e41d1182ebed741c9e38b8c8cf9fb3",
+    "static/combined-cleverness/data/manifest-unified-v11.json": "8ca47e66f3fe09c9074fcf5a33615ff63794d6f165a1c36a3fd4049030db9748",
+    "static/combined-cleverness/data/manifest-unified-v12.json": "876ff1d008e79fc58f27d2912cb23734fe497dab7b1cebb86bd84ceac149a603",
+    "static/combined-cleverness/data/manifest-unified-v5.json": "1a9986e5a6346e7b09fde8ccb3524943f230f80f8a71732ac81cb607e0546b5d",
+    "static/combined-cleverness/data/manifest-unified-v6.json": "cd2e00f1aca9903ff36ad2b468bfcad09bca488a4c1af24c436a0ce666b6292c",
+    "static/combined-cleverness/data/manifest-unified-v7.json": "b4dfa49bdfbda717efe9c3dd962b66522db853c29e4e182163603935e5584805",
+    "static/combined-cleverness/data/manifest-unified-v8.json": "fcdc6286147ca0495a058cd600f49bdafb53ea0e03c3ea788348f428a4573719",
+    "static/combined-cleverness/data/manifest-unified-v9.json": "7b5e8eabf249b91f5ddffed55adf050c4d36c21677e78fe3b95d2f839af2854e",
+    "static/combined-cleverness/data/manifest.json": "27064717a70f7f867ae705325ba7ac335ca21a3d1753ea6f4c85a5daf49b5697",
+    "static/combined-cleverness/generic-word-policy.mjs": "d4b97ad1f050745e275d6a34a5e1785042208cf0475ebc39873393ee698e1e10",
+    "static/combined-cleverness/geometry/expanded-manifest.json": "b0e151e97c190840ca78cdef79213ac93882ab0c1e6af7b8f1538ae711109ecc",
+    "static/combined-cleverness/geometry/original-manifest.json": "3c6933be4a65ebe472713336fdbcfcbeb1d6d755698e210c3ad4c1fccd5a9e39",
+    "static/combined-cleverness/geometry-store.mjs": "db886fd7c612b4260758fa2336d49325e36c7db085e1bfbe7e29ded8bbfd5a6a",
+    "static/combined-cleverness/hooks.mjs": "29338fcd38ae817e4051134fc686031f2a18714b9a4675f2f1fdfcdf743e18f9",
+    "static/combined-cleverness/index.mjs": "92bf63f01138fac4ff85a01d8e57208fb6b240de87651b9624bb792653141163",
+    "static/combined-cleverness/inference.mjs": "4edcbb43a7c96ff9024e0f403882034a1f21d1c405d8e8b7ce63c38c346d3c2d",
+    "static/combined-cleverness/linguistic-plans.mjs": "1409fea9e708f197c28c97ecb0b67cb353da72ccfceac72854478279bb448ddf",
+    "static/combined-cleverness/model.json": "147cf9de1c4fdbf27ef2a84d21f07d221d085a241a344f6fb3687f7e0086830e",
+    "static/combined-cleverness/recognition/binding.mjs": "e75e62130e68a4a3be2092f5b98f893616df5f772acfba9168992f02c2b05fe3",
+    "static/combined-cleverness/recognition/catalogue.mjs": "e38c296e3386f802974ca08a46d9642a7a72f2b6e770bb7f4a2ec602c0b8b9a6",
+    "static/combined-cleverness/recognition/predictions-v1-00be02987166fde9.json": "00be02987166fde95271c1dddd8cc916506445e821618e06d621ef3a3dc74767",
+    "static/combined-cleverness/recognition/predictions-v1-e3831bb50a89852f.json": "e3831bb50a89852fd80baf40fc83e20884baf6085b4ba3ee99c274f2cf3740c1",
+    "static/combined-cleverness/recognition/predictions-v1-fc53786d7eb0c7d1.json": "fc53786d7eb0c7d1de944e2e4b7a4a1d30c16b9715288fc13b4338302e5456fe",
+    "static/combined-cleverness/recognition/scoring.mjs": "d721fb53f6087db09fd28db3cd5a63cc051b0807b84bba509b828ac747d53adb",
+    "static/combined-cleverness/release-v10.mjs": "a83115d4dd9801b05adc4c372581fc46c22929db92065c659d682cb084e0d0e2",
+    "static/combined-cleverness/release-v11.mjs": "be9db994bcf5c7e8cd4fb2f71cebcfaeff5004f8a3f0051d3407c6da61164e46",
+    "static/combined-cleverness/release-v12.mjs": "c2263b3908d35356570090f7e84da30e0c86a2c762ab20046635f6d9a062b5b1",
+    "static/combined-cleverness/release-v13.mjs": "4dae87d1f4162d489c7f85e61de6d62c1fa67b7161dc99c4b26b6deea82f7d24",
+    "static/combined-cleverness/release-v15.mjs": "3bf6ad36a185675af9819bc7d45e8def791b481133e1bd9c0fadca7af68a090c",
+    "static/combined-cleverness/release-v16.mjs": "dbd8bb10fb506593ec8159232308728a897df68b2a2aafbe69aa36016d73ecbc",
+    "static/combined-cleverness/release-v17.mjs": "974c6293c41a787e6a6951a61c0475b146a44a647e71bb12518594a01a7a90fb",
+    "static/combined-cleverness/release-v4.mjs": "115a7f398f8889e092e50a72c79e8b7559cb47f925ea285ef5a3e30b73e762b4",
+    "static/combined-cleverness/release-v5.mjs": "f9b9c5cf63ceec962098d8fce107dd502d1cf5d0fb2fda67a959fb2fcb642d44",
+    "static/combined-cleverness/release-v6.mjs": "7988b0cb3fa80c2b9396757f52911311096630fee40b7771546ab3dc0ff2932b",
+    "static/combined-cleverness/release-v7.mjs": "232547f9ea9b3aaea6ac2bad36638ddbede583cc90eab417260c42318f5a59f2",
+    "static/combined-cleverness/release-v8.mjs": "eda5789f5a3b49a3f35d7ec0acd95c803124fe1409c0ae0534fbc3f1139e3947",
+    "static/combined-cleverness/release-v9.mjs": "fbffcd6d38ddeece430ce67adb65a7fcc47f31f6c25246db30af085f6fcf5ac8",
+    "static/combined-cleverness/release.mjs": "89488ad749e88964be894ef3bfc1f4173cd4537b877dd9cd2308940c0bf1d335",
+    "static/combined-cleverness/removable-ceiling.mjs": "d2432262640380615628dfaf1bc34c0888c410b32123a464214e6b78ce8ca312",
+    "static/combined-cleverness/route-reuse.mjs": "c697d5bd7ebf783539342904e246cc2961f3ea517961d0b0ddbe52a168cb5b81",
+    "static/combined-cleverness/scorer/cleverness-live-score.mjs": "6c9c66d0d740e1a0de040509311e87ab9cc040e1696b452bbce5e48263d331eb",
+    "static/combined-cleverness/scorer/dogleg-continuation.mjs": "efc8922515fe9b8b7f2a03b3839e80db254ff78503cf87e1f98da63b9933aa65",
+    "static/combined-cleverness/scorer/dogleg-strategy-bonus.mjs": "038a2a98adef690e3413692ac8f005bd28a5e3f0aacfaaf0e295b39677e04264",
+    "static/combined-cleverness/scorer/incoming-dogleg-credit.mjs": "31f051e74740cee020b20ab99583649dcbdd25d4d232a6d7d63a31a32a3678e4",
+    "static/combined-cleverness/scorer/vector-cleverness/band-free.mjs": "f26a158b752bc190c1dd2295384b571f872e5bdab0b7e657dc94bb9c77546d2a",
+    "static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.4.mjs": "d6698fa44cd53a93ef684cdda8519afd1a0cece4a156c373de20585aff052572",
+    "static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.5.mjs": "01638bc42a4995bcf7afc9f0cbabe4d146eb15648535fd71c6e0e6d30e8e0b53",
+    "static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.6.mjs": "da2bfb985eddc1eae45ea03a1e1c511b34e37e88bf81f910cc6a23650bd28737",
+    "static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.7.mjs": "c847782caa376dfc0e0c515d08c9dd87bbe518548dd35e05a77d6e42328491f6",
+    "static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.mjs": "22d995df3603dcb226ca8d28b11bd17e88720d10846f2e0a0533b2a42ab57356",
+    "static/combined-cleverness/scorer/vector-cleverness/index.mjs": "fe206e6025ca071a850fe30148ae4b61b382b22f85043406be7ff69527ae65c9",
+    "static/combined-cleverness/target-moment.mjs": "321a4e137a601f5b72578afb447cd476ce7aee34f11c48a895b40c9a32972ffa",
+    "static/competitive-course.mjs": "fbc2a4c08e42875b25d6e601c6fdb568003af153f7fad21d7dca968c9c12875b",
+    "static/contact-adjustments.mjs": "f66c3d0bcf831fbdb8da70d58f0c855bc18b70aa8341acb2262c4e1cb18e52a2",
+    "static/contact-data.mjs": "a2ad5f81f6f30332212cc985bb762353b4701bcd459d6f52a3d2d3968a05b723",
+    "static/contact-pair-table.mjs": "543a1178a8d7d019175ca9bf1363f8cb4a0b18b54aa464a0a6abfb896ebb9cc4",
+    "static/contact-recognized-pairs.mjs": "4f10118fd129b2fd2393b898a62e0b4dbe81cb4ab4584ae6e289bf2b38242c3e",
+    "static/control-trees.mjs": "d91429f1393c98c6344e080176439bd9ea8cac7446aa844547edc166b1229f78",
+    "static/course-appearance.mjs": "991014e1fc2951a4763804656b3d6015d0c61cfe066d0f3dae2b8f69a2c78d09",
+    "static/course-art.mjs": "b54080873d0c22bdca74e3b85c4043e5cf6078978b5714aa4e13615332753b26",
+    "static/course-dialog.mjs": "737456120c1e495f8744c0fe12781d6d703c65d60c04600b05af7f4575ae6799",
+    "static/course-labels.mjs": "99d164054d4b34a486e36dba3985c322fadf8b4cebb42dffd33dbf94373f3a4a",
+    "static/course-round.mjs": "11c286fddf0ca5c54bc807d069aa6a82d0c666d35678c958f25f0eb1c29c7102",
+    "static/course-scene.mjs": "f0e6ad5fc2f38615037e14d38b4b2c6682bdcf7ad23d4635a8627f8f8e3631be",
+    "static/current-cleverness.mjs": "40ba7beb52e69fa28c3bf5fbdce1e9fb567decd1d364d4453ae3519ea308504b",
+    "static/daily-cleverness-panel.mjs": "11c93a57abf80ce708b1844b89bf17920312799310454fc61a36df8c2e29836f",
+    "static/daily-game.mjs": "48c42bd9dd795af984e6915233f893c1cc7961d2655be3c37ce66d03c8bdea90",
+    "static/daily-manifest.mjs": "0fc53bc1c0dfd9778a2d4b42f5604b867cbdd1649aa8f0a05439b9d92237d132",
+    "static/daily-results.mjs": "a8aa7f2abe14d93d008ba2752af41d40518cac3d541d5ec775d7076df88adce9",
+    "static/daily-ui.mjs": "e5a1828eced2577482f5e5f2f92857436dc6615d7fd93d1b83035f3e6716572e",
+    "static/dogleg-continuation.mjs": "5441ff482457bb08977daef995e3e2e89c789ac0dd8ae00eba9a8b796b4aa75a",
+    "static/dogleg-entry-data-v1.mjs": "d4cbfd7e0ec97e5d508e231e5e06675dc7cebe4b0fef44c347bb2730dd4a8878",
+    "static/dogleg-entry-data-v2.mjs": "bdb9a803d3a429744c41dad40b75b6293d6b459e84428cebfcae6cc876df7c58",
+    "static/dogleg-entry-data-v3.mjs": "b5eed2b1e594e68f2eb9f9880526f54d9f13ddd4bc77d3b5f9dcc94c4efe57e6",
+    "static/dogleg-entry-data-v4.mjs": "f3427660af35b19185a2cfdd9a78d5a08789d5aefbd1eb70dbf05e66cbc6b914",
+    "static/dogleg-entry-data-v5.mjs": "d9ebe0fd34497bd684bc0004a778ecf05f7928a23a161b562d5ace8955c06084",
+    "static/dogleg-entry-data-v6.mjs": "8f0125c445c9ed8850092cd9444d7d97ecdcac1d478185632c97cc492ac969ad",
+    "static/dogleg-entry-data-v7.mjs": "b9fa14b38c3589559a4aab5dee60d64e372ae6d795b59b920243cd33760e9b86",
+    "static/dogleg-entry-data-v8.mjs": "8abcab817cc4ef838fc2d78d4aab695063fb9bb152e11ffc376173860e007d8f",
+    "static/dogleg-entry-data.mjs": "fdb00e80c39834e5133117286f944eef63bfce35102bdaa68c6d8147c09251fa",
+    "static/dogleg-entry.mjs": "791d6ebd5b88a098033b8ccde9f912a5ea73780cbe668346079cc94e57aad155",
+    "static/dogleg-strategy-bonus.mjs": "5b1be4db1cbe47e3850488a4c7aea24b1b2d786c431bd9c94c50f45f262e60f6",
+    "static/engine.mjs": "efac2edd79cbe73e1dc5f23260606494ee96e55702b6c71a08ccefc4caee71f8",
+    "static/example-route-card.mjs": "03b1e8d41183a411ab862e5e297eee7979d2abc331b1f8b9a9ae7799603aba85",
+    "static/example-routes.mjs": "fa9899e0734b19ba0f1c483bcd1c3ee595c8705ef47577477693b85b6b5c7d4e",
+    "static/finishing-role.mjs": "24d1df0b46ff6819d0210af7d56a3ab57d5cf82bb223f72fdaa592118a13d3cb",
+    "static/flag-contact-curve.mjs": "db84b397bc50f0d5092650013eff42f605370e475fd8473b4909cfec1d1b7ba2",
+    "static/flight-log.mjs": "03e6ba4e629226106e79dfb8ada762bc21dd169df6e416bd062398e903770963",
+    "static/headwind.mjs": "151663a7c5677a8bbeeefa43dacab9b5b778902c430dada9ab571244782d717a",
+    "static/hole-attempt-log.mjs": "6a1f104711d9f8504755d08132c787328b3ed839d3cd5b4553cdf9eeaa737d7d",
+    "static/hole-feedback-ui.mjs": "6a0ebf480afbaebd529e4ba97d906e60cbdc24ce8e5cd2b320cb1569d4af4794",
+    "static/hole-feedback.mjs": "9aec72dc52b731e1cf753eb6cef914ccf43227af5ef2c258049b45f2a47af57d",
+    "static/hole-retirement.mjs": "315278bf1608866ff8e7666411ec1bb3ff803e266db2eaaa97895d5a367746a3",
+    "static/hole-review-queue.mjs": "b792a73a91a3655f2fed82dcf88c82974ef867fab4c01284aa6ed0bce9b226e4",
+    "static/hole-selection-exclusions.mjs": "28758024334451c46d62cb827b51d479272866e0c97c8ccf4bc3f1fa24d5b81b",
+    "static/hole-selection-policy.mjs": "cd57fed7556eee116c1e1c0924720373d1b3e6eb71d7d9baba4317b12e8b130d",
+    "static/how-to-play.mjs": "b84ba19a31265b1828985e611adbda7ba2e5e2868c4f4564c5d14fc27a0ccb81",
+    "static/hub-warning.mjs": "f76bf613b2d46ffc7ea4b27f2f6b5e4d88ba5406dddd244db7847e4016e18311",
+    "static/hybrid-arrival-catalogue.mjs": "065a284bbac25469feabcdb115134443fdfebf92276a2f65e56fe3e4fc876937",
+    "static/hybrid-arrival-certificate.mjs": "de92d5ea221c26e55c685dfc346d5dac5b4094c028c1c52f4dfd28c53871dc7d",
+    "static/hybrid-arrival-collection.mjs": "131a1f4b1803e551a68cebc1792fb0b29d4962debfcf1f1c5a1eaed32e1c002e",
+    "static/hybrid-arrival-evaluator.mjs": "4bbbb8dc525428f692bd96ba6adc04dec191f922e3fd0a0f33ea404ba7872be3",
+    "static/hybrid-arrival-migration.mjs": "a47385de125375856396065f325cc7e232df0a7971fc421730c201d55ea0b7ec",
+    "static/hybrid-arrival-policy.mjs": "863f2fb6a367008fadf7cea6157541adc201c5dba24fd2d47bebf23955b6a019",
+    "static/incoming-dogleg-credit.mjs": "31f051e74740cee020b20ab99583649dcbdd25d4d232a6d7d63a31a32a3678e4",
+    "static/index.html": "d375a032476faef5d3f5461b594d246117db2f9cc73333853e8458783e2e6a5c",
+    "static/label-motion.mjs": "5401bad3b59065934a4bbb42849e918def05833af966b0819efbf062db39b732",
+    "static/lexical-relations.mjs": "5a250ff7f768587be0942f88bf791b145e580fa9d6fd9698ceae94201632eff3",
+    "static/local-scaling.mjs": "497522fc178578b70ea17b12a4b9f93933455811a327e22354b57c12d66bf7b8",
+    "static/map.mjs": "801535ba21e177d70650be25175f6d36e6fbfcffa969373c194b8d6516e660b8",
+    "static/model/config.json": "ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628",
+    "static/model/hubs.json": "1fe2ba0470944785a16402617a85f7bfa8eda5aa08a8498709b4f16b0a7e14d5",
+    "static/model/packs-0ff0dc0bbb3a40c0.json": "0ff0dc0bbb3a40c07a1c28c4dd43576c7ada82a014a0f6c0af8ffb97120b44b4",
+    "static/model/packs-301d21010596d4c9.json": "301d21010596d4c9f5211926907d17cde278875799f610baa51e0974484433fd",
+    "static/model/packs-e51a97b9136b4bd6.json": "e51a97b9136b4bd6b30a6811cae97386ddab3fc3035af7b4211f3fcdcf166dd3",
+    "static/model/words-1190ab2354a10ee4.json": "1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c",
+    "static/model/words-6b25d177b8e9e39b.json": "6b25d177b8e9e39b416fbaecc964824e187d0b4b97cde8a747ece171fe12fe56",
+    "static/model/words.json": "1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c",
+    "static/new-best-finish.mjs": "978ed07d1b7e49f0231c8d5eeb9e6e88703ac6a220165e5cdd532f0fa2ca5ee2",
+    "static/opening-hole.mjs": "8518dbdd46f03fe4c517192f008b3c1939bde0eb0e65b2246ffcaf9c6fb4adde",
+    "static/outgoing-support-curve.mjs": "25f10a1d3c39708192fa6fe88d2f0f1af11f39321c512b39f904583c6e0ade2c",
+    "static/pair-membership-exclusions.mjs": "dbc7279ca45da433de6e9facc3e48606d209b79d4e4868007bafc465c917f7b5",
+    "static/personal-play-storage.mjs": "9363d8894eb174cce527e81fcc97862b6432ebee8cb4d4ef78cf6a2eb573b9a1",
+    "static/phrase-evidence-data.mjs": "3b82dc29c234dbabbfc06598b31cb6130fd152e5724baabdd8c18de0a1a84a72",
+    "static/phrase-evidence.mjs": "9546e1acae139b01cab215c9331154875077ea3d3bb4bce82c300cbb0c2382d8",
+    "static/play-archive.mjs": "44f38f220f688796000ebcde7d9f99c23d5c0e60a2103e8e3d50f72c5884af83",
+    "static/play-feedback.mjs": "52a927c9980afb418f52bb227cf57160c246ee8101f755d36c5a06c4058a7191",
+    "static/play-record-merge.mjs": "30420d9249443bf495cb58d2a00420e4937646c31300ba3a398de09aae899156",
+    "static/playable-vocabulary.mjs": "21218d98c0dd1f88c756e23e90d4fd9dcb3fa8bbd3cbf085ab25d0f3f3031240",
+    "static/practice-scorecard.mjs": "6f59bf41ff31270732a7ab65d15fa7c4545d44e04240f80b841d6fc0ed3f2c04",
+    "static/progressive-model.mjs": "07399ba46aa3bf7575e8508c2fcc85a613239a153e7ca69f3420cf03bd2b6970",
+    "static/public-course.mjs": "b3542b32ed189edf8b7c808c2c4c740705eb03aa93e673f9b27ea480a3090a11",
+    "static/public-manifest.mjs": "acc2c5db339509ec5dde1c29244d98e1caf7eb03464b851c6eccee15937e847c",
+    "static/reset-personal-play.mjs": "e90839f58fade6da6f9066ea92ef09d960fae6d06c5ac2bc61495e7bc2498254",
+    "static/result-map-camera.mjs": "beb1f7bf7493d3eafcc4d6a1eb77ad41158ae6824fe6c913ea3bf12ab4c95411",
+    "static/result-presentation.mjs": "53c0f394e3a9e00833a0de3cbf54748b28ea119892449216171d9f6f895199f9",
+    "static/rolling-course.mjs": "48906246654370a4455f20039e610619a1e368f10e73c6c46716fe3bcb010103",
+    "static/rolling-manifest.mjs": "98503f34d2351010b27cc75380067ac89c33495b5f45fdd8fc6b9995e1c25a11",
+    "static/rolling-schedule.mjs": "92e0c0aa2f8f1dd6a70c499063ca597277abff046285c037e818c3283a968000",
+    "static/rolling-ui.mjs": "3aec2219500685208ed666780dbcd125694ae8a11e018e4d82f67d0cc9ef1b53",
+    "static/round-summary.mjs": "b5708405a47aa764cfc449892d8bb1042545a1a6b97da091a8b05987b7d1c790",
+    "static/route-review.mjs": "8e03e72a68c8d377725644286397ee86f264905291ff5eefa293044ab81692eb",
+    "static/saved-holes.mjs": "5cbc539b2663131fab76f5bc33778f556d3306c992c05e463dc4a9e47b8a8788",
+    "static/score-stretch.mjs": "703cd8e081951145b7797fdb096fb0544783caac6a17f9f984b09699ec2b743f",
+    "static/scoring-status.mjs": "0657c960eaf3c8f3d8a7cfa4a8fcd7953427857e16a770cb4ce820078799d62f",
+    "static/semantic-analysis.mjs": "6571839db35a6196317791d605e464fe5558a6ae2ec0b1386fc02825bc10e1fe",
+    "static/semantic-bunker-map.mjs": "3aa0dec19e2edff515cb34b856809ae6d9c88d31f12411fba521663c156bcc61",
+    "static/semantic-bunker.mjs": "04f8275fd0f8a9f48d8d8b210bec0923a6b18b3fdfb4c0c08a853a6be61ef39f",
+    "static/semantic-journey.mjs": "f4f175e42b938d3d0b3de39f7bf29b50dadfe912fc50571743fd343a2e0cb09c",
+    "static/semantic-panel.mjs": "43220edaa0f8e4d2d55a327ac0b6b2ccd4d8e6e0e8a33231f17cf9a76b3aecf4",
+    "static/semantic-profile-store.mjs": "a3d0ce555597b478bdfbb1b21f0df6f95c2897ee482f975dd9d459088e0c1332",
+    "static/semantic-profiles/manifest-3d9d067950da6a9f.json": "1398051e634bbe333691bd9bb8e62fc8db7fa252bf5359c22ea1b8374a395b57",
+    "static/semantic-profiles/manifest.json": "3d7daf18d6b7754e5da8b9363902355a0ce5d51974d294f8658443f7be7bf551",
+    "static/short-leg-recovery.mjs": "3d6406e940d06e7eb937beb78a5de40b738bdcd16786900aba309841e7fde88b",
+    "static/shot-motion.mjs": "81bc923f777a9a44edc290a8f28854b32cfdf1a72ae78d0b19d13fc1431f17af",
+    "static/simulation-comparison.mjs": "c38d09bc8bfe2af740154421eefa101ded15202ca3ec5af88cc3140e17ce36f9",
+    "static/simulation-panel.mjs": "4c8624c5749bc0c4b44daed6bf3a0bb0819471e5fdd56eda7cd58758adfc7a28",
+    "static/simulation-pilot.json": "96e4baa580ffd58f65e9bdd7bb028a7bbf89864f88903519365dfd9cf8c635cd",
+    "static/skill-feedback.mjs": "64ca9f1b32e9860b7e76d9a91ddb625cd96c75042848dbca475f3187ede31a10",
+    "static/skill.mjs": "c2f09be2c3f176d47e080f6ec9c5309664b2745a5c34032cec7e60cf278f6f78",
+    "static/spelling-equivalence.mjs": "50b8c2d58a5834d58a63bbe3916d98cddb21b881f6148e2c841dee24734c4e13",
+    "static/startup.mjs": "0258db77c6becaf0d2417bcf607356febaf059190f6e68adbb62818805882d5b",
+    "static/stroke-play.mjs": "7f2aa00eb1e1bc9e00761c6420eb12346ceded22688188e114ea82af28f4c983",
+    "static/style.css": "94b221965bc04936e4ee7c19b9bc96e9965782a4429567b730228e3b004b038e",
+    "static/success-mode.mjs": "12516c4db18933b8fedabe2539f59ffe4b42c5767959693b370f2f950a8494ff",
+    "static/tour-course.mjs": "73815d9426f2b65fd55b976492fb2fd586b45f734b066e02ba820fce07aac1bb",
+    "static/tour-manifest.mjs": "e9b12f30c846b2ad25ed1bdf89b6d55e14635659375829fabe22abedcb145922",
+    "static/tour-schedule.mjs": "03da9bd8ef6fe6ef564e7009360e7c29067097693dd3b87cbb60df166328bdfb",
+    "static/tour-ui.mjs": "32915226d3b259871990a3824ae54b47e9d105052f1097312f9b1d80871d912e",
+    "static/typing-layout.mjs": "8e1d9427220ae778991a8cae234d92c2fbe98cb680a1cd5b8755751761010a19",
+    "static/unified-pair-data-v1.mjs": "f593f68c51c396f2fb5106efcc9e23fdfce2696f967097afa286a871aca22f0a",
+    "static/unified-pair-data-v2.mjs": "89908415b387773cab9c86e1267d311445b1d7897c5538c2cb24c5885bf9c69a",
+    "static/unified-pair-data-v3.mjs": "d7babbf50cda875423fdfb40e4fdbd7edd0fabd894040ef31426a7a8d0dc7a8c",
+    "static/unified-pair-data-v4.mjs": "f9e59ad7957946c4da6f342fd3889d6838892ac7bf7a06b955647102349b7a21",
+    "static/unified-pair-data-v5.mjs": "75b8c7fd079421e8875961b3bc5c45813a5c1368ba93398f96be465d0eb380a3",
+    "static/unified-pair-data-v6.mjs": "5173bed90790bb1ccfb68b0c10c6eb7d25d550c7443e3f1f5bdd54255a9e00a9",
+    "static/unified-pair-data-v7.mjs": "ad06edac3622def83f6af676c913acf0124f61701f0c7b8e6513102291f352bb",
+    "static/unified-pair-data-v8.mjs": "788a638b1c0042a6de9136b652b0e9b5bcad79011aacbfaf5758e264f60124c9",
+    "static/unified-pair-data-v9.mjs": "fefcac712cc1e455779b186a28f3f7b173657c12bc77f6777a6de4b7edb8afbb",
+    "static/unified-pair-data.mjs": "f4c09a35d4e969f1d149cafb0942a7161cdb351649ccf867eb943f580071efe2",
+    "static/unified-pairs.mjs": "767368353e01755a1c33cdad7a9ee3ce30db9f4865a222880e3c856e1788e82b",
+    "static/vector-cleverness/association-core.mjs": "987849f7992a32e5d2e3d51308eea124c1cbc1827536e30234cad01169e50a3f",
+    "static/vector-cleverness/band-free.mjs": "3b7fc54255676e4b9753078dd1311d6c3d053de2c4d993a55b6fe9afa3b2e8cb",
+    "static/vector-cleverness/cleverness-v4.mjs": "0e7220264a4a9bd0509f69caec79f0b44b0dcdb43e135293dc5b044f7c3ef8b9",
+    "static/vector-cleverness/cleverness-v5.mjs": "059bf9ebaccf936a5133a133ce4fb2174bc31fa25bb135d64f2ac7b6e128ede3",
+    "static/vector-cleverness/cleverness-v6.4.mjs": "ad10e3fa7a940538b6ea3260f17486bfd09c16effeb03517783b324fe733c615",
+    "static/vector-cleverness/cleverness-v6.5.mjs": "01638bc42a4995bcf7afc9f0cbabe4d146eb15648535fd71c6e0e6d30e8e0b53",
+    "static/vector-cleverness/cleverness-v6.6.mjs": "9807dbfafb49122cb1ff506d8076cc9e0414b52bf5e5c62a04f82aaf27c50697",
+    "static/vector-cleverness/cleverness-v6.7.mjs": "c847782caa376dfc0e0c515d08c9dd87bbe518548dd35e05a77d6e42328491f6",
+    "static/vector-cleverness/cleverness-v6.mjs": "94c8aceb94bee7e0d883b4ddfe183c1fa33ef93eebe0f98af31eb220820ac6d1",
+    "static/vector-cleverness/cleverness.mjs": "32829abb14f7ba9d7248a2f38b359db07a52708a890d43c15a874b9b4e8c5492",
+    "static/vector-cleverness/evidence.mjs": "4e2eb40818f12b8955d641d0db45fddcf838a7f45319d628bf9b38210dcd165d",
+    "static/vector-cleverness/index.mjs": "ff0ecab7994601e13beef66ff8b7388cc76850f981e885c8955e6bffc591d05d",
+    "static/viewport-diagnostics.mjs": "0092fc3e9fa1ad41d770cbe8af2731cc9ead8edd8f937eb6fe89a6297a5c0dd4",
+    "static/vocabulary-release.mjs": "6bbfc612fd6ec7dbe81769188ce051146ed195f2a9e4aa0f5927f1ada3f07e4e",
+    "static/waypoint-assessment.mjs": "d37f8760905dc5b75a3a8454208dca10478c44101862498aac64ba952dda66b6",
+    "static/waypoint-map.mjs": "bea84a991a2015ea9e5dcf38c775049c10ad9e05aac5d4c140d6daf09e863409",
+    "static/word-families.mjs": "f31f20065ecd316029cacf02fe7e895836418e1d5736e8f84ec81ab3954ce956",
+    "static/word-lies.mjs": "5bf2745a978c8bc447240c09d75e2dbb05a1b778afc28db26d5f7bd08e10d974",
+    "static/word-model.mjs": "04f82c53d337b5daf8abd0185750e8cd41b88d348bed49ee3c9915b1da133640",
+    "static/word-taps.mjs": "063ab63d90c76a18b7429dcc7b42d6f83d1a37ff01cc5db73e60dee4beae3bbf",
+    "static/wordnet-evidence-data.mjs": "013f89df485bfc0ef8579b55037b0378e953b34ffb5372b8e0d08b33b637f05b",
+    "static/wordnet-evidence.mjs": "cb03fb0d5b359fb381a32ad47307822eb90c82505973adbd4485231218ddce3f",
+    "tests/arrival-pair-fixtures.json": "94abca84d8b0e803a08a15b2695520c48b8f4a19a8fa310571f5b8576b33a40d",
+    "tests/browser-fixtures.json": "b3c0c1f0f0da27a40ad95992050837fe6f5112f5987a707067db2eb491491b98",
+    "tests/combined-cleverness-fixtures.json": "e838fa09296cc6c666ed08e98064b7b7602f2cf71111ada5e7ab2bca8e8b5af3",
+    "tests/dogleg-continuation-fixtures.json": "dbd5f6eba4ce492fe6bdfc5a73e39b512403da5831df47744cea36d7bda73489",
+    "tests/dogleg-continuation-padding.json": "d4d8f31ff1251394a39056f51b1808f58809a2f6fd1ac676e6f17558ebebac69",
+    "tests/dogleg-strategy-fixtures.json": "6b566a549a997d07d57c54f331db73e0bded738feca6a17b966e296d56a8676d",
+    "tests/finishing-role82-fixtures.json": "7e7d6c1d888acd7760391b47f4b1286bfe0f2b5325684b52708ed2abbeac1757",
+    "tests/fixtures/contact-pairs-v2.json": "d93d7f1cfc6efdeb48a7af5f46166441988d866561ec0ee5510008d34cc4cd7f",
+    "tests/fixtures/gentle-flag-contact.json": "6666611f53d11385692b3ec332e55f1c66b2acaa5f9d01a8eb6cac24ec7919d3",
+    "tests/historical-authoring-receipt.mjs": "b6477f43eadc8f15ce3622e0a5e0039e0b3ab4b9a0e84c4436c1bb80dc3fefe6",
+    "tests/historical-waypoint-game.mjs": "fbb5117227fbdd597c615b3cece530e47e89ca75dc8f0e3811e9cbcc87929f2a",
+    "tests/linguistic-cleverness-fixtures.json": "3f580e3a3b17ba338e2a5389d0a1c8f7ac97ac4ac2ddd1781d940084fc753153",
+    "tests/one-stroke-bonus-fixtures.json": "9c544d0422166a119536349e3ba528b4802e54df139ab14fcd20a51778d8f3f2",
+    "tests/opportunity08-bonus2-fixtures.json": "45a94f70acd9b935d43748156b0ca0b58185f37cc423bd185a8af912bf8761b8",
+    "tests/reviewed-catalogue-497-fixtures.json": "8a23da8719c3af5a149c55cbf62e59d658cd2b5417286579b1e7472a486b3619",
+    "tests/reviewed-catalogue-737-fixtures.json": "e23bea89fb92c44c45f377b6f89f7df24b1235ef6f51f00c16ffcb2d5e7a803a",
+    "tests/reviewed-catalogue-846-fixtures.json": "1d1030475670b1d4ed55ca5301ca3955748c9ee5c226a04f076bc5da5d4b049f",
+    "tests/rolling-legacy-publications.json": "f8127fbd21771d5ee162a62d5c06a060824f4c1f116e157f9e80ea0e759e4d61",
+    "tests/short-leg-recovery-fixtures.json": "1144b652cb0c32dfd41473141f30e1e3d0aee3acd71044cf8b9b68f7957461ae",
+    "tests/test_admin_ui_work.mjs": "0bcf6bbd6636ff71aa424f433883d9a9d048cbbde4127eaabda47eeb8aceec16",
+    "tests/test_analysis.py": "ae6c0dd31e914926ba8147c762c22c622d7c5c45c6f1a081721e85737cfb6b7f",
+    "tests/test_append_ten_414.mjs": "d31fe6247252a5195953f33efd3a56198a9c7c8a17b79189fb35dec81cedcbd0",
+    "tests/test_append_twenty_379.mjs": "7425f2dc68cf1955aab60557cac1adebdf5f205a3bad8209d65b3b907b88bf65",
+    "tests/test_arrival_cleverness.mjs": "a33c8556953741e6e2b701a531ad4446480d6c894fa856dad48a39fd707091d8",
+    "tests/test_arrival_pairs.mjs": "d7112d32c59fb67311f1e17a6d44b0f6307860e0423f02fb5c15cb6716aa3c00",
+    "tests/test_association.mjs": "fd219866995ef8a0acb065abea4b4c2eae6195db7037aaf93a78a7fd54c7b20a",
+    "tests/test_association_panel.mjs": "680370c85d38c993af59f34a07c04b6d97b2627e23a610022a17aa66d83c613f",
+    "tests/test_association_worker.mjs": "c41722f0f23fb7da00b8e56e1e9e777503cf857ee88d89910f8b116593cc0783",
+    "tests/test_attempt_ghosts.mjs": "ffef381ee3dff1fde70d79cf28bbd4f75e1b0d2cfb0d9f5a94aac6b05b6a9933",
+    "tests/test_authoring_checks.mjs": "79f1deb063413bef8ff5c7794e7f52dc6667c51ac159aad286df91b89a21cd83",
+    "tests/test_authoring_colours.mjs": "c233616471dfc5e36ad0b54e8f0087e814f56ca3a67e539cdd0dd35a84b32fc0",
+    "tests/test_authoring_direct_legs.mjs": "c2fd4a9f66d25e32c965613eaa175452e65e3c777a3a74de184cc8cdbf2ffee0",
+    "tests/test_authoring_directions.mjs": "8e94d1a746f4cde2ac151741b48aa12ada440bacb0a56b85c2776b35b7df1657",
+    "tests/test_authoring_editorial_review.mjs": "aeaf08020efcf833bc46748d069909d392522f6992172a01ef568038a2df194c",
+    "tests/test_authoring_synonyms.mjs": "b8cc25bce753f715a08c062b9e110cf124c203d997dc811c25a697af15e0b001",
+    "tests/test_auto_finish.mjs": "d64552f551654050970c69eb875e09c7a66dee7ada75683ef9ebc0d4b70e3d0a",
+    "tests/test_bag_play.mjs": "8023d754efe89663605aabd42c4741c4de4075c24498e12441fad6bc3a34db48",
+    "tests/test_band_free.mjs": "aa356dcbe2af5f1d6061ffed4075de6e06444dc2c70383aaa2d92aac7f97c75e",
+    "tests/test_best_route_selection.mjs": "08c5acfb85ca3e0dc9ccd2ab4a9cea7ae322e8db00cdbbd7d2e789eea0c95c15",
+    "tests/test_breadth_eligibility.mjs": "3c951ca13a0a3603f770f0ed832224b8bab2be713ef1cb56d251d6684a8b7882",
+    "tests/test_breadth_replacement_thirty.mjs": "ed1ed57a62ebb8063505261602a57527a09c33cd511b0d141f1120bc6a5d315a",
+    "tests/test_bridge_feedback.mjs": "e38519964860f4090c2fbd5bd310eb5d2f4f30c3690a74bf978f63dfab52c8bd",
+    "tests/test_broad_access_thirty.mjs": "cdb3a5fe77bb69d7ccac00795fd950eadaf001e55068d7b39cb288072b76ac16",
+    "tests/test_broad_watch_thirty.mjs": "d638818ffd6ac68b6518203db4a895a18b1e5cb5a4599e25926ff1147f51afcf",
+    "tests/test_browser.mjs": "093c4bc20ef986a296b7370c3e5082b371eb1dcfd87e5b639a421d67a2b7664a",
+    "tests/test_bunker_examples.mjs": "3bfeacceabe538b1713bfca2caf8d1d5d7d22b3a3cca0cf177965348322c8c08",
+    "tests/test_bunker_hit_only.mjs": "1d17b0b99761624a15a56d42a5deda36c06b761d2fd31cab4f3ada7114bb9276",
+    "tests/test_cc09_11_pair_release.mjs": "a0d67823fba8528af7b74483377f944a4e1b1979b7549470c0f8070ecb19f0e6",
+    "tests/test_cc_pair_data_release.mjs": "3bc71ea5ae35eaf029c5abe1048dd1fc6ddab8b016e81a553845bf8d86f13ce5",
+    "tests/test_chip_range.mjs": "3e542e975483a5e6623c2fa963fafa2aef4a065c9d42156a755ff5c0241c7851",
+    "tests/test_clear_public_twenty.mjs": "07916aa04374f3f62ed04bb70c815d40d572311e5dc5af5732ddfa04cd3989f4",
+    "tests/test_cleverness.mjs": "6c89be8ea554fd4f3752a6abc32a121b8f2916c7b65428f44199ee000b4c7da2",
+    "tests/test_cleverness_panel.mjs": "194d3661a8685b8f30b17845865aec476f6de9848efc72eeb3fab7f69670457c",
+    "tests/test_cleverness_revisit.mjs": "7cd975b2e923f829045047d613d220581654bb8c31c4e3a70c401ad3a061bc9a",
+    "tests/test_cleverness_storage_upgrade.mjs": "6343354b7a6225c2a9045a8f345fddf16f9e9547d6bf40c01f99aac4418f5080",
+    "tests/test_cleverness_v4.mjs": "4bfbb173e0a367013c823fcab83cd98acd3820a3f268d673366ec2db7e5f4aed",
+    "tests/test_cleverness_v4_panel.mjs": "3583af9898101b3ec1156cb54111269551d001b23a09d3db60bec4288b4c745f",
+    "tests/test_cleverness_v4_worker.mjs": "8f03408d34f9dd6f9b421adf3627990d896864cd80b58a80b68337724077c90a",
+    "tests/test_cleverness_v5.mjs": "1e6527a91c8a0513b948fc17e9ccc1f20db606317c29145619f42f1d79abb08f",
+    "tests/test_cleverness_v5_panel.mjs": "5291d5aea05ff21950efd16c95fe24390a84a82a842568a123305352a026476f",
+    "tests/test_cleverness_v5_worker.mjs": "61888d0587bac03b1100324ae409cbcb703513f060abdab19bf1c955ac35cf05",
+    "tests/test_cleverness_worker.mjs": "b87615c93f25ec278a63c7fa5a1f85a9b0e3f833942a70fc53d4971ed6d2c86e",
+    "tests/test_combined_cleverness.mjs": "edc46cd3bd6e607cd2fee3a7f406ae9979f408f28b2634730dbff1a58753ea04",
+    "tests/test_competitive_course.mjs": "b018ed5ae178f548167cfec6b384152bb754045da16d53ab678fef123c3679e2",
+    "tests/test_completed_december_six_curation.mjs": "c25ed528e7732f83540553a02192794bf68462f7362c93097970edd2b9e249f4",
+    "tests/test_completed_map_frame.mjs": "dafe8a296549fbbe57a0b427b7322f9425ed9026b584e82885b016e96354f0a5",
+    "tests/test_concept_transitions_twenty.mjs": "d3dd7afd2528fa594b97d8d9d588dd70d3b8ca521efbfe4c4e71d7dff2e44202",
+    "tests/test_contact_adjustments.mjs": "69ed19cc101caf578017d37c94674ab5cfca1a41063e7a0cfca81e93096a87dc",
+    "tests/test_contact_pairs_v2.mjs": "4bcff4df37581f0c5de491c460350035957dd2a5e7095464b47557acc0bffd97",
+    "tests/test_contact_pairs_v3.mjs": "0924640f09511546db85303877151039aa2e33b057a9c23e29a4ff4c429ced78",
+    "tests/test_course.mjs": "e55d52bd472ef935b0953ed6ef550c4bb41cf5d7c058aea45572e1d145032a4a",
+    "tests/test_course.py": "2f01e900f477c217f776d0a6918291151fd4f019632252fb059c7b82b96bec3b",
+    "tests/test_course_appearance.mjs": "520b707da9dd6509f15898aba4c572004108d5be558f48bb592e83086ee7904e",
+    "tests/test_course_dialog.mjs": "8569a475472236cb826a6808bc90fa2f225c2f90ad589199dcfbc1bbf4bc17ae",
+    "tests/test_course_round.mjs": "01448d9c2fd394bbda7bab59dab5416c348a59811cb7bcf52645caf7e0c100de",
+    "tests/test_cubic_stretch.mjs": "c80ce415beb01149d08b95e391af518264ec567b4fabd2c6388bd32a090625ae",
+    "tests/test_daily_discoveries.mjs": "eb8b5e67930519af3d49672692e9c51f504f2a3f30d252c0a72039da62529d75",
+    "tests/test_december_eight_second_thirty.mjs": "3bcda42bfdd466fc9b5874d20185f9e62ff3abb7054edbcdda653481cae4956b",
+    "tests/test_december_eight_thirty.mjs": "5c0aadb7a5c50a65f95132b1e4591d50bcf5109eaab8d2b3e939f3dead0ada66",
+    "tests/test_december_eleven_thirty.mjs": "3f8e1db42098fe35979e323b4c825087da388cd78919957c65a345a7ecba8cee",
+    "tests/test_december_five_thirty.mjs": "21d3c8464f599a3ac3677763cc3da7e15ee442fc5a712e3d9b8d2d689b249cf2",
+    "tests/test_december_nine_thirty.mjs": "67a94b003c317652d60c117b6844717fcff0c2ea68359c33d6de9212c9bc084e",
+    "tests/test_december_seven_thirty.mjs": "7d93b875db7566c156768a07a08228fe76f286dfad6a5c666690747773563578",
+    "tests/test_december_six_thirty.mjs": "07f5ed6be62aa297e8fbaf1d1eb0a545ba86e7fcba0bc8f5b12a6d3ed2c3ba5e",
+    "tests/test_discovery_daily_50.mjs": "16117d3763f5230e788af338a33d1e1a82bdeccecf0e39d4c8399a071cbd9bb4",
+    "tests/test_discovery_public_twenty.mjs": "5c988cba4eca8a3e756d1825776f52ace7b68f4291b3fea19a122b7f5c7948b9",
+    "tests/test_discovery_replacement_twenty.mjs": "ec1ef985af15c478aac6aefed42422a860f548b70c2290e875f957779753501a",
+    "tests/test_dogleg_choice_30.mjs": "d9367b4e4bfd5891023aa9b12e622c74695f4e54a266ddce6a8ecf33276b704e",
+    "tests/test_dogleg_continuation.mjs": "13388e52b84d08a3d2954fe58885bb5b6119c45ea5da0f4eb90d2bc6d0ceaa09",
+    "tests/test_dogleg_strategy_bonus.mjs": "0cd31baa47b9e43c7f04ace826b506a312525e218fd9ea4c04d9940b81ca27a7",
+    "tests/test_durable_results.mjs": "d974ffb086f68fb676b448db78f503857e77c2c99bd385ac69c9cd2e2a78f114",
+    "tests/test_engine.py": "e2dbd87c315aa35976f18c2164d78f7fce64c5588a8d0e2ff6c0c0b9c359a912",
+    "tests/test_everyday_contexts_thirty.mjs": "b893c63acae3e705189d97f01307c5f4c4032efb0f98fccec2dca4ae4cbfda8c",
+    "tests/test_everyday_pool_thirty.mjs": "cfc6d38822be2c62fbd1fd36355378d6532eb15e077c0ef7233e13b9c8b09b18",
+    "tests/test_everyday_transitions_twenty.mjs": "a274f2486517c2ce43c8da7cebd7feaf3702080da9a4075c3ccdc8b92303d4e5",
+    "tests/test_example_routes.mjs": "153639e3d0694f2d36ecb530765fdb84a9094a351cf12a8d14844652f88c35b6",
+    "tests/test_external_pair_gameplay_release.mjs": "58d62f29328ed28ce3091efb8050a8c47c36f357fa77389dc843a954ac79cdd8",
+    "tests/test_familiar_discovery_thirty.mjs": "79958523e2f57246370b0843ad6e72127c265c1a97e32574ef4160ff0b8e94bf",
+    "tests/test_familiar_forward_thirty.mjs": "d62a75b8534fd0265cfa4c3dd5ec7431e9663f91143694195f972befab6dac1b",
+    "tests/test_familiar_replacement_nineteen.mjs": "1ba6b8868f6c9e2e711837e034f633adfe257fa604db17af62739f7fb472c9c4",
+    "tests/test_family_discovery_thirty.mjs": "e0c13974b271c04a6d402a4fe72355161716647f609f04dd79f391e18c17e531",
+    "tests/test_feedback_promotions_twenty.mjs": "d8f9139c9e5eac15616b27af58fefbaf955703a23746c0ccb7c7e78cc3b2feda",
+    "tests/test_finishing_role82.mjs": "086a9cc3d9c2a80006a319526e2d498661cdb636cb3e9f1e61a8b1b4be67cabe",
+    "tests/test_flag_contact_curve.mjs": "81a9b6ea9c526a7c41197c3cd7c29d4a364f97a3209a8664cc9fabc4c39b2445",
+    "tests/test_flow_replacement_thirty.mjs": "624180900aaca07c5ec6a3a10c932aefbf25cd237936d24a52b50726aa40e953",
+    "tests/test_forward_opening_thirty.mjs": "ee943820f5d6348c8a0aa05d6388cc344d6541af87ae764f2e7d1e5b4c0923e3",
+    "tests/test_four_styles_twenty.mjs": "92675a1157979cfe60793a1af52b8067b75c3c952dc6a3a55e03cd566d04f81d",
+    "tests/test_fresh_concepts_twenty.mjs": "f6354078961d66000ccfc3d3a00ef3c2cf101bb7515de1523e8b1b898801d35b",
+    "tests/test_fresh_daily_30.mjs": "ad72fe1b80bf7e73e1388ba7063cab4de6af029af104a702388156f807c1aa9a",
+    "tests/test_fresh_daily_50.mjs": "f8f40d4dd25b66407b6029ea9f0db20764db07bfa3c9ed0c141b7fd42239c31f",
+    "tests/test_fresh_public_fifty.mjs": "6e481f1140245a63001545348b1099a1866cc00190f79b5ce5fffa0074a3c709",
+    "tests/test_fresh_top300_thirty.mjs": "da69d82b95ca2ea6717284da5a802d8e0437b930d8982aeba2cace5e975a9774",
+    "tests/test_future_daily_proposals.mjs": "4a976aef24bdd2ad9d698e59a87455ee0009abd61bc9d1920dfd5ee2bb94bbfe",
+    "tests/test_gp_pair_data_release.mjs": "f908ca6ee683412feb43e4a3694277616d6444de9411db4fef81ed26b643845e",
+    "tests/test_grounded_discoveries_thirty.mjs": "51bb360036f54f57e32e88c4386b7487081aa023b9d18056235a6f4593cf88f3",
+    "tests/test_grounded_exploration_thirty.mjs": "d09f098986a1b12a2da256ffbce409961caa09f0875136e6157db235564609a0",
+    "tests/test_headwind.mjs": "72e1d4c9bd9060c8bd1c3435e2fd28b5626a3b9a494047f58e09e5c23ff01233",
+    "tests/test_hole_feedback.mjs": "a2155b27a5667d47af94ea95bdc5d5631623b5fb8c5a865dc86654ab3f1eb613",
+    "tests/test_hole_one_replacement.mjs": "b7ac149fa971ee718cd9ccc924b57d4cd18547a0dff23c8437753218ba514535",
+    "tests/test_hole_retirement.mjs": "82e79655d4859f8d64209a6c07ea557c1e5a5e2d963c0ce90c82900d59c3ebbc",
+    "tests/test_hole_solution_landscape.mjs": "a2a73805bee2e7e4313ac3a5b287babfde6e4767767e9f21b873331f6b5bad44",
+    "tests/test_how_to_play.mjs": "e79cb5629cf94bb43b9d5dd6040423923cfbe038ff8e8b76dfd61b13f39352cf",
+    "tests/test_http.py": "c3d261b880e84ea44480cc2daf156c3256f1012778b1cafc889e4aba8a4a563d",
+    "tests/test_hub_warning.mjs": "e5c7df4ca7d8b4590975f033bb866d308c3ae9d4a86961945c791a9b3b41c224",
+    "tests/test_hubs.mjs": "8a45e89653cd49081aec25bdfb82002198daac7462aa74248677e4877679f6ed",
+    "tests/test_hybrid_arrival.mjs": "553613208bb353f82fd1a9d355be54ed7228b0b275ee8749d8941bba87c3b74b",
+    "tests/test_hybrid_collection.mjs": "53da9540dfe2815f85e055a3b7960639cbf019c12b027fdbdc0383550c43a09b",
+    "tests/test_hybrid_discovery_thirty.mjs": "5eab1aadbf3bae23a61ed6e054f41614e9fce3ec8c3b69c7a687b5df8e66e773",
+    "tests/test_hybrid_migration.mjs": "00acc65e9e64f35cad981a58ceef106b1253738362849cb0896f0639dac2d892",
+    "tests/test_incoming_dogleg_credit.mjs": "5055d459d21db7e162f98aa89bdcdb2dd8afc4bca79d296673b0ba4ce1d727d6",
+    "tests/test_interface_repairs.mjs": "08aead47625afd4bdd23e3324c9ee335712326cee0cc40eddd20b369295602f6",
+    "tests/test_inviting_access_thirty.mjs": "cdd18da9e6c4d0aa9afbdb9e691275a978f024a4c1fc479c4f89e6bb279c2743",
+    "tests/test_inviting_discovery_ten.mjs": "00f27f02667723215e8e91a7639ac152b73d828557a6cd0ad92530b578ecd8f2",
+    "tests/test_joint_pair_data_release.mjs": "692002e612fdf6b66e0c699329c49cc4d73e0481dcd52001f28be18774dc9230",
+    "tests/test_label_motion.mjs": "d577f30b05c077374fabf7479c9b646d104fc7c9c25b80a78c4290791d138d4d",
+    "tests/test_landing_choice_ten.mjs": "4b05b81b4f77d215fa63758a31811d0c569339063609246a4b61988a6ff62453",
+    "tests/test_landing_opportunities_twenty.mjs": "850fa4d33681033f04e107744279e68a8bbbb32e56f10ec2c922f7a889a6d3a2",
+    "tests/test_light_exploration_ten.mjs": "fc64c184336e9380a7020f94eedfcaba641d728138f05a7282ad2c10abe7b608",
+    "tests/test_linguistic_cleverness.mjs": "7d0081ff8bec8421bed3b48dcc2be7f8663016b94e2d5cc0e78af3d0ab18c390",
+    "tests/test_live_opportunity08.mjs": "e7314c4adbd290c37224cf7f110d7c436db0c3d80bbe253ae2e07f09e826aff8",
+    "tests/test_local_scaling.mjs": "8b71b55e98ad7f1e3d757aade5555c8c4801887d270e3a93ea235e1c66248191",
+    "tests/test_log.mjs": "7cd997182d3d8389b4f8158eab55040a601ab7365b5867cca2317c5444978416",
+    "tests/test_map.mjs": "8d60f79b3d471b99f21bceb05f4c1860e79c7de7ac521ec4ce0be1e59e3e67a2",
+    "tests/test_meaningful_discovery_twenty.mjs": "8d75a692ba7bd5ace3e542b005505dc5ade83539b1ff2ccbbc8cf3233dbe91d4",
+    "tests/test_new_best_finish.mjs": "b6b1c41e93a68a65cd0dab6f1575973efec447814bb4176de36fd75bd4e43db1",
+    "tests/test_new_discoveries.mjs": "5e1b90c2e4d23e555495d41249ca8021c45504282caa8f7f5c33286cc9970419",
+    "tests/test_novel_public_twenty.mjs": "cd48dc7a0fa0282335e81ef0ea6cc7e03bcc96e42217c2da6c5ee40a01a5ff06",
+    "tests/test_one_stroke_bonus.mjs": "230074fd0bf9a7058c370fb6559eb21355db1fa45ce1d6238d3b656a84b791e6",
+    "tests/test_onward_discovery_thirty.mjs": "bca0f01989c25e7c09fcd2a2b0a81ea4a2caf82c35f9ae00613188446337b40e",
+    "tests/test_open_landscapes_30.mjs": "0892b030366416dfc0ad71e2e05b084e5eff097714fca01e008d2db5d66ebce5",
+    "tests/test_open_landscapes_30_v2.mjs": "67c3f8daf872be53b0ec5fd89c87729e7e7eb20bab8bd62df2d355f8a044beb9",
+    "tests/test_outgoing_contact.mjs": "ef1e74d227e92731fbefef6dd38443124baf9acf3cefdc4a4d6c6f2d14f0db9c",
+    "tests/test_overlay_presentation.mjs": "eb3371ef6ffb151f25d0bc8c512dc125cb8c980e24d041c0dec3ea793e39ae19",
+    "tests/test_pair_cleanup_146.mjs": "f56d1f5d2acd697925bd8809c319c0e35e7c85c0d61190c4f946d501015551c1",
+    "tests/test_pair_cleanup_entry_provenance.mjs": "ad2346d5dc14a1082c03490fa7d0895bd85be33470ebd925769359a509b25c0d",
+    "tests/test_pair_data_release.mjs": "a90f7411303491f66aff24850ef2281b20c856822d2293c280b5eeb8d41fb033",
+    "tests/test_pair_refresh_compatibility.mjs": "c3f097ef91e619babfef90e16c8527dcc55b0bfdf26227766fce5627c9f8cbb9",
+    "tests/test_pair_selection_scope.mjs": "58269321394d9eed96204814d5aadece793faba4d5a794c303010e0059958a49",
+    "tests/test_partial_broad_review.mjs": "2f262547eca9c09ec003fe41031884ea35a1099b136387a869cd96edf7e56454",
+    "tests/test_personal_completed_ui.mjs": "b48b2ca325fd6824ac92d141df4ad506c48627d0b28622c9bb424a139c41046a",
+    "tests/test_personal_daily.mjs": "c4ed64e2107f534b5f7fab51a25c5ccac4c0b670614dd749a059055205b96fa3",
+    "tests/test_personal_daily_panel.mjs": "77b44ec23c2a26b683644d0d41f7ec7b58a2ca3b8e33baeff14158f605493cd5",
+    "tests/test_personal_play_storage.mjs": "4fcc53466c24ffe76aba7816a4f226c5ce62270b06aca38d96e7b3ccd7f6c11d",
+    "tests/test_personal_reset.mjs": "a566c7a0455dd876f23fb8bbd5747e600b89659dc96c8d2d1fc441e447591b4d",
+    "tests/test_play_archive.mjs": "68d628a54f5a8d8f45b024fa12fdc5542079808231ef2ae1ebc61585d8b024ea",
+    "tests/test_play_feedback.mjs": "bc2e070892acb2b6d5d4a33e8262acaf811151d43684e75946c2bb8628d74e88",
+    "tests/test_playable_vocabulary.mjs": "ac928112f4c820542b6cb7f1c6632c2e2e5ab7414b1b1ecb4adcbb7200e352ab",
+    "tests/test_played_regression_twenty.mjs": "82ee548d0e6d6e76ccfd4113dd7429af8951ec04a94d665774fb63ebdca94358",
+    "tests/test_plural_rescue.mjs": "53a659cdc6873c9457188de2b7cf9c576313b4cd350d45dc02aae391a67e0d22",
+    "tests/test_practice_scorecard.mjs": "14d84f7bb18fcdb5c4c67c6f8f95ce30b7b3d2f72e8f6126fdad2ba2fc08df22",
+    "tests/test_predicted_recognition.mjs": "cb5a9fff0b68cf9b595b3570158340a15c4651aa2035fcd2ce312b55febe52d0",
+    "tests/test_progressive.mjs": "d8f5a08a922baec3c8c58a7e9242c5c88694516dc84d3e476804b68fdf4f0168",
+    "tests/test_progressive_recovery.mjs": "f945a019f26b82f61332c73f56e697a849130d0b1b22b764b0cfaf0f8d6f6e2d",
+    "tests/test_promotions_and_thirty.mjs": "0fca4da3dba4251265ef516fab850bc338e7f4c7283e488c499a73a14d1616f1",
+    "tests/test_public_fifty.mjs": "ea24f3884e90afed374367abdd2e729eaeb593796d37b0514157fcac5b52b506",
+    "tests/test_public_forty_and_new_twenty.mjs": "7735c14b5e5945d1924fcd5d5f594b25862ff2ec2b454d6a3fd886f79e7c279f",
+    "tests/test_public_selection.mjs": "2bfcd2af751526aaae7a576067a5386c7623fd338a83ba652bb6a85e44663d95",
+    "tests/test_random_replacement_twenty.mjs": "108b390992de95f5c72352179b8129d5c90f2354459b471c23c31bb5e5df0dff",
+    "tests/test_relaxed_leg_factors.mjs": "74eaff45d043df73e6b78b109d62299e6a13686ebade79c7c08dd2856e605b5e",
+    "tests/test_removable_ceiling.mjs": "aed72538b922e7c17439632b82a01bfc353bd7383c769a04d862206304b4b2e6",
+    "tests/test_result_actions.mjs": "0c1b174a38f6ae106789bc72474eadcf12cb3489018ceaf769c60c68377480f5",
+    "tests/test_result_map_camera.mjs": "66a506ceb66d607d6c1bf28ad46525dfd99032f77659a3d4459571161fd25818",
+    "tests/test_result_map_retry.mjs": "b780a9dafd961c9e8e6ec51b8c4b7da2a4f73e09b28b176ae586bbd5439f68f4",
+    "tests/test_result_review.mjs": "c75c7f575e0bef6e52a1358dddfaff35a50fd6dc0f6d2171ac95fc992b6a3709",
+    "tests/test_reviewed_catalogue_497.mjs": "f2d5fae1c4ca968ac71ebc5b066d9198fdd0ed1aa226689e2ee92c7ad38ccff3",
+    "tests/test_reviewed_catalogue_737.mjs": "4984b5c92280263b4f8e537a44dc62c7d7779ac7e03eaf1ae495a40f7c4fce65",
+    "tests/test_reviewed_catalogue_846.mjs": "a12ced265f14edac7b366f43925a19c751552e16d088fa9899abf1a7e9ad20a4",
+    "tests/test_reviewed_ten_and_new_twenty.mjs": "0804c4f6b7df3e3bbe00e93b62b124043ce55e13e7855258d9979d3f966c5a61",
+    "tests/test_rich_associations_thirty.mjs": "35131e486336f4e331a3cc23a0e8e65b141c469d54c10acbcf6162551cf2c599",
+    "tests/test_rolling_course.mjs": "758af94bcccc4ff0a54dc640f299787841519f0706ce0642c19dd6b32e4ec389",
+    "tests/test_round_summary.mjs": "39ab1bf33efd7424e1fc07723ad102c312ba323b789ee77287994d6a5db39ada",
+    "tests/test_route_review.mjs": "90a1f739410c63f524c5620eb457275c36a5a94146145749edc5374e54de6d3b",
+    "tests/test_scorecard_import.py": "21ad90bbeba1dbe8f5a9a83f1777cdfaca23cdae032c01d192501f9531c9d699",
+    "tests/test_selection_cleanup.mjs": "ab4953921f6e22ab96382855cb12f6c45934d8600a5fb60b0d144557ea6b4db5",
+    "tests/test_semantic_analysis.mjs": "0264bbed31240a2529a56ca1b09381292c6a27292aa8501c0018f00137a3600d",
+    "tests/test_semantic_bunker.mjs": "ef703c191733215165cb1f40c83452ea482fcb2e383026bc84395c9aa8b62671",
+    "tests/test_semantic_journey.mjs": "7305ebe5ed96045969171643216aa87a1eae3944656740809cb8c5b481b2f7fe",
+    "tests/test_semantic_panel.mjs": "38bf40481e702ad2af02ff75c8ebd490b8e225148b5ee2294bbf5ee5247a181e",
+    "tests/test_semantic_profiles.py": "6cc6f18246d355fae155b2a83f6ba60b20d73a2ad441e74fec2428e75f5cb94d",
+    "tests/test_semantic_warm.mjs": "bda57a64555732d2b5178814a5a4606a3cf5e015f647e4e74b5ec291c1274cbf",
+    "tests/test_setup_earned_entry.mjs": "d169e2bd68305e18b56c82ecaeff8b423f1d49a0262c4031ce76072866dc78a5",
+    "tests/test_shared_play_storage.mjs": "bb7d369d2472407942c8ee8c70ea7adf14625266001e303a074cf443d9dc8148",
+    "tests/test_short_leg_recovery.mjs": "4c3aa1ddb690a9f36b786f8ded2bb91b7a2d9c9df234ed512524ee5478ed543a",
+    "tests/test_short_second_leg_finish.mjs": "361bd6d03e119a4f43e7774ae873b5d5485d683dfbfec107c46686f30862fa99",
+    "tests/test_shot_motion.mjs": "8144baa1d76e6c1be9ae65465a3fb117c657cec225bd9a836852fbe902701adc",
+    "tests/test_simulation_pilot.mjs": "024ce3f6e1631b098a557732414e08206a6723989270e1e70d3e356a0d8a221a",
+    "tests/test_skill.mjs": "b5f2318fbf96000b3d8b6e8432af6073e9bf294d87d9e897c96df23b3cd1b97b",
+    "tests/test_skill_connections.mjs": "c3f173b0b284d01baf58a033c448502a6fcf026b1c35d949e1b343944325af38",
+    "tests/test_skill_feedback.mjs": "920c142250ad14285106aa3472e853e73a0886e0f1588dc6798e2c90d8096b99",
+    "tests/test_smooth_outgoing_support.mjs": "b584e967309bc510288eafdd9656a6a4b06ee3b9b494da7101c4daf2063151cc",
+    "tests/test_specific_words_twenty.mjs": "370a9ea81f1c0a083b7f8a235c0f67ca7f8c7eac9043d90e5fd4735a79e07a5a",
+    "tests/test_specificity.mjs": "883fcb87ee48285e23eaf67fdd17051c7482bac7b238f5dd0c276e5a763a24a1",
+    "tests/test_spelling_cleverness.mjs": "99cb3529be17e7c753cdec4e3011d12b76f5aa44ff6f9f5f0e214c8e42a22b06",
+    "tests/test_spelling_equivalence.mjs": "395e29391772f9645370ec02a5f458d9c4bb9c5db9bae91d1f9f39ec1429e630",
+    "tests/test_startup.mjs": "e67ce882f707f1c2d59371af8ca53155ec80505f1c9e6793c840a540e37bf18b",
+    "tests/test_stroke_play.mjs": "35414a0754af843b9f747874b54310ede662db37b6e9ab936f45cd70cfa079d1",
+    "tests/test_strong_dogleg_finish.mjs": "a0e29388bcc72c1976ba1c27eb6270eef5bcac7300cbbe5c52f902f9028f0cdb",
+    "tests/test_success_mode.mjs": "1ac6bc7d04009cd16b925f6338525a2dc1349888eb0232f5a1159a8bcad7deb8",
+    "tests/test_superlative_thirty.mjs": "87b92fbbab53fd6058ab08731da2448eec2eacb8ef856960f06fa52a637c761b",
+    "tests/test_synonym_opening_refresh.mjs": "27bd3082ae78b71138e55274bd3558e2f397bc27b49f24b62cee6c0461333ea9",
+    "tests/test_tap_dogleg.mjs": "247970e0b6b9d57fbea22f2ce8096dfc1a5f1daf5199cff542ceff9e9da9b825",
+    "tests/test_top140_thirty.mjs": "f7e4165a87f3a6c84015abe4dd6fc9e497a2f3d65afdb93ba8fbf92b510d0eb1",
+    "tests/test_top160_thirty.mjs": "267578e5bf6148df6c10f6f7b188891e0867ca8b1e3465e517e0e3bfe29491b7",
+    "tests/test_top400_thirty.mjs": "da68de144e1d97fed1394ff843aea7794cd21f0534af2a46a2c3d3520ad6f863",
+    "tests/test_top450_thirty.mjs": "854b6bcd535afad20aa92aefcbaf75b2b51697ddd9c786ef27e5abd0bdc96f4f",
+    "tests/test_top500_thirty.mjs": "141e4c1be18e683858e8a5f30f2334ee18c483d60a9b07eee0153655bf88974e",
+    "tests/test_top_hundred_thirty.mjs": "1656adc54b11efc8cf5407018abd921f88875ca427f01d37f8078aea8ff6e480",
+    "tests/test_top_one_twenty_thirty.mjs": "29567a87519753e117138d70c771e39db1aa76ac531aac02bd628907a0b27b00",
+    "tests/test_top_seventy_thirty.mjs": "8629ddff6024de5d29319c76e82d21eb0f8c674e21ee2694ae7c0834f645d0dc",
+    "tests/test_tour_course.mjs": "9aa3ac454ba886e1082858c83a582d3d62eea027b4c17090378b95a22ee0dcec",
+    "tests/test_typing_layout.mjs": "1242ed972b4e32e1b28bebdb293567626f5935a34409f43ee0daa66e9e91448c",
+    "tests/test_unified_pair_release.mjs": "8cffb7157f02a3e37bcbde7928632f1c27ca5a490efb440763c0e6237077ee8e",
+    "tests/test_unified_removals.mjs": "6e25dbae9385a593bb86bb5181eb1c5ccb9202f3570a4a2b7d534f29137cf441",
+    "tests/test_varied_contexts_twenty.mjs": "17907c0f8bf05b7b1cd945ac38db5d560b85e68fe7dc72b8686d441cb9302c06",
+    "tests/test_vector_cleverness.mjs": "c94e01a3f82fdac0f7fa26dfea205728cc12c6fd7e559630c0d4ef648f91058a",
+    "tests/test_visible_reading_thirty.mjs": "2932cc248fcfad8934c93a05d01c4da222da44688cf1586db1c427547ef59c41",
+    "tests/test_vivid_discovery_ten.mjs": "42bfe3299a7dac0ddc58a6b069df930e5639c0e0be5985800c40885566a19bf5",
+    "tests/test_vocabulary_expansion.mjs": "769ef299c57b0a35fa11038f76d383fb81d092020d7409666a47441d8f32c7a2",
+    "tests/test_watched28_nr02.mjs": "8fb001df8230f44193230364cb76c27494892d18da39b5bd7ac95a475b212b6c",
+    "tests/test_watched_bridges_thirty.mjs": "855cbcc159026228167ea9b413b2a0638e88ad53be2563163870016d56b3c8f8",
+    "tests/test_waypoint.mjs": "4ab4feea42d8e48a344749ad71950af51009800322855780a9782f316db72702",
+    "tests/test_waypoint_assessment.mjs": "891d8bf7a3e3700141c5967a8f8c335ae0396c46d79240e70967ae2f31b6fa24",
+    "tests/test_waypoint_contact_geometry.mjs": "ef45682b0d5d98987b4ff75bdd05d9119b87c10f29b72218cf3c8ddb64b3ae3d",
+    "tests/test_word_families.mjs": "a6f9a11cb691fbb31d365fb21e85bf6c137c05a6d9f2b810f9704fbca0af361a",
+    "tests/test_word_first_20.mjs": "62f34403027361d8ab8f13213e663d75e180e34b7e88ab1c15f4ac8795f51459",
+    "tests/test_word_first_review.mjs": "608767e2ddfbc952c000506ab1f9e1481e061389477dedf5dd2953b82d90b81a",
+    "tests/test_word_landscape_30.mjs": "10110c0168e08949b41085ef1eadd667acba714fd08da7cace924e4302b2ec74",
+    "tests/test_word_model.mjs": "4b789670b86da896491aad0554bc1fbf589281b6b1d04b2c198150e60a33be0d",
+    "tests/test_word_taps.mjs": "ab8b5662bd401b4d60ce266e7ae5d631be2b18fde5415a5c524b2a43aeab7e6a",
+    "tests/vector-cleverness-fixtures.json": "2cbe0dfd5c6ef2218dc797c9135185f6b3b4fbf84ea828b7f437e7009356af97",
+    "tests/watched28-nr02-browser-fixtures.json": "8f6c51200066658ebcebabbe95e1d12a2ad5f55ce2386c898360de6df45f8abc",
+    "tests/waypoint-discovery-2-routes.json": "c2830892722f5d8a9845fc47b9ea6ca459844c993bb8f74b70c7458b1ce0fea5",
+    "tests/waypoint-discovery-3-routes.json": "438a1e4317618ddc1044f436568d7cb24836059ed2a1a34c673cd7931622d812",
+    "tests/waypoint-discovery-routes.json": "b2a4f9792c5cf522b72d406122cce4b2a6f915a94d8c94456d6548fd3f694346"
+  },
+  "changed_inputs": [],
+  "results": [
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_top300_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 21.575,
+      "log": "regression-logs/000-test_fresh_top300_thirty.log",
+      "log_sha256": "c5f7b86ec9876ba45f508230f71f187d93b6dfd3d1abcba03d6152470f0cd9a2"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_forward_opening_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 20.592,
+      "log": "regression-logs/001-test_forward_opening_thirty.log",
+      "log_sha256": "c71be6adf1470b4b13bef0a50268b78353a9241d5749d3e8c811d24c924fac63"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_familiar_forward_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 21.057,
+      "log": "regression-logs/002-test_familiar_forward_thirty.log",
+      "log_sha256": "ecb1f5bf2fe5c70f9e1619d54525495d3b52bfd01b5e72607244cde483980214"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_superlative_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 20.383,
+      "log": "regression-logs/003-test_superlative_thirty.log",
+      "log_sha256": "92ea6f0ca6d642dde5f24e7314be67ea3880ebbd34045cf47293b911415d8adf"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_pair_selection_scope.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.127,
+      "log": "regression-logs/004-test_pair_selection_scope.log",
+      "log_sha256": "a1c5eebf667fdf94fedb5bdc0839708f172d5ea397778b4b689f2557fffb5262"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_synonyms.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.028,
+      "log": "regression-logs/005-test_authoring_synonyms.log",
+      "log_sha256": "5a81d7a18d5cac53737c08caec7507760ecfa1ef836bbc3e0ea002f09ff45989"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_synonym_opening_refresh.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.002,
+      "log": "regression-logs/006-test_synonym_opening_refresh.log",
+      "log_sha256": "0ffc9fbd77f3b16259bdc05154c576b164266300651928ea7ac9a919c7ffc3ef"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_directions.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.163,
+      "log": "regression-logs/007-test_authoring_directions.log",
+      "log_sha256": "4508282d11cf1875b8e1282c3675e2b10cc7b9a4dac15b9ced89df1e47e635a3"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_colours.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.451,
+      "log": "regression-logs/008-test_authoring_colours.log",
+      "log_sha256": "32ad09f914a2d14298f49fa4295e3686cf3d34fffd57ef947bd379c6a61dceed"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_direct_legs.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.842,
+      "log": "regression-logs/009-test_authoring_direct_legs.log",
+      "log_sha256": "821be3acfcf863fc5469b197ae68beac79ff547606e0dc1dd2e5762012efae13"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_checks.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 4.24,
+      "log": "regression-logs/010-test_authoring_checks.log",
+      "log_sha256": "7949d88c4a0ef8066599a16348f1b24d595bd1852d43d596c2bf0ff69780a3b0"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_authoring_editorial_review.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.474,
+      "log": "regression-logs/011-test_authoring_editorial_review.log",
+      "log_sha256": "e4a2010a107fcaaf4e11b6bf2c12ad14f2cbc42648f90989902ab4d9fd8e03b2"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/build-arrival-pairs.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.148,
+      "log": "regression-logs/012-build-arrival-pairs.log",
+      "log_sha256": "9256b2920b99b8ced5696754fc116197d234b5c715d4434762131693210f3941"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/build-dogleg-entry-data.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.202,
+      "log": "regression-logs/013-build-dogleg-entry-data.log",
+      "log_sha256": "aff4a1f2494999dc3b560d4c4466640ea888b8f4c421ae14cadc05fcff64fc60"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_setup_earned_entry.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.557,
+      "log": "regression-logs/014-test_setup_earned_entry.log",
+      "log_sha256": "4c6b8c4f1db95d665b0e0b7329ff4b76bd3f1e6337da88bcc6c2173c8a0e6d16"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_breadth_eligibility.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.003,
+      "log": "regression-logs/015-test_breadth_eligibility.log",
+      "log_sha256": "aa0933e86d74ed6aed14cc206aa98953e3aad1fb38aca9bf2642c0919d638eb4"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_pair_refresh_compatibility.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.888,
+      "log": "regression-logs/016-test_pair_refresh_compatibility.log",
+      "log_sha256": "b92ff899759a2ef7effa32c2076a489f954f5ba8532e9dd491d96c4c5b9a2ee7"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_arrival_pairs.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.7,
+      "log": "regression-logs/017-test_arrival_pairs.log",
+      "log_sha256": "b4ecf841ef1f83445fab8a8c436c677be148febb8683c1506989fc7566b4894a"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_arrival_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.639,
+      "log": "regression-logs/018-test_arrival_cleverness.log",
+      "log_sha256": "ccb52f25954ecd52ce8729da9d06c1994564818278b9cd83f5513cda02cbeb79"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_arrival.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.975,
+      "log": "regression-logs/019-test_hybrid_arrival.log",
+      "log_sha256": "ec098ed5f7d5ddd7c4508e3e93aa8b87de607ec81d797e397aae4225695388fb"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_migration.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.515,
+      "log": "regression-logs/020-test_hybrid_migration.log",
+      "log_sha256": "16bb4c8720318ea31bbfc8d6260ad45d46faaf47d18fd6fd3bed5b67dd7b7107"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_collection.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.371,
+      "log": "regression-logs/021-test_hybrid_collection.log",
+      "log_sha256": "7fa4c3c7cd711e8b314d7c5427b257b796975f6859be0a7fe5f2285ecdbb8afb"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_contact_adjustments.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.502,
+      "log": "regression-logs/022-test_contact_adjustments.log",
+      "log_sha256": "25cc95d5e437805ecc5368c0299655a7b8797313b8b26b797546945c7472bdb4"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_outgoing_contact.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.165,
+      "log": "regression-logs/023-test_outgoing_contact.log",
+      "log_sha256": "08705b95d0068dce035dc24fe0445b15a0d54c7ab4f7bbe29d59aec25203fbdf"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_smooth_outgoing_support.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.056,
+      "log": "regression-logs/024-test_smooth_outgoing_support.log",
+      "log_sha256": "1ec76875e6a162fd69c83557dab5f4a739ad51c8c97cda21cf68306dd640df6e"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_contact_pairs_v2.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.682,
+      "log": "regression-logs/025-test_contact_pairs_v2.log",
+      "log_sha256": "087a36562468e0da498afcd0f10d755256378a46cbec986872fa57763e08fdfb"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_contact_pairs_v3.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.633,
+      "log": "regression-logs/026-test_contact_pairs_v3.log",
+      "log_sha256": "bd202b44be766b9e905099937c0bc525e41b2b7c2c20b6cd64aff4ad116f122f"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_vocabulary_expansion.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 6.825,
+      "log": "regression-logs/027-test_vocabulary_expansion.log",
+      "log_sha256": "1aab20916e0fbac95aeda804995d446bf338071c78e2eab8d6e3030292e305d6"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_finishing_role82.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 9.527,
+      "log": "regression-logs/028-test_finishing_role82.log",
+      "log_sha256": "e4c16d42014ad2027a1f104bcadb25a127ca81a3b39902da199146b9a4400743"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_revisit.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.255,
+      "log": "regression-logs/029-test_cleverness_revisit.log",
+      "log_sha256": "76868bdc77897686c9c215c7d61d3e073036dce3c6467538b8f4645b8d0e1041"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_unified_pair_release.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.786,
+      "log": "regression-logs/030-test_unified_pair_release.log",
+      "log_sha256": "366a5d5e3a61b9b00cad9fbe632de8288c40ed63e93745b97a82edb34361f751"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_unified_removals.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.965,
+      "log": "regression-logs/031-test_unified_removals.log",
+      "log_sha256": "2c4448d357eb698b9e75740bba01d0ab64b910a849a83a7b4b51ce04c443811b"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_combined_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 7.52,
+      "log": "regression-logs/032-test_combined_cleverness.log",
+      "log_sha256": "461865ea3c04ff4bf8a9fd49e3dd4f15f3234f7b13dec91a6ece20e9e2c9d8e1"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_predicted_recognition.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 4.205,
+      "log": "regression-logs/033-test_predicted_recognition.log",
+      "log_sha256": "c2146383ecd547614b5db6a5ef6e9b33c144bb7491ebbe094c2bbf569481b58c"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_removable_ceiling.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 7.181,
+      "log": "regression-logs/034-test_removable_ceiling.log",
+      "log_sha256": "a387bc499d2a00b826033cfeb0d36f4f887400427ca00374007f7b30c98dab45"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_linguistic_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 12.543,
+      "log": "regression-logs/035-test_linguistic_cleverness.log",
+      "log_sha256": "d3d2cfc4de1704b1399f257852ecb46f833aad1dc0a06895d62ded24938bf5c9"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_watched28_nr02.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.142,
+      "log": "regression-logs/036-test_watched28_nr02.log",
+      "log_sha256": "cf701698a9305717bb16d13d7baaa6ade7e80c7af1642aa437066a1351523947"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/build-linguistic-cleverness-release.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.198,
+      "log": "regression-logs/037-build-linguistic-cleverness-release.log",
+      "log_sha256": "342f8d51345220286e915fcbdd272166033d8d1c744f5794c01111449d52afcc"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reviewed_catalogue_497.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 9.107,
+      "log": "regression-logs/038-test_reviewed_catalogue_497.log",
+      "log_sha256": "4149db6c9d2476aea5175f1c6ca9d7a45a3d87c00113b0cbb53a5a0a01fb0281"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reviewed_catalogue_737.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 8.043,
+      "log": "regression-logs/039-test_reviewed_catalogue_737.log",
+      "log_sha256": "e96a38e12e38f98a47acc0070ba83f3b2000c1de5152627a7f4102dd3013ea2a"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reviewed_catalogue_846.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 15.203,
+      "log": "regression-logs/040-test_reviewed_catalogue_846.log",
+      "log_sha256": "69d20420877bb120b80589b4d17175a3352feed1049e5bfe044715730ec7fd16"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_storage_upgrade.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.13,
+      "log": "regression-logs/041-test_cleverness_storage_upgrade.log",
+      "log_sha256": "6be916511b35894d9561f2988b8ccb0148431f8a344d1b8b46deb4dc094f7c8a"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/check-cleverness-release-assets.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.791,
+      "log": "regression-logs/042-check-cleverness-release-assets.log",
+      "log_sha256": "72752073fa0533783af242bdcec77993bbe5d622059e92642a4503e1af555c13"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_live_opportunity08.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 6.135,
+      "log": "regression-logs/043-test_live_opportunity08.log",
+      "log_sha256": "96c301f098c8125e0cbd16062a790b554e232d224d9f01f189969b3c472422ce"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_one_stroke_bonus.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 4.173,
+      "log": "regression-logs/044-test_one_stroke_bonus.log",
+      "log_sha256": "78a87924e2a1acd1d70cb55b37687fab25024f75bf8f857c22c6a38689f0b1f3"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_best_route_selection.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.258,
+      "log": "regression-logs/045-test_best_route_selection.log",
+      "log_sha256": "cc02e6b327e80df6115e747f883d5a48a067d23d022db41cf85940662c501594"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_interface_repairs.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.497,
+      "log": "regression-logs/046-test_interface_repairs.log",
+      "log_sha256": "1887cf66657a5a9a5688861ff3649c914088cfda5d0894764b15a583bab86a46"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_play_storage.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.267,
+      "log": "regression-logs/047-test_personal_play_storage.log",
+      "log_sha256": "1c400f814ed232d9dd5d164f46991939624ee913e1f7a7918ccaa968d44f30d3"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_play_archive.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.262,
+      "log": "regression-logs/048-test_play_archive.log",
+      "log_sha256": "b15f385248e5b631743c59dfb65efc6edd89733f932596c92b2b64bee1e7a61e"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_shared_play_storage.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.248,
+      "log": "regression-logs/049-test_shared_play_storage.log",
+      "log_sha256": "c8bc372f199f344d728dcdef3b7c8596c0d2d225dcfc148ad2dd202a3e8407d7"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_bunker.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.436,
+      "log": "regression-logs/050-test_semantic_bunker.log",
+      "log_sha256": "908a0dfe001d19c10ac5484ca1f4d146509f59a7761af8d5ebead1dd854da13c"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bunker_examples.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.9,
+      "log": "regression-logs/051-test_bunker_examples.log",
+      "log_sha256": "17f640cbb96a3692b141c84f965d8b9ea1e6de317320f7c0e5baae2109233fa7"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bunker_hit_only.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.48,
+      "log": "regression-logs/052-test_bunker_hit_only.log",
+      "log_sha256": "a82712389ece90680767832e1b7bc535c7f81ea1e055ba8cd9d3617b34a32ede"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_completed_ui.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.261,
+      "log": "regression-logs/053-test_personal_completed_ui.log",
+      "log_sha256": "2d67b60c4d9d864bb7e0bc8200081f829068a9932f17145731b6c07f31c8a766"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_example_routes.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.321,
+      "log": "regression-logs/054-test_example_routes.log",
+      "log_sha256": "846a0551fc56ea69b271a23590f876e40b2944fe08855d6d1d241b0e53672871"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_external_pair_gameplay_release.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.259,
+      "log": "regression-logs/055-test_external_pair_gameplay_release.log",
+      "log_sha256": "cf52eeb0e091e3edb37ed9044c5bad2a29c1b08f2c61600148e4d40dc6247bb8"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_pair_cleanup_146.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.803,
+      "log": "regression-logs/056-test_pair_cleanup_146.log",
+      "log_sha256": "366a5d5e3a61b9b00cad9fbe632de8288c40ed63e93745b97a82edb34361f751"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_pair_cleanup_entry_provenance.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.088,
+      "log": "regression-logs/057-test_pair_cleanup_entry_provenance.log",
+      "log_sha256": "f6b27a45274ca89af9e5718aca620cc7159fd02ed0d0eb5a16ec1f7fa02d96c0"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_admin_ui_work.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.367,
+      "log": "regression-logs/058-test_admin_ui_work.log",
+      "log_sha256": "0b3f5fb6ecefa059316d7466539949b2125a87bed367035f0f804a2d69ebb99d"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_warm.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.044,
+      "log": "regression-logs/059-test_semantic_warm.log",
+      "log_sha256": "9870a22225f9f64465bef8fb8d18e7429a02d2a445928c1eaabf478292194d90"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_reset.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.264,
+      "log": "regression-logs/060-test_personal_reset.log",
+      "log_sha256": "239013626bf4875b74b5d47f23260cd753c6c1ccb4a187bdf0e3466d2b686194"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_daily.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.428,
+      "log": "regression-logs/061-test_personal_daily.log",
+      "log_sha256": "b935454dd9ca6bd89854c75fdd0893296da48df51f5fbed30463f35d5ddd426f"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_selection_cleanup.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.661,
+      "log": "regression-logs/062-test_selection_cleanup.log",
+      "log_sha256": "de5f6b542cbc3116a18b3cba099a9b16e92461793eeca35fe20dda74db00ea38"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_retirement.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.323,
+      "log": "regression-logs/063-test_hole_retirement.log",
+      "log_sha256": "dc6fc97cfb650dc71a85421fc5ce03ce37334aae5367f3278c038616a3106cba"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_first_review.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.439,
+      "log": "regression-logs/064-test_word_first_review.log",
+      "log_sha256": "b48e07a07c505a9386981e6b8e83a3e7f603b1d8305b7646742f3cf645cc4718"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_first_20.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.824,
+      "log": "regression-logs/065-test_word_first_20.log",
+      "log_sha256": "71b0213644ddb380e11752c5ff8edb39874ff50c602852725b8d2d3dea1132ec"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_landscape_30.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.957,
+      "log": "regression-logs/066-test_word_landscape_30.log",
+      "log_sha256": "5411ff4af7c52884c9cf7b13bc4e7a3cafe1eb040b02e377acf01a347a250454"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_dogleg_choice_30.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.327,
+      "log": "regression-logs/067-test_dogleg_choice_30.log",
+      "log_sha256": "c2e58322d95a927e934eb35a315ddcae4306ec0c4646c9d7848aa0b76f53230b"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_simulation_pilot.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 4.937,
+      "log": "regression-logs/068-test_simulation_pilot.log",
+      "log_sha256": "0eb4a773bde88eba9c77b136555d7a7516dba0f059f601f1406dacf43a7fbb0f"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_open_landscapes_30.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 5.195,
+      "log": "regression-logs/069-test_open_landscapes_30.log",
+      "log_sha256": "2dae60c761244d884865564a8967773b76877926c3c1e0b249b44fb67134a04a"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_open_landscapes_30_v2.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 8.106,
+      "log": "regression-logs/070-test_open_landscapes_30_v2.log",
+      "log_sha256": "48f80d2546f66c1d86d7587a7cbb8ff2f193042143561e249bbe104a741391e1"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_public_fifty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 16.865,
+      "log": "regression-logs/071-test_public_fifty.log",
+      "log_sha256": "0a8f493055077eaa4d27a3c6d6fbef4ace1559b6f32bf74e9e9118634159d153"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_public_selection.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.889,
+      "log": "regression-logs/072-test_public_selection.log",
+      "log_sha256": "2c060d48f1e0d81483b8d1ba465f890d8829228d37b1ee51ae00e7df4c51cfa6"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_public_fifty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.538,
+      "log": "regression-logs/073-test_fresh_public_fifty.log",
+      "log_sha256": "13b95830bb4e6f7471426d611be45ee4ca43d41d32958946b16c8ebaeae2d376"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_discovery_public_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.959,
+      "log": "regression-logs/074-test_discovery_public_twenty.log",
+      "log_sha256": "14efdea287632309e1e46c2c2b548e7fbe07d04042982bab5f4939fa5ac7c2a4"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_novel_public_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.959,
+      "log": "regression-logs/075-test_novel_public_twenty.log",
+      "log_sha256": "de895d52e0815dfe13ce2df672b334752483c73316cce2591eb5a9421c23f9e4"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_clear_public_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.833,
+      "log": "regression-logs/076-test_clear_public_twenty.log",
+      "log_sha256": "5e753a759e33761a9021154bd19edff346ff83b6a2fc28d35ead924f060127a6"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_rich_associations_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.904,
+      "log": "regression-logs/077-test_rich_associations_thirty.log",
+      "log_sha256": "cd64e33dcc928bcf2c76e81628f563479162885a3cc473a64706777a83747fb6"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_everyday_contexts_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.895,
+      "log": "regression-logs/078-test_everyday_contexts_thirty.log",
+      "log_sha256": "313042a4da11caead030b8af24351885f46c324773c1878f1b72bd2f2b9c548f"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_grounded_exploration_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.914,
+      "log": "regression-logs/079-test_grounded_exploration_thirty.log",
+      "log_sha256": "e051533cb11de36e98c9dfe70b3fb6f8161764f71d572b528d0b3bcb96ac1fdc"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_light_exploration_ten.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.848,
+      "log": "regression-logs/080-test_light_exploration_ten.log",
+      "log_sha256": "2edeafaa04db3a3be01e3b239cd6dbb5b1145558a32522cf478f98c305505a96"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_specific_words_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.893,
+      "log": "regression-logs/081-test_specific_words_twenty.log",
+      "log_sha256": "3daf1633a17460dfcc18fb4fb605c533c6d3c72c6e0f0f57b8f91edf30891edd"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_concept_transitions_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.837,
+      "log": "regression-logs/082-test_concept_transitions_twenty.log",
+      "log_sha256": "b71b67cb94912c3835200304148ebdaad64d8e3e7225798651e612b408af2397"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_discovery_replacement_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.842,
+      "log": "regression-logs/083-test_discovery_replacement_twenty.log",
+      "log_sha256": "7b56d81bbe42734cfac09abbfc36beead6cf23f71dc73825b1909b58c53b5832"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_inviting_discovery_ten.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.846,
+      "log": "regression-logs/084-test_inviting_discovery_ten.log",
+      "log_sha256": "04a668333c3f6d45ece0049fa7c618d4e2890c833e16272982ad4d298105ef77"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_concepts_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.888,
+      "log": "regression-logs/085-test_fresh_concepts_twenty.log",
+      "log_sha256": "c97a534e3d608e6786525948693c794aed16081d8a3ab5832dfa1ee3bb2ed35c"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_vivid_discovery_ten.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.831,
+      "log": "regression-logs/086-test_vivid_discovery_ten.log",
+      "log_sha256": "8491f112516ba8a7a14865b92ad005768cd55da03f9d01481af2e5a1e8a7a9fd"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_four_styles_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.846,
+      "log": "regression-logs/087-test_four_styles_twenty.log",
+      "log_sha256": "c77cbb89d57a4371ea7c787f93ebebb54ea6a17ce0c0299c89f0ae0410086909"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_everyday_transitions_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.899,
+      "log": "regression-logs/088-test_everyday_transitions_twenty.log",
+      "log_sha256": "f1a4f9513f61438c0ecd6c657e40b368eff4fb39cfba6c49d4af7d4346484910"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_landing_opportunities_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.899,
+      "log": "regression-logs/089-test_landing_opportunities_twenty.log",
+      "log_sha256": "3097810c4cccc6a87fb4d84edd583da2d2959cb99d6a020f2ff8424425290572"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_meaningful_discovery_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.843,
+      "log": "regression-logs/090-test_meaningful_discovery_twenty.log",
+      "log_sha256": "7cae7c8cf86e3b368370d1f7aac1a7db1cbbf1d58fe3accd04dffc35bdde8157"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_grounded_discoveries_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.886,
+      "log": "regression-logs/091-test_grounded_discoveries_thirty.log",
+      "log_sha256": "54c320d20b1639c10ef167579ec8d71a3c2b9a730b313d3d19c61af5f753ef06"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_landing_choice_ten.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.84,
+      "log": "regression-logs/092-test_landing_choice_ten.log",
+      "log_sha256": "c0982ac5abfceaa7d08047a743ed15592ae3779adda2cdcf3625dfa6996e09ad"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_varied_contexts_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.884,
+      "log": "regression-logs/093-test_varied_contexts_twenty.log",
+      "log_sha256": "573467717cfe62bad2e0d4fab87a0a0e15db95190ec8775bd78bdf5698e9b5e0"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_public_forty_and_new_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.893,
+      "log": "regression-logs/094-test_public_forty_and_new_twenty.log",
+      "log_sha256": "b2b5d392f3339b9852664b77dcb09b11365d088ffb083794f8d76683161b980f"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_random_replacement_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.973,
+      "log": "regression-logs/095-test_random_replacement_twenty.log",
+      "log_sha256": "ca17ca779e8b354cf1b7d76f675d38b728447aed69b375dc8e353df4308602b0"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_familiar_replacement_nineteen.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.96,
+      "log": "regression-logs/096-test_familiar_replacement_nineteen.log",
+      "log_sha256": "deb9ac6d2d7b78e9d41dd0cc2c7f9441ccd44a60570c46a9e28a71604418a389"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reviewed_ten_and_new_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.948,
+      "log": "regression-logs/097-test_reviewed_ten_and_new_twenty.log",
+      "log_sha256": "354a935466330f0a2d54e233d03e62ce4a02c8d44fa77dbc748c1c5039ad14cb"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_feedback_promotions_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.95,
+      "log": "regression-logs/098-test_feedback_promotions_twenty.log",
+      "log_sha256": "4e31a65def4495ca4292db13393c30126c7e12d997ea78cf1099e1dadea14716"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_append_twenty_379.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.991,
+      "log": "regression-logs/099-test_append_twenty_379.log",
+      "log_sha256": "5b3cd52af92a01f90b12f1fa96e74aa8977e9fd24fc3d05f0f16e7ad09df405d"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_played_regression_twenty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.937,
+      "log": "regression-logs/100-test_played_regression_twenty.log",
+      "log_sha256": "ae3d06738034040476bd04b8a6caea5c55412764e64ea0bbaacb10336fa1cec3"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_append_ten_414.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.92,
+      "log": "regression-logs/101-test_append_ten_414.log",
+      "log_sha256": "1732dcf5acee97e09aa735797710d6975ae5be1204e0f57c9967accc341e1bf2"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_promotions_and_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.071,
+      "log": "regression-logs/102-test_promotions_and_thirty.log",
+      "log_sha256": "8534c47691cd42b9bddb0fa7d2f12ac8f86b6b7c2b7e32000adba1ad9eb1dc25"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top_seventy_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.088,
+      "log": "regression-logs/103-test_top_seventy_thirty.log",
+      "log_sha256": "df442bbbb467a9de235035a18e6f21e124cd17dc1509788334850efb124d9ffd"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top_hundred_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.056,
+      "log": "regression-logs/104-test_top_hundred_thirty.log",
+      "log_sha256": "0b1c3da05ae205cbb40faa38122d56192357c69d2670416cb359dcc7a04f013b"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top_one_twenty_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.035,
+      "log": "regression-logs/105-test_top_one_twenty_thirty.log",
+      "log_sha256": "0a0b3d3273daffaad91fe19b6fe17f99e816d102ad0d76cf582b2b0dcd55a7ad"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_inviting_access_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.007,
+      "log": "regression-logs/106-test_inviting_access_thirty.log",
+      "log_sha256": "5179f86afe552210abdc373ce6a098878202e549ea77c41451d607cfd29cb836"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_familiar_discovery_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.018,
+      "log": "regression-logs/107-test_familiar_discovery_thirty.log",
+      "log_sha256": "5431867be7eb861a629e776124f11377b9b22d3eeb087411206f40cf13ba78d8"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top140_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.075,
+      "log": "regression-logs/108-test_top140_thirty.log",
+      "log_sha256": "58974dfd39a61e0edb62094789623cc7f4af5cd2c633c7106fb4332877b9ad59"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_top160_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.047,
+      "log": "regression-logs/109-test_top160_thirty.log",
+      "log_sha256": "9fa3f5bce1968a15f57ce897e5333460aa7ba208d646766a2e86341a6ec373a6"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_broad_access_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.066,
+      "log": "regression-logs/110-test_broad_access_thirty.log",
+      "log_sha256": "4433a6c5c0cea54eff8f3829e7eade2490d34c20b811157b24c280482a42ab6b"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_partial_broad_review.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.316,
+      "log": "regression-logs/111-test_partial_broad_review.log",
+      "log_sha256": "7908828e18309041016758ed1e4c2fb4563cfec6e2ac13f4baa4ec6002f5e600"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_everyday_pool_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.135,
+      "log": "regression-logs/112-test_everyday_pool_thirty.log",
+      "log_sha256": "b3b56df8c5df826f8db50596fa0e8c42902220c061a0140e12edf61f181561f2"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_watched_bridges_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.202,
+      "log": "regression-logs/113-test_watched_bridges_thirty.log",
+      "log_sha256": "cfcb728cb8f7d0df44b6862810aa260d7ce812524504c328c535b3342d286921"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_onward_discovery_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.186,
+      "log": "regression-logs/114-test_onward_discovery_thirty.log",
+      "log_sha256": "608f664500952979c3ca7edd8df23605ef4afd9a940d05a733eb335f119e0b83"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_broad_watch_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.249,
+      "log": "regression-logs/115-test_broad_watch_thirty.log",
+      "log_sha256": "6ea97136fbd527e490303a431f3f865864a766b8a28a1df7052dc4f139114b3d"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hybrid_discovery_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.237,
+      "log": "regression-logs/116-test_hybrid_discovery_thirty.log",
+      "log_sha256": "8f30ccd7a9cba587a878f86420125a96256a69fab1844247121c1bdf83d19c29"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_family_discovery_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.351,
+      "log": "regression-logs/117-test_family_discovery_thirty.log",
+      "log_sha256": "58213142b68f1e696c5affc62837419a9f9c25f2a4ea97ed5932972bc5c8c503"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_five_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.228,
+      "log": "regression-logs/118-test_december_five_thirty.log",
+      "log_sha256": "283570c6fe5e3d9091a1616791cedbe81ce97095208e9d86ba470dbd83485b8b"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_seven_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 14.271,
+      "log": "regression-logs/119-test_december_seven_thirty.log",
+      "log_sha256": "3f6442366cb9f812260e3838e38d10b0c75931bf9fc62b3fce39d69cbd62aa39"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_eight_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 14.697,
+      "log": "regression-logs/120-test_december_eight_thirty.log",
+      "log_sha256": "b025f91d7f9dc29519019c4311cee6333f281ccba9f44b0e820d61c14cd4111a"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_eight_second_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 18.41,
+      "log": "regression-logs/121-test_december_eight_second_thirty.log",
+      "log_sha256": "8e3bd7fb070f5ada3c1eca6c1e1c3cf767324e48d1dcca2e2b6144735d56cf69"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_december_six_thirty.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.203,
+      "log": "regression-logs/122-test_december_six_thirty.log",
+      "log_sha256": "b30c75e4dd33149dbc74ec0b18409376fb0dce6b4b774940326fee0aab39a2b0"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_completed_december_six_curation.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.383,
+      "log": "regression-logs/123-test_completed_december_six_curation.log",
+      "log_sha256": "d16165bdae533646d975fe2f7f188f6ac4ee316688ac2c53755de8613ecf0482"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_feedback.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.257,
+      "log": "regression-logs/124-test_hole_feedback.log",
+      "log_sha256": "1331d2a7a7cce8a364675217ec81a20ec858508a7a1853bdc88f3cbcb8891c69"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_one_replacement.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.839,
+      "log": "regression-logs/125-test_hole_one_replacement.log",
+      "log_sha256": "5479f6bb5d963e7d533a07044e0c0369932773eb492e8a13b3acd7e15e085bcf"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_new_best_finish.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.138,
+      "log": "regression-logs/126-test_new_best_finish.log",
+      "log_sha256": "bd3c46e664bf0d7aa3ee13ebedb450cd93903a5b468ceabbac18aeeff77286b0"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_tap_dogleg.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.854,
+      "log": "regression-logs/127-test_tap_dogleg.log",
+      "log_sha256": "b2a77cc21850d403e5caf361969e33df878f3d5a582973791c708ed0528cf870"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_dogleg_strategy_bonus.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.765,
+      "log": "regression-logs/128-test_dogleg_strategy_bonus.log",
+      "log_sha256": "6aa2709d1e29c57504fb912cdf9434c651ba0836d2f9785a9554c4e07d2e84ee"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_dogleg_continuation.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 16.566,
+      "log": "regression-logs/129-test_dogleg_continuation.log",
+      "log_sha256": "581734e2487280945edff0c38a05af94e6339073d42b6bbb655322292407ef7d"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_incoming_dogleg_credit.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 40.954,
+      "log": "regression-logs/130-test_incoming_dogleg_credit.log",
+      "log_sha256": "2cffc5bcb46716e2c40c039b30b744e8e44ae3921cdc1d5e834b395f96600949"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_playable_vocabulary.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.423,
+      "log": "regression-logs/131-test_playable_vocabulary.log",
+      "log_sha256": "f355c4fc4bccf14a456607edf33a1ec745c49447d24d6d08af2a49f2bf304c68"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_spelling_equivalence.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.768,
+      "log": "regression-logs/132-test_spelling_equivalence.log",
+      "log_sha256": "e0005e57b3cbbc4b6154f32e6acd1e1b76d02aafba16ac63534b9e2c6d8efd4a"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_spelling_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 15.912,
+      "log": "regression-logs/133-test_spelling_cleverness.log",
+      "log_sha256": "c63e7194994a4be55bd2d02ec698cb30837ce98b5eb64a0ade12e43187642650"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_future_daily_proposals.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.77,
+      "log": "regression-logs/134-test_future_daily_proposals.log",
+      "log_sha256": "d0ddfa3809a049fe69c135b7ba1dc1c206393fb0d3695bc50afce60255d6d40b"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_daily_30.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.837,
+      "log": "regression-logs/135-test_fresh_daily_30.log",
+      "log_sha256": "cbac46e5118bab1be81c6b985f0456022ef8c82a172336ee13ae4e5e97a18252"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_fresh_daily_50.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.833,
+      "log": "regression-logs/136-test_fresh_daily_50.log",
+      "log_sha256": "43b6495c252582e49655f003cf1848408d653b0738c9a659547f4ac4d6c7ff9d"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_discovery_daily_50.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.83,
+      "log": "regression-logs/137-test_discovery_daily_50.log",
+      "log_sha256": "7978481ff4cf8778bcc75fb9a91a2fccd448f73b42b68293cc0bf5a25950f193"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_personal_daily_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.143,
+      "log": "regression-logs/138-test_personal_daily_panel.log",
+      "log_sha256": "022ca487b46984a55646709384b2b4371efc4bf1990b0c9454fe050ff665aca5"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_band_free.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.201,
+      "log": "regression-logs/139-test_band_free.log",
+      "log_sha256": "0ed6336437b74242692d3536dc5b4915a3614656bcfd0c9491e7a92f1909af79"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_relaxed_leg_factors.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.377,
+      "log": "regression-logs/140-test_relaxed_leg_factors.log",
+      "log_sha256": "d3c38672149fa4e7e9ea63d20691ca8241c9299525a35e00d4f9ebcf29146716"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_vector_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 10.456,
+      "log": "regression-logs/141-test_vector_cleverness.log",
+      "log_sha256": "d4767735e44f6344304af619e8aa4a09351f1cf61ee25b6ce9aab0c714d8fdf9"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_progressive.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.022,
+      "log": "regression-logs/142-test_progressive.log",
+      "log_sha256": "3efe602cb21340638f4c6e614222cdc9d2e25feba894a0948169d1552fd3d653"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_progressive_recovery.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.994,
+      "log": "regression-logs/143-test_progressive_recovery.log",
+      "log_sha256": "5eb88b20448133ca4a2bdfe8f89535755b5874bf6986b87e68a4481342adf434"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_browser.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.834,
+      "log": "regression-logs/144-test_browser.log",
+      "log_sha256": "7cbde36a299e590e0cc28557238b315a44a2a33f5c7d57a29bb15c97390d8d88"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_round_summary.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.256,
+      "log": "regression-logs/145-test_round_summary.log",
+      "log_sha256": "71738af5c81f419d74baaeead78213b30b13cb62c02ad2f823ff0066b63d1255"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_log.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.308,
+      "log": "regression-logs/146-test_log.log",
+      "log_sha256": "a4c9bf86bdb5690fb72b4cfe99c3db6901cad7ae7236f2e852f179d464692c75"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_map.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.316,
+      "log": "regression-logs/147-test_map.log",
+      "log_sha256": "1dcded6410ff763a25d484c28a6b0aed21a3ace21cbd6dc0721135d218109e37"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course_appearance.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.604,
+      "log": "regression-logs/148-test_course_appearance.log",
+      "log_sha256": "961c9cc07d59f5efc187dd55d8672e072565327ea2cdfb46b7f331cb65777ebc"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_shot_motion.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.138,
+      "log": "regression-logs/149-test_shot_motion.log",
+      "log_sha256": "d6a2a111df565303a65f99dff07b99943f56e8695a6eca5a908362e2f68dda04"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_typing_layout.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.142,
+      "log": "regression-logs/150-test_typing_layout.log",
+      "log_sha256": "367daefcba2de4cb38b1759514d5f673a977d331102bc52958a9fe0aad91b3c5"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_label_motion.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.147,
+      "log": "regression-logs/151-test_label_motion.log",
+      "log_sha256": "b28d113c8aaa553eeae76bae6f645c5e756e84d03c2b1a932a0cf7d908ae8d18"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_taps.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.139,
+      "log": "regression-logs/152-test_word_taps.log",
+      "log_sha256": "ef4b203de7dff8f9f8bf0ff1dc160972aed5af9b3ac613765633795b9006c2f6"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_chip_range.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.836,
+      "log": "regression-logs/153-test_chip_range.log",
+      "log_sha256": "0f5c5c42acc87daf133288c8b7e6644f8cc0b064e26bdb1b6f8872c4b5cb4b8a"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_startup.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.136,
+      "log": "regression-logs/154-test_startup.log",
+      "log_sha256": "81717a73539d672b9855bce108d460033af043ba379c955b8a5b8745ba2c3fb9"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_new_discoveries.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.783,
+      "log": "regression-logs/155-test_new_discoveries.log",
+      "log_sha256": "51f5992dbe07cc0b4bd93fff576aa71c3aa17fcb3959989cc088070ebe21cbd2"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 5.083,
+      "log": "regression-logs/156-test_course.log",
+      "log_sha256": "c53c71b35976a8e538fdb401d1c7add0752cde678be4a0c7629c6f10db49fce9"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_auto_finish.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.566,
+      "log": "regression-logs/157-test_auto_finish.log",
+      "log_sha256": "644fdfb76f5b48ac671eabe588dfcf044c78ff39a1a7ae75fd3ab09f0e51a8ad"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_short_second_leg_finish.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.472,
+      "log": "regression-logs/158-test_short_second_leg_finish.log",
+      "log_sha256": "651ea9088cf032b347ee13b92dda867c0e497e572f02d80570e472bb917792fd"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_short_leg_recovery.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.919,
+      "log": "regression-logs/159-test_short_leg_recovery.log",
+      "log_sha256": "dcc87fe75f8dc7568a3038b98a18336c5267c02c29d565dc950fab99273f4291"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_flag_contact_curve.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.451,
+      "log": "regression-logs/160-test_flag_contact_curve.log",
+      "log_sha256": "f75d303ff913fe19ebcb700fd4dbebd612160f82c48c9942cfafea3047ab0a88"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_plural_rescue.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.642,
+      "log": "regression-logs/161-test_plural_rescue.log",
+      "log_sha256": "d373c2eabdb706f0b7d4d23854d7f88fa4e53466f20c2ff8aaa5bf6e2a37c606"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_families.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.004,
+      "log": "regression-logs/162-test_word_families.log",
+      "log_sha256": "c7e65a1aef235f62b8ca942b98cafc5ce058fb12f65d099ca63593c51c090ade"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_waypoint.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.425,
+      "log": "regression-logs/163-test_waypoint.log",
+      "log_sha256": "9d308deea933fd072cfa363339970a72a367ca259bd9020ffc8248f845998c27"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_waypoint_contact_geometry.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.382,
+      "log": "regression-logs/164-test_waypoint_contact_geometry.log",
+      "log_sha256": "25ee532c78480f2d677086b7dc360a51d79c30505e2747adf21b37ece672fa9f"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_strong_dogleg_finish.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.068,
+      "log": "regression-logs/165-test_strong_dogleg_finish.log",
+      "log_sha256": "07d6a7e479a4481d75cd727bfeb32b06b184dcde42d963ec095a07a412c1be2e"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_waypoint_assessment.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.564,
+      "log": "regression-logs/166-test_waypoint_assessment.log",
+      "log_sha256": "28a92340c191e0fe318c6ff6d8d5fe74a0e9cb2bfed6b2ccb6e524a327ab4d27"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_headwind.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.432,
+      "log": "regression-logs/167-test_headwind.log",
+      "log_sha256": "e28359f729e1bc2d1f6e6eddd21e375067386578d2d803fc78001299146df306"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_word_model.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 6.336,
+      "log": "regression-logs/168-test_word_model.log",
+      "log_sha256": "30e8251efd8274d51dd748e781f25b1addd5218c7ad2d956c1e56cc68a971739"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_local_scaling.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 8.148,
+      "log": "regression-logs/169-test_local_scaling.log",
+      "log_sha256": "49aed93de0479e5616501d788cae60274d28d8c3eaa8e5ac082a73cc38e34272"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_daily_discoveries.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.734,
+      "log": "regression-logs/170-test_daily_discoveries.log",
+      "log_sha256": "1d7cdd82648bbc0a0729fd7fa7e3d9dfd3f4fba32f227c997b0cef58193eaa13"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course_dialog.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.14,
+      "log": "regression-logs/171-test_course_dialog.log",
+      "log_sha256": "9ff0ce2ff7aee156f0f8a2fc03ed8fd904954159c8350e15b58d4c4c35a80a54"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_tour_course.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.733,
+      "log": "regression-logs/172-test_tour_course.log",
+      "log_sha256": "689f72405e131703d3e24afbd129bb41da8045ca504efef9fbfc511cc16dd362"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_competitive_course.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.198,
+      "log": "regression-logs/173-test_competitive_course.log",
+      "log_sha256": "c6049b7bf33169061c9fa367e9ad64b3d9d29cc62b199f35fbbd44812ca4d6dd"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_analysis.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 2.682,
+      "log": "regression-logs/174-test_semantic_analysis.log",
+      "log_sha256": "56dc018e4d752d1811197a7b6047f528e5b72a840d46cb3093c3cdf3428fe7ab"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_journey.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.457,
+      "log": "regression-logs/175-test_semantic_journey.log",
+      "log_sha256": "8cdf13da3f03d2adadd73ffa7caf58045b6fae1dd974195f8c41b81950809cec"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.576,
+      "log": "regression-logs/176-test_cleverness.log",
+      "log_sha256": "c258b0420e9f4de6ff154f2a7fccff8dba14b2646bac91659ab97961c0ed0da6"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.319,
+      "log": "regression-logs/177-test_cleverness_panel.log",
+      "log_sha256": "70fd7b001f49e76e2392693b4bf089d9c01b9cdd5f1ee9bb2c44692f550fa55a"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_worker.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.251,
+      "log": "regression-logs/178-test_cleverness_worker.log",
+      "log_sha256": "54ccf8e92e44b0828c1f04b602e295cefb48fa904afcad9593c8e2448167ce90"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_association.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 5.991,
+      "log": "regression-logs/179-test_association.log",
+      "log_sha256": "7bbcf01de28f5cfa21512788a533e9396a3ecc46c088c736b72cc2a3cc6cc0e5"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_association_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.303,
+      "log": "regression-logs/180-test_association_panel.log",
+      "log_sha256": "8552cc39a40a557048a4a58e6df2c1596ee8c5b4bbff910f9846b72119dac417"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_association_worker.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.357,
+      "log": "regression-logs/181-test_association_worker.log",
+      "log_sha256": "ddfcce3b4302b7789606aed8bb20a4b9e1d9ae6d2b12c88b949d3ddd04143523"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v4.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 7.807,
+      "log": "regression-logs/182-test_cleverness_v4.log",
+      "log_sha256": "cf18847956eac01ba48b2ea670659653b8f5b16d64ec7f2f73ebf414c290f530"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v4_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.327,
+      "log": "regression-logs/183-test_cleverness_v4_panel.log",
+      "log_sha256": "8b0b0d0065b064e1232f5d9a7c07021f861a177470b49eef37d4e32fdebed2c9"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v4_worker.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.499,
+      "log": "regression-logs/184-test_cleverness_v4_worker.log",
+      "log_sha256": "8130b1e35f0ccbb2fc5fd19908d8012d9f50c9c7d19c4673fa19f4a32b46343f"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v5.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 9.622,
+      "log": "regression-logs/185-test_cleverness_v5.log",
+      "log_sha256": "86b2bd98c00d77c964a052b3330105f21de21cdb5f3bdcbdb2d0d909ba564644"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v5_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.375,
+      "log": "regression-logs/186-test_cleverness_v5_panel.log",
+      "log_sha256": "6977a4518d4ac468a04e1ca43a2235851d39a828c165e79e3f0338d164e1d8c5"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cleverness_v5_worker.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.643,
+      "log": "regression-logs/187-test_cleverness_v5_worker.log",
+      "log_sha256": "b760737e5512f1fdd916eaedfe8f8619e0a3c7ef5771c0cba57416ac6ac3f04d"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hole_solution_landscape.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 7.868,
+      "log": "regression-logs/188-test_hole_solution_landscape.log",
+      "log_sha256": "67439cb48d3a5765392c4ea7da0d344006bb80a0c0aee243efc2d168e4671a6b"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_semantic_panel.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.256,
+      "log": "regression-logs/189-test_semantic_panel.log",
+      "log_sha256": "58ad1d1f0588585a9a5d3620cc5022ed9604dc1832dc3e4915a59cc9c0b3c652"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_rolling_course.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.361,
+      "log": "regression-logs/190-test_rolling_course.log",
+      "log_sha256": "11020aa73ae252747f86ab47585a5bbe48d1130d8712d550b0cb5bcee77f5ec5"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_actions.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.299,
+      "log": "regression-logs/191-test_result_actions.log",
+      "log_sha256": "19c1b4bcdd3b3abac4432b400de9c05d065ebdac72554657a22e1e9aa1801ec1"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_map_retry.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.145,
+      "log": "regression-logs/192-test_result_map_retry.log",
+      "log_sha256": "3245f5b0b949e75d20e63cf658ced8dbc809e9f81961c9a59732b89870ee5416"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_review.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.134,
+      "log": "regression-logs/193-test_result_review.log",
+      "log_sha256": "270557a2df1099aa237bcf1223f3d09458001b87c9296d506b44a327339b22df"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_cubic_stretch.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.307,
+      "log": "regression-logs/194-test_cubic_stretch.log",
+      "log_sha256": "2d96899bb60bac3db8f0a8d79376123fe82806a60829f9c9b1dbffe558b89f57"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_durable_results.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.253,
+      "log": "regression-logs/195-test_durable_results.log",
+      "log_sha256": "e0da20f905560068c0ee5ba57370436b2d3e40fa6edac7130f84ec407c66cac5"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_completed_map_frame.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.142,
+      "log": "regression-logs/196-test_completed_map_frame.log",
+      "log_sha256": "6bae05cce6521be0e6d7603c8dddb57eed46f00cf9a01f0a2eaaa618618b56c1"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_result_map_camera.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.131,
+      "log": "regression-logs/197-test_result_map_camera.log",
+      "log_sha256": "8188a1960cf113a4040fd380398dfaf20704ba39e25721b5e7e9269563b42b88"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_how_to_play.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.724,
+      "log": "regression-logs/198-test_how_to_play.log",
+      "log_sha256": "2fb38e7258beb3db38c4a82298d17af980396b824c9a4f740f72ca4110dda776"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_overlay_presentation.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.143,
+      "log": "regression-logs/199-test_overlay_presentation.log",
+      "log_sha256": "03be183124f6ff160026514babe5eab53ec38da7f2e9f05253508b31a3df1b0a"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bag_play.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.321,
+      "log": "regression-logs/200-test_bag_play.log",
+      "log_sha256": "cdd539bba564fe33d3a7ffbdaefcb2aa828cc143d4e5dec5fed9be8359b8be54"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_stroke_play.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.338,
+      "log": "regression-logs/201-test_stroke_play.log",
+      "log_sha256": "1ee03bb2240cc54f3ae0d5f2cfba8f4eca12ef1bc2c89c44e2d191d0ecea8996"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_success_mode.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.317,
+      "log": "regression-logs/202-test_success_mode.log",
+      "log_sha256": "ad9b58604813d026aba3e2dd0d6bebad4345bb67705ff576fae2264a47ff53b5"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_course_round.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.144,
+      "log": "regression-logs/203-test_course_round.log",
+      "log_sha256": "4600cbfdf37879f5e5555c6ff0a44c55a84fd314aee48bc45ca418c5b85f2e69"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_practice_scorecard.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.138,
+      "log": "regression-logs/204-test_practice_scorecard.log",
+      "log_sha256": "6ac3f1031199c52b55e0aa87c7218f8e63ad83444224f8739ad889ff9c36867d"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_attempt_ghosts.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.204,
+      "log": "regression-logs/205-test_attempt_ghosts.log",
+      "log_sha256": "bbf816309a2da6d361fbe51f663fae46c2d2d94141782463a990616ae253b0fe"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_play_feedback.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.14,
+      "log": "regression-logs/206-test_play_feedback.log",
+      "log_sha256": "4ec38d8220bebe5fed06d0df4605efd8478e5d042d274ba4ff3eb5ba4953a164"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hubs.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.705,
+      "log": "regression-logs/207-test_hubs.log",
+      "log_sha256": "64f782d6724eb3d66beed0d3cd8aaab5e5d4d0e7ad43fafbc0db472cb0b99148"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_hub_warning.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.147,
+      "log": "regression-logs/208-test_hub_warning.log",
+      "log_sha256": "20244974eeab5969570d67bbc48daf8e9c77d0c33a9624a10bca9fbf9c293efe"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_skill.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.879,
+      "log": "regression-logs/209-test_skill.log",
+      "log_sha256": "bf09e81f26c196474f6cf0974eb1a46c38012ac035cc5f7194a777935de65add"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_skill_connections.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.322,
+      "log": "regression-logs/210-test_skill_connections.log",
+      "log_sha256": "26ef343aa8ec34c80ae92e0b3c371001e7c13383f2ab08f0e1468d4e84693d7f"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_specificity.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.27,
+      "log": "regression-logs/211-test_specificity.log",
+      "log_sha256": "8eeeb35271c46f7c89435191f9195d071589052b81d217f9b6f034dd5097e8fa"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_route_review.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.772,
+      "log": "regression-logs/212-test_route_review.log",
+      "log_sha256": "92c160f5d80c3d517d932c9438a9b757e447000afd9285184e366ecc248fc336"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_bridge_feedback.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.185,
+      "log": "regression-logs/213-test_bridge_feedback.log",
+      "log_sha256": "4a036818648eae61013d98ab64adaf905f240e86cb55c546ebfa7fc8d06c2675"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_skill_feedback.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.136,
+      "log": "regression-logs/214-test_skill_feedback.log",
+      "log_sha256": "128b945e6ea33131893a1c46de6de3c575937db8712aa8fb354bab00b32a24e0"
+    }
+  ]
+}

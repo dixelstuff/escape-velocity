@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "completed": 44,
+  "replacements": 8,
+  "reviewWitnesses": 36,
+  "groups": [
+    {
+      "agent": "example-route-play",
+      "completed": 17,
+      "numbers": [
+        9,
+        130,
+        140,
+        239,
+        396,
+        589,
+        743,
+        763,
+        823,
+        824,
+        825,
+        826,
+        827,
+        828,
+        829,
+        830,
+        831
+      ],
+      "javascriptPageErrors": [],
+      "baselineEquivalentSvgConsoleWarnings": 32,
+      "deliberateQueueStop": true,
+      "network": {
+        "note": "Live network telemetry added to the reproduction harness after this group began; original app/source hashes and persisted UI journeys are retained."
+      }
+    },
+    {
+      "agent": "stats-agent",
+      "completed": 18,
+      "numbers": [
+        841,
+        842,
+        843,
+        844,
+        845,
+        846,
+        847,
+        848,
+        849,
+        850,
+        851,
+        852,
+        853,
+        854,
+        855,
+        856,
+        857,
+        858
+      ],
+      "javascriptPageErrors": [],
+      "baselineEquivalentSvgConsoleWarnings": 36,
+      "deliberateQueueStop": false,
+      "network": {
+        "note": "Live network telemetry added to the reproduction harness after this group began; original app/source hashes and persisted UI journeys are retained."
+      }
+    },
+    {
+      "agent": "pair-agent",
+      "completed": 9,
+      "numbers": [
+        832,
+        833,
+        834,
+        835,
+        836,
+        837,
+        838,
+        839,
+        840
+      ],
+      "javascriptPageErrors": [],
+      "baselineEquivalentSvgConsoleWarnings": 18,
+      "deliberateQueueStop": false,
+      "network": {
+        "requests": 350,
+        "responses": 350,
+        "failed": [
+          {
+            "url": "http://127.0.0.1:8798/escape-velocity/model/vectors-27e03f67822a60c1.f16",
+            "failure": {
+              "errorText": "net::ERR_ABORTED"
+            }
+          },
+          {
+            "url": "http://127.0.0.1:8798/escape-velocity/model/vectors-27e03f67822a60c1.f16",
+            "failure": {
+              "errorText": "net::ERR_ABORTED"
+            }
+          },
+          {
+            "url": "http://127.0.0.1:8798/escape-velocity/model/vectors-27e03f67822a60c1.f16",
+            "failure": {
+              "errorText": "net::ERR_ABORTED"
+            }
+          },
+          {
+            "url": "http://127.0.0.1:8798/escape-velocity/model/vectors-27e03f67822a60c1.f16",
+            "failure": {
+              "errorText": "net::ERR_ABORTED"
+            }
+          },
+          {
+            "url": "http://127.0.0.1:8798/escape-velocity/model/vectors-27e03f67822a60c1.f16",
+            "failure": {
+              "errorText": "net::ERR_ABORTED"
+            }
+          }
+        ],
+        "httpErrors": []
+      }
+    }
+  ],
+  "routesFile": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/routes.json",
+  "readableRoutes": "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/ACTUAL_ROUTES.md",
+  "finalPublicInventory": {
+    "valid": 822,
+    "broken": 0,
+    "altered": 0,
+    "reviewExamplesIntentionallyAbsent": 36
+  },
+  "noHoleApprovalsOrRuntimeMutations": true,
+  "privacy": "Fresh synthetic agent-play data only. Real player exports and detailed retrospective replays remain outside this release checkout. Temporary Chrome profiles are excluded.",
+  "bindings": {
+    "static/app.js": "7bad057eb127ed496fc64503599a269d34bac5d70af5dc1436f4418146a94a53",
+    "static/engine.mjs": "efac2edd79cbe73e1dc5f23260606494ee96e55702b6c71a08ccefc4caee71f8",
+    "static/contact-adjustments.mjs": "f66c3d0bcf831fbdb8da70d58f0c855bc18b70aa8341acb2262c4e1cb18e52a2",
+    "static/combined-cleverness/release.mjs": "89488ad749e88964be894ef3bfc1f4173cd4537b877dd9cd2308940c0bf1d335",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/ACTUAL_ROUTES.md": "06e44ec84ae4568bb5fad5f96c721a104c233ee0b6c343ade701fad54d812041",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/130-attempt-1.png": "d41ec52374c9f69e025962532f8c52d71ee272d4298dd3020b51e191be6650b0",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/140-attempt-1.png": "a7af475f7508c079fc5fae86c4ba99f18798bc167305013df7c8a1015de76027",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/239-attempt-1.png": "a3a2d184f3a96c98e6458596419463eed9f7134a028b9d8afdd7a9ce8d780a2b",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/396-attempt-1.png": "949a2cd879c500df57cbd170a479ba9e593a49b7d7f682027490ae20d5bba8fa",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/589-attempt-1.png": "3564f18db10b51ed4334edc0cd374160228399d5c344e0571cefe06caf33a544",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/743-attempt-1.png": "cc5f8f3c241595cb3b5f04860a2f43390c886de751d9203cc89e1d678014a81a",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/763-attempt-1.png": "c7278f80ff5162a4314ceb2c1d324c63b5cf17077136c2b558e802971513328b",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/823-attempt-1.png": "7553b408e013f70867a9629e7fc68e1e33740d6c7e42ec8229b049f6ec8af23f",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/824-attempt-1.png": "dec5471f6caa59d56fafc737a7b43e4f0202565b46e4c0611bd3fd871784bc64",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/825-attempt-1.png": "fa090361449796650f46abc21930f880ac7716da796a642edb3ee037287b9ca7",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/826-attempt-1.png": "b949b8d0e8367300908f10172d332bdd4152b1f6ac39a8c4b72adc9c4fcb38b9",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/827-attempt-1.png": "e1e91d0de6e012f302a6948f4a2ad1ee5f442ad2e94254777b5b2909eeb4ee7f",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/828-attempt-1.png": "422fdcc9cdf45f8f2931708ead215e89a849980e1e34070d354340286c40f071",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/829-attempt-1.png": "a3facb7d4ddf4480138f6137d5368494a60f591b9447faf6b4a19c03a64ecc11",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/830-attempt-1.png": "e566964be2883c4c7b1a7dc1eedd70e0d868854212ac92eff3091e0f74c61044",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/831-attempt-1.png": "b1aa1beba1d30da0217900e5937d1ddb81ddb8fd5398c512a188bc92a2b8c424",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/9-attempt-1.png": "385f0365f1f0427b26e7e2e13889c18c980e9a6bc62e38d5de633f3431016fc2",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/COMPLETED_PLAY.md": "739bbc145abe07812910eb6e4f6ee87d7f0ec5bcafd2db8eca0c362b75b16062",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/agent-play-export.json": "8f2dd8d814d786cb05aefbd9979a8419b0475b63d3480eee057582a4707ebb1c",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/completed-play-summary.json": "a470260917de784c6de9df93bdbf04147e376223ed2905da14c9e521ef913f84",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/final-map-check.json": "133fc01857cb6720d62417df14eb1562d3e3b8e4281d4c6bc7aaab80a21bc22a",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/final-map-check.png": "5ac195f64d6cc94a62443ce49ada165301359419edb7fda3e04a7bead167369d",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/play-evidence.json": "32eae97a6bc7ac63013d8ef1d75880225c48f4241c543075d504d8986126a9c3",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/example-route-play/queue-stop.json": "6f94cb0eff53912b1dd33ce261914e969faca84216202c0fe8eb04212832d41d",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/final-example-inventory.json": "f9f3876d5c76667e4d1c2a20cac3dbcd127c8f08e5d199d27399242a475efb7b",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/832-attempt-1.png": "229a673cf17e381163379cffe6ce4d7c059823a39f21772c9d6aca87a2f3bee4",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/833-attempt-1.png": "7b5ebc82c538e12145ca833971ba13bb599a395545f82f1a916537492fc4acc6",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/834-attempt-1.png": "0cedb2fa975ae9e2200ec4327e264d8cbf0d58cff26a85b183102a0aff06900e",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/835-attempt-1.png": "7a85efb723e042705172878d0c5f3cc5d0b0729bb14b4faa662584a59a14c4c1",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/836-attempt-1.png": "1dafc5f1f60e86c3c66830768411e36fd885d0826bd604b594eefaee8d007c42",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/837-attempt-1.png": "48aef644449bad76b69278244a5ee4cfc7b40f646c0865012bad561a16822a3b",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/838-attempt-1.png": "c3337046baec69852743b2457a3de7a05792f752da131698628524adc807bca4",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/839-attempt-1.png": "36bf0865583be947406708a419082332eda97134013cb098599e500162f887b0",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/840-attempt-1.png": "97b80ca268913b449a5d65474fe769bb59f527a883e26e9d6e1f829c2fb6a89f",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/agent-play-export.json": "6b97271a454a06ebc9eb3cc974e5f69a4b38a451fba9e49e685f923a5d9c1858",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/archive-records.json": "985a48da18002c6f651e15c00af580e60d4b1849c403245df084f4fc20fb23b5",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/play-evidence.json": "76ad79592416a4df7880215abe9be171b3251e2a56eaf2ff16ebe732a68afe6c",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/pair-agent/summary.json": "e64580a4829d0480e663a551b4a670d1980c1cca731ade405103a6b04956f979",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/routes.json": "b9f4afdf2c350ea7cf1c3632b432230305b193c829a8e290b61e6b67074bfa26",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/841-attempt-1.png": "9d30efbb10bb2c725a36b6ef0e8bd4f3daa241090702c4c96aafc786fef9002d",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/842-attempt-1.png": "b228f7e4d32da4b112a63b6bb8846c3ff4e3387849388cb7b94a0f922a20f6c4",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/843-attempt-1.png": "31206fa5294d12b747c8f1e57d5037a0d5abfb6d5b4d90896bd35bccd679053c",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/844-attempt-1.png": "e8538dfd9db1dc425267e77bcbd704f96ee26a124725e52d2c24f88df47af788",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/845-attempt-1.png": "b2872ae018a071546afe89e99a2e9bf5eb40bcb1bd1bcd1cf4bb12e252165493",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/846-attempt-1.png": "f51c5531caf6fb3ce86aa507c3831639ff8b560bcd1837918737acde919dbf16",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/847-attempt-1.png": "af27c9986e2a1eb7810ea78f3f41461dd29c7b2106b021c4c0da384d44c0f4d9",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/848-attempt-1.png": "faea75e766fbc5f7ae87e28d5c2719a4d9922d54f6f175b95d162c8764fa0d62",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/849-attempt-1.png": "62a81d41972c9c1d3e501576e72008214b6f1b98aa75ec2f71793e18e1b5dbc2",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/850-attempt-1.png": "e0096a00895a55fdd5111d740778a0c3143b90c5821cb962a43b3c04e1add1eb",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/851-attempt-1.png": "c3adf8da466c530181f9bc117271e31e9e32614d7ce2d1310fb9c9a8f9600bfd",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/852-attempt-1.png": "de194c0bab2ecd681f1d0d8341e2bc023e2a682e277027cafd4babee52faa118",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/853-attempt-1.png": "40eba0b01beadfa2ec213548230c34746e29ef946b73755335aba7e367427022",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/854-attempt-1.png": "d4fb2abfa97c994beabdfc8f23378470d4dd775c5445514aa7c7aa2ce37d237c",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/855-attempt-1.png": "9e077961487c8f86cbe2e84c6a1ff54f545e232a1dff2bfb2286ee64e8569f43",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/856-attempt-1.png": "4350f870f981879c40fb83bca9f01a3e8a56287e0abe416bbe1973872230e87f",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/857-attempt-1.png": "d1d01fae2ff4ea65af2456e0b9d50388b67a8512a980fe1872ad3e8debdf2b27",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/858-attempt-1.png": "193f9d388444274dadf595cfcaeb3453d851d78f44e347fd224f84f66a23bf43",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/agent-play-export.json": "5c5f90ec49128c513056f795ec8c87ce3d122c3ac0e46773985f3570e5f84a14",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/archive-records.json": "d7d6410fe7686a3b98b7a0419ac5d7638d35afbf389cdd5629a4c350374ea6c6",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/play-evidence.json": "d75696142bdd37ac2a0940000ce7976c7c5665a1246cc13c0c6d600d7a6553a8",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/SEMANTIC_REVIEW.md": "5949122fcf5dc7365c4c2033bcb620e18902385c87357ce216e51b46f0be13a2",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/verification.json": "6025b795afdc198dd5e8f54d1f0ef845e22a523bf73562b621baa7097b532590",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/agent-play/stats-agent/HANDOFF.md": "55c350e242375fe48ce2033f285c3d1c0104399face05fac39ea6cfbfdfc3030",
+    "reports/combined-outgoing-stats-pair-cleanup-2026-12-23/assemble-agent-evidence.py": "b5bf478d4735614d47ab8e862355727d9742473d38b00e30808a1164cce904ca"
+  },
+  "statsAndGeometryVerifiedOnRestoredActualHistory": true
+}

@@ -1,0 +1,59 @@
+1 / 215 PASS tests/test_fresh_top300_thirty.mjs
+2 / 215 PASS tests/test_forward_opening_thirty.mjs
+3 / 215 PASS tests/test_familiar_forward_thirty.mjs
+4 / 215 PASS tests/test_superlative_thirty.mjs
+5 / 215 PASS tests/test_pair_selection_scope.mjs
+6 / 215 PASS tests/test_authoring_synonyms.mjs
+7 / 215 PASS tests/test_synonym_opening_refresh.mjs
+8 / 215 PASS tests/test_authoring_directions.mjs
+9 / 215 PASS tests/test_authoring_colours.mjs
+10 / 215 PASS tests/test_authoring_direct_legs.mjs
+11 / 215 PASS tests/test_authoring_checks.mjs
+12 / 215 PASS tests/test_authoring_editorial_review.mjs
+13 / 215 PASS scripts/build-arrival-pairs.mjs
+14 / 215 PASS scripts/build-dogleg-entry-data.mjs
+15 / 215 PASS tests/test_setup_earned_entry.mjs
+16 / 215 PASS tests/test_breadth_eligibility.mjs
+17 / 215 PASS tests/test_pair_refresh_compatibility.mjs
+18 / 215 PASS tests/test_arrival_pairs.mjs
+19 / 215 PASS tests/test_arrival_cleverness.mjs
+20 / 215 PASS tests/test_hybrid_arrival.mjs
+21 / 215 PASS tests/test_hybrid_migration.mjs
+22 / 215 PASS tests/test_hybrid_collection.mjs
+23 / 215 PASS tests/test_contact_adjustments.mjs
+24 / 215 PASS tests/test_outgoing_contact.mjs
+25 / 215 PASS tests/test_smooth_outgoing_support.mjs
+26 / 215 PASS tests/test_contact_pairs_v2.mjs
+27 / 215 PASS tests/test_contact_pairs_v3.mjs
+28 / 215 PASS tests/test_vocabulary_expansion.mjs
+29 / 215 PASS tests/test_finishing_role82.mjs
+30 / 215 PASS tests/test_cleverness_revisit.mjs
+31 / 215 FAIL tests/test_unified_pair_release.mjs
+32 / 215 PASS tests/test_unified_removals.mjs
+33 / 215 PASS tests/test_combined_cleverness.mjs
+34 / 215 PASS tests/test_predicted_recognition.mjs
+35 / 215 PASS tests/test_removable_ceiling.mjs
+36 / 215 PASS tests/test_linguistic_cleverness.mjs
+37 / 215 PASS tests/test_watched28_nr02.mjs
+38 / 215 PASS scripts/build-linguistic-cleverness-release.mjs
+39 / 215 PASS tests/test_reviewed_catalogue_497.mjs
+Traceback (most recent call last):
+  File "/private/tmp/wg-combined-outgoing-stats-pairs-20261223/scripts/verify-combined-dec23-regressions.py", line 16, in <module>
+    try:status=subprocess.run(args,cwd=root,stdout=stream,stderr=subprocess.STDOUT,timeout=600).returncode
+               ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 1220, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 2152, in _communicate
+    self.wait(timeout=self._remaining_time(endtime))
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 1278, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 2058, in _wait
+    time.sleep(delay)
+    ~~~~~~~~~~^^^^^^^
+KeyboardInterrupt

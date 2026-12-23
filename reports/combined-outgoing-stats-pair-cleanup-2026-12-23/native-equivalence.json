@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "historicalReplayMismatches": 0,
+  "eligibleSavedAttempts": 9277,
+  "currentContexts": 8143,
+  "comparedOutgoingContexts": 583,
+  "nativeContactRule": "frequency-phrases-v17",
+  "baselineContactRule": "frequency-phrases-v14",
+  "result": {
+    "lostCompletions": 11,
+    "alteredCompletions": 1,
+    "latestLost": 1,
+    "affectedHoles": 9,
+    "holesWithoutRecordedAlternative": [
+      9,
+      130,
+      239,
+      396,
+      589,
+      743
+    ]
+  },
+  "recordedRoutes": 1029,
+  "originalRuleFiles": 75,
+  "bindings": {
+    "static/engine.mjs": "efac2edd79cbe73e1dc5f23260606494ee96e55702b6c71a08ccefc4caee71f8",
+    "static/contact-adjustments.mjs": "f66c3d0bcf831fbdb8da70d58f0c855bc18b70aa8341acb2262c4e1cb18e52a2",
+    "static/outgoing-support-curve.mjs": "25f10a1d3c39708192fa6fe88d2f0f1af11f39321c512b39f904583c6e0ade2c",
+    "static/public-manifest.mjs": "acc2c5db339509ec5dde1c29244d98e1caf7eb03464b851c6eccee15937e847c",
+    "static/combined-cleverness/release.mjs": "89488ad749e88964be894ef3bfc1f4173cd4537b877dd9cd2308940c0bf1d335",
+    "static/unified-pair-data.mjs": "f4c09a35d4e969f1d149cafb0942a7161cdb351649ccf867eb943f580071efe2",
+    "static/unified-pair-data-v9.mjs": "fefcac712cc1e455779b186a28f3f7b173657c12bc77f6777a6de4b7edb8afbb",
+    "static/pair-membership-exclusions.mjs": "dbc7279ca45da433de6e9facc3e48606d209b79d4e4868007bafc465c917f7b5",
+    "static/arrival-pairs.mjs": "b2624df55f65b029d356662d99c22d10511c37e0681897e2b86a5e80a202a7f4",
+    "static/dogleg-entry-data.mjs": "fdb00e80c39834e5133117286f944eef63bfce35102bdaa68c6d8147c09251fa"
+  },
+  "privacy": "Raw exports, contexts and detailed player routes remain offline in the original research checkout. This receipt contains aggregate counts only."
+}
