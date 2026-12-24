@@ -9046,5 +9046,241 @@ export const exampleRoutes={
    "shed",
    "ranch"
   ]
+ },
+ "daily-2032-09-24": {
+  "strokes": 4,
+  "score": 77,
+  "route": [
+   "tie",
+   "honor",
+   "palace",
+   "news",
+   "leak"
+  ]
+ },
+ "daily-2032-09-25": {
+  "strokes": 4,
+  "score": 88,
+  "route": [
+   "budget",
+   "extension",
+   "hair",
+   "clean",
+   "table"
+  ]
+ },
+ "daily-2032-09-26": {
+  "strokes": 4,
+  "score": 85,
+  "route": [
+   "radar",
+   "communication",
+   "speech",
+   "event",
+   "ticket"
+  ]
+ },
+ "daily-2032-09-28": {
+  "strokes": 4,
+  "score": 81,
+  "route": [
+   "quarry",
+   "hole",
+   "jump",
+   "net",
+   "mesh"
+  ]
+ },
+ "daily-2032-09-29": {
+  "strokes": 4,
+  "score": 74,
+  "route": [
+   "staff",
+   "fire",
+   "dig",
+   "root",
+   "spice"
+  ]
+ },
+ "daily-2032-09-30": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "saddle",
+   "ride",
+   "off",
+   "chip"
+  ]
+ },
+ "daily-2032-10-01": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "gate",
+   "travel",
+   "away",
+   "over",
+   "spill"
+  ]
+ },
+ "daily-2032-10-02": {
+  "strokes": 4,
+  "score": 90,
+  "route": [
+   "rub",
+   "penis",
+   "length",
+   "stress",
+   "fret"
+  ]
+ },
+ "daily-2032-10-04": {
+  "strokes": 4,
+  "score": 79,
+  "route": [
+   "sock",
+   "heel",
+   "patch",
+   "through",
+   "serve"
+  ]
+ },
+ "daily-2032-10-05": {
+  "strokes": 4,
+  "score": 86,
+  "route": [
+   "brake",
+   "tractor",
+   "crop",
+   "valuable",
+   "money"
+  ]
+ },
+ "daily-2032-10-06": {
+  "strokes": 4,
+  "score": 85,
+  "route": [
+   "swamp",
+   "monster",
+   "hide",
+   "smoke",
+   "chimney"
+  ]
+ },
+ "daily-2032-10-08": {
+  "strokes": 4,
+  "score": 99,
+  "route": [
+   "storm",
+   "humid",
+   "sticky",
+   "mud",
+   "mess"
+  ]
+ },
+ "daily-2032-10-09": {
+  "strokes": 3,
+  "score": 95,
+  "route": [
+   "press",
+   "down",
+   "low",
+   "number"
+  ]
+ },
+ "daily-2032-10-10": {
+  "strokes": 3,
+  "score": 94,
+  "route": [
+   "thank",
+   "god",
+   "charity",
+   "loan"
+  ]
+ },
+ "daily-2032-10-14": {
+  "strokes": 3,
+  "score": 84,
+  "route": [
+   "staff",
+   "leave",
+   "break",
+   "nail"
+  ]
+ },
+ "daily-2032-10-16": {
+  "strokes": 3,
+  "score": 85,
+  "route": [
+   "lean",
+   "thin",
+   "look",
+   "pretend"
+  ]
+ },
+ "daily-2032-10-17": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "paddle",
+   "blade",
+   "handle",
+   "mail",
+   "post"
+  ]
+ },
+ "daily-2032-10-18": {
+  "strokes": 4,
+  "score": 96,
+  "route": [
+   "jam",
+   "traffic",
+   "movement",
+   "music",
+   "dance"
+  ]
+ },
+ "daily-2032-10-19": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "lump",
+   "textured",
+   "carpet",
+   "wool",
+   "fleece"
+  ]
+ },
+ "daily-2032-10-20": {
+  "strokes": 3,
+  "score": 100,
+  "route": [
+   "tide",
+   "turn",
+   "away",
+   "retreat"
+  ]
+ },
+ "daily-2032-10-21": {
+  "strokes": 4,
+  "score": 82,
+  "route": [
+   "pen",
+   "paper",
+   "flat",
+   "slow",
+   "trickle"
+  ]
+ },
+ "daily-2032-10-23": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "blade",
+   "sword",
+   "king",
+   "coin",
+   "money"
+  ]
  }
 };

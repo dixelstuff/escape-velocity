@@ -79,6 +79,18 @@ jobs:
       - name: Verify the frozen owner-example release
         working-directory: .published-owner-examples
         run: node scripts/verify-owner-example-release.mjs
+      - name: Check out the previous authoring release for its frozen receipts
+        uses: actions/checkout@v4
+        with:
+          ref: 4e9841425e5030ee25a546a6aaf23831fa4f7462
+          fetch-depth: 2
+          path: .published-authoring-dec23
+          persist-credentials: false
+      - name: Verify the frozen previous authoring release
+        working-directory: .published-authoring-dec23
+        run: |
+          node scripts/verify-dec23-top400-thirty.mjs
+          node reports/dec23-top400-thirty/release.mjs --verify
       - name: Certify the current collection under both saved rule sets
         run: |
           node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
@@ -89,7 +101,7 @@ jobs:
           node scripts/certify-authored-breadth.mjs --outgoing-contact --contact-version frequency-phrases-v15 | tee "$RUNNER_TEMP/selection-certification/previous-outgoing.log"
           node scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"
           node scripts/verify-breadth-selection.mjs "$RUNNER_TEMP/selection-certification"
-          node scripts/verify-dec23-top400-thirty.mjs --out "$RUNNER_TEMP/selection-certification/finish-witnesses.json"
+          node scripts/verify-dec24-top500-thirty.mjs --out "$RUNNER_TEMP/selection-certification/finish-witnesses.json"
       - name: Check browser scoring against Python fixtures
         run: |
           node tests/test_fresh_top300_thirty.mjs
@@ -117,7 +129,10 @@ jobs:
           node tests/test_contact_adjustments.mjs
           node tests/test_outgoing_contact.mjs
           node tests/test_smooth_outgoing_support.mjs
-          node reports/dec23-top400-thirty/release.mjs --verify
+          node reports/dec24-top500-thirty/release.mjs --verify
+          node tests/test_authoring_water.mjs
+          node reports/dec24-top500-thirty/test-tee-comparison.mjs
+          node reports/dec24-top500-thirty/test-tee-return.mjs
           node tests/test_authoring_pool_feedback.mjs
           node tests/test_contact_pairs_v2.mjs
           node tests/test_contact_pairs_v3.mjs

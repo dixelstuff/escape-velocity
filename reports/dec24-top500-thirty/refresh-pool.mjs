@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import {loadResearchModel} from '../../scripts/cleverness-research-utils.mjs';
+import {standing} from './context.mjs';
+const R='reports/dec24-top500-thirty',bank=JSON.parse(fs.readFileSync('authoring/word-pool.json')),{e}=loadResearchModel();
+const rows=bank.pool.map(word=>({word,geometry:standing(e,word,bank.words[word].ideas.map(w=>w.toLowerCase()))}));
+const v=JSON.parse(fs.readFileSync(R+'/vault-fresh-guesses.json'));
+const evidence={...v,geometry:standing(e,'vault',v.guesses.map(r=>r.word))};
+fs.writeFileSync(R+'/word-breadth-refresh.json',JSON.stringify(rows)+'\n');
+fs.writeFileSync(R+'/vault-fresh-evidence.json',JSON.stringify(evidence,null,2)+'\n');
+console.log('VAULT:',JSON.stringify(evidence.geometry));
+console.log('Weak:',JSON.stringify(rows.filter(r=>r.geometry.filter(g=>['inside','near'].includes(g.placement)).length<=2)));

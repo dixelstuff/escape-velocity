@@ -1,0 +1,68 @@
+diff --git a/scripts/authoring-checks.mjs b/scripts/authoring-checks.mjs
+--- a/scripts/authoring-checks.mjs
++++ b/scripts/authoring-checks.mjs
+@@ -10,9 +10,9 @@
+ import {newDoglegEntry} from '../static/dogleg-entry.mjs';
+ import {requirePlayableWord} from '../static/playable-vocabulary.mjs';
+ import {spellingIdentity} from '../static/spelling-equivalence.mjs';
+-export const AUTHORING_VERSION='full-game-authoring-v6-time-watch';
++export const AUTHORING_VERSION='full-game-authoring-v7-water-watch';
+ export const LEGACY_WATCH_WORDS=Object.freeze(['light','money','love','long','short','high','low','big','large','small','good','bad','happy','sad']);
+-export const WATCH_WORDS=Object.freeze([...LEGACY_WATCH_WORDS.slice(0,3),'time','right','left',...LEGACY_WATCH_WORDS.slice(3)]);
++export const WATCH_WORDS=Object.freeze([...LEGACY_WATCH_WORDS.slice(0,3),'water','time','right','left',...LEGACY_WATCH_WORDS.slice(3)]);
+ export const BASIC_COLOURS=Object.freeze(['red','blue','green','yellow','black','white','brown','grey']);
+ const archiveTriples=dailyManifest.holes.map(h=>[h.settings.start,h.settings.waypoint.word,h.settings.target].map(spellingIdentity).join('|'));
+ const root=new URL('../',import.meta.url);
+@@ -58,7 +58,7 @@
+ /** One tee submission per spelling identity; one literal-dogleg follow-up per
+  * distinct actual arrival, plus the fixed other-colour follow-ups for basic
+  * colour arrivals. No other continuation or route search is permitted. The
+- * colourChecks:false and directionChecks:false options preserve historical fixture scope only. */
++ * colourChecks:false and directionChecks:false options preserve historical fixture and legacy-watch scope only. */
+ export function boundedOpeningChecks(e,s,ideas,{colourChecks=true,directionChecks=true}={}){
+  if(!Array.isArray(ideas)||ideas.length!==6||new Set(ideas.map(spellingIdentity)).size!==6)throw Error('Supply the six distinct, independently nominated tee ideas.');
+  const probes=new Map(),followups=new Map(),watchWords=directionChecks?WATCH_WORDS:LEGACY_WATCH_WORDS;
+diff --git a/tests/test_authoring_directions.mjs b/tests/test_authoring_directions.mjs
+--- a/tests/test_authoring_directions.mjs
++++ b/tests/test_authoring_directions.mjs
+@@ -6,7 +6,7 @@
+ const s={...authoringSettings(researchSettings('tee','bend','flag')),dogleg_finish_rule:{version:'hybrid-arrival-v2',threshold:.4,after:0}},ideas=words.slice(6),e=model();assert.equal(s.contact_adjustment.version,CONTACT_ADJUSTMENT_VERSION);assert.equal(s.pair_arrival.version,ARRIVAL_VERSION);
+ // Independent engine oracle, without invoking the authoring checker.
+ for(const word of ['right','left','time']){const g=new Game(e,s.start,s.target,s.threshold,s);assert.equal(g.submit(word).waypoint_reached,true);assert.equal(g.won,false);g.submit('bend');assert.equal(g.won,false);}
+-const pass=boundedOpeningChecks(e,s,ideas,{colourChecks:false});assert.equal(pass.allowed,true);assert.deepEqual(pass.watchShots.filter(x=>['right','left','time'].includes(x.word)).map(x=>x.word),['time','right','left']);assert.deepEqual(pass.followups.map(x=>x.word),['time','right','left']);assert.equal(WATCH_WORDS.length,17);
++const pass=boundedOpeningChecks(e,s,ideas,{colourChecks:false});assert.equal(pass.allowed,true);assert.deepEqual(pass.watchShots.filter(x=>['right','left','time'].includes(x.word)).map(x=>x.word),['time','right','left']);assert.deepEqual(pass.followups.map(x=>x.word),['time','right','left']);assert.equal(WATCH_WORDS.length,18);
+ const historical=boundedOpeningChecks(e,s,ideas,{colourChecks:false,directionChecks:false});assert.ok(!historical.watchShots.some(x=>['right','left','time'].includes(x.word)));assert.equal(historical.followups.length,0);
+ // A literal dogleg finish after either arrival must be caught, including auto.
+ for(const word of ['right','left','time']){const g=new Game(model({finish:true}),s.start,s.target,s.threshold,s);g.submit(word);assert.equal(g.won,false);g.submit('bend');assert.equal(g.won,true);assert.equal(g.state().attempts,3);assert.equal(g.automatic_shots.length,1);}
+diff --git a/tests/test_authoring_water.mjs b/tests/test_authoring_water.mjs
+new file mode 100644
+--- /dev/null
++++ b/tests/test_authoring_water.mjs
+@@ -0,0 +1,27 @@
++import assert from 'node:assert/strict';
++import {Game} from '../static/engine.mjs';
++import {authoringSettings,boundedOpeningChecks,authoringBinding,receiptIsCurrent,AUTHORING_VERSION,WATCH_WORDS} from '../scripts/authoring-checks.mjs';
++import {researchSettings,loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
++import {newContactRule,ACTIVE_OUTGOING_CONTACT_VERSION} from '../static/contact-adjustments.mjs';
++import {newDoglegEntry} from '../static/dogleg-entry.mjs';
++import {dailyManifest} from '../static/public-manifest.mjs';
++const words=['tee','bend','flag','water','alpha','beta','gamma','delta','epsilon','zeta'],ideas=words.slice(4),key=(a,b)=>[a,b].sort().join('|');
++function model(finish=false){return {words,index:new Map(words.map((w,i)=>[w,i])),hub:()=>0,cosine(a,b){if(a===b)return 1;const m={};for(const w of ideas){m[key('tee',w)]=.5;m[key('bend',w)]=.16;}m[key('tee','water')]=.5;m[key('bend','water')]=.35;m[key('flag','water')]=.05;m[key('bend','flag')]=finish?.4:.01;return m[key(a,b)]??.01;}};}
++const s={...authoringSettings(researchSettings('tee','bend','flag')),dogleg_finish_rule:{version:'hybrid-arrival-v2',threshold:.4,after:0}};
++assert.equal(AUTHORING_VERSION,'full-game-authoring-v7-water-watch');assert.equal(WATCH_WORDS.filter(w=>w==='water').length,1);
++for(const finish of [false,true]){
++ const e=model(finish),g=new Game(e,s.start,s.target,s.threshold,s);assert(g.submit('water').waypoint_reached);assert(!g.won);g.submit('bend');assert.equal(g.won,finish);
++ const r=boundedOpeningChecks(e,s,ideas,{colourChecks:false});assert.equal(r.watchShots.find(r=>r.word==='water').event.waypoint_reached,true);assert.equal(r.allowed,!finish);assert.equal(r.followups.find(r=>r.word==='water').won,finish);
++}
++const old=boundedOpeningChecks(model(true),s,ideas,{colourChecks:false,directionChecks:false});assert(!old.watchShots.some(r=>r.word==='water'));assert(old.allowed);
++const original=Game.prototype.submit,calls=[];Game.prototype.submit=function(w){calls.push([this.current,w]);return original.call(this,w);};let duplicate;
++try{duplicate=boundedOpeningChecks(model(),s,['water',...ideas.slice(0,5)],{colourChecks:false});}finally{Game.prototype.submit=original;}
++assert.equal(calls.filter(([from,w])=>from==='tee'&&w==='water').length,1);assert.deepEqual(duplicate.shots[0],duplicate.watchShots.find(r=>r.word==='water'));
++// The owner's PORT–TAP–RING case: WATER is exposed by the fixed watch,
++// while its onward interest still requires editorial judgment.
++const {e}=loadResearchModel(),hole=dailyManifest.holes.find(h=>h.id==='daily-2032-10-12');assert(hole);
++const live={...authoringSettings(hole.settings),dogleg_finish_rule:hole.settings.dogleg_finish_rule,contact_adjustment:newContactRule(0,null,ACTIVE_OUTGOING_CONTACT_VERSION),dogleg_entry:newDoglegEntry(0)};
++const oracle=new Game(e,live.start,live.target,live.threshold,live);assert(oracle.submit('water').waypoint_reached);
++const actual=boundedOpeningChecks(e,live,['wine','ship','harbour','computer','call','connection']);assert(actual.watchShots.find(r=>r.word==='water').event.waypoint_reached);
++const binding=authoringBinding(s,ideas);assert(!receiptIsCurrent({version:'full-game-authoring-v6-time-watch'},binding));
++console.log('WATER watch passed: independent native arrival/finish rejection and passing control, deduplicated tee shot, preserved legacy scope, current PORT–TAP–RING coverage and prior-receipt invalidation.');

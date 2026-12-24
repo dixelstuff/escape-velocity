@@ -10,9 +10,9 @@ import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
 import {newDoglegEntry} from '../static/dogleg-entry.mjs';
 import {requirePlayableWord} from '../static/playable-vocabulary.mjs';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
-export const AUTHORING_VERSION='full-game-authoring-v6-time-watch';
+export const AUTHORING_VERSION='full-game-authoring-v7-water-watch';
 export const LEGACY_WATCH_WORDS=Object.freeze(['light','money','love','long','short','high','low','big','large','small','good','bad','happy','sad']);
-export const WATCH_WORDS=Object.freeze([...LEGACY_WATCH_WORDS.slice(0,3),'time','right','left',...LEGACY_WATCH_WORDS.slice(3)]);
+export const WATCH_WORDS=Object.freeze([...LEGACY_WATCH_WORDS.slice(0,3),'water','time','right','left',...LEGACY_WATCH_WORDS.slice(3)]);
 export const BASIC_COLOURS=Object.freeze(['red','blue','green','yellow','black','white','brown','grey']);
 const archiveTriples=dailyManifest.holes.map(h=>[h.settings.start,h.settings.waypoint.word,h.settings.target].map(spellingIdentity).join('|'));
 const root=new URL('../',import.meta.url);
@@ -58,7 +58,7 @@ export function doglegSynonymChecks(e,s,words,{reuse=[]}={}){
 /** One tee submission per spelling identity; one literal-dogleg follow-up per
  * distinct actual arrival, plus the fixed other-colour follow-ups for basic
  * colour arrivals. No other continuation or route search is permitted. The
- * colourChecks:false and directionChecks:false options preserve historical fixture scope only. */
+ * colourChecks:false and directionChecks:false options preserve historical fixture and legacy-watch scope only. */
 export function boundedOpeningChecks(e,s,ideas,{colourChecks=true,directionChecks=true}={}){
  if(!Array.isArray(ideas)||ideas.length!==6||new Set(ideas.map(spellingIdentity)).size!==6)throw Error('Supply the six distinct, independently nominated tee ideas.');
  const probes=new Map(),followups=new Map(),watchWords=directionChecks?WATCH_WORDS:LEGACY_WATCH_WORDS;

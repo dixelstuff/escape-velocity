@@ -1,6 +1,6 @@
 {
   "version": "shared-authoring-pool-v2",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "editorialBrief": "LEVEL_DESIGN.md",
   "source": {
     "path": "reports/visible-reading-thirty-2026-12-16/fixed-word-associations.json",
@@ -76,13 +76,11 @@
     "blast",
     "block",
     "blow",
-    "blur",
     "board",
     "boast",
     "boat",
     "body",
     "bolt",
-    "bond",
     "bone",
     "book",
     "boot",
@@ -158,7 +156,6 @@
     "chill",
     "chimney",
     "chip",
-    "chisel",
     "chop",
     "chord",
     "circle",
@@ -203,7 +200,6 @@
     "copper",
     "copy",
     "core",
-    "cork",
     "corner",
     "cost",
     "cottage",
@@ -266,7 +262,6 @@
     "desire",
     "detach",
     "dial",
-    "digest",
     "dip",
     "direction",
     "dirt",
@@ -290,7 +285,6 @@
     "dress",
     "drift",
     "drill",
-    "drip",
     "drive",
     "drop",
     "drown",
@@ -301,7 +295,6 @@
     "earth",
     "echo",
     "edge",
-    "elbow",
     "element",
     "embrace",
     "empty",
@@ -367,7 +360,6 @@
     "foam",
     "focus",
     "foil",
-    "fold",
     "food",
     "foot",
     "forge",
@@ -396,7 +388,6 @@
     "gift",
     "glass",
     "glaze",
-    "glide",
     "glint",
     "globe",
     "gloom",
@@ -506,7 +497,6 @@
     "lie",
     "life",
     "lift",
-    "light",
     "line",
     "link",
     "list",
@@ -517,7 +507,6 @@
     "loan",
     "lock",
     "log",
-    "long",
     "look",
     "loom",
     "loop",
@@ -618,7 +607,6 @@
     "pearl",
     "peel",
     "pen",
-    "pencil",
     "perch",
     "persuade",
     "pet",
@@ -747,7 +735,6 @@
     "root",
     "rope",
     "rough",
-    "row",
     "rub",
     "rude",
     "rug",
@@ -815,7 +802,6 @@
     "silver",
     "sink",
     "site",
-    "size",
     "sketch",
     "skin",
     "sky",
@@ -830,16 +816,13 @@
     "smoke",
     "smooth",
     "snack",
-    "snag",
     "snap",
-    "sneak",
     "snow",
     "soak",
     "soar",
     "sock",
     "soda",
     "soft",
-    "sole",
     "song",
     "soothe",
     "sort",
@@ -1128,6 +1111,7 @@
     "dune",
     "dwell",
     "eager",
+    "elbow",
     "ember",
     "errand",
     "faucet",
@@ -1171,9 +1155,11 @@
     "ladle",
     "lagoon",
     "ledge",
+    "light",
     "linen",
     "linger",
     "lively",
+    "long",
     "loyal",
     "lurk",
     "marsh",
@@ -1233,6 +1219,7 @@
     "simmer",
     "sincere",
     "sip",
+    "size",
     "skim",
     "sleet",
     "sliver",
@@ -1289,7 +1276,20 @@
     "wobble",
     "wring",
     "yarn",
-    "yawn"
+    "yawn",
+    "blur",
+    "bond",
+    "chisel",
+    "cork",
+    "digest",
+    "drip",
+    "fold",
+    "glide",
+    "pencil",
+    "row",
+    "snag",
+    "sneak",
+    "sole"
   ],
   "words": {
     "acre": {
@@ -2454,9 +2454,13 @@
         "smudge",
         "haze"
       ],
-      "status": "active",
+      "status": "reserve",
       "origin": "top450-pool-refresh-2026-12-18",
-      "review": "Image, movement, eyesight and memory."
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Motion is the sole useful original cue; haze, vague and smudge all fall outside.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "blush": {
       "ideas": [
@@ -2577,8 +2581,13 @@
         "link",
         "tie"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Familiar ties, glue, marriage, chemical and agent readings all fall outside; money alone is a generic funnel.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "bone": {
       "ideas": [
@@ -4005,8 +4014,13 @@
         "gouge",
         "tool"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Carving and sculpture approaches fail alongside stone; hammer alone supplies the practical entry.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "chop": {
       "ideas": [
@@ -4860,8 +4874,13 @@
         "stopper",
         "plug"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Bottle, stopper and wine all miss the main ordinary reading; wood is only near.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "corner": {
       "ideas": [
@@ -6117,9 +6136,13 @@
         "absorb",
         "summary"
       ],
-      "status": "active",
+      "status": "reserve",
       "origin": "top450-pool-refresh-2026-12-18",
-      "review": "Eating and making sense of information."
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Food, stomach and summary all fail; absorb is merely near.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "dimple": {
       "ideas": [
@@ -6617,8 +6640,13 @@
         "trickle",
         "leak"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Water is merely near and leak, tap and drop all fall outside.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "drive": {
       "ideas": [
@@ -6895,8 +6923,13 @@
         "joint",
         "bend"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "owner-excluded",
+        "basis": "Owner approved retiring ELBOW after repeated freshness complaints, including played867. Do not nominate in any endpoint position or reintroduce without explicit owner direction.",
+        "source": "reports/authoring-steering-2026-12-24/DECISION.json"
+      }
     },
     "element": {
       "ideas": [
@@ -8178,8 +8211,13 @@
         "bend",
         "crease"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Bend, crease and origami fail; together and shape do not establish a satisfying broad opening.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "food": {
       "ideas": [
@@ -8790,8 +8828,13 @@
         "slide",
         "soar"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Soar and slide fail, leaving only smooth near the zone.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "glint": {
       "ideas": [
@@ -11098,8 +11141,13 @@
         "bright",
         "illumination"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Owner approved resting LIGHT across endpoint positions after generic onward chains, including the flag at849. Revisit only through a fresh word-level review.",
+        "source": "reports/authoring-steering-2026-12-24/DECISION.json"
+      }
     },
     "line": {
       "ideas": [
@@ -11334,8 +11382,13 @@
         "lengthy",
         "yearn"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Owner approved resting LONG across endpoint positions. Hole854 remains5/keep; its explicit negative word warning takes precedence over treating that rating as endorsement of LONG.",
+        "source": "reports/authoring-steering-2026-12-24/DECISION.json"
+      }
     },
     "look": {
       "ideas": [
@@ -13360,8 +13413,13 @@
       "synonyms": [
         "pen"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Lead, draw and erase fail, leaving paper as a narrow practical channel.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "perch": {
       "ideas": [
@@ -15890,8 +15948,13 @@
         "line",
         "argument"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Boat, argument and queue all fail, leaving seat as the only useful original cue.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "rub": {
       "ideas": [
@@ -17404,8 +17467,13 @@
         "extent",
         "dimension"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Owner approved resting SIZE across endpoint positions after855 funnelled play into a generic quantity/quality ladder. Revisit through a fresh word-level review.",
+        "source": "reports/authoring-steering-2026-12-24/DECISION.json"
+      }
     },
     "sketch": {
       "ideas": [
@@ -17721,8 +17789,13 @@
         "catch",
         "hitch"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Problem and tear fail; catch is only near.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "snap": {
       "ideas": [
@@ -17753,8 +17826,13 @@
         "creep",
         "slip"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Creep, quiet and stealth fail; hide with thief nearby remains a narrow practical channel.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "sniff": {
       "ideas": [
@@ -17969,8 +18047,13 @@
         "single",
         "only"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "nomination-rest",
+        "basis": "Shoe and fish both fail, leaving only the generic only reading.",
+        "source": "reports/dec24-top500-thirty/weak-words-fresh-evidence.json"
+      }
     },
     "song": {
       "ideas": [
@@ -22828,5 +22911,12 @@
       }
     }
   },
-  "reviewQueue": []
+  "reviewQueue": [
+    {
+      "word": "vault",
+      "status": "reviewed-context-caution",
+      "basis": "Fresh word-only review: JUMP/POLE and CEILING work; SAFE/LOCK and ARCH fail. Retain for its athletic and ceiling uses, but do not assume secure-storage approaches work.",
+      "source": "reports/dec24-top500-thirty/vault-fresh-evidence.json"
+    }
+  ]
 }

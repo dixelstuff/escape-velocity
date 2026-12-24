@@ -1,0 +1,9 @@
+# Agreed authoring steering —24December2026
+
+Owner approved the preceding proposals with an explicit request for efficient, small changes. The brief was edited in place, adding50 net words and no sections. It now prioritises the most automatic continuation, distinguishes generic hubness from usable breadth, retains meaningful flag-guided choices without making them a template, and rejects dull chains despite necessary setups or earned finishing entries. WATER joins the fixed watch; the earlier bounded return-to-tee screen is made explicit within the existing follow-up paragraph.
+
+The pool is1048 active words: ELBOW is owner-excluded; LIGHT/LONG/SIZE rest across all slots. WATER remains active, VAULT is queued for review before nomination, PRIME/YIELD/TEND retain0.25 multipliers and PLUCK remains excluded. Sampling and feedback formulas are unchanged. Existing holes, playable vocabulary, saves and live mechanics are unaffected.
+
+The shared research checkout has an older v3 checker. Its runtime/checker was not overwritten. `water-watch.patch` upgrades the actual published v6 authoring checker to v7 in the next isolated authoring checkout. It preserves legacy fixture scope, adds WATER once, invalidates old receipts and extends the existing watch-count test. Apply from the root of a current v6 checkout with `git apply <path-to-water-watch.patch>`. The independent WATER regression covers native arrival/finish behaviour, a passing control, shot reuse and the actual PORT–TAP–RING case. Tested in `/private/tmp/wg-dec24-authoring-steering` against the published runtime. AGENTS.md carries the source/patch pointer.
+
+Snapshots and `brief-changes.diff` preserve the exact previous brief/pool. `DECISION.json` records the owner instruction and decisions. `verification.json` records validation. No new batch, deployment or scoring change was performed.
