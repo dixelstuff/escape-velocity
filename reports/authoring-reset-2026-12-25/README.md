@@ -1,0 +1,13 @@
+# 25 December authoring reset
+
+Updated the shared working `LEVEL_DESIGN.md` and `authoring/word-pool.json` after the completed 17-keep/13-rejection batch and the owner’s direction to return to distant, flexible words and light probes. These are inputs for the next batch, not a new application release.
+
+The brief falls from 3,620 to 2,570 words. Selection starts with semantic space and usable everyday flexibility. Reuse reviewed word notes; review additions or flagged words rather than rescreening the whole bank each batch. Three natural contextual branches remain a cap, not a target. Short judgments replace elaborate route explanations. No new numerical distance limit, route search, stroke target or intended solution is introduced.
+
+The fixed mechanical-gate portion from “Fixed opening evidence” onward is byte-identical. The introductory requirement to use published rules is also unchanged. Independent dogleg notes, the strongest ordinary dogleg guess, natural onward play and every planned second-shot tee comparison remain required. Historical brief/pool snapshots and release receipts remain preserved.
+
+The bank still contains 1,035 active words. TRICKLE receives a 0.5 nomination preference after its WATER-funnel warning, retaining the earlier successful flag use. PAPER receives 0.75 after repeated boring played-bridge feedback; reducing endpoint nominations alone does not prevent it appearing as a played word. Both stay active. BEAM and SIGHT retain context cautions rather than blanket exclusions. The existing owner exclusions, LIGHT/LONG/SIZE rests and PRIME/YIELD/TEND quarter weights are preserved. No gameplay words are removed.
+
+The existing feedback formula was refreshed against all 2,226 permanent definitions and the current enjoyment catalogue. The latest 17 fours and 13 ones change 39 active word weights; withdrawn outcomes remain included and successful uses temper negative feedback. The two manual preferences are recorded separately from those automatically computed effects. Actual usage and feedback must be recomputed again before the next batch.
+
+`verify-pool.mjs` loads the current published helper with explicit shared-file paths and the complete archive. It confirms bank validity, source hashes, stable membership/fixed ideas/formula, preserved exclusions, exact preference factors and unchanged mechanical-gate text. `prepared-pool.json` and `weight-changes.json` capture this review’s weights; they are evidence, not a substitute for a fresh batch preparation. AGENTS.md only gains an input-source pointer. No app, selector, saved progress, scorer, unpublished semantic-placement prototype or release source was changed.

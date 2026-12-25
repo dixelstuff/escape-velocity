@@ -1,0 +1,98 @@
+# Current hole enjoyment ratings
+
+`current-catalogue.json` is the current editorial enjoyment view, combining the
+export-backed cleanup inventory and explicit decisions in `user-overrides.json`.
+Use these records for future hole assessment and curation; preserve the original
+exports and frozen release reports. These are hole enjoyment ratings, not pair
+grades, Cleverness, synthetic play records or permanent grading locks.
+
+On 11 December Andrew assigned enjoyment4 to fifteen of the sixteen retained
+missing-rating cases. The corrected exception is **#547 MIXTURE–REPLY–HOB**,
+`daily-2029-10-20`: keep it available and unrated for play. #457 was a corrected
+typo and has not been changed. No opening/transition/completion judgment is
+inferred. The two earlier explicit four-rating corrections remain preserved.
+
+Active membership/order stays exactly583: **552 rated4/5, one missing rating,
+and the latest30 unreviewed (#554–583)**. The deployed cleanup report’s537/16/30
+is its frozen release-time breakdown, not the current editorial rating count.
+No application release, mechanics/scoring change, storage mutation or deletion
+is required by these editorial assignments. Device-local feedback fields have
+not been remotely edited.
+
+On11 December, three explicitly approved unattempted latest-batch holes were replaced in their existing slots (#574,#575,#583). Active selection stays583; original enjoyment/source records remain preserved. The current latest-thirty definitions follow `reports/december-eleven-thirty/current-batch.json`. No ratings were assigned or changed by this selection overlay. See `../synonym-opening-refresh-2026-12-11/README.md`.
+
+Completed December-eleven assessment:29 explicit ratings from the two11 December exports are now collected, covering the current thirty after three replacements. Latest batch:23 fours, five1/2s, one3 and one unrated (#557). Active selection/order remains583 pending a curation request; this view now contains575 active4/5s, six active below4 awaiting curation and two unrated active holes (the earlier exception plus #557). No pair grades, app selection or player storage changed. See `../december-eleven-thirty/play-review-complete-2026-12-11/README.md`.
+
+Published fresh/top300 curation: six enjoyment1–3 entries removed from active selection,23 fours mixed through top300 and30 appended as#578–607. Current607 active =575 rated4/5 +two older unrated +30 new unreviewed. The current batch pointer is `../fresh-top300-thirty-2026-12-11/current-batch.json`. All old numerical ratings/source evidence and permanent definitions/progress remain preserved.
+
+12 December forward-opening replacement: previous latest30 removed from active selection without changing their ratings or permanent definitions; TRUST–FLOOR–MEMORY explicitly4, promoted to150. New30 appended578–607. Current607 active =576 rated4/5 +one older unrated +30 new unreviewed. Current pointer: `../forward-opening-thirty-2026-12-12/current-batch.json`. All other ratings, source evidence and progress preserved.
+
+13 December completed forward-opening batch assessment: all30 explicit ratings collected,23 fours and seven1–3s. Active selection/order remains607 pending curation;599 active4/5, seven below4 awaiting a separate curation request and one older unrated exception. Raw export is consolidated in `data/play-exports/`; see `../forward-opening-thirty-2026-12-12/play-review-2026-12-13/README.md`. Manual overrides and all unrelated grades/definitions/progress remain preserved.
+
+13 December familiar-forward publication:23 reviewed fours mixed at10..296 using observed eagle/birdie results and ease feedback; seven1–3 withdrawn from active selection. All old ratings/sources and permanent definitions/progress preserved. New30 append#601–630. Current630 active =599 rated4/5 +one older unrated +30 new unreviewed. Current batch: `../familiar-forward-thirty-2026-12-13/current-batch.json`.
+
+14 December familiar-forward completed assessment: current#601–630 yields23 fours, one five, four twos and two ones. #627 was missing in the raw export and explicitly assigned2 in chat, retained in user-overrides.json. The older MIXTURE–REPLY–HOB missing-rating exception is now export-rated4. Selection/order remains630;624 active4/5 and six below4 await a curation request, with no unrated active holes. Raw export is consolidated unchanged; see `../familiar-forward-thirty-2026-12-13/play-review-2026-12-14/README.md`. No app/design/mechanics/scoring/pair-grade change.
+
+14 December current-design publication:24 reviewed keeps mixed at8..284 using observed eagle/birdie results and ease feedback; six1–2 withdrawn from active selection. All old ratings/sources and permanent definitions/progress preserved. New30 append#625–654. Current654 active =624 rated4/5 +30 new unreviewed. Current batch: `../superlative-thirty-2026-12-14/current-batch.json`.
+
+16 December current-design batch assessment: all30 #625–654 completed/rated:23 fours, five ones and two twos. Four eagles (two1+2,two earned2+1),23 birdies,three pars. All selected stroke-minimum routes have current v11 reports; older v8/v9 scores and saved rule boundaries remain separate. Raw export is consolidated unchanged in data/play-exports/. Selection/order stays654:647 active4/5 and seven below4 pending a later curation request. See `../superlative-thirty-2026-12-14/play-review-2026-12-16/README.md`. Design, live app, pair grades and player storage unchanged.
+
+16 December visible-reading publication:23 reviewed fours mixed at8..294 using observed eagle/birdie results and difficulty feedback; seven1–2 withdrawn from active selection. All old ratings/sources and permanent definitions/progress preserved. New30 append#648–677. Current677 active =647 rated4/5 +30 new unreviewed. Current batch: `../visible-reading-thirty-2026-12-16/current-batch.json`.
+
+17 December: all prior #648–677 withdrawn only from selection; 647 rated retained in exact order; 30 unrated replacements appended #648–677 with new IDs. Current batch: `../flow-replacement-thirty-2026-12-17/current-batch.json`. All older ratings and sources preserved.
+
+17 December: all prior #648–677 withdrawn only from selection; 647 rated retained in exact order; 30 unrated replacements appended #648–677 with new IDs. Current batch: `../breadth-replacement-thirty-2026-12-17/current-batch.json`. All older ratings and sources preserved.
+
+17 December breadth replacement assessment. The export shows 29 completions and 28 explicit ratings for #648–677. Twenty-four are rated 4 and four are below 4. #670 and #673 are unrated. The active catalogue contains 677 holes, with 671 rated 4 or 5 and four below 4 awaiting curation. [Play review](../breadth-replacement-thirty-2026-12-17/play-review-2026-12-17/README.md)
+
+18 December curation decisions. Andrew marked unrated #673 to keep and unrated #670 for removal. The batch now has 25 keep and five removal decisions. [Curation decisions](../breadth-replacement-thirty-2026-12-17/play-review-2026-12-17/curation-decisions.json)
+
+18 December publication. Twenty-five reviewed holes were mixed into the top 400, five left the selector, and thirty new holes occupy #673–702. The collection contains 671 rated keeps, the explicitly retained unrated SHAKE–TRUST–WATCH, and 30 unrated playtests. [Current batch](../top400-thirty-2026-12-18/current-batch.json)
+
+18 December partial review of #673–702. Seventeen new holes have recorded completions and sixteen have ratings. Thirteen earned 4, two earned 2, and one earned 1. #674 is completed and unrated. The original export is in the consolidated play exports. [Play review](../top400-thirty-2026-12-18/play-review-2026-12-18/README.md)
+
+Andrew subsequently rated #674 COUNT → SCHOOL → DATE a 4. All 17 completed new holes now have ratings, including 14 fours. [Manual feedback](../top400-thirty-2026-12-18/play-review-2026-12-18/manual-feedback.json)
+
+18 December completed review of #673–702. All 30 holes are rated across the two exports and the explicit #674 override. The batch has 25 fours, three twos and two ones. [Complete play review](../top400-thirty-2026-12-18/play-review-2026-12-18/complete/README.md)
+
+18 December publication. Twenty-five reviewed holes were mixed into the top 450, five left the selector, and thirty new holes occupy #698–727. The collection contains 696 rated keeps, the explicitly retained unrated SHAKE–TRUST–WATCH, and 30 unrated playtests. [Current batch](../top450-thirty-2026-12-18/current-batch.json)
+
+19 December partial review of #698–727. The first 18 holes are completed and rated. Sixteen earned 4, #700 earned 1 and #711 earned 2. The 12 later holes remain unreviewed. [Play review](../top450-thirty-2026-12-18/play-review-2026-12-19/README.md)
+
+19 December completed review of #698–727. All 30 holes are rated across the two consolidated exports. Twenty-six earned 4, one earned 3, one earned 2 and two earned 1. The 727 active holes include 722 rated 4 or 5, four pending curation and the previously retained unrated SHAKE–TRUST–WATCH. [Complete review](../top450-thirty-2026-12-18/play-review-2026-12-19/complete/README.md)
+
+19 December publication. Twenty-six reviewed keeps are mixed into the first 500, four holes have left active selection, and thirty new playtests occupy #724–753. The active collection has 722 rated keeps, the explicitly retained unrated SHAKE–TRUST–WATCH, and 30 new playtests. [Current batch](../top500-thirty-2026-12-19/current-batch.json)
+
+Five holes were withdrawn on 19 December. The previous #726, #727, #728, #731 and #734 retain their recorded ratings. The active catalogue now has 748 holes, and the retained playtest batch spans #724–748. [Curation](../top500-partial-withdrawal-2026-12-19/curation.json)
+
+20 December: the remaining 19 top 500 playtests (#730–748) are now rated: 17 fours and two twos. The active catalogue is unchanged at 763: 745 rated 4/5, two withdrawal candidates (#730 and #742), one older unrated hole and 15 new unreviewed holes (#749–763). The raw export is indexed unchanged. [Completed review](../top500-thirty-2026-12-19/play-review-complete-2026-12-20/README.md)
+
+20 December: all 15 dogleg-first holes (#749–763) are rated. Eleven earned 4 and four are withdrawal candidates (#750, #755, #758 and #761). The active catalogue has 756 rated 4/5, six awaiting withdrawal across the two reviewed batches and one older unrated hole. [Dogleg-first play review](../dogleg-fifteen-2026-12-19/play-review-2026-12-20/README.md)
+
+20 December mixed publication. All 34 keeps from the two most recent reviewed batches are mixed into the top 500, and the six rejected versions have left active selection. The new playtest mixes 20 fresh holes with nine tested word switches at #758–786. The active catalogue has 756 rated 4/5, one older unrated hole and 29 unreviewed playtests. [Mixed playtest](../mixed-playtest-2026-12-20/README.md)
+
+20 December mixed playtest review. The first 13 holes (#758–770) earned eleven fours and two ones. #761 and #763 await withdrawal, and 16 holes remain to play. The active catalogue has 767 rated 4/5, two awaiting curation, one older unrated hole and 16 unreviewed playtests. [Partial review](../mixed-playtest-2026-12-20/play-review-2026-12-20/README.md)
+
+20 December mixed playtest completion. All 29 holes have been completed. Twenty-six earned 4/5, #761 and #763 earned 1/5, and #774 PEACE → TIDE → FUMBLE is awaiting an enjoyment rating. The active catalogue has 782 rated 4/5, two awaiting curation, one pending playtest rating and one older unrated hole. First-five suggestions from play are #775 and #778. #780 is a first-ten suggestion. [Complete review](../mixed-playtest-2026-12-20/play-review-complete-2026-12-20/README.md)
+
+20 December course shuffle. The opening five and retained order are settled. The two 1/5 mixed playtests leave selection, all 26 rated keeps remain, and PEACE → TIDE → FUMBLE remains available with its rating pending. Thirty fresh playtests are appended at #785–814. The active catalogue contains 782 rated keeps, two older unrated holes and 30 new unreviewed playtests. [Course shuffle and new playtests](../settled-course-thirty-2026-12-20/README.md)
+
+21 December play assessment. The newest 15 (#815–829) produced nine fours and six ones. The preceding 30 (#785–814) are all complete, with 18 fours, 11 ratings below four and #785 still unrated. The active catalogue retains 829 holes, including 809 rated keeps, 17 awaiting curation and three with missing ratings. [Play review](../first-thought-fifteen-2026-12-20/play-review-2026-12-21/README.md)
+
+21 December curation. Twenty-eight reviewed keepers were mixed into the top 500, including the explicit easy keep of previous #785 without a numerical rating. Seventeen low-rated holes left public/admin selection. The live collection has 812 holes, with 809 rated keeps and three unrated keeps. All 2,116 permanent definitions, historic ratings and progress are retained. [Curation and handoff](../dec21-top500-curation/README.md)
+
+22 December partial play review. The first 14 holes of #813–842 are rated. Ten earned 4 and four earned 1. #816 was marked tight, and #824–826 were marked too easy or obvious. Those four await curation. Sixteen playtests await submitted play. The archived export, routes, and authoring comparison are in the [partial review](../dec22-thirty/play-review-2026-12-22/README.md).
+
+22 December top 200 curation. Ten reviewed keepers are spread through the top 200, with former #813 at #5. Former #816 and #824–826 leave the selector and retain their catalogue entries and ratings. The sixteen previous playtests awaiting submissions occupy #823–838, followed by twenty new playtests at #839–858. [Curation map](../dec22-twenty/curation.json)
+
+23 December review. All sixteen remaining older playtests and six of the newest twenty are rated. The new feedback supplies seventeen fours, four ones and one two. The five active withdrawal candidates are #823, #825, #835, #837 and #839. The older thirty now have 22 fours and eight lower ratings across the two exports. Fourteen new holes await play. The tee-return shortcut on #837, contact questions on #836 and #840, the 100 score on #842 and the ELBOW freshness comment are recorded in the [assessment](../dec23-play-review/README.md).
+
+24 December assessment. All30 current playtests (#846–875) are completed:20 fours, one five, eight ones and #848 awaiting a rating. The active selection remains875;21 are keep candidates and eight await a curation decision. The export is archived unchanged and all200 saved journeys reproduce. The flagged #872 score100 reproduces and has a separate scoring handoff. No app, pool or design change was made. [Complete assessment](../dec24-play-assessment/README.md)
+
+Owner clarification: #848 is4/keep. The24 December batch is fully rated:21 fours, one five and eight ones—22 keeps and eight withdrawal candidates. Original export feedback remains unchanged; the decision is in the override registry.
+
+24 December publication. Twenty-two reviewed keeps are mixed into the top 500 with actual owner routes as examples; eight ones leave public and admin selection. Thirty new review-only playtests occupy #868–897. The catalogue has 897 active holes: 864 rated 4/5, three preserved unrated keeps and 30 new unreviewed holes. All 2,226 permanent definitions, manual overrides and saved identities are preserved. [Curation and publication](../dec24-top500-thirty/README.md)
+
+25 December partial assessment of #868–897. Seventeen are completed and rated: seven fours and ten ones. #885 is unfinished and unrated; twelve remain unplayed. Selection remains897; no curation is applied. The catalogue holds871 active rated keeps,ten withdrawal candidates and16 unrated holes (three prior retained exceptions plus13 current unreviewed holes). [Partial assessment](../dec25-play-assessment/README.md)
+
+25 December completed review of #868–897. All 30 are rated: 17 fours and 13 ones. The remaining 13 supplied ten fours and three ones. No curation has been applied; the active 897 comprise 881 rated keeps, 13 withdrawal candidates and three older unrated exceptions. CELL–TRAFFIC on #897 is not a recognised/graded live pair; its actual hit passes ordinary vector contact. [Complete review](../dec25-play-assessment/complete/README.md)

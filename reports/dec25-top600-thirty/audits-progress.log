@@ -1,0 +1,15 @@
+archive 0
+entry 0
+legacy 0
+finishes 1
+storage 0
+live-breadth 0
+assets 0
+outgoing 0
+live-outgoing 0
+previous-outgoing 0
+Traceback (most recent call last):
+  File "/private/tmp/wg-dec25-top600-audits.py", line 25, in <module>
+    assert not any(list(pool.map(run,cases.items())))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

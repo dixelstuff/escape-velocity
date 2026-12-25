@@ -1,0 +1,15 @@
+# December25 curation and30 playtests
+
+The owner authorised13 withdrawals,17 accepted holes mixed into the top600 with their actual played routes, and30 new review-only holes. New admin numbers are885–914; all884 approved public holes have examples. The first ten, historical definitions and saved progress identities remain exact. No unplayed words or routes are needed in chat.
+
+The clean publication checkout is `/private/tmp/wg-dec25-top600-thirty`, based on94e255e341ee2252cb661593da063c6a36305b77. The shared research checkout must not be bulk-published. `STATUS.json` and `release-source.json` record publication state.
+
+`curation.json`, `before.json` and `owner-example-verification.json` bind the17 exact promotions and13 withdrawals. Owner routes use actual journey IDs and permanent identities; earlier ratings, manual overrides and all867 existing public examples are preserved. Two played examples differ from the owner's proposed feedback words because the saved actual play is authoritative.
+
+`design-brief.md`, `agents-read.snapshot.md`, `word-pool.snapshot.json`, `feedback-catalogue.snapshot.json`, `pool.json` and `nominations.json` freeze the fresh brief/rules reads and weighted random nomination sources. Six dogleg-only and six tee-only notes reuse the independently reviewed bank; no pool-wide editorial rescreen was performed. The random seed is2026122501 and the keeper mixing seed2026122502.
+
+`plans-*.txt` and `frozen-*.json` precede their individual contact results. Each whole triple receives at most three contextual branches and one previously frozen onward word per expected landing. Every planned second shot has a direct tee comparison, even if its setup arrives first. `nomination-decisions.json` distinguishes mechanical failures, linguistic non-nominations, fixed-probe rejections and selected approvals. No route searches, extra onward searches or new-hole Cleverness analysis occurred. `exact-rejections.json` preserves two whole-triple current-rule failures without endpoint/threshold repair.
+
+`judgments.txt`, `interest-decisions.json` and30 bound `publication-receipts/` contain separate editorial approvals and current mechanical certification. Small legal onward advances are not presented as completed routes or demanding finishes. Direct arrivals are not presented as necessary setups. The human-association check flags uneven coverage for a brief linguistic review, not a new pass quota. The watched WATER exception and easier fixed landings are explicit in the notes. No basic colour reaches a selected dogleg directly.
+
+Runtime, vocabulary, model, scoring, pair data, saved-rule versions and storage behaviour remain unchanged. `runtime-scope.json` distinguishes the six authorised collection/example files from import-query refreshes. Complete collection certificates cover all914×38128 words under current and preserved outgoing rules, alongside archive/entry gates and884 fixed example finishes. Browser checks use fresh isolated contexts, with no access to the owner's personal browser storage. Physical iPhone Safari remains untested.

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    "legacy",
+    "archive",
+    "entry",
+    "live-breadth",
+    "live-outgoing",
+    "previous-outgoing",
+    "finishes",
+    "storage",
+    "outgoing",
+    "assets"
+  ],
+  "finishes": "Final gate passed after correcting two copied adapter count literals; see audits/finishes.log.",
+  "regressions": 219,
+  "hybridBackstop": true
+}

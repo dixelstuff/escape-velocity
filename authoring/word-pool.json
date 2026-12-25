@@ -1,6 +1,6 @@
 {
   "version": "shared-authoring-pool-v2",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "editorialBrief": "LEVEL_DESIGN.md",
   "source": {
     "path": "reports/visible-reading-thirty-2026-12-16/fixed-word-associations.json",
@@ -18,7 +18,7 @@
       "catalogue": "reports/hole-enjoyment/current-catalogue.json",
       "archiveWindow": 90,
       "rejectionCoefficient": 0.5,
-      "countIdentity": "Distinct permanent hole IDs; latest effective enjoyment1\u20133 rejected,4\u20135 kept; withdrawn holes retained, unrated omitted. Each word counts once per hole.",
+      "countIdentity": "Distinct permanent hole IDs; latest effective enjoyment1–3 rejected,4–5 kept; withdrawn holes retained, unrated omitted. Each word counts once per hole.",
       "interpretation": "A gentle nomination reduction, not an attribution of every failed combination to every endpoint. Fresh unrated words start without a feedback penalty. Successful uses temper negative feedback. Ordinary candidate mechanical rejections do not count as disliked play."
     }
   },
@@ -2138,7 +2138,12 @@
         "timber"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "owner-context-caution",
+        "basis": "Owner rejected the shared BEAM/SIGHT light-and-visibility context at883. Keep the words available for other broad combinations; one rejected combination is not an endpoint ban. LIGHT remains on its existing nomination rest.",
+        "source": "reports/dec25-play-assessment/complete/assessment.json"
+      }
     },
     "bear": {
       "ideas": [
@@ -13051,7 +13056,13 @@
         "document"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "nominationMultiplier": 0.75,
+      "nominationReview": {
+        "basis": "Owner rejects routine PAPER journeys at871 and881. Keep this flexible familiar word active at a modest reduction; endpoint sampling alone cannot prevent it recurring as a played bridge.",
+        "source": "reports/dec25-play-assessment/complete/assessment.json",
+        "scope": "Nomination preference; keep normal gameplay vocabulary and recompute usage/enjoyment factors before each batch."
+      }
     },
     "parchment": {
       "ideas": [
@@ -17262,7 +17273,12 @@
         "view"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "owner-context-caution",
+        "basis": "Owner rejected the shared BEAM/SIGHT light-and-visibility context at883. Keep the words available for other broad combinations; one rejected combination is not an endpoint ban. LIGHT remains on its existing nomination rest.",
+        "source": "reports/dec25-play-assessment/complete/assessment.json"
+      }
     },
     "sign": {
       "ideas": [
@@ -17508,7 +17524,7 @@
       "origin": "visible-reading-bank-2026-12-16",
       "review": {
         "group": "playtest-breadth",
-        "basis": "Removed from active nomination at the player\u2019s request after BALANCE\u2013RASH\u2013SKIM felt too restricted on the second leg."
+        "basis": "Removed from active nomination at the player’s request after BALANCE–RASH–SKIM felt too restricted on the second leg."
       }
     },
     "skin": {
@@ -21034,7 +21050,13 @@
         "flow"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "nominationMultiplier": 0.5,
+      "nominationReview": {
+        "basis": "Owner reports a WATER funnel and boring onward PAPER at881. Reduce nominations while retaining the earlier liked use as a flag; this is a caution, not a word ban.",
+        "source": "reports/dec25-play-assessment/complete/assessment.json",
+        "scope": "Nomination preference; keep normal gameplay vocabulary and recompute usage/enjoyment factors before each batch."
+      }
     },
     "trip": {
       "ideas": [
@@ -22783,7 +22805,7 @@
       "origin": "top450-pool-refresh-2026-12-18",
       "review": {
         "group": "playtest-breadth",
-        "basis": "Give YARN a rest after LIVE\u2013YARN\u2013FRONT. The ordinary storytelling guess STORY fell outside, while several textile guesses shared one reading."
+        "basis": "Give YARN a rest after LIVE–YARN–FRONT. The ordinary storytelling guess STORY fell outside, while several textile guesses shared one reading."
       },
       "prior_review": "Craft and storytelling."
     },

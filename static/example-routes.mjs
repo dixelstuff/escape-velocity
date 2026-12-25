@@ -9282,5 +9282,186 @@ export const exampleRoutes={
    "coin",
    "money"
   ]
+ },
+ "daily-2032-10-24": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "nudge",
+   "bump",
+   "shoulders",
+   "head",
+   "return"
+  ]
+ },
+ "daily-2032-10-29": {
+  "strokes": 4,
+  "score": 83,
+  "route": [
+   "screen",
+   "camera",
+   "dive",
+   "shop",
+   "barber"
+  ]
+ },
+ "daily-2032-10-30": {
+  "strokes": 3,
+  "score": 95,
+  "route": [
+   "scale",
+   "fish",
+   "oil",
+   "spill"
+  ]
+ },
+ "daily-2032-11-02": {
+  "strokes": 4,
+  "score": 82,
+  "route": [
+   "front",
+   "back",
+   "holiday",
+   "wedding",
+   "tie"
+  ]
+ },
+ "daily-2032-11-03": {
+  "strokes": 4,
+  "score": 80,
+  "route": [
+   "speak",
+   "change",
+   "clothes",
+   "feel",
+   "sense"
+  ]
+ },
+ "daily-2032-11-04": {
+  "strokes": 4,
+  "score": 91,
+  "route": [
+   "flood",
+   "damage",
+   "cut",
+   "nose",
+   "pick"
+  ]
+ },
+ "daily-2032-11-05": {
+  "strokes": 3,
+  "score": 90,
+  "route": [
+   "current",
+   "ocean",
+   "horn",
+   "blow"
+  ]
+ },
+ "daily-2032-11-10": {
+  "strokes": 4,
+  "score": 89,
+  "route": [
+   "circuit",
+   "loop",
+   "rope",
+   "length",
+   "spare"
+  ]
+ },
+ "daily-2032-11-13": {
+  "strokes": 4,
+  "score": 85,
+  "route": [
+   "soothe",
+   "calm",
+   "day",
+   "war",
+   "tank"
+  ]
+ },
+ "daily-2032-11-14": {
+  "strokes": 3,
+  "score": 93,
+  "route": [
+   "filter",
+   "coffee",
+   "ceramic",
+   "stencil"
+  ]
+ },
+ "daily-2032-11-15": {
+  "strokes": 4,
+  "score": 94,
+  "route": [
+   "trail",
+   "path",
+   "reverse",
+   "forward",
+   "fan"
+  ]
+ },
+ "daily-2032-11-16": {
+  "strokes": 4,
+  "score": 86,
+  "route": [
+   "urge",
+   "fear",
+   "spirit",
+   "team",
+   "club"
+  ]
+ },
+ "daily-2032-11-17": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "drive",
+   "office",
+   "window",
+   "curtain"
+  ]
+ },
+ "daily-2032-11-19": {
+  "strokes": 4,
+  "score": 86,
+  "route": [
+   "glove",
+   "hand",
+   "line",
+   "credit",
+   "business"
+  ]
+ },
+ "daily-2032-11-20": {
+  "strokes": 4,
+  "score": 86,
+  "route": [
+   "draw",
+   "four",
+   "engine",
+   "tractor",
+   "farm"
+  ]
+ },
+ "daily-2032-11-21": {
+  "strokes": 3,
+  "score": 86,
+  "route": [
+   "test",
+   "breath",
+   "eat",
+   "biscuit"
+  ]
+ },
+ "daily-2032-11-22": {
+  "strokes": 3,
+  "score": 89,
+  "route": [
+   "stem",
+   "cell",
+   "traffic",
+   "jam"
+  ]
  }
 };

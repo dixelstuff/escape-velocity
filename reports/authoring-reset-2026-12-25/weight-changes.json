@@ -1,0 +1,883 @@
+{
+  "scope": "Current full archive held fixed; owner-rating refresh separated from two preference changes.",
+  "sourceFeedback": {
+    "version": "owner-enjoyment-v1",
+    "catalogueSha256": "331a23070cc12899634b3b6fccdaaacac1e50e888ca74517d0bd51315107f2c3",
+    "archiveWindow": 90,
+    "rejectionCoefficient": 0.5,
+    "consideredHoleIds": [
+      "daily-2032-08-25",
+      "daily-2032-08-26",
+      "daily-2032-08-27",
+      "daily-2032-08-28",
+      "daily-2032-08-29",
+      "daily-2032-08-30",
+      "daily-2032-08-31",
+      "daily-2032-09-01",
+      "daily-2032-09-02",
+      "daily-2032-09-03",
+      "daily-2032-09-04",
+      "daily-2032-09-05",
+      "daily-2032-09-06",
+      "daily-2032-09-07",
+      "daily-2032-09-08",
+      "daily-2032-09-09",
+      "daily-2032-09-10",
+      "daily-2032-09-11",
+      "daily-2032-09-12",
+      "daily-2032-09-13",
+      "daily-2032-09-14",
+      "daily-2032-09-15",
+      "daily-2032-09-16",
+      "daily-2032-09-17",
+      "daily-2032-09-18",
+      "daily-2032-09-19",
+      "daily-2032-09-20",
+      "daily-2032-09-21",
+      "daily-2032-09-22",
+      "daily-2032-09-23",
+      "daily-2032-09-24",
+      "daily-2032-09-25",
+      "daily-2032-09-26",
+      "daily-2032-09-27",
+      "daily-2032-09-28",
+      "daily-2032-09-29",
+      "daily-2032-09-30",
+      "daily-2032-10-01",
+      "daily-2032-10-02",
+      "daily-2032-10-03",
+      "daily-2032-10-04",
+      "daily-2032-10-05",
+      "daily-2032-10-06",
+      "daily-2032-10-07",
+      "daily-2032-10-08",
+      "daily-2032-10-09",
+      "daily-2032-10-10",
+      "daily-2032-10-11",
+      "daily-2032-10-12",
+      "daily-2032-10-13",
+      "daily-2032-10-14",
+      "daily-2032-10-15",
+      "daily-2032-10-16",
+      "daily-2032-10-17",
+      "daily-2032-10-18",
+      "daily-2032-10-19",
+      "daily-2032-10-20",
+      "daily-2032-10-21",
+      "daily-2032-10-22",
+      "daily-2032-10-23",
+      "daily-2032-10-24",
+      "daily-2032-10-25",
+      "daily-2032-10-26",
+      "daily-2032-10-27",
+      "daily-2032-10-28",
+      "daily-2032-10-29",
+      "daily-2032-10-30",
+      "daily-2032-10-31",
+      "daily-2032-11-01",
+      "daily-2032-11-02",
+      "daily-2032-11-03",
+      "daily-2032-11-04",
+      "daily-2032-11-05",
+      "daily-2032-11-06",
+      "daily-2032-11-07",
+      "daily-2032-11-08",
+      "daily-2032-11-09",
+      "daily-2032-11-10",
+      "daily-2032-11-11",
+      "daily-2032-11-12",
+      "daily-2032-11-13",
+      "daily-2032-11-14",
+      "daily-2032-11-15",
+      "daily-2032-11-16",
+      "daily-2032-11-17",
+      "daily-2032-11-18",
+      "daily-2032-11-19",
+      "daily-2032-11-20",
+      "daily-2032-11-21",
+      "daily-2032-11-22"
+    ]
+  },
+  "changed": [
+    {
+      "word": "author",
+      "previousWeight": 0.8771929824561403,
+      "afterLatestFeedback": 0.5847953216374269,
+      "currentWeight": 0.5847953216374269,
+      "evidence": {
+        "usageWeight": 0.8771929824561403,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-27"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 6,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "barber",
+      "previousWeight": 0.851063829787234,
+      "afterLatestFeedback": 0.6808510638297873,
+      "currentWeight": 0.6808510638297873,
+      "evidence": {
+        "usageWeight": 0.851063829787234,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-10-29"
+        ],
+        "rejected": [
+          "daily-2032-11-18"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 5,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "beam",
+      "previousWeight": 0.8130081300813008,
+      "afterLatestFeedback": 0.5420054200542005,
+      "currentWeight": 0.5420054200542005,
+      "evidence": {
+        "usageWeight": 0.8130081300813008,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-08"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 12,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "chimney",
+      "previousWeight": 0.851063829787234,
+      "afterLatestFeedback": 0.6808510638297873,
+      "currentWeight": 0.6808510638297873,
+      "evidence": {
+        "usageWeight": 0.851063829787234,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-10-06"
+        ],
+        "rejected": [
+          "daily-2032-11-01"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 5,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "chip",
+      "previousWeight": 0.851063829787234,
+      "afterLatestFeedback": 0.6808510638297873,
+      "currentWeight": 0.6808510638297873,
+      "evidence": {
+        "usageWeight": 0.851063829787234,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-09-30"
+        ],
+        "rejected": [
+          "daily-2032-10-26"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 5,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "company",
+      "previousWeight": 0.9132420091324202,
+      "afterLatestFeedback": 0.60882800608828,
+      "currentWeight": 0.60882800608828,
+      "evidence": {
+        "usageWeight": 0.9132420091324202,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-31"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 3,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "concert",
+      "previousWeight": 0.8620689655172413,
+      "afterLatestFeedback": 0.6896551724137931,
+      "currentWeight": 0.6896551724137931,
+      "evidence": {
+        "usageWeight": 0.8620689655172413,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-09-03"
+        ],
+        "rejected": [
+          "daily-2032-10-25"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 4,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "content",
+      "previousWeight": 0.9009009009009008,
+      "afterLatestFeedback": 0.6006006006006005,
+      "currentWeight": 0.6006006006006005,
+      "evidence": {
+        "usageWeight": 0.9009009009009008,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-25"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 4,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "cycle",
+      "previousWeight": 0.8888888888888888,
+      "afterLatestFeedback": 0.5925925925925926,
+      "currentWeight": 0.5925925925925926,
+      "evidence": {
+        "usageWeight": 0.8888888888888888,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-01"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 5,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "draft",
+      "previousWeight": 0.8438818565400843,
+      "afterLatestFeedback": 0.5625879043600561,
+      "currentWeight": 0.5625879043600561,
+      "evidence": {
+        "usageWeight": 0.8438818565400843,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-28"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 9,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "fault",
+      "previousWeight": 0.8888888888888888,
+      "afterLatestFeedback": 0.5925925925925926,
+      "currentWeight": 0.5925925925925926,
+      "evidence": {
+        "usageWeight": 0.8888888888888888,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-07"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 5,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "file",
+      "previousWeight": 0.8771929824561403,
+      "afterLatestFeedback": 0.5847953216374269,
+      "currentWeight": 0.5847953216374269,
+      "evidence": {
+        "usageWeight": 0.8771929824561403,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-31"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 6,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "fine",
+      "previousWeight": 0.9259259259259258,
+      "afterLatestFeedback": 0.6172839506172838,
+      "currentWeight": 0.6172839506172838,
+      "evidence": {
+        "usageWeight": 0.9259259259259258,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-28"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 2,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "help",
+      "previousWeight": 0.9389671361502347,
+      "afterLatestFeedback": 0.6259780907668231,
+      "currentWeight": 0.6259780907668231,
+      "evidence": {
+        "usageWeight": 0.9389671361502347,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-12"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 1,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "ink",
+      "previousWeight": 0.9132420091324202,
+      "afterLatestFeedback": 0.60882800608828,
+      "currentWeight": 0.60882800608828,
+      "evidence": {
+        "usageWeight": 0.9132420091324202,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-06"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 3,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "lead",
+      "previousWeight": 0.9009009009009008,
+      "afterLatestFeedback": 0.6006006006006005,
+      "currentWeight": 0.6006006006006005,
+      "evidence": {
+        "usageWeight": 0.9009009009009008,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-08"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 4,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "lick",
+      "previousWeight": 0.9259259259259258,
+      "afterLatestFeedback": 0.6172839506172838,
+      "currentWeight": 0.6172839506172838,
+      "evidence": {
+        "usageWeight": 0.9259259259259258,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-11"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 2,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "mouse",
+      "previousWeight": 0.9259259259259258,
+      "afterLatestFeedback": 0.6172839506172838,
+      "currentWeight": 0.6172839506172838,
+      "evidence": {
+        "usageWeight": 0.9259259259259258,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-28"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 2,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "note",
+      "previousWeight": 0.8771929824561403,
+      "afterLatestFeedback": 0.5847953216374269,
+      "currentWeight": 0.5847953216374269,
+      "evidence": {
+        "usageWeight": 0.8771929824561403,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-12"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 6,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "nudge",
+      "previousWeight": 0.8620689655172413,
+      "afterLatestFeedback": 0.6896551724137931,
+      "currentWeight": 0.6896551724137931,
+      "evidence": {
+        "usageWeight": 0.8620689655172413,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-10-24"
+        ],
+        "rejected": [
+          "daily-2032-11-11"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 4,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "nurse",
+      "previousWeight": 0.8658008658008658,
+      "afterLatestFeedback": 0.5772005772005772,
+      "currentWeight": 0.5772005772005772,
+      "evidence": {
+        "usageWeight": 0.8658008658008658,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-18"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 7,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "paddle",
+      "previousWeight": 0.851063829787234,
+      "afterLatestFeedback": 0.6808510638297873,
+      "currentWeight": 0.6808510638297873,
+      "evidence": {
+        "usageWeight": 0.851063829787234,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-10-17"
+        ],
+        "rejected": [
+          "daily-2032-11-09"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 5,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "palm",
+      "previousWeight": 0.8771929824561403,
+      "afterLatestFeedback": 0.5847953216374269,
+      "currentWeight": 0.5847953216374269,
+      "evidence": {
+        "usageWeight": 0.8771929824561403,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-06"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 6,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "paper",
+      "previousWeight": 0.8810572687224669,
+      "afterLatestFeedback": 0.8810572687224669,
+      "currentWeight": 0.6607929515418502,
+      "evidence": {
+        "usageWeight": 0.8810572687224669,
+        "preferenceMultiplier": 0.75,
+        "feedbackMultiplier": 1,
+        "kept": [],
+        "rejected": []
+      },
+      "uses": {
+        "wholeArchive": 9,
+        "recent90Holes": 0
+      }
+    },
+    {
+      "word": "prize",
+      "previousWeight": 0.9259259259259258,
+      "afterLatestFeedback": 0.6172839506172838,
+      "currentWeight": 0.6172839506172838,
+      "evidence": {
+        "usageWeight": 0.9259259259259258,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-09"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 2,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "rattle",
+      "previousWeight": 0.8771929824561403,
+      "afterLatestFeedback": 0.5847953216374269,
+      "currentWeight": 0.5847953216374269,
+      "evidence": {
+        "usageWeight": 0.8771929824561403,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-26"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 6,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "relay",
+      "previousWeight": 0.9259259259259258,
+      "afterLatestFeedback": 0.6172839506172838,
+      "currentWeight": 0.6172839506172838,
+      "evidence": {
+        "usageWeight": 0.9259259259259258,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-26"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 2,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "return",
+      "previousWeight": 0.8403361344537814,
+      "afterLatestFeedback": 0.6722689075630252,
+      "currentWeight": 0.6722689075630252,
+      "evidence": {
+        "usageWeight": 0.8403361344537814,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-10-24"
+        ],
+        "rejected": [
+          "daily-2032-10-27"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 6,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "road",
+      "previousWeight": 0.8620689655172413,
+      "afterLatestFeedback": 0.6896551724137931,
+      "currentWeight": 0.6896551724137931,
+      "evidence": {
+        "usageWeight": 0.8620689655172413,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-09-30"
+        ],
+        "rejected": [
+          "daily-2032-11-09"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 4,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "sight",
+      "previousWeight": 0.9259259259259258,
+      "afterLatestFeedback": 0.6172839506172838,
+      "currentWeight": 0.6172839506172838,
+      "evidence": {
+        "usageWeight": 0.9259259259259258,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-08"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 2,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "sky",
+      "previousWeight": 0.9009009009009008,
+      "afterLatestFeedback": 0.6006006006006005,
+      "currentWeight": 0.6006006006006005,
+      "evidence": {
+        "usageWeight": 0.9009009009009008,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-01"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 4,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "slip",
+      "previousWeight": 0.8771929824561403,
+      "afterLatestFeedback": 0.5847953216374269,
+      "currentWeight": 0.5847953216374269,
+      "evidence": {
+        "usageWeight": 0.8771929824561403,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-25"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 6,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "soda",
+      "previousWeight": 0.9259259259259258,
+      "afterLatestFeedback": 0.6172839506172838,
+      "currentWeight": 0.6172839506172838,
+      "evidence": {
+        "usageWeight": 0.9259259259259258,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-31"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 2,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "speech",
+      "previousWeight": 0.9259259259259258,
+      "afterLatestFeedback": 0.6172839506172838,
+      "currentWeight": 0.6172839506172838,
+      "evidence": {
+        "usageWeight": 0.9259259259259258,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-07"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 2,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "table",
+      "previousWeight": 0.8403361344537814,
+      "afterLatestFeedback": 0.6722689075630252,
+      "currentWeight": 0.6722689075630252,
+      "evidence": {
+        "usageWeight": 0.8403361344537814,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-09-25"
+        ],
+        "rejected": [
+          "daily-2032-11-18"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 6,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "tide",
+      "previousWeight": 0.8298755186721991,
+      "afterLatestFeedback": 0.6639004149377593,
+      "currentWeight": 0.6639004149377593,
+      "evidence": {
+        "usageWeight": 0.8298755186721991,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-10-20"
+        ],
+        "rejected": [
+          "daily-2032-11-07"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 7,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "timber",
+      "previousWeight": 0.8658008658008658,
+      "afterLatestFeedback": 0.5772005772005772,
+      "currentWeight": 0.5772005772005772,
+      "evidence": {
+        "usageWeight": 0.8658008658008658,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-10-27"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 7,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "toast",
+      "previousWeight": 0.9009009009009008,
+      "afterLatestFeedback": 0.6006006006006005,
+      "currentWeight": 0.6006006006006005,
+      "evidence": {
+        "usageWeight": 0.9009009009009008,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-12"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 4,
+        "recent90Holes": 1
+      }
+    },
+    {
+      "word": "trickle",
+      "previousWeight": 0.8620689655172413,
+      "afterLatestFeedback": 0.6896551724137931,
+      "currentWeight": 0.3448275862068966,
+      "evidence": {
+        "usageWeight": 0.8620689655172413,
+        "preferenceMultiplier": 0.5,
+        "feedbackMultiplier": 0.8,
+        "kept": [
+          "daily-2032-10-21"
+        ],
+        "rejected": [
+          "daily-2032-11-06"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 4,
+        "recent90Holes": 2
+      }
+    },
+    {
+      "word": "word",
+      "previousWeight": 0.9259259259259258,
+      "afterLatestFeedback": 0.6172839506172838,
+      "currentWeight": 0.6172839506172838,
+      "evidence": {
+        "usageWeight": 0.9259259259259258,
+        "preferenceMultiplier": 1,
+        "feedbackMultiplier": 0.6666666666666666,
+        "kept": [],
+        "rejected": [
+          "daily-2032-11-11"
+        ]
+      },
+      "uses": {
+        "wholeArchive": 2,
+        "recent90Holes": 1
+      }
+    }
+  ]
+}

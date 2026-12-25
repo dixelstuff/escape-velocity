@@ -1,0 +1,57 @@
+{
+  "pair": [
+    "cell",
+    "traffic"
+  ],
+  "version": "unified-pairs-v10",
+  "catalogue": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+  "recognised": null,
+  "reverse": null,
+  "cosine": 0.21877773561118374,
+  "journeyId": "516a534b-797c-4ef7-96e2-31041b0aabc2",
+  "contactRule": {
+    "version": "frequency-phrases-v17",
+    "after": 0,
+    "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+  },
+  "shot": {
+    "word": "traffic",
+    "origin": "cell",
+    "launch": 0.21877773561118374,
+    "destination": 0.26628900623200025,
+    "required": 0.19404383803638975,
+    "trip_fraction": 0.9814686114052918,
+    "boundary": true,
+    "success": true,
+    "inside": false,
+    "won": true,
+    "attempt": 2,
+    "hub_surcharge": 0.004098664663386696,
+    "forward": true,
+    "connected": true,
+    "safe": true,
+    "outcome": "green",
+    "backtrack": false,
+    "stage": 1,
+    "leg_target": "jam",
+    "leg_baseline": 0.06974551021721709,
+    "leg_threshold": 0.27,
+    "finish_reason": "range",
+    "automatic_shot": {
+      "word": "jam",
+      "origin": "traffic",
+      "automatic": true,
+      "outcome": "chip",
+      "attempt": 3,
+      "success": true,
+      "inside": true,
+      "won": true,
+      "finish_reason": "range",
+      "required": 0.09722522781730272,
+      "trip_fraction": 0.01853138859470819,
+      "hub_surcharge": 0.0000014611859377418338,
+      "launch": 0.26628900623200025,
+      "destination": 1
+    }
+  }
+}
