@@ -1,0 +1,33 @@
+{
+  "state": "tested-ready-for-publication",
+  "baseline": "9bf849e8f93d6211e0c06c29f8348ef7331f87ed",
+  "checkout": "/private/tmp/wg-vocabulary-final-20261225",
+  "newExclusions": 99,
+  "totalExclusions": 119,
+  "retainedModelRows": 38128,
+  "public": 884,
+  "admin": 914,
+  "permanentDefinitions": 2256,
+  "publicExamples": 884,
+  "runtimeFilesChanged": 6,
+  "regressionsPassed": 220,
+  "historicalTestsPinnedWithoutNumericChanges": 14,
+  "fullVocabularyCertificationsPassed": true,
+  "fixedExamplesPassed": 884,
+  "nativeHistoricalRestoreAndReplayCases": 99,
+  "renderedDesktopPublicAndMobileAdminPassed": true,
+  "renderedRollbackPassed": true,
+  "personalStorageAccessed": false,
+  "physicalIphoneSafariTested": false,
+  "rollbackTarget": "9bf849e8f93d6211e0c06c29f8348ef7331f87ed",
+  "pushed": false,
+  "deployed": false,
+  "writtenAt": "2026-12-25T07:47:54.518783+00:00",
+  "harnessNotes": [
+    "Initial Chrome sandbox launch blocked; isolated-profile run succeeded with reviewed escalation.",
+    "Cache assertion corrected to check the current client import while preserving unrelated frozen scorer imports.",
+    "Breadth proof packaging retains full logged binding objects to match existing verifier.",
+    "Historical tests now use frozen proof predicate for exact original receipt counts.",
+    "Regression runner initially parsed two artifact YAML fields as shell commands; all 220 actual run-block commands are individually verified passed."
+  ]
+}

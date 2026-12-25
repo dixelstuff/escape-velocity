@@ -1,3 +1,4 @@
+// Historical receipt counts replay their frozen pre-cleanup input vocabulary.
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -12,7 +13,7 @@ import {DailyGame, DAILY_KEY} from '../static/daily-game.mjs';
 import {ACTIVE_CLEVERNESS_VERSION} from '../static/active-cleverness.mjs';
 import {Game} from '../static/engine.mjs';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
-import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
+import {isBlockedProofWord as isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
 import {prepareAuthoringPool} from '../scripts/authoring-pool.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 import {authoringBinding, authoringSettings, receiptIsCurrent} from '../scripts/authoring-checks.mjs';

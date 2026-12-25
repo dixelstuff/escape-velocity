@@ -1,3 +1,4 @@
+// Historical receipt counts replay their frozen pre-cleanup input vocabulary.
 import {matchesV5PublicationReceipt} from './historical-authoring-receipt.mjs';
 
 import {publishedPairBaselineBytes} from '../scripts/pair-data-baseline.mjs';
@@ -11,7 +12,7 @@ import {DailyGame,DAILY_KEY} from '../static/daily-game.mjs';
 import {ACTIVE_CLEVERNESS_VERSION} from '../static/active-cleverness.mjs';
 import {Game} from '../static/engine.mjs';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
-import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
+import {isBlockedProofWord as isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 import {authoringBinding,authoringSettings} from '../scripts/authoring-checks.mjs';
 const D='reports/forward-opening-thirty-2026-12-12/',read=f=>JSON.parse(fs.readFileSync(D+f)),sha=x=>crypto.createHash('sha256').update(x).digest('hex');

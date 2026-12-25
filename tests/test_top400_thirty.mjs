@@ -1,3 +1,4 @@
+// Historical receipt counts replay their frozen pre-cleanup input vocabulary.
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -9,7 +10,7 @@ import {dailyManifest as archive} from '../static/daily-manifest.mjs';
 import {hybridCatalogue} from '../static/hybrid-arrival-catalogue.mjs';
 import {activeHoleSelection} from '../static/hole-selection-policy.mjs';
 import {adminHoleOrder} from '../static/admin-hole-order.mjs';
-import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
+import {isBlockedProofWord as isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
 import {prepareAuthoringPool} from '../scripts/authoring-pool.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';

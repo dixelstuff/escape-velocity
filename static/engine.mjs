@@ -6,7 +6,7 @@ import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,sh
 import {flagContactCurveSettings,newFlagContactCurve,flagContactCurveEligible,flagContactReduction} from './flag-contact-curve.mjs?v=combined-dec23-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from './vocabulary-release.mjs?v=wg19-combined-v13';
 import {bunkerSettings,bunkerCatch,bunkerActive} from './semantic-bunker.mjs?v=wg19-combined-v13';
-import {checkLiveVocabulary,isBlockedPlayWord} from './playable-vocabulary.mjs?v=wg19-combined-v13';
+import {checkLiveVocabulary,isBlockedPlayWord,isBlockedProofWord} from './playable-vocabulary.mjs?v=vocabulary-cleanup-dec25-v1';
 import {SPELLING_EQUIVALENCE,spellingIdentity,spellingResolver} from './spelling-equivalence.mjs?v=wg19-combined-v13';
 import {familyVariants} from './word-families.mjs?v=wg19-combined-v13';
 import {STROKE_PLAY,maximumStrokes,retryPrefix} from './stroke-play.mjs?v=wg19-combined-v13';
@@ -226,7 +226,7 @@ export class Game {
     if(cache.has(key))return cache.get(key);
     const base=new Game(model,this.start,this.final_target,this.final_threshold,options),identities=new Set(),resolve=w=>base.e.resolveSpelling?.(w)??w;
     for(const word of base.e.words){
-      if(isBlockedPlayWord(word)||base.sameWord(word,base.start))continue;
+      if(isBlockedProofWord(word)||base.sameWord(word,base.start))continue;
       const destination=base.waypointDestination(word).destination;
       // Exact fixed-destination filter; all possible rescued/pair arrivals still submit.
       if(base.waypoint_rescue?.version===WAYPOINT_RESCUE_GEOMETRY&&destination+1e-7<base.threshold&&!base.pairArrivalEvidence(word,'dogleg',false))continue;
@@ -699,7 +699,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
         const candidate=new Game(embeddings,settings.start,settings.target,settings.threshold,settings);
         const inputs=saved.history?.length?saved.history.map(h=>h.word):(saved.route??[]).slice(1,-1);
         for(const [i,word]of inputs.entries()){
-          if(isBlockedPlayWord(word)||candidate.won)return {valid:false};
+          if(isBlockedProofWord(word)||candidate.won)return {valid:false};
           const event=candidate.submit(word);if(saved.history?.[i]&&!!event.success!==!!saved.history[i].success)return {valid:false};
         }
         const state=candidate.state();

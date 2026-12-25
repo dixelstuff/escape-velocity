@@ -1,7 +1,7 @@
 import {ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=combined-dec23-v1';
 /** Exhaustive local authoring check, also run in the admin assessment worker. */
-import {Game,waypointLegAccess} from './engine.mjs?v=combined-dec23-v1';
-import {isBlockedPlayWord} from './playable-vocabulary.mjs?v=wg19-combined-v13';
+import {Game,waypointLegAccess} from './engine.mjs?v=vocabulary-cleanup-dec25-v1';
+import {isBlockedPlayWord} from './playable-vocabulary.mjs?v=vocabulary-cleanup-dec25-v1';
 import {PAIR_HYBRID_POLICY_VERSION,HYBRID_POLICY_VERSION,HYBRID_REJECT,hybridRule,hybridTriple,hybridSettings,pairHybridSettings,hybridSettingsKey} from './hybrid-arrival-policy.mjs?v=combined-dec23-v1';
 export {hybridSettings};
 export function evaluateHybridArrival(e,settings,{verify=true,legacy=false,accessCheck=waypointLegAccess}={}){

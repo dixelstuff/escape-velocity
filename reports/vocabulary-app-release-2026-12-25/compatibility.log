@@ -1,0 +1,55 @@
+Frozen direct proof matched daily-2032-06-12 189
+Frozen direct proof matched daily-2030-04-16 2
+Frozen direct proof matched daily-2031-04-28 11
+Frozen direct proof matched daily-2030-06-18 22
+{
+  "status": "passed-isolated-offline",
+  "release": "9bf849e8f93d6211e0c06c29f8348ef7331f87ed",
+  "newInputExclusions": 99,
+  "totalInputExclusions": 119,
+  "remainingFreshAllowed": 38009,
+  "wordRowsRetained": 38128,
+  "publicHoles": 884,
+  "adminHoles": 914,
+  "permanentDefinitions": 2256,
+  "publishedExamples": 884,
+  "publicEndpointCollisions": [],
+  "adminEndpointCollisions": [],
+  "archiveEndpointCollisions": [],
+  "authoringPoolCollisions": [],
+  "publishedExampleCollisions": [],
+  "freshNativeBrowserRejections": 99,
+  "historicalNativeAndBrowserRestores": 99,
+  "historicalHybridReplayPreserved": 99,
+  "frozenDirectAccessProofs": [
+    {
+      "holeId": "daily-2032-06-12",
+      "number": 1,
+      "identities": 189,
+      "identical": true
+    },
+    {
+      "holeId": "daily-2030-04-16",
+      "number": 10,
+      "identities": 2,
+      "identical": true
+    },
+    {
+      "holeId": "daily-2031-04-28",
+      "number": 25,
+      "identities": 11,
+      "identical": true
+    },
+    {
+      "holeId": "daily-2030-06-18",
+      "number": 670,
+      "identities": 22,
+      "identical": true
+    }
+  ],
+  "engineSourceChangeScopeVerified": true,
+  "oldBlockedEndpointRestorableAndContinuable": true,
+  "modelHashUnchanged": true,
+  "published": false,
+  "personalStorageAccessed": false
+}

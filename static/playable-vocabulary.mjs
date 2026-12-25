@@ -1,7 +1,13 @@
-/** Live input policy only. Keep vector rows and historical engine replay intact. */
-export const BLOCKED_PLAY_WORDS=Object.freeze(['yes', 'yeah', 'but', 'actually', 'indeed', 'really', 'however', 'perhaps', 'very', 'also', 'maybe', 'someone', 'use', 'used', 'uses', 'using', 'like', 'same', 'thing', 'things']);
+/** Fresh-input exclusions; vectors and the certified proof vocabulary stay frozen. */
+export const FROZEN_PROOF_BLOCKED_WORDS=Object.freeze(["yes","yeah","but","actually","indeed","really","however","perhaps","very","also","maybe","someone","use","used","uses","using","like","same","thing","things"]);
+export const NEWLY_BLOCKED_PLAY_WORDS=Object.freeze(["angeles","bastille","becket","bellarmine","benjamin","berlin","bolivia","boniface","bowery","briggs","burke","burnside","calvary","cannes","ccc","champaign","chapman","chester","chou","cimarron","congo","cummings","dol","dover","edda","etna","everest","forrest","frances","franklin","geneva","harding","hayes","henry","hotspur","iii","irs","islay","jared","lauder","levant","lii","liii","liv","lohan","lucifer","lxi","lxx","marseille","mayer","oliver","palmer","ramona","rockies","rosita","ruth","sabin","silesia","sodom","somerset","spiegel","sulla","svoboda","torres","tripoli","vii","viii","warner","xii","xiii","xiv","xix","xli","xlii","xliii","xlv","xlvi","xlvii","xlviii","xvi","xvii","xviii","xxi","xxii","xxiii","xxiv","xxix","xxv","xxvi","xxvii","xxviii","xxxi","xxxii","xxxiii","xxxiv","xxxv","xxxvi","xxxvii","xxxviii"]);
+export const BLOCKED_PLAY_WORDS=Object.freeze([...FROZEN_PROOF_BLOCKED_WORDS,...NEWLY_BLOCKED_PLAY_WORDS]);
+const normalise=word=>String(word??'').trim().toLowerCase();
 const blocked=new Set(BLOCKED_PLAY_WORDS);
-export const isBlockedPlayWord=word=>blocked.has(String(word??'').trim().toLowerCase());
+const proofBlocked=new Set(FROZEN_PROOF_BLOCKED_WORDS);
+export const isBlockedPlayWord=word=>blocked.has(normalise(word));
+/** Preserve the pre-cleanup direct-access proof and hybrid replay decisions. */
+export const isBlockedProofWord=word=>proofBlocked.has(normalise(word));
 export function requirePlayableWord(word){
  if(isBlockedPlayWord(word))throw Error('Word not allowed. Try another.');
 }

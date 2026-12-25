@@ -1,0 +1,63 @@
+{
+  "base": "http://127.0.0.1:52869/",
+  "isolatedContexts": true,
+  "personalStorageAccessed": false,
+  "rows": [
+    {
+      "mobile": false,
+      "admin": false,
+      "scenario": "fresh",
+      "selector": 884,
+      "blocked": 99,
+      "zeroBlockedHistory": true,
+      "route": [
+        "character",
+        "judge",
+        "evidence",
+        "frame"
+      ],
+      "strokes": 3,
+      "scoreVersion": "combined-swow-monotone-target-norm-v18",
+      "reloadScoreKeyPreserved": true,
+      "errors": []
+    },
+    {
+      "mobile": false,
+      "admin": false,
+      "scenario": "historical-HENRY",
+      "savedStatePreserved": true,
+      "newSubmissionBlocked": true,
+      "reload": true,
+      "renderedRollback": true,
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "admin": true,
+      "scenario": "fresh",
+      "selector": 914,
+      "blocked": 99,
+      "zeroBlockedHistory": true,
+      "route": [
+        "character",
+        "judge",
+        "evidence",
+        "frame"
+      ],
+      "strokes": 3,
+      "scoreVersion": "combined-swow-monotone-target-norm-v18",
+      "reloadScoreKeyPreserved": true,
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "admin": true,
+      "scenario": "historical-HENRY",
+      "savedStatePreserved": true,
+      "newSubmissionBlocked": true,
+      "reload": true,
+      "renderedRollback": true,
+      "errors": []
+    }
+  ]
+}

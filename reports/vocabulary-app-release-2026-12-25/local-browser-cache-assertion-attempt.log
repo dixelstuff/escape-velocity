@@ -1,0 +1,18 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(engineUrls.length&&engineUrls.every(u=>u.endsWith('vocabulary-cleanup-dec25-v1')))
+
+    at file:///private/tmp/wg-vocabulary-final-20261225/scripts/test-vocabulary-cleanup-browser.mjs:47:3 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

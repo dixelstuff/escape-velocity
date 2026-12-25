@@ -44,7 +44,7 @@ import {COURSE_HEIGHT,courseDimensions,courseScene,courseBall} from './course-sc
 import { greenContains } from './course-appearance.mjs?v=wg19-combined-v13';
 import { shotMotion, shotTrail, automaticFinishMotion } from './shot-motion.mjs?v=wg19-combined-v13';
 import { hubWarningText } from './hub-warning.mjs?v=wg19-combined-v13';
-import { createBrowserClient } from './engine.mjs?v=combined-dec23-v1';
+import { createBrowserClient } from './engine.mjs?v=vocabulary-cleanup-dec25-v1';
 import { projectX, projectPoint, chipArcBands, visibleAttempts } from './map.mjs?v=wg23-refresh-labels-v1';
 import { startupAction, restartSettings, bankRestartSettings } from './startup.mjs?v=wg19-combined-v13';
 import { FlightLog, outcome, journeyText } from './flight-log.mjs?v=combined-dec23-v1';

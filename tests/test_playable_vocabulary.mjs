@@ -1,9 +1,12 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {BLOCKED_PLAY_WORDS,checkLiveVocabulary,isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
+import {BLOCKED_PLAY_WORDS,FROZEN_PROOF_BLOCKED_WORDS,isBlockedProofWord,checkLiveVocabulary,isBlockedPlayWord} from '../static/playable-vocabulary.mjs';
 import {createBrowserClient,Game,restoreGame} from '../static/engine.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
-assert.deepEqual(BLOCKED_PLAY_WORDS,['yes', 'yeah', 'but', 'actually', 'indeed', 'really', 'however', 'perhaps', 'very', 'also', 'maybe', 'someone', 'use', 'used', 'uses', 'using', 'like', 'same', 'thing', 'things']);
+const cleanup=JSON.parse(fs.readFileSync(new URL('./vocabulary-cleanup-20261225.json',import.meta.url)));
+assert.deepEqual(BLOCKED_PLAY_WORDS,cleanup.totalBlockedWords);
+assert.deepEqual(FROZEN_PROOF_BLOCKED_WORDS,cleanup.legacyBlockedWords);
+for(const word of cleanup.newBlockedWords)assert.equal(isBlockedProofWord(word),false);
 for(const word of BLOCKED_PLAY_WORDS.flatMap(w=>[w,` ${w.toUpperCase()} `])){
  assert.equal(isBlockedPlayWord(word),true);
  assert.throws(()=>checkLiveVocabulary('submit',{word}),{message:'Word not allowed. Try another.'});
@@ -11,7 +14,7 @@ for(const word of BLOCKED_PLAY_WORDS.flatMap(w=>[w,` ${w.toUpperCase()} `])){
  assert.throws(()=>checkLiveVocabulary('waypoint-access',{waypoint:{word}}),{message:'Word not allowed. Try another.'});
  for(const path of ['restore','retry-prefix','display','cleverness-vector'])assert.doesNotThrow(()=>checkLiveVocabulary(path,{state:{history:[{word}]}}));
 }
-for(const word of ['yesterday','butter','butterfly','okay','nothing','can','does','useful','useless','reuse','reused','user','users','amusing','abuse','stuff','stuffed','stuffing','liked','likes','liking','alike','likewise','something'])assert.equal(isBlockedPlayWord(word),false);
+for(const word of [...cleanup.retainedControls,'yesterday','butter','butterfly','okay','nothing','can','does','useful','useless','reuse','reused','user','users','amusing','abuse','stuff','stuffed','stuffing','liked','likes','liking','alike','likewise','something'])assert.equal(isBlockedPlayWord(word),false);
 const {e}=loadResearchModel();for(const word of BLOCKED_PLAY_WORDS)assert.ok(e.index.has(word),'Retain vector rows for saved evidence');
 const settings={start:'coffee',target:'science',threshold:.27,mode:'distance',finish_mode:'range'},expected=new Game(e,settings.start,settings.target,settings.threshold,settings);
 const fetchBefore=globalThis.fetch,cachesBefore=globalThis.caches;
@@ -31,6 +34,17 @@ try{
  assert.deepEqual((await client.request('restore',{state:saved})).state,saved);
  const beforeUse=new Game(e,'tool','help',.27,{mode:'distance',finish_mode:'range'});beforeUse.submit('use');const historicUse=beforeUse.state();assert.deepEqual(restoreGame(e,historicUse).state(),historicUse);assert.deepEqual((await client.request('restore',{state:historicUse})).state,historicUse,'old USE routes retain exact replay');
  for(const word of ['like','same','thing','things']){const archived=new Game(e,'answer','agreement',.27,{mode:'distance',finish_mode:'range'});archived.submit(word);const record=archived.state();assert.equal(record.history[0].word,word);assert.deepEqual(restoreGame(e,record).state(),record);assert.deepEqual((await client.request('restore',{state:record})).state,record,'Preserve archived '+word+' shot');}
+ for(const word of cleanup.newBlockedWords){
+  const historicalSettings={start:'people',target:'idea',threshold:.27,mode:'distance',rules:'golf-distance-v3',finish_mode:'range'};
+  const historical=new Game(e,historicalSettings.start,historicalSettings.target,historicalSettings.threshold,historicalSettings);historical.submit(word);const record=historical.state();
+  assert.deepEqual(restoreGame(e,record).state(),record);
+  assert.deepEqual((await client.request('restore',{state:record})).state,record);
+  assert.equal((await client.request('hybrid-replay',{state:record,settings:historicalSettings})).valid,true,'New exclusion must not discard historical '+word);
+ }
+ // A newly blocked name remains in the frozen direct-access proof vocabulary.
+ const proofSettings={start:'king',target:'family',threshold:.27,mode:'distance',rules:'golf-distance-v3',finish_mode:'range',waypoint:{word:'nephew',threshold:.265},launch_min:.095,launch_max:.215,plural_rescue:true,family_rescue:true,plural_tolerance:.025,waypoint_auto_finish:true,dogleg_finish_rule:{version:'strong-arrival-v1',after:0}};
+ const proof=new Game(e,proofSettings.start,proofSettings.target,proofSettings.threshold,proofSettings);assert.equal(proof.submit('henry').waypoint_reached,true);
+ assert.equal(proof.directArrivalIdentities(proof.entryDirectOptions()).has('henry'),true,'Keep certified direct-access identities frozen');
  await assert.rejects(client.request('submit',{word:'yeah'}),{message:'Word not allowed. Try another.'});
 }finally{globalThis.fetch=fetchBefore;globalThis.caches=cachesBefore;}
-console.log('Playable vocabulary passed: exact twenty-word block, normalized inputs and endpoints, no shot/state changes, real browser client, unchanged vectors and historical replay.');
+console.log('Playable vocabulary passed: expanded exact-word block, normalized inputs and endpoints, no shot/state changes, real browser client, unchanged vectors, frozen direct-access proof and historical replay for every new exclusion.');

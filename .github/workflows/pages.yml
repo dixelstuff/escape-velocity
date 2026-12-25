@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 3
       - name: Check out the published release for its frozen evidence checks
         uses: actions/checkout@v4
         with:
@@ -103,6 +103,16 @@ jobs:
         run: |
           node scripts/verify-dec24-top500-thirty.mjs
           node reports/dec24-top500-thirty/release.mjs --verify
+      - name: Check out the December 25 authoring release for frozen receipts
+        uses: actions/checkout@v4
+        with:
+          ref: 9bf849e8f93d6211e0c06c29f8348ef7331f87ed
+          fetch-depth: 2
+          path: .published-authoring-dec25
+          persist-credentials: false
+      - name: Verify the frozen December 25 authoring receipts
+        working-directory: .published-authoring-dec25
+        run: node reports/dec25-top600-thirty/release.mjs --verify
       - name: Certify the current collection under both saved rule sets
         run: |
           node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
@@ -141,7 +151,7 @@ jobs:
           node tests/test_contact_adjustments.mjs
           node tests/test_outgoing_contact.mjs
           node tests/test_smooth_outgoing_support.mjs
-          node reports/dec25-top600-thirty/release.mjs --verify
+          node scripts/verify-vocabulary-cleanup-release.mjs
           node tests/test_authoring_water.mjs
           node reports/dec25-top600-thirty/test-tee-comparison.mjs
           node reports/dec25-top600-thirty/test-tee-return.mjs
