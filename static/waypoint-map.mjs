@@ -61,8 +61,9 @@ export function waypointPosition(state,word,d,event=null,aim){
  const h=event??state.history.findLast(h=>h.word===word&&h.success)??state.history.findLast(h=>h.word===word);
  const stage=h?.stage??(h?.leg_target===state.final_target?1:0);
  const legThreshold=h?.leg_threshold??(stage===0?state.waypoint.threshold:state.threshold)??state.threshold;
- const destination=aim?.destination??h?.destination;
- const inside=!!h&&(aim?.inside??(h.waypoint_reached||(h.inside??destination+1e-7>=legThreshold)));
+ const projection=aim??h?.dogleg_aim;
+ const destination=projection?.destination??h?.destination;
+ const inside=!!h&&(projection?.inside??(h.waypoint_reached||(h.inside??destination+1e-7>=legThreshold)));
  if(same(word,state.start)&&stage!==1)return a.tee;
  if(same(word,state.final_target)&&(!h||stage===1||h.won))return a.flag;
  // The named dogleg is a fixed landmark; playing it must not move its marker.

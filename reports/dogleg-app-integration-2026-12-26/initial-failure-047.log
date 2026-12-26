@@ -1,0 +1,23 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Linguistic source binding candidate.mjs
++ actual - expected
+
++ '4c854341b5b1b71ec5941a0382a6eb1cd903bae8cdbc0f749fefef991046f88d'
+- 'e50a31083ee616e236a4b73bbb9ab55a3972048a7d4f204de225bfd53ca7fd75'
+
+    at file:///private/tmp/wg-dogleg-app-release-20261226/scripts/check-cleverness-release-assets.mjs:28:74
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '4c854341b5b1b71ec5941a0382a6eb1cd903bae8cdbc0f749fefef991046f88d',
+  expected: 'e50a31083ee616e236a4b73bbb9ab55a3972048a7d4f204de225bfd53ca7fd75',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

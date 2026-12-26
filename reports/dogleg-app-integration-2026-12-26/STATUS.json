@@ -1,0 +1,78 @@
+{
+  "status": "verified-local-candidate",
+  "published": false,
+  "pushed": false,
+  "baseline": "0b9f1d795655274d0565778875fecca17458565b",
+  "remoteMainLastVerified": "0b9f1d795655274d0565778875fecca17458565b",
+  "sourceManifestSha256": "2f3c7027147f27876a28611e99c8d1addd45997df3f157d6da8acf77445f107d",
+  "regressions": {
+    "passed": 221,
+    "total": 221
+  },
+  "holes": 914,
+  "publicHoles": 884,
+  "nonemptyLists": 555,
+  "canonicalEntries": 10231,
+  "eligibleSpellings": 10233,
+  "placementAudit": {
+    "holes": 914,
+    "enumerated": 34848992,
+    "allowed": 34739307,
+    "nativeEligible": 546437,
+    "listedEligible": 10233,
+    "directShots": 658447,
+    "contactChanges": 0,
+    "suppressedArrivals": 1156,
+    "unchangedArrivals": 25808,
+    "misses": 626284,
+    "normalProgress": 5199
+  },
+  "browser": [
+    {
+      "mobile": false,
+      "ghost": {
+        "x": 259.84906376339086,
+        "y": 170.15643296545684
+      },
+      "landed": {
+        "x": 259.84906376339086,
+        "y": 170.15643296545684
+      },
+      "ball": "translate(259.84906376339086,170.15643296545684)",
+      "reloaded": true,
+      "openingGhost": true,
+      "score": "54/100",
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "ghost": {
+        "x": 259.84906376339086,
+        "y": 170.15643296545684
+      },
+      "landed": {
+        "x": 259.84906376339086,
+        "y": 170.15643296545684
+      },
+      "ball": "translate(259.84906376339086,170.15643296545684)",
+      "reloaded": true,
+      "openingGhost": true,
+      "score": "54/100",
+      "errors": []
+    }
+  ],
+  "rollback": {
+    "passed": true,
+    "stoppedNewAdoption": true,
+    "savedCappedStatePreserved": true,
+    "savedRecoveryContinues": true,
+    "freshOriginalArrivalRestored": true,
+    "temporarySource": "/var/folders/0y/6_6yb__52jx59w86qrj1hz7c0000gp/T/wg-placement-compatible-rollback-6OmGQa",
+    "renderedRollbackTested": false
+  },
+  "limits": [
+    "No live deployment",
+    "Physical iPhone Safari untested",
+    "Rendered/deployed rollback untested"
+  ]
+}

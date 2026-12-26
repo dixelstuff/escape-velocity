@@ -1,3 +1,6 @@
+import {followupSettings,recoverDoglegFollowup} from './dogleg-followup.mjs?v=dogleg-placement-dec26-v1';
+import {currentDoglegRules} from './dogleg-placement-catalogue.mjs?v=dogleg-placement-dec26-v1';
+import {placementSettings,placementListed,placementDestination,applyDoglegPlacement,projectDoglegMiss} from './dogleg-placement.mjs?v=dogleg-placement-dec26-v1';
 import {outgoingSupportForShot} from './outgoing-support-curve.mjs?v=combined-dec23-v1';
 import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,clearsBreadthDogleg,newBreadthEligibility} from './breadth-eligibility.mjs?v=combined-dec23-v1';
 import {doglegEntrySettings,newDoglegEntry,doglegEntryEligible,doglegEntryThreshold,activeDoglegEntryRule,DOGLEG_ENTRY_VERSION,DOGLEG_ENTRY_DATA_ID} from './dogleg-entry.mjs?v=combined-dec23-v1';
@@ -117,6 +120,14 @@ export class Game {
       this.second_leg_finish_after=options.second_leg_finish_after??0;
       if(!Number.isInteger(this.second_leg_finish_after)||this.second_leg_finish_after<0)throw Error('Invalid second-leg finish activation.');
     }
+    this.dogleg_placement=placementSettings(options.dogleg_placement);
+    if(this.dogleg_placement){
+      const r=this.dogleg_placement;
+      this.hole_id=options.hole_id??options.challenge?.id;
+      if(!doglegEntryEligible({...this,challenge:options.challenge})||this.word_model&&this.word_model!=='current'||r.words.some(w=>!this.e.index.has(w))||this.hole_id!==r.hole_id||this.start!==r.start||this.waypoint.word!==r.dogleg||this.final_target!==r.flag||this.waypoint.threshold!==r.threshold)throw Error('Dogleg placement requires its exact standard hole.');
+    }
+    this.dogleg_followup=followupSettings(options.dogleg_followup);
+    if(this.dogleg_followup&&(!this.dogleg_placement||this.dogleg_followup.hole_id!==this.hole_id||this.dogleg_followup.placement_data!==this.dogleg_placement.data))throw Error('Follow-up rule requires its exact saved placement rule.');
     this.dogleg_entry=doglegEntrySettings(options.dogleg_entry);
     this.breadth_eligibility=breadthEligibilitySettings(options.breadth_eligibility);
     if(this.breadth_eligibility&&!breadthEligibilityEligible({...this,challenge:options.challenge}))throw Error('Breadth eligibility requires standard certified Par 5 rules.');
@@ -216,6 +227,8 @@ export class Game {
       launch_min:this.launch_min,launch_max:this.launch_max,plural_rescue:this.plural_rescue,family_rescue:this.family_rescue,plural_tolerance:this.plural_tolerance,
       spelling_equivalence:this.spelling_equivalence,allow_backtracking:false,continuous_play:true,waypoint_auto_finish:false,
       waypoint_rescue:this.waypoint_rescue&&through>=this.waypoint_rescue.after?{...this.waypoint_rescue,after:0}:null,
+      ...(this.dogleg_placement&&through>=this.dogleg_placement.after?{hole_id:this.hole_id,dogleg_placement:{...this.dogleg_placement,after:0}}:{}),
+      ...(this.dogleg_followup&&through>=this.dogleg_followup.after?{dogleg_followup:{...this.dogleg_followup,after:0}}:{}),
       contact_adjustment:contact,pair_arrival:rebaseRule(activeArrivalRule(this.pair_arrival,through)),
       no_direct_completion:true,no_direct_completion_after:0,dogleg_finish_rule:{...this.dogleg_finish_rule,after:0},dogleg_entry:null,history:[]};
   }
@@ -261,7 +274,12 @@ export class Game {
     return arrivalEvidence(this.pair_arrival,through,word,this.target,raw,boundary,kind);
   }
   /** Where a first-leg word would land if contact succeeded. */
-  doglegAimInside(word,destination,through){
+  doglegAimInside(word,destination,through=this.history.length){
+    if(placementListed(this,word,through)&&this.nativeDoglegAimInside(word,this.waypointDestination(word,through).destination,through))return false;
+    return this.nativeDoglegAimInside(word,destination,through);
+  }
+  placementDestination(word,native,through=this.history.length){return placementDestination(this,word,native,through);}
+  nativeDoglegAimInside(word,destination,through=this.history.length){
     const inside=destination+1e-7>=this.threshold||!!this.pairArrivalEvidence(word,'dogleg',false,through);
     return inside&&clearsBreadthDogleg(this,word,destination,through);
   }
@@ -368,7 +386,8 @@ export class Game {
   pluralShot(word) {
     let event;this._unassistedArrival=true;
     try{event=this.unassistedPluralShot(word);}finally{delete this._unassistedArrival;}
-    if(!event.success)return event;
+    event=recoverDoglegFollowup(this,word,event);
+    if(!event.success)return projectDoglegMiss(this,word,event);
     const kind=this.stage===0?'dogleg':'finish';
     const evidence=this.pairArrivalEvidence(word,kind,false);
     // Existing word-form arrival wins, with no stacked boundary allowance.
@@ -377,7 +396,7 @@ export class Game {
       else {event.won=true;event.outcome='green';}
       event.pair_arrival=evidence;
     }
-    return applyBreadthEligibility(this,word,event);
+    return applyDoglegPlacement(this,word,applyBreadthEligibility(this,word,event));
   }
   unassistedPluralShot(word) {
     if(!activeContactVersion(this.contact_adjustment,this.history.length))return this.ordinaryPluralShot(word);
@@ -456,11 +475,13 @@ export class Game {
   }
   state() {
     return structuredClone({start:this.start,current:this.current,target:this.target,threshold:this.threshold,mode:this.mode,rules:this.rules,
-      launch_min:this.launch_min,launch_max:this.launch_max,baseline:this.baseline,progress:this.e.cosine(this.current,this.target),
+      launch_min:this.launch_min,launch_max:this.launch_max,baseline:this.baseline,progress:this.stage===0&&this.history.findLast(h=>h.success)?.dogleg_placement?this.history.findLast(h=>h.success).destination:this.e.cosine(this.current,this.target),
       attempts:this.history.length+this.automatic_shots.length,route:this.route,history:this.history,won:this.won,
       ...(this.semantic_bunker?{semantic_bunker:this.semantic_bunker,...(this.bunker_hit_only_after!=null?{bunker_hit_only_after:this.bunker_hit_only_after}:{})}:{}),
       ...(this.bunker_experiment?{bunker_experiment:this.bunker_experiment}:{}),
       ...(this.spelling_equivalence?{spelling_equivalence:this.spelling_equivalence}:{}),
+      ...(this.dogleg_placement?{hole_id:this.hole_id,dogleg_placement:this.dogleg_placement}:{}),
+      ...(this.dogleg_followup?{dogleg_followup:this.dogleg_followup}:{}),
       ...(this.pair_arrival?{pair_arrival:arrivalSettings(this.pair_arrival)}:{}),
       ...(this.short_leg_recovery?{short_leg_recovery:shortLegRecoverySettings(this.short_leg_recovery)}:{}),
       ...(this.flag_contact_curve?{flag_contact_curve:flagContactCurveSettings(this.flag_contact_curve)}:{}),
@@ -642,17 +663,17 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     await loader?.whenComplete();
     const model=await ensureModel((body.state??body).word_model);
     if(typeof Worker==='undefined'){
-      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=combined-dec23-v1')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
-      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=combined-dec23-v1')).assessWaypointHole(model,body);
-      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=combined-dec23-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=combined-dec23-v1')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=combined-dec23-v1')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=combined-dec23-v1')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
-      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=combined-dec23-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=combined-dec23-v1')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=combined-dec23-v1')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
-      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=combined-dec23-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=combined-dec23-v1')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
-      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=combined-dec23-v1')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
-      if(operation==='skill')return new (await import('./skill.mjs?v=combined-dec23-v1')).SkillAnalyser(model).analyse(body.state);
-      return (await import('./assessment.mjs?v=combined-dec23-v1')).assessHole(model,body);
+      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=dogleg-placement-dec26-v1')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
+      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=dogleg-placement-dec26-v1')).assessWaypointHole(model,body);
+      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=dogleg-placement-dec26-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=dogleg-placement-dec26-v1')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=dogleg-placement-dec26-v1')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=dogleg-placement-dec26-v1')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
+      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=dogleg-placement-dec26-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=dogleg-placement-dec26-v1')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=dogleg-placement-dec26-v1')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
+      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=dogleg-placement-dec26-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=dogleg-placement-dec26-v1')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
+      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=dogleg-placement-dec26-v1')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
+      if(operation==='skill')return new (await import('./skill.mjs?v=dogleg-placement-dec26-v1')).SkillAnalyser(model).analyse(body.state);
+      return (await import('./assessment.mjs?v=dogleg-placement-dec26-v1')).assessHole(model,body);
     }
     if(!worker){
-      worker=new Worker(new URL('./assessment-worker.mjs?v=combined-dec23-v1',import.meta.url),{type:'module'});
+      worker=new Worker(new URL('./assessment-worker.mjs?v=dogleg-placement-dec26-v1',import.meta.url),{type:'module'});
       worker.onmessage=({data})=>{const p=pending.get(data.id);if(!p)return;pending.delete(data.id);data.error?p.reject(Error(data.error)):p.resolve(data.result);};
       worker.onerror=()=>{for(const p of pending.values())p.reject(Error('Hole assessment could not load. You can still choose a hole.'));pending.clear();worker.terminate();worker=null;workerModels.clear();};
 
@@ -661,9 +682,18 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     if(!workerModels.has(profile)){worker.postMessage({init:true,profile,modelSha:config.vector_sha256,words,vectors:model.vectors,dimensions:config.dimensions,hubs,localScaling:model.localScaling});workerModels.add(profile);}
     return new Promise((resolve,reject)=>{const id=++sequence;pending.set(id,{resolve,reject});worker.postMessage({id,body,operation});});
   }
+  // Existing active policies are saved with their exact list. A new suffix
+  // adopts only where its retained prefix predates activation; a tee retry can
+  // use the current list without reinterpreting any earlier shot.
+  function pendingDoglegRules(saved,through){
+    const active=saved.dogleg_placement;
+    if(active&&through>=active.after&&through!==0)return null;
+    const latest=currentDoglegRules(saved,through,config.vector_sha256);
+    return latest&&(!active||active.data!==latest.dogleg_placement.data||active.after!==through)?latest:null;
+  }
   // View-only projection. Keep the shot and saved scorecard untouched.
   function doglegProjection(saved,event,next=false){
-    if(!standardContactEligible(saved)||event.bunker||event.automatic||(!next&&event.success))return;
+    if(!standardContactEligible(saved)||event.bunker||event.automatic||(!next&&event.success&&!event.dogleg_placement))return;
     if((event.stage??(event.leg_target===saved.final_target?1:0))!==0||!Number.isFinite(event.destination))return;
     const through=next?saved.history.length:event.attempt-1;
     if(!Number.isInteger(through)||through<0)return;
@@ -674,9 +704,11 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       if(needsArrivalRule(saved,through))projection.pair_arrival=newArrivalRule(through,saved.pair_arrival);
       if(needsBreadthRule(saved,through))projection.breadth_eligibility=newBreadthEligibility(through);
       projection.waypoint_rescue??={version:WAYPOINT_RESCUE_GEOMETRY,after:through};
+      Object.assign(projection,pendingDoglegRules(saved,through)??{});
     }
     try{
-      const destination=next?projection.waypointDestination(event.word,through).destination:event.destination;
+      const native=next?projection.waypointDestination(event.word,through).destination:event.destination;
+      const destination=projection.placementDestination(event.word,native,through);
       return {destination,inside:projection.doglegAimInside(event.word,destination,through)};
     }catch(error){
       if(error.message==='This word is still loading. Try again.')return null;
@@ -688,7 +720,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     if(path==='display'){const saved=body.state;game=null;return {state:structuredClone(saved)};}
     if(path==='breadth')return endpointHubs(embeddings,body);
     await ensureModel((body.state??body).word_model);
-    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=combined-dec23-v1')).reviewRoute(embeddings,body.state);}
+    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=dogleg-placement-dec26-v1')).reviewRoute(embeddings,body.state);}
     if(path==='hybrid-eligibility'||path==='hybrid-legacy-eligibility')return assess(body,path);
     if(path==='assess'||path==='assess-waypoint'||path==='skill'||path==='semantic-analysis'||path==='cleverness-analysis'||path==='association-analysis'||path==='cleverness-v4'||path==='cleverness-v5'||path==='cleverness-vector'||path==='cleverness-warm')return assess(body,path);
     if(!['assess','skill'].includes(path))await prepare(path==='submit'?{...game?.state(),word:body.word}:body);
@@ -716,6 +748,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       if(flagContactCurveEligible({...settings,rules:settings.rules??'golf-distance-v3'}))settings.flag_contact_curve=newFlagContactCurve(0);
       if(doglegEntryEligible(settings))settings.dogleg_entry=newDoglegEntry(0);
       if(breadthEligibilityEligible({...settings,rules:settings.rules??'golf-distance-v3'}))settings.breadth_eligibility=newBreadthEligibility(0);
+      Object.assign(settings,currentDoglegRules(settings,0,config.vector_sha256)??{});
       const candidate=new Game(embeddings,body.start,body.target,body.threshold,settings);
       if(body.validate_direct){
         const check=new Game(embeddings,body.start,body.target,body.threshold,body);
@@ -756,7 +789,8 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       const adoptEntry=doglegEntryEligible(game)&&(game.dogleg_entry?.version!==DOGLEG_ENTRY_VERSION||game.dogleg_entry?.data!==DOGLEG_ENTRY_DATA_ID||game.history.length<game.dogleg_entry.after);
       const adoptCurve=flagContactCurveEligible(game)&&(!game.flag_contact_curve||game.history.length<game.flag_contact_curve.after);
       const adoptBreadth=needsBreadthRule(game,game.history.length);
-      const adopt=adoptBreadth||adoptEntry||adoptCurve||adoptRecovery||adoptArrival||adoptDirect||adoptContact||game.waypoint&&(!game.dogleg_finish_rule||game.stage===0&&!game.waypoint_rescue||game.semantic_bunker&&game.bunker_hit_only_after==null);
+      const adoptPlacement=game.stage===0?pendingDoglegRules(game,game.history.length):null;
+      const adopt=!!adoptPlacement||adoptBreadth||adoptEntry||adoptCurve||adoptRecovery||adoptArrival||adoptDirect||adoptContact||game.waypoint&&(!game.dogleg_finish_rule||game.stage===0&&!game.waypoint_rescue||game.semantic_bunker&&game.bunker_hit_only_after==null);
       const isolate=adopt||!!game.dogleg_entry&&game.stage===0;
       const candidate=isolate?Object.assign(Object.create(Game.prototype),game,{...(game.semantic_bunker&&game.bunker_hit_only_after==null?{bunker_hit_only_after:game.history.length}:{}),history:game.history.slice(),route:game.route.slice(),automatic_shots:game.automatic_shots.slice(),dogleg_finish_rule:game.dogleg_finish_rule??{version:DOGLEG_FINISH_RULE,after:game.history.length},...(game.stage===0&&!game.waypoint_rescue?{waypoint_rescue:{version:WAYPOINT_RESCUE_GEOMETRY,after:game.history.length}}:{})}):game;
       if(adoptArrival)candidate.pair_arrival=newArrivalRule(game.history.length,game.pair_arrival);
@@ -766,6 +800,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       if(adoptCurve)candidate.flag_contact_curve=newFlagContactCurve(game.history.length);
       if(adoptEntry)candidate.dogleg_entry=newDoglegEntry(game.history.length,game.dogleg_entry);
       if(adoptBreadth)candidate.breadth_eligibility=newBreadthEligibility(game.history.length);
+      if(adoptPlacement)Object.assign(candidate,adoptPlacement);
       // Only an actual setup entry needs complete direct-access evidence. The hole
       // and ordinary shots remain progressive; prepare before committing any state.
       if(loader&&candidate.dogleg_entry&&candidate.stage===0){

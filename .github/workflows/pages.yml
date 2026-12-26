@@ -113,6 +113,16 @@ jobs:
       - name: Verify the frozen December 25 authoring receipts
         working-directory: .published-authoring-dec25
         run: node reports/dec25-top600-thirty/release.mjs --verify
+      - name: Check out the published vocabulary cleanup for its frozen scope
+        uses: actions/checkout@v4
+        with:
+          ref: 0b9f1d795655274d0565778875fecca17458565b
+          fetch-depth: 2
+          path: .published-vocabulary-dec25
+          persist-credentials: false
+      - name: Verify the frozen vocabulary cleanup
+        working-directory: .published-vocabulary-dec25
+        run: node scripts/verify-vocabulary-cleanup-release.mjs
       - name: Certify the current collection under both saved rule sets
         run: |
           node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
@@ -122,6 +132,7 @@ jobs:
           node scripts/certify-authored-breadth.mjs | tee "$RUNNER_TEMP/selection-certification/live-breadth.log"
           node scripts/certify-authored-breadth.mjs --outgoing-contact --contact-version frequency-phrases-v15 | tee "$RUNNER_TEMP/selection-certification/previous-outgoing.log"
           node scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"
+          node scripts/certify-dogleg-placement.mjs --out "$RUNNER_TEMP/selection-certification/dogleg-placement.json"
           node scripts/verify-breadth-selection.mjs "$RUNNER_TEMP/selection-certification"
           node scripts/verify-dec25-top600-thirty.mjs --out "$RUNNER_TEMP/selection-certification/finish-witnesses.json"
       - name: Check browser scoring against Python fixtures
@@ -151,7 +162,8 @@ jobs:
           node tests/test_contact_adjustments.mjs
           node tests/test_outgoing_contact.mjs
           node tests/test_smooth_outgoing_support.mjs
-          node scripts/verify-vocabulary-cleanup-release.mjs
+          node scripts/verify-dogleg-placement-release.mjs
+          node tests/test_dogleg_placement.mjs
           node tests/test_authoring_water.mjs
           node reports/dec25-top600-thirty/test-tee-comparison.mjs
           node reports/dec25-top600-thirty/test-tee-return.mjs

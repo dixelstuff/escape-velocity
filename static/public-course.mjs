@@ -1,7 +1,7 @@
 import {activeHoleSelection} from './hole-selection-policy.mjs?v=dec25-top600-v1';
 import {certifiedCollection} from './hybrid-arrival-collection.mjs?v=dec25-top600-v1';
 import {dailyManifest} from './public-manifest.mjs?v=dec25-top600-v1';
-import {openPlayArchive} from './play-archive.mjs?v=combined-dec23-v1';
+import {openPlayArchive} from './play-archive.mjs?v=dogleg-placement-dec26-v1';
 
 import {isApprovedHole,approvedEntryHoleId} from './hole-review-queue.mjs?v=dec25-top600-v1';
 

@@ -1,0 +1,24 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+const{chromium,devices}=await import('/Users/andrew/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/index.mjs');
+const browser=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true,args:['--no-proxy-server']});const results=[];
+try{for(const mobile of [false,true]){console.log('Starting',mobile);
+ const context=await browser.newContext({...mobile?devices['iPhone 13']:{viewport:{width:1280,height:900}},reducedMotion:'reduce'}),page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8797/');await page.waitForFunction(()=>document.querySelector('#personal-hole-picker')?.options.length===884&&!document.querySelector('#personal-hole-picker').disabled,null,{timeout:120000});
+ await page.locator('#personal-testing > summary').click();await page.locator('#personal-hole-picker').selectOption('2032-06-12');await page.locator('#personal-testing > summary').click();
+ const lie=async word=>page.waitForFunction(w=>document.querySelector('[data-current-word]')?.textContent.toLowerCase()===w&&!document.querySelector('#word').disabled,word,{timeout:120000});
+ const submit=async word=>{await page.locator('#word').fill(word);await page.locator('#launch').click();};await lie('character');console.log('Ready',mobile);
+ await submit('according');await lie('character');await page.waitForFunction(()=>document.querySelector('[data-lie-dot="according"] circle'),null,{timeout:120000});
+ const ghost=await page.locator('[data-lie-dot="according"] circle').evaluate(e=>({x:+e.getAttribute('cx'),y:+e.getAttribute('cy')}));
+ await page.screenshot({path:`reports/dogleg-app-integration-2026-12-26/${mobile?'mobile':'desktop'}-ghost.png`});
+ await page.addInitScript(()=>{window.__openingSnapshots=[];new MutationObserver(()=>{const map=document.querySelector('#map');if(map?.dataset.openingScene&&window.__openingSnapshots.length===0)window.__openingSnapshots.push({id:map.dataset.openingScene,circles:[...map.querySelectorAll('circle[cx][cy]')].map(e=>({x:+e.getAttribute('cx'),y:+e.getAttribute('cy')}))});}).observe(document,{subtree:true,childList:true,attributes:true});});
+ await page.reload();await lie('character');
+ const openingSnapshots=await page.evaluate(()=>window.__openingSnapshots);console.log('Opening snapshots',mobile,JSON.stringify(openingSnapshots));const openingGhost=openingSnapshots?.some(s=>s.circles.some(p=>Math.abs(p.x-ghost.x)<1e-9&&Math.abs(p.y-ghost.y)<1e-9));assert.ok(openingGhost,'Opening screen keeps the same ghost before engine/model load');
+ console.log('Opening ghost passed',mobile);
+
+ await submit('not');await lie('not');await submit('according');await lie('according');
+ const landed=await page.locator('[data-lie-dot="according"] circle').evaluate(e=>({x:+e.getAttribute('cx'),y:+e.getAttribute('cy')}));const ball=await page.locator('#golf-ball').getAttribute('transform');assert.deepEqual(landed,ghost);assert.equal(ball,`translate(${landed.x},${landed.y})`);
+ assert.equal(await page.locator('[data-dogleg-target]').first().getAttribute('data-label-word'),'court');
+ await page.screenshot({path:`reports/dogleg-app-integration-2026-12-26/${mobile?'mobile':'desktop'}-ball.png`});
+ await submit('hard');await lie('hard');assert.equal(await page.locator('[data-current-target]').count(),0);
+ await page.reload();await lie('hard');await submit('evidence');await page.waitForFunction(()=>!document.querySelector('#arrival-banner').hidden&&/\d+\/100/.test(document.querySelector('#arrival-attempt')?.textContent),null,{timeout:180000});const score=await page.locator('#arrival-attempt').textContent();assert.deepEqual(errors,[]);results.push({mobile,ghost,landed,ball,reloaded:true,openingGhost,score,errors});await context.close();
+}}finally{await browser.close();fs.writeFileSync('reports/dogleg-app-integration-2026-12-26/browser.json',JSON.stringify(results,null,2)+'\n');}console.log(results);

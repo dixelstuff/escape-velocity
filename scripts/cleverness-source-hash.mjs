@@ -1,6 +1,7 @@
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 
+const doglegPlacementImports=JSON.parse(readFileSync(new URL('./dogleg-placement-cache-bindings.json',import.meta.url),'utf8'));
 const decemberCombinedImports=JSON.parse(readFileSync(new URL('./combined-dec23-cache-bindings.json',import.meta.url),'utf8'));
 const combinedReleaseImports=JSON.parse(readFileSync(new URL('./approved-pair-cache-bindings.json',import.meta.url),'utf8'));
 
@@ -37,6 +38,11 @@ export function clevernessSourceHash(bytes,file) {
   const approvedImports=combinedReleaseImports[file];
   const decemberImports=decemberCombinedImports[file];
   const source=bytes.toString('utf8').replace(
+    /(['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=dogleg-placement-dec26-v1(?=['"])/g,
+    (match,quote,path)=>doglegPlacementImports[file]&&Object.hasOwn(doglegPlacementImports[file],path)
+      ? quote+path+(doglegPlacementImports[file][path]?'?v='+doglegPlacementImports[file][path]:'')
+      : match,
+  ).replace(
     /(['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=combined-dec23-v1(?=['"])/g,
     (match,quote,path)=>decemberImports&&Object.hasOwn(decemberImports,path)
       ? quote+path+(decemberImports[path]?'?v='+decemberImports[path]:'')

@@ -1,5 +1,5 @@
 /** Completed-route semantic experiments. Never used by shots, strokes or ranks. */
-import {Game} from './engine.mjs?v=combined-dec23-v1';
+import {Game} from './engine.mjs?v=dogleg-placement-dec26-v1';
 import {withWordModel} from './word-model.mjs?v=wg19-combined-v13';
 import {withHeadwind} from './headwind.mjs?v=wg19-combined-v13';
 import {analyseJourney} from './semantic-journey.mjs?v=wg19-combined-v13';
@@ -43,6 +43,8 @@ export function semanticRouteKey(saved){
  if(saved.pair_arrival)key.push({pair_arrival:saved.pair_arrival});
  if(saved.short_leg_recovery)key.push({short_leg_recovery:saved.short_leg_recovery});
  if(saved.dogleg_entry)key.push({dogleg_entry:saved.dogleg_entry});
+ if(saved.dogleg_placement)key.push({hole_id:saved.hole_id,dogleg_placement:saved.dogleg_placement});
+ if(saved.dogleg_followup)key.push({dogleg_followup:saved.dogleg_followup});
  if(saved.flag_contact_curve)key.push({flag_contact_curve:saved.flag_contact_curve});
  if(saved.breadth_eligibility)key.push({breadth_eligibility:saved.breadth_eligibility});
  if(saved.no_direct_completion)key.push({no_direct_completion:true,after:saved.no_direct_completion_after??0});

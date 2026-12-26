@@ -1,0 +1,36 @@
+{
+  "candidate.mjs": {
+    "./scorer/vector-cleverness/index.mjs": "combined-dec23-v1",
+    "../cleverness-live-score.mjs": "combined-dec23-v1"
+  },
+  "removable-ceiling.mjs": {
+    "../engine.mjs": "combined-dec23-v1"
+  },
+  "index.mjs": {
+    "../vector-cleverness/index.mjs": "combined-dec23-v1",
+    "../active-cleverness.mjs": "combined-dec23-v1",
+    "./candidate.mjs": "combined-dec23-v1",
+    "./removable-ceiling.mjs": "combined-dec23-v1"
+  },
+  "scorer/dogleg-continuation.mjs": {
+    "../../engine.mjs": "combined-dec23-v1"
+  },
+  "scorer/dogleg-strategy-bonus.mjs": {
+    "../../engine.mjs": "combined-dec23-v1"
+  },
+  "scorer/incoming-dogleg-credit.mjs": {
+    "./dogleg-strategy-bonus.mjs": "combined-dec23-v1"
+  },
+  "scorer/cleverness-live-score.mjs": {
+    "./dogleg-continuation.mjs": "combined-dec23-v1",
+    "./dogleg-strategy-bonus.mjs": "combined-dec23-v1",
+    "../../finishing-role.mjs": "combined-dec23-v1",
+    "./incoming-dogleg-credit.mjs": "combined-dec23-v1"
+  },
+  "scorer/vector-cleverness/index.mjs": {
+    "../dogleg-continuation.mjs": "combined-dec23-v1",
+    "../cleverness-live-score.mjs": "combined-dec23-v1",
+    "../../../cleverness-playtest-data.mjs": "wg19-combined-v13",
+    "../../../finishing-role.mjs": "combined-dec23-v1"
+  }
+}

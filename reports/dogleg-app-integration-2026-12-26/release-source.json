@@ -1,0 +1,403 @@
+{
+  "baseline": "0b9f1d795655274d0565778875fecca17458565b",
+  "checkout": "/private/tmp/wg-dogleg-app-release-20261226",
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "sha256": "4d8af57c1db09f360eadee479001d9a1943700ad5ae94eaa73f68d6fc75d11be",
+      "bytes": 19688
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "b68f4fa0493baede6c665f834ead400af79982afd983fa76d7d43f45b10269f4",
+      "bytes": 65108
+    },
+    {
+      "path": "reports/hole-certification/current.json",
+      "sha256": "f915ebdbbcc44b443e01c30a7d8617b42d34bb112bae4392b4faa6589f65d70e",
+      "bytes": 512
+    },
+    {
+      "path": "scripts/certify-dogleg-placement.mjs",
+      "sha256": "2db476adc5cdecc2a26d7d69b23334d5bc67fb7f0bb8002152b17035f980ad04",
+      "bytes": 3697
+    },
+    {
+      "path": "scripts/cleverness-source-hash.mjs",
+      "sha256": "d071ef2ca06fcfc210bc8909e2fdaf0286e03a2258d90c187bf385a62784ed6e",
+      "bytes": 3547
+    },
+    {
+      "path": "scripts/dogleg-placement-cache-bindings.json",
+      "sha256": "ee2dbe4c8e99d14165e76ee9d5c2bf155891918bfc233d0e8ff31a4391a96998",
+      "bytes": 1275
+    },
+    {
+      "path": "scripts/verify-dogleg-placement-release.mjs",
+      "sha256": "0a0861840cdf268d6cf2f3dc302c143c1e74ec1667c718b00446d2b7247d8a45",
+      "bytes": 3449
+    },
+    {
+      "path": "static/active-cleverness.mjs",
+      "sha256": "7624c04f4ffbb531a68e0139ad4d40638b69bbc44758feeeac6cc1bc557a9a3c",
+      "bytes": 1488
+    },
+    {
+      "path": "static/app.js",
+      "sha256": "99dac1aa35bb85dda181256cb5bf59d698fad0d811ad11211fd3b9c252a18247",
+      "bytes": 151317
+    },
+    {
+      "path": "static/assessment-worker.mjs",
+      "sha256": "9cfb835ceeca6846e87260c1dae37e9899e0e625f68e15ebf4c688abcbeefeae",
+      "bytes": 5408
+    },
+    {
+      "path": "static/assessment.mjs",
+      "sha256": "69d025870cb8c35a48efd35b864fa964a773fffe8259dfddc658772175989d47",
+      "bytes": 3305
+    },
+    {
+      "path": "static/association-core.mjs",
+      "sha256": "832cf4d5e6c4b43ef50aca06e1af4269970ad00514c000e1821a8feba5120dc1",
+      "bytes": 10231
+    },
+    {
+      "path": "static/association-key.mjs",
+      "sha256": "7f9bfb0cea945381f6e2b5f596eaf94e28434d60374ae9e215ef6572729c41ed",
+      "bytes": 377
+    },
+    {
+      "path": "static/association-panel.mjs",
+      "sha256": "64bbd7d831d6df6a721d4bdf663edcdec7f24d6822f916cb572274c0186622f1",
+      "bytes": 8433
+    },
+    {
+      "path": "static/association.mjs",
+      "sha256": "a1deb21667162a967990b5e56dc4489b2554a46e8b5a7ac1589f742b7311bbae",
+      "bytes": 493
+    },
+    {
+      "path": "static/attempt-ghosts.mjs",
+      "sha256": "b3425ffa9e624e710bacbc4f1488b85d7593419aa62de4295191962349c13096",
+      "bytes": 3298
+    },
+    {
+      "path": "static/best-route-card.mjs",
+      "sha256": "edb3613f75c35485a84019dcd5f9984b550828390c1c5c19ab3b5b6514e2a9d6",
+      "bytes": 684
+    },
+    {
+      "path": "static/best-route-selection.mjs",
+      "sha256": "35f66f99401c63e1dc9501f3319b70484d4228c73dd4b2b4dea8e886ce28e39e",
+      "bytes": 821
+    },
+    {
+      "path": "static/cleverness-key.mjs",
+      "sha256": "794d2992921773d43bffc22e5fbb812ba174ec1a9d88a95b66b5b385b1a0f403",
+      "bytes": 537
+    },
+    {
+      "path": "static/cleverness-live-score.mjs",
+      "sha256": "f8f8fcf969305adfa449b6eee41b673ea66a9cb04dd72079ea0e252160226bf5",
+      "bytes": 3369
+    },
+    {
+      "path": "static/cleverness-panel.mjs",
+      "sha256": "d0da8f0764a170a66dcee9cffc80f54f1df8829da22190a1abe43c8f5dda8e28",
+      "bytes": 11362
+    },
+    {
+      "path": "static/cleverness-playtest-data.mjs",
+      "sha256": "cc8a26ed2d3935ee09424f974a404ad5b81cd00db939c36ba6f0d290a03c01db",
+      "bytes": 7112
+    },
+    {
+      "path": "static/cleverness-playtest-panel.mjs",
+      "sha256": "b43bfec1eea337eadbefeb8cd347c0644a343df77bd6284448ab8b0c86f3e3b2",
+      "bytes": 8219
+    },
+    {
+      "path": "static/cleverness-storage-upgrade.mjs",
+      "sha256": "9d5f01d612d8a6b703dc18d43c70379f57cce3b270b300c74266bc701856b39b",
+      "bytes": 1779
+    },
+    {
+      "path": "static/cleverness-v4-key.mjs",
+      "sha256": "e9166b282287c84cba088f4e74328bc4f2cf88f2bc002a36f311f46736c911f3",
+      "bytes": 272
+    },
+    {
+      "path": "static/cleverness-v4-panel.mjs",
+      "sha256": "ee42a9905eaad01a28e4dbc73841661c74475babd12bef5a3ff357492f2d8fe1",
+      "bytes": 10020
+    },
+    {
+      "path": "static/cleverness-v4.mjs",
+      "sha256": "886a70f165ab9a15f7653c518aa807e9125f3d0c85e8b6e07103e8606937e55f",
+      "bytes": 13557
+    },
+    {
+      "path": "static/cleverness-v5-key.mjs",
+      "sha256": "28de67e111c4e0d221eeddecbeecbee1c86797259f6262d328d94ec4f3bd21d3",
+      "bytes": 254
+    },
+    {
+      "path": "static/cleverness-v5-panel.mjs",
+      "sha256": "b9b83c74148456b575af27b77252cc583aaf7be8ad883d5c538fbe8ef56f0b54",
+      "bytes": 7091
+    },
+    {
+      "path": "static/cleverness-v5.mjs",
+      "sha256": "8650b6de390bde23164c220501b47d0ac45120dee1213e2bbfeb8e7c1c9b9cc2",
+      "bytes": 7784
+    },
+    {
+      "path": "static/cleverness.mjs",
+      "sha256": "c46dc7c4a8a0f9776dd9f5b4dfc4657d7290cfc6c895225494faa2a820ebbab1",
+      "bytes": 16965
+    },
+    {
+      "path": "static/combined-cleverness/candidate.mjs",
+      "sha256": "bc0b8107e845e7ce202275b8be6ca984a78297837770b66c8d10b830cfd56f29",
+      "bytes": 10363
+    },
+    {
+      "path": "static/combined-cleverness/index.mjs",
+      "sha256": "6a5390633bfd40a57f3045d24a63f27555bf5d8449fe72c8a19e7bebcffdf917",
+      "bytes": 8203
+    },
+    {
+      "path": "static/combined-cleverness/removable-ceiling.mjs",
+      "sha256": "89489761bb7e5c2e3cb8d6157fc3a456b3dcc4de80b8b88cf3c8d5c4b8c730c3",
+      "bytes": 2611
+    },
+    {
+      "path": "static/combined-cleverness/scorer/cleverness-live-score.mjs",
+      "sha256": "0a5c664b1a414f09279a41e5014457fd3853edad34b41ea7e9bde9486c965c8b",
+      "bytes": 3381
+    },
+    {
+      "path": "static/combined-cleverness/scorer/dogleg-continuation.mjs",
+      "sha256": "889b8727bf93756ae2f5ee3912dce5d5a11aa67c6fbc30d173ba36edc7eec378",
+      "bytes": 6931
+    },
+    {
+      "path": "static/combined-cleverness/scorer/dogleg-strategy-bonus.mjs",
+      "sha256": "89c4609ec278700b73cbf8ba10527455a563d173f36ce05b47fea3c418fdb401",
+      "bytes": 5660
+    },
+    {
+      "path": "static/combined-cleverness/scorer/incoming-dogleg-credit.mjs",
+      "sha256": "edde43c1e732dd1431dc51df8b23f8cb57bd4492aa13dc8ed5aef0f85e270e08",
+      "bytes": 3942
+    },
+    {
+      "path": "static/combined-cleverness/scorer/vector-cleverness/index.mjs",
+      "sha256": "5a4f65fabc4a8128f09a7f18942e508bd5c612a9dbccb5d7e550c4c9f658b573",
+      "bytes": 4183
+    },
+    {
+      "path": "static/course-labels.mjs",
+      "sha256": "170b32b21f621e6aaea6b043913f73231b1c3f273dcf85c67cd6f38ff7b0c2bd",
+      "bytes": 9668
+    },
+    {
+      "path": "static/course-scene.mjs",
+      "sha256": "141df74356ebc6dc960f75a9ca4e556647ad5ef8918a65f0f75712d2828b2f3a",
+      "bytes": 4154
+    },
+    {
+      "path": "static/current-cleverness.mjs",
+      "sha256": "30a4677cc1c3b6cea67c7370a9b9ece0dafd472cdaa1e634fc45ec1329574282",
+      "bytes": 1125
+    },
+    {
+      "path": "static/daily-cleverness-panel.mjs",
+      "sha256": "ab5060229d02f86fe0f358796e25e374193b67614ec6443e5b0e55ec23042e88",
+      "bytes": 1562
+    },
+    {
+      "path": "static/daily-game.mjs",
+      "sha256": "81860a53eeeefda1c47de5dc9aab315d9d6f537291c803836279ac43f1349bab",
+      "bytes": 14375
+    },
+    {
+      "path": "static/daily-ui.mjs",
+      "sha256": "428003b7beaff4cdc2ddd9f8a19bbb6cd6e4c72737d30ec003ec64e74d045d02",
+      "bytes": 5539
+    },
+    {
+      "path": "static/dogleg-continuation.mjs",
+      "sha256": "2abae763b158bb104a19fd15257249d75d74d845a02b90c2d4be521e00b599a6",
+      "bytes": 6927
+    },
+    {
+      "path": "static/dogleg-followup.mjs",
+      "sha256": "fb75221fa6131cc24f3fad9bb19fb45a0db68b3d5a97897c47fc7160c3c20b3b",
+      "bytes": 2469
+    },
+    {
+      "path": "static/dogleg-placement-catalogue.mjs",
+      "sha256": "0a7535bebda5d0e717a1a12a696a71830fa19852a01035e4ce97b5cf97eea8ae",
+      "bytes": 1718
+    },
+    {
+      "path": "static/dogleg-placement-data.mjs",
+      "sha256": "9ef29d89c3f96f35d5c1e0d867db40a80676615a43e56495762cf88ba96f75e3",
+      "bytes": 139444
+    },
+    {
+      "path": "static/dogleg-placement.mjs",
+      "sha256": "ff2d42624d7c7110091f2b7e4b60a20f91a61cbd7faf25a6c42a958bab10d875",
+      "bytes": 4810
+    },
+    {
+      "path": "static/dogleg-strategy-bonus.mjs",
+      "sha256": "405c212781f9562f0abfb7795c5ac0b6858126089a28d8d598c6eebdd0d67cdb",
+      "bytes": 5656
+    },
+    {
+      "path": "static/engine.mjs",
+      "sha256": "88839d072d491e20791b0a279cdfbb04cbad181285827433a1e40371f721fb5c",
+      "bytes": 72381
+    },
+    {
+      "path": "static/example-route-card.mjs",
+      "sha256": "da04484ae3b67df4ae200d37e3ce128973b8fb5fef49b40e910b82451282dddf",
+      "bytes": 2410
+    },
+    {
+      "path": "static/finishing-role.mjs",
+      "sha256": "fccaa71a8a57c8f05cefceb9a3d26a24f5288afc4fb9d468da029099028dd354",
+      "bytes": 2640
+    },
+    {
+      "path": "static/flight-log.mjs",
+      "sha256": "d985ceeb13460243936164c9ecae71593512609745060b955e7170ef3e2fd32d",
+      "bytes": 19897
+    },
+    {
+      "path": "static/hybrid-arrival-evaluator.mjs",
+      "sha256": "f4cfd7113e288b831a59199f4ed1d1fb50be442eee3db4b80b48a8dc15207ef9",
+      "bytes": 2313
+    },
+    {
+      "path": "static/incoming-dogleg-credit.mjs",
+      "sha256": "edde43c1e732dd1431dc51df8b23f8cb57bd4492aa13dc8ed5aef0f85e270e08",
+      "bytes": 3942
+    },
+    {
+      "path": "static/index.html",
+      "sha256": "f75db6b649b3c2a7f1fc3f4d3b1b118e397f5a21018209552bec673dcc05df44",
+      "bytes": 23254
+    },
+    {
+      "path": "static/new-best-finish.mjs",
+      "sha256": "e9fd4436a53f84a1249fd2258f261ae401de464731607b3eba6703b508a2fb01",
+      "bytes": 793
+    },
+    {
+      "path": "static/opening-hole.mjs",
+      "sha256": "b7b2bf309bf8652b2384fb5c8704206f9ac1de50ef5412a9333785ac3400ab7f",
+      "bytes": 8935
+    },
+    {
+      "path": "static/play-archive.mjs",
+      "sha256": "ee974fd152c8639c8cfb78b7da687aa07776ab9f82c6c6b8d61e1e1fa40ca88c",
+      "bytes": 6266
+    },
+    {
+      "path": "static/play-record-merge.mjs",
+      "sha256": "81d13ecc6adf38317ed15cf408b81c3b81e401d20fbaf89e53d61e142b7384b0",
+      "bytes": 4760
+    },
+    {
+      "path": "static/public-course.mjs",
+      "sha256": "6eef33e67d78ec5835cd5f6c8a5f6b439ae5ed08eff8ee302c6366f45cd91577",
+      "bytes": 981
+    },
+    {
+      "path": "static/reset-personal-play.mjs",
+      "sha256": "5c15be59c60211c2282a78e1eb29b7937ae798dbb25d86d2aace69b1acbaf89e",
+      "bytes": 3152
+    },
+    {
+      "path": "static/route-review.mjs",
+      "sha256": "bb336b176637751c8a2ad450e5e962afa2aab1c430ff62f80692c6ec39ee469b",
+      "bytes": 2368
+    },
+    {
+      "path": "static/semantic-analysis.mjs",
+      "sha256": "6456ce74d78deef8c17ae282db00119b4d1d8e9b0dfcd4b80e597756915d1921",
+      "bytes": 10423
+    },
+    {
+      "path": "static/semantic-bunker-map.mjs",
+      "sha256": "79e634001a83c2e4983924ffa90240e2a0a5b26711db22991537990b02ae1fc1",
+      "bytes": 1855
+    },
+    {
+      "path": "static/semantic-panel.mjs",
+      "sha256": "6bceec242f868aec0ae6772b8722c5e6ca84817e20eaa02413f30511e7b502b6",
+      "bytes": 12775
+    },
+    {
+      "path": "static/simulation-panel.mjs",
+      "sha256": "c9078dd557162089ce2c696342ee3239c339549d434527fa8767bc13b6a5104d",
+      "bytes": 5987
+    },
+    {
+      "path": "static/skill.mjs",
+      "sha256": "22fcbac20d5e10e52a53ebf275e630fd8a0959d09fb3619bfd48cced56e5fe70",
+      "bytes": 13170
+    },
+    {
+      "path": "static/vector-cleverness/association-core.mjs",
+      "sha256": "80a0e3dfe3b0dd8772837a01ae0eff6908144b38f9f3a8950f10640b42c4ad54",
+      "bytes": 10302
+    },
+    {
+      "path": "static/vector-cleverness/cleverness-v4.mjs",
+      "sha256": "d24e49a8e354f28165de3594b1b83ca4f61f1125334d72ed75f2a6c9348c0d7a",
+      "bytes": 13731
+    },
+    {
+      "path": "static/vector-cleverness/cleverness-v5.mjs",
+      "sha256": "48b615f0c60b80b3f6d5693615c77d33666a43d0ca03e0427ff03f633f2646bd",
+      "bytes": 7818
+    },
+    {
+      "path": "static/vector-cleverness/cleverness.mjs",
+      "sha256": "32886548f43b766e16872a4985eb871f8d17b2881681709e9f831b4ef41d88fa",
+      "bytes": 17076
+    },
+    {
+      "path": "static/vector-cleverness/evidence.mjs",
+      "sha256": "1ec1ceb32baf1dd067c04f91ce99716a4c1c6d59f2a93c4b8b12c2c592bdc46e",
+      "bytes": 8630
+    },
+    {
+      "path": "static/vector-cleverness/index.mjs",
+      "sha256": "c5b223543572ca1bdf016ecd47d436579ec319a610c5cd32d5f8a44fd3e0725b",
+      "bytes": 8388
+    },
+    {
+      "path": "static/waypoint-assessment.mjs",
+      "sha256": "140c27a08024789d501498d82a538c89532c7f2473f23767f9292b6a140009b5",
+      "bytes": 5609
+    },
+    {
+      "path": "static/waypoint-map.mjs",
+      "sha256": "b912d025fef5c7a90a5d6240b67f97c77e4839e2a60b946fb027446f841aee4e",
+      "bytes": 17419
+    },
+    {
+      "path": "tests/test_dogleg_placement.mjs",
+      "sha256": "f381740587be054eeebeaf618161c8b299afa48524b9256258a52f346a3edaa4",
+      "bytes": 7309
+    }
+  ],
+  "sourceManifestSha256": "74490fef795adcacba475eea23386a07d07121761ba258d693c9b1a64d6df2d8",
+  "publicationAuthorization": "Andrew: Please publish."
+}

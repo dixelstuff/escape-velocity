@@ -1,8 +1,8 @@
-import {activeClevernessKey,reportVersionFor,scoreVersionFor} from './active-cleverness.mjs?v=combined-dec23-v1';
+import {activeClevernessKey,reportVersionFor,scoreVersionFor} from './active-cleverness.mjs?v=dogleg-placement-dec26-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_MODEL_SHA} from './vocabulary-release.mjs?v=wg19-combined-v13';
-import {mergeFlightRecords} from './play-record-merge.mjs?v=combined-dec23-v1';
+import {mergeFlightRecords} from './play-record-merge.mjs?v=dogleg-placement-dec26-v1';
 import {mergeHoleFeedback} from './hole-feedback.mjs?v=wg19-combined-v13';
-import {playtestKey,compactPlaytestReport,PLAYTEST_VERSION} from './cleverness-playtest-data.mjs?v=wg19-combined-v13';
+import {playtestKey,compactPlaytestReport,PLAYTEST_VERSION} from './cleverness-playtest-data.mjs?v=dogleg-placement-dec26-v1';
 import {STROKE_PLAY,maximumStrokes,attemptLimit,challengeAttemptLimit} from './stroke-play.mjs?v=wg19-combined-v13';
 import { failedShotSummary } from './round-summary.mjs?v=wg19-combined-v13';
 import {successTitle,challengeFailure} from './success-mode.mjs?v=wg19-combined-v13';
@@ -48,7 +48,7 @@ export class FlightLog {
   async refreshClevernessScores(){
     const pending=this.data.journeys.filter(j=>j.state?.won&&['band-free-harmonic-v2-one-stroke','band-free-harmonic-v3-opportunity08-bonus2','band-free-harmonic-v4-relaxed-legs'].includes(j.cleverness_playtest?.band_free?.version));
     if(!pending.length)return 0;
-    let applyLiveCleverness;try{({applyLiveCleverness}=await import('./cleverness-live-score.mjs?v=combined-dec23-v1'));}catch{return 0;}let updated=0;
+    let applyLiveCleverness;try{({applyLiveCleverness}=await import('./cleverness-live-score.mjs?v=dogleg-placement-dec26-v1'));}catch{return 0;}let updated=0;
     for(const j of pending){try{const report=applyLiveCleverness(j.cleverness_playtest);report.version=PLAYTEST_VERSION;report.key=playtestKey(j.state,j.model_sha);j.cleverness_playtest=compactPlaytestReport(report);updated++;}catch{/* Incomplete old evidence is recalculated by the worker when reopened. */}}
     if(updated)this.save();return updated;
   }

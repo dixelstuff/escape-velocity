@@ -1,4 +1,4 @@
-import {currentBestCleverness} from './current-cleverness.mjs?v=combined-dec23-v1';
+import {currentBestCleverness} from './current-cleverness.mjs?v=dogleg-placement-dec26-v1';
 
 export function shortestRouteResult(record){
  const strokes=record?.bestStrokes?.strokes;
