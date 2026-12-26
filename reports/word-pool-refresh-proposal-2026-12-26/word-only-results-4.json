@@ -1,0 +1,619 @@
+{
+  "scope": "Pool proposal only. Six ideas frozen before native word-only geometry. No contact/route search, holes, scoring, bank edits or publication.",
+  "sourceSha256": "d0699bef4f6f5d85c1e785aacfd4c7705b2c3084102ec22677361dc014582bf6",
+  "bankSha256": "0c432dc4c055266f0473026d46d436536b98ba008b094cdc739114cf9bbb822b",
+  "model": "27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1",
+  "rows": [
+    {
+      "word": "exhibit",
+      "ideas": [
+        "display",
+        "art",
+        "museum",
+        "court",
+        "evidence",
+        "show"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "display",
+          "destination": 0.6204314003871332,
+          "result": "inside"
+        },
+        {
+          "word": "art",
+          "destination": 0.5816053423786798,
+          "result": "inside"
+        },
+        {
+          "word": "museum",
+          "destination": 0.6708038873857731,
+          "result": "inside"
+        },
+        {
+          "word": "court",
+          "destination": 0.10789626758923987,
+          "result": "outside"
+        },
+        {
+          "word": "evidence",
+          "destination": 0.2338563297089422,
+          "result": "outside"
+        },
+        {
+          "word": "show",
+          "destination": 0.42012827969563205,
+          "result": "inside"
+        }
+      ]
+    },
+    {
+      "word": "dispatch",
+      "ideas": [
+        "send",
+        "message",
+        "kill",
+        "news",
+        "hurry",
+        "order"
+      ],
+      "allowed": true,
+      "existingPoolStatus": "active",
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "send",
+          "destination": 0.5125647008424039,
+          "result": "inside"
+        },
+        {
+          "word": "message",
+          "destination": 0.18873546146824083,
+          "result": "outside"
+        },
+        {
+          "word": "kill",
+          "destination": 0.1030683248409332,
+          "result": "outside"
+        },
+        {
+          "word": "news",
+          "destination": 0.3457974670955082,
+          "result": "inside"
+        },
+        {
+          "word": "hurry",
+          "destination": 0.12218229959125892,
+          "result": "outside"
+        },
+        {
+          "word": "order",
+          "destination": 0.16669383236285285,
+          "result": "outside"
+        }
+      ]
+    },
+    {
+      "word": "firm",
+      "ideas": [
+        "company",
+        "solid",
+        "hard",
+        "steady",
+        "decision",
+        "resolve"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 5,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "company",
+          "destination": 0.6668204900306591,
+          "result": "inside"
+        },
+        {
+          "word": "solid",
+          "destination": 0.2694688883948402,
+          "result": "inside"
+        },
+        {
+          "word": "hard",
+          "destination": 0.23740375999568641,
+          "result": "outside"
+        },
+        {
+          "word": "steady",
+          "destination": 0.22013425373870632,
+          "result": "outside"
+        },
+        {
+          "word": "decision",
+          "destination": 0.28760182165865444,
+          "result": "inside"
+        },
+        {
+          "word": "resolve",
+          "destination": 0.24778705847802485,
+          "result": "outside"
+        }
+      ]
+    },
+    {
+      "word": "render",
+      "ideas": [
+        "plaster",
+        "provide",
+        "draw",
+        "translate",
+        "fat",
+        "make"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "plaster",
+          "destination": 0.13546212897563237,
+          "result": "outside"
+        },
+        {
+          "word": "provide",
+          "destination": 0.36103413514138083,
+          "result": "inside"
+        },
+        {
+          "word": "draw",
+          "destination": 0.17599007591161353,
+          "result": "outside"
+        },
+        {
+          "word": "translate",
+          "destination": 0.33859554412265425,
+          "result": "inside"
+        },
+        {
+          "word": "fat",
+          "destination": 0.11109570377448108,
+          "result": "outside"
+        },
+        {
+          "word": "make",
+          "destination": 0.33973845718355733,
+          "result": "inside"
+        }
+      ]
+    },
+    {
+      "word": "execute",
+      "ideas": [
+        "perform",
+        "kill",
+        "run",
+        "computer",
+        "order",
+        "prison"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "perform",
+          "destination": 0.4130478271654283,
+          "result": "inside"
+        },
+        {
+          "word": "kill",
+          "destination": 0.39977284923031675,
+          "result": "inside"
+        },
+        {
+          "word": "run",
+          "destination": 0.19189094831381226,
+          "result": "outside"
+        },
+        {
+          "word": "computer",
+          "destination": 0.22896042150750873,
+          "result": "outside"
+        },
+        {
+          "word": "order",
+          "destination": 0.31857186186471154,
+          "result": "inside"
+        },
+        {
+          "word": "prison",
+          "destination": 0.20395053163883858,
+          "result": "outside"
+        }
+      ]
+    },
+    {
+      "word": "administer",
+      "ideas": [
+        "manage",
+        "doctor",
+        "medicine",
+        "oath",
+        "exam",
+        "government"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "manage",
+          "destination": 0.41929984291937217,
+          "result": "inside"
+        },
+        {
+          "word": "doctor",
+          "destination": 0.22445304734014826,
+          "result": "outside"
+        },
+        {
+          "word": "medicine",
+          "destination": 0.2575284118811396,
+          "result": "near"
+        },
+        {
+          "word": "oath",
+          "destination": 0.3927869568397,
+          "result": "inside"
+        },
+        {
+          "word": "exam",
+          "destination": 0.22707982704261553,
+          "result": "outside"
+        },
+        {
+          "word": "government",
+          "destination": 0.23116458542517648,
+          "result": "outside"
+        }
+      ]
+    },
+    {
+      "word": "commit",
+      "ideas": [
+        "promise",
+        "crime",
+        "prison",
+        "hospital",
+        "task",
+        "dedicate"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "promise",
+          "destination": 0.34381276678686845,
+          "result": "inside"
+        },
+        {
+          "word": "crime",
+          "destination": 0.4705730543300888,
+          "result": "inside"
+        },
+        {
+          "word": "prison",
+          "destination": 0.30285731229014345,
+          "result": "inside"
+        },
+        {
+          "word": "hospital",
+          "destination": 0.05434526660337724,
+          "result": "outside"
+        },
+        {
+          "word": "task",
+          "destination": 0.23013225748036348,
+          "result": "outside"
+        },
+        {
+          "word": "dedicate",
+          "destination": 0.2477635172981536,
+          "result": "outside"
+        }
+      ]
+    },
+    {
+      "word": "reception",
+      "ideas": [
+        "welcome",
+        "party",
+        "signal",
+        "radio",
+        "desk",
+        "wedding"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 2,
+      "activeUses": 1,
+      "results": [
+        {
+          "word": "welcome",
+          "destination": 0.4904662515555174,
+          "result": "inside"
+        },
+        {
+          "word": "party",
+          "destination": 0.23861252684332612,
+          "result": "outside"
+        },
+        {
+          "word": "signal",
+          "destination": 0.3001274730549994,
+          "result": "inside"
+        },
+        {
+          "word": "radio",
+          "destination": 0.22429735753303248,
+          "result": "outside"
+        },
+        {
+          "word": "desk",
+          "destination": 0.22088738605452818,
+          "result": "outside"
+        },
+        {
+          "word": "wedding",
+          "destination": 0.36441374974674545,
+          "result": "inside"
+        }
+      ]
+    },
+    {
+      "word": "redemption",
+      "ideas": [
+        "coupon",
+        "voucher",
+        "money",
+        "forgive",
+        "save",
+        "return"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "coupon",
+          "destination": 0.3194798231106688,
+          "result": "inside"
+        },
+        {
+          "word": "voucher",
+          "destination": 0.12349491875625063,
+          "result": "outside"
+        },
+        {
+          "word": "money",
+          "destination": 0.22080125706088438,
+          "result": "outside"
+        },
+        {
+          "word": "forgive",
+          "destination": 0.2622421699525148,
+          "result": "near"
+        },
+        {
+          "word": "save",
+          "destination": 0.15876347176708805,
+          "result": "outside"
+        },
+        {
+          "word": "return",
+          "destination": 0.29092649334904763,
+          "result": "inside"
+        }
+      ]
+    },
+    {
+      "word": "sequence",
+      "ideas": [
+        "order",
+        "film",
+        "number",
+        "gene",
+        "pattern",
+        "event"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "order",
+          "destination": 0.26723274700498223,
+          "result": "inside"
+        },
+        {
+          "word": "film",
+          "destination": 0.28366735268537013,
+          "result": "inside"
+        },
+        {
+          "word": "number",
+          "destination": 0.27228273401760816,
+          "result": "inside"
+        },
+        {
+          "word": "gene",
+          "destination": 0.42432805426324194,
+          "result": "inside"
+        },
+        {
+          "word": "pattern",
+          "destination": 0.38571629335638136,
+          "result": "inside"
+        },
+        {
+          "word": "event",
+          "destination": 0.22779411602459732,
+          "result": "outside"
+        }
+      ]
+    },
+    {
+      "word": "interval",
+      "ideas": [
+        "time",
+        "gap",
+        "music",
+        "distance",
+        "pause",
+        "space"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "time",
+          "destination": 0.30062240831443887,
+          "result": "inside"
+        },
+        {
+          "word": "gap",
+          "destination": 0.12531621096968593,
+          "result": "outside"
+        },
+        {
+          "word": "music",
+          "destination": 0.09054636607606881,
+          "result": "outside"
+        },
+        {
+          "word": "distance",
+          "destination": 0.2859275552159488,
+          "result": "inside"
+        },
+        {
+          "word": "pause",
+          "destination": 0.2272582837858863,
+          "result": "outside"
+        },
+        {
+          "word": "space",
+          "destination": 0.16944921229332977,
+          "result": "outside"
+        }
+      ]
+    },
+    {
+      "word": "escort",
+      "ideas": [
+        "police",
+        "guard",
+        "car",
+        "accompany",
+        "party",
+        "ship"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "police",
+          "destination": 0.26683159595131656,
+          "result": "inside"
+        },
+        {
+          "word": "guard",
+          "destination": 0.32679420366184786,
+          "result": "inside"
+        },
+        {
+          "word": "car",
+          "destination": 0.25835204824579705,
+          "result": "near"
+        },
+        {
+          "word": "accompany",
+          "destination": 0.3474814219362088,
+          "result": "inside"
+        },
+        {
+          "word": "party",
+          "destination": 0.040884426570301,
+          "result": "outside"
+        },
+        {
+          "word": "ship",
+          "destination": 0.413423689663432,
+          "result": "inside"
+        }
+      ]
+    },
+    {
+      "word": "herald",
+      "ideas": [
+        "messenger",
+        "announce",
+        "signal",
+        "newspaper",
+        "news",
+        "person"
+      ],
+      "allowed": true,
+      "existingPoolStatus": null,
+      "archiveUses": 0,
+      "activeUses": 0,
+      "results": [
+        {
+          "word": "messenger",
+          "destination": 0.23340094915147347,
+          "result": "outside"
+        },
+        {
+          "word": "announce",
+          "destination": 0.14191703016678048,
+          "result": "outside"
+        },
+        {
+          "word": "signal",
+          "destination": 0.06537048993891403,
+          "result": "outside"
+        },
+        {
+          "word": "newspaper",
+          "destination": 0.6154033560051175,
+          "result": "inside"
+        },
+        {
+          "word": "news",
+          "destination": 0.42056065741508064,
+          "result": "inside"
+        },
+        {
+          "word": "person",
+          "destination": 0.04489730018940463,
+          "result": "outside"
+        }
+      ]
+    }
+  ]
+}

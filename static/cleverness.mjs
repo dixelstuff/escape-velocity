@@ -1,8 +1,8 @@
 /** Experimental explanations only. Never consulted by gameplay or ranking. */
-import {Game} from './engine.mjs?v=flag-finish-dec26-v1';
-import {SemanticAnalyser,semanticRouteKey} from './semantic-analysis.mjs?v=flag-finish-dec26-v1';
+import {Game} from './engine.mjs?v=dec26-top600-v1';
+import {SemanticAnalyser,semanticRouteKey} from './semantic-analysis.mjs?v=dec26-top600-v1';
 import {lexicalRelation} from './lexical-relations.mjs?v=wg19-combined-v13';
-import {clevernessKey,CLEVERNESS_VERSION} from './cleverness-key.mjs?v=flag-finish-dec26-v1';
+import {clevernessKey,CLEVERNESS_VERSION} from './cleverness-key.mjs?v=dec26-top600-v1';
 export {clevernessKey,CLEVERNESS_VERSION};
 const positive=x=>Math.max(0,x),EPS=1e-12;
 const lexical=(a,b)=>a<b?-1:a>b?1:0;

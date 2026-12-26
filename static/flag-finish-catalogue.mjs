@@ -1,4 +1,4 @@
-import{FLAG_FINISH_DATA as DATA}from'./flag-finish-data.mjs?v=flag-finish-dec26-v1';import{newFlagHold}from'./flag-finish-hold.mjs?v=flag-finish-dec26-v1';import{spellingIdentity}from'./spelling-equivalence.mjs?v=wg19-combined-v13';import{doglegEntryEligible}from'./dogleg-entry.mjs?v=combined-dec23-v1';
+import{FLAG_FINISH_DATA as DATA}from'./flag-finish-data.mjs?v=dec26-top600-v1';import{newFlagHold}from'./flag-finish-hold.mjs?v=flag-finish-dec26-v1';import{spellingIdentity}from'./spelling-equivalence.mjs?v=wg19-combined-v13';import{doglegEntryEligible}from'./dogleg-entry.mjs?v=combined-dec23-v1';
 const rows=new Map(DATA.holes.map(([id,start,dogleg,flag,threshold])=>[id,{start,dogleg,flag,threshold}])),targets=new Map(DATA.targets),cache=new Map();export const FLAG_FINISH_LIST_ID=DATA.id;
 export function currentFlagRule(settings,after=0,modelSha=null){
  if(!doglegEntryEligible({...settings,rules:settings.rules??'golf-distance-v3'})||settings.word_model&&settings.word_model!=='current')return null;

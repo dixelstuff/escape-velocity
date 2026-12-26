@@ -1,0 +1,9 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {createHash} from 'node:crypto';import {DOGLEG_PLACEMENT_DATA} from '../../static/dogleg-placement-data.mjs';import {read} from './screen.mjs';
+const old=structuredClone(DOGLEG_PLACEMENT_DATA),{id,...payload}=old,pack=read('placement-package-final.json');assert.equal(payload.holes.length,944);
+payload.holes.push(...pack.items.map(p=>[p.id,p.start,p.dogleg,p.flag,p.threshold,p.words]));
+payload.authoring_extensions=[...(payload.authoring_extensions??[]),{baseline:pack.sourceBaseline,packet:'reports/dec26-top600-thirty/placement-package-final.json',sha256:createHash('sha256').update(fs.readFileSync(new URL('placement-package-final.json',import.meta.url))).digest('hex')}];
+const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
+const next={...payload,id:createHash('sha256').update(JSON.stringify(canonical(payload))).digest('hex')};assert.equal(next.holes.length,974);assert.deepEqual(next.holes.slice(0,944),DOGLEG_PLACEMENT_DATA.holes);
+fs.writeFileSync('static/dogleg-placement-data.mjs','/** Versioned authoring-time decisions; no live grading or scorer data. */\nexport const DOGLEG_PLACEMENT_DATA='+JSON.stringify(next)+';\n');
+const retained=read('retained-public.json').holes,c=read('curation.json'),promos=new Set(c.promotions.map(p=>p.id)),entries=retained.filter(h=>promos.has(h.id)).map(h=>[h.id,h.settings.start,h.settings.waypoint.word,h.settings.target].join('|')),q='static/hole-review-queue.mjs',s=fs.readFileSync(q,'utf8');assert.equal(entries.length,26);assert.equal(s.split("`.split('\\n'));").length,2);fs.writeFileSync(q,s.replace("`.split('\\n'));",'\n'+entries.join('\n')+"`.split('\\n'));"));
+console.log('Appended30 exact placement rows; preserved944 prior rows; approved26 owner-rated entries.');

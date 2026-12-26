@@ -1,0 +1,188 @@
+[
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_synonyms.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Synonym opening passed: independent DIFFERENT oracle, interesting-onward non-exemption, contextual SLEEPER control, fixed bounded probes, exact reuse, missing-list rejection and cache binding.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_directions.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Direction checks passed: independent TIME and RIGHT/LEFT arrivals and literal-dogleg automatic finishes, meaningful-onward passing controls, probe reuse, no extra continuation search, actual CURRENT\u2013TOE\u2013SCALE and separate historical/cache coverage.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_colours.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "New-only colour checks passed: actual two-colour engine completion, automatic stroke, single-colour control, generic-access evidence, probe reuse and GOLDEN exclusion.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_direct_legs.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Independent direct-leg screens passed: SIGHT\u2013TRUST\u2013STAKE, both-leg rejection, MONEY contact regression, and passing controls; flag-entry prohibition remains separate.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_checks.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Authoring checks passed: independent full Game oracles, both diagnosed defects, positive controls, exact saved replay, bounded probe reuse and stale-cache rejection.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_synonyms.mjs"
+    ],
+    "environment": {
+      "AUTHORING_SYNONYM_MUTATION": "omit-screen"
+    },
+    "expectedCode": 1,
+    "exitCode": 1,
+    "evidence": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Dogleg-only synonym access must reject even with an unfinished onward leg.\n\ntrue !== false\n\n    at file:///private/tmp/wg-dec26-top600-thirty/tests/test_authoring_synonyms.mjs:11:8\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: true,\n  expected: false,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_checks.mjs"
+    ],
+    "environment": {
+      "AUTHORING_MUTATION": "surrogate"
+    },
+    "expectedCode": 1,
+    "exitCode": 1,
+    "evidence": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: MONEY\u2013BOX must be rejected from the actual Game event\n\ntrue !== false\n\n    at file:///private/tmp/wg-dec26-top600-thirty/tests/test_authoring_checks.mjs:21:8\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: true,\n  expected: false,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_checks.mjs"
+    ],
+    "environment": {
+      "AUTHORING_MUTATION": "omit-followup"
+    },
+    "expectedCode": 1,
+    "exitCode": 1,
+    "evidence": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: ROOF\u2013TILES\u2013PATTERN must fail the bounded check\n\ntrue !== false\n\n    at file:///private/tmp/wg-dec26-top600-thirty/tests/test_authoring_checks.mjs:31:8\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: true,\n  expected: false,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.5.0\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_breadth_eligibility.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Breadth eligibility and stable miss markers passed.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_editorial_review.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Historical editorial regression 785 giveaway\nHistorical editorial regression 792 interchangeableColours\nHistorical editorial regression 793 passing control\nHistorical editorial regression 794 restrictedOnward\nHistorical editorial regression 795 giveaway\nHistorical editorial regression 796 giveaway\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_direct_legs.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Independent direct-leg screens passed: SIGHT\u2013TRUST\u2013STAKE, both-leg rejection, MONEY contact regression, and passing controls; flag-entry prohibition remains separate.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_synonyms.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Synonym opening passed: independent DIFFERENT oracle, interesting-onward non-exemption, contextual SLEEPER control, fixed bounded probes, exact reuse, missing-list rejection and cache binding.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_directions.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Direction checks passed: independent TIME and RIGHT/LEFT arrivals and literal-dogleg automatic finishes, meaningful-onward passing controls, probe reuse, no extra continuation search, actual CURRENT\u2013TOE\u2013SCALE and separate historical/cache coverage.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_colours.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "New-only colour checks passed: actual two-colour engine completion, automatic stroke, single-colour control, generic-access evidence, probe reuse and GOLDEN exclusion.\n"
+  },
+  {
+    "command": [
+      "node",
+      "reports/dec26-top600-thirty/test-tee-comparison.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Verified required setup, redundant setup and still-running tee check after a skipped second shot.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_pool_feedback.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Authoring feedback passed: rejected/kept/unrated outcomes, owner corrections, sparing use, permanent IDs, source binding and historical-bank compatibility.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_authoring_water.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "WATER watch passed: independent native arrival/finish rejection and passing control, deduplicated tee shot, preserved legacy scope, current PORT\u2013TAP\u2013RING coverage and prior-receipt invalidation.\n"
+  },
+  {
+    "command": [
+      "node",
+      "reports/dec26-top600-thirty/test-tee-return.mjs"
+    ],
+    "environment": {},
+    "expectedCode": 0,
+    "exitCode": 0,
+    "evidence": "Original tee follow-up: immediate-finish rejection and passing native controls; one check per distinct actual frozen landing.\n"
+  }
+]

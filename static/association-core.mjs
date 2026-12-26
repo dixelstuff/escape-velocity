@@ -1,6 +1,6 @@
 /** Read-only post-hole diagnostics. No final cleverness score. */
-import {ClevernessAnalyser,replaySelection,freshRouteGame} from './cleverness.mjs?v=flag-finish-dec26-v1';
-import {ASSOCIATION_VERSION,associationKey} from './association-key.mjs?v=flag-finish-dec26-v1';
+import {ClevernessAnalyser,replaySelection,freshRouteGame} from './cleverness.mjs?v=dec26-top600-v1';
+import {ASSOCIATION_VERSION,associationKey} from './association-key.mjs?v=dec26-top600-v1';
 export {ASSOCIATION_VERSION,associationKey};
 const EPS=1e-12,lex=(a,b)=>a<b?-1:a>b?1:0,now=()=>performance.now();
 export const COSINE_THRESHOLDS=[.1,.2,.3,.4];

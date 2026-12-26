@@ -1,4 +1,4 @@
-import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=flag-finish-dec26-v1';
+import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=dec26-top600-v1';
 import {PersonalPlayStorage} from './personal-play-storage.mjs?v=wg19-combined-v13';
 import {courseDimensions,courseScene,courseBall,COURSE_HEIGHT} from './course-scene.mjs?v=flag-finish-dec26-v1';
 import {waypointZone,waypointPosition} from './waypoint-map.mjs?v=flag-finish-dec26-v1';
@@ -139,4 +139,4 @@ if(document.getElementById('map')?.dataset.openingScene&&!document.hidden){
   requestAnimationFrame(()=>requestAnimationFrame(()=>{clearTimeout(fallback);resolve();}));
  });
 }
-await import('./app.js?v=flag-finish-dec26-v1');
+await import('./app.js?v=dec26-top600-v1');

@@ -9743,5 +9743,281 @@ export const exampleRoutes={
    "root",
    "graft"
   ]
+ },
+ "daily-2032-12-23": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "thaw",
+   "meat",
+   "fish",
+   "flying",
+   "leap"
+  ]
+ },
+ "daily-2032-12-24": {
+  "strokes": 3,
+  "score": 97,
+  "route": [
+   "fault",
+   "line",
+   "sight",
+   "hide"
+  ]
+ },
+ "daily-2032-12-25": {
+  "strokes": 4,
+  "score": 77,
+  "route": [
+   "store",
+   "information",
+   "danger",
+   "ship",
+   "fleet"
+  ]
+ },
+ "daily-2032-12-26": {
+  "strokes": 4,
+  "score": 87,
+  "route": [
+   "earth",
+   "home",
+   "storage",
+   "weapons",
+   "rebel"
+  ]
+ },
+ "daily-2032-12-27": {
+  "strokes": 4,
+  "score": 82,
+  "route": [
+   "frost",
+   "cake",
+   "walk",
+   "talk",
+   "reply"
+  ]
+ },
+ "daily-2032-12-29": {
+  "strokes": 4,
+  "score": 94,
+  "route": [
+   "crook",
+   "shepherd",
+   "horse",
+   "fast",
+   "spark"
+  ]
+ },
+ "daily-2032-12-30": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "process",
+   "damage",
+   "rebuild",
+   "future",
+   "ruler"
+  ]
+ },
+ "daily-2032-12-31": {
+  "strokes": 3,
+  "score": 95,
+  "route": [
+   "tile",
+   "pattern",
+   "circle",
+   "compass"
+  ]
+ },
+ "daily-2033-01-01": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "deserve",
+   "criticism",
+   "low",
+   "bottom",
+   "tail"
+  ]
+ },
+ "daily-2033-01-02": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "timber",
+   "frame",
+   "bar",
+   "snack"
+  ]
+ },
+ "daily-2033-01-03": {
+  "strokes": 4,
+  "score": 85,
+  "route": [
+   "soak",
+   "rain",
+   "level",
+   "health",
+   "care"
+  ]
+ },
+ "daily-2033-01-06": {
+  "strokes": 4,
+  "score": 91,
+  "route": [
+   "voyage",
+   "ship",
+   "buy",
+   "gift",
+   "wrap"
+  ]
+ },
+ "daily-2033-01-07": {
+  "strokes": 3,
+  "score": 85,
+  "route": [
+   "corner",
+   "front",
+   "pressure",
+   "measure"
+  ]
+ },
+ "daily-2033-01-08": {
+  "strokes": 4,
+  "score": 89,
+  "route": [
+   "crash",
+   "car",
+   "paint",
+   "house",
+   "property"
+  ]
+ },
+ "daily-2033-01-10": {
+  "strokes": 4,
+  "score": 85,
+  "route": [
+   "sweet",
+   "delivery",
+   "worker",
+   "actor",
+   "screen"
+  ]
+ },
+ "daily-2033-01-11": {
+  "strokes": 4,
+  "score": 95,
+  "route": [
+   "snap",
+   "break",
+   "holiday",
+   "guide",
+   "help"
+  ]
+ },
+ "daily-2033-01-12": {
+  "strokes": 3,
+  "score": 97,
+  "route": [
+   "filing",
+   "metal",
+   "band",
+   "group"
+  ]
+ },
+ "daily-2033-01-13": {
+  "strokes": 4,
+  "score": 91,
+  "route": [
+   "cushion",
+   "soft",
+   "light",
+   "plane",
+   "wing"
+  ]
+ },
+ "daily-2033-01-14": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "hinge",
+   "door",
+   "north",
+   "cold",
+   "food"
+  ]
+ },
+ "daily-2033-01-15": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "greet",
+   "arrival",
+   "snow",
+   "frost"
+  ]
+ },
+ "daily-2033-01-16": {
+  "strokes": 3,
+  "score": 97,
+  "route": [
+   "write",
+   "computer",
+   "machine",
+   "loom"
+  ]
+ },
+ "daily-2033-01-17": {
+  "strokes": 4,
+  "score": 73,
+  "route": [
+   "loop",
+   "rhythm",
+   "out",
+   "look",
+   "watch"
+  ]
+ },
+ "daily-2033-01-18": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "drum",
+   "set",
+   "give",
+   "hug"
+  ]
+ },
+ "daily-2033-01-19": {
+  "strokes": 3,
+  "score": 93,
+  "route": [
+   "beach",
+   "home",
+   "cabin",
+   "log"
+  ]
+ },
+ "daily-2033-01-20": {
+  "strokes": 3,
+  "score": 89,
+  "route": [
+   "party",
+   "down",
+   "push",
+   "spring"
+  ]
+ },
+ "daily-2033-01-21": {
+  "strokes": 4,
+  "score": 78,
+  "route": [
+   "wander",
+   "back",
+   "out",
+   "house",
+   "seat"
+  ]
  }
 };

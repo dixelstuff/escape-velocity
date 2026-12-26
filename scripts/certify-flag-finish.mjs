@@ -14,7 +14,7 @@ const copy=g=>Object.assign(Object.create(Game.prototype),g,{history:[...g.histo
 for(const h of adminCollection.holes){
  const {state:s}=await client.request('new',{...h.settings,challenge:{id:h.id,version:'stroke-play-v1',par:5,attempt:1,unlimited:true}});
  const make=()=>new Game(e,s.start,s.final_target,s.final_threshold,s),ex=exampleRoutes[h.id];let g=null;
- const prefixes=ex?[ex.route.slice(1,-1)]:JSON.parse(fs.readFileSync('reports/dec26-top500-thirty/publication-receipts/'+h.id+'.json')).plan.branches.map(b=>b.slice(0,2).filter(Boolean));
+ const prefixes=ex?[ex.route.slice(1,-1)]:JSON.parse(fs.readFileSync('reports/dec26-top600-thirty/publication-receipts/'+h.id+'.json')).plan.branches.map(b=>b.slice(0,2).filter(Boolean));
  for(const prefix of prefixes){const trial=make();try{for(const w of prefix){if(trial.stage===1||trial.won)break;const event=trial.submit(w);assert(event.success);}if(trial.stage===1){g=trial;break;}}catch{}}
  assert(g,h.id+' requires a legal dogleg witness');
  if(g.won){assert(!g.history.at(-1).flag_finish_held);counts.entryFinished++;counts.holes++;rows.push({id:h.id,entry:g.route,alreadyFinishedOnEntry:true});continue;}
@@ -43,4 +43,4 @@ for(const h of adminCollection.holes){
  }
  rows.push({id:h.id,entry:g.route,heldWords,witnesses});counts.holes++;if(counts.holes%100===0)console.log(JSON.stringify(counts));
 }
-assert.equal(counts.holes,940);assert.equal(counts.words,(940-counts.entryFinished)*38128);assert(counts.held>0&&counts.geometryChecks>0);verifyCertificationBindings(bindings);fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify({status:'passed',scope:'One legal dogleg entry per 940 active holes. All 38128 words considered from unfinished entry witnesses; already-finished native entry witnesses reported separately. Exact native finish/rescue filter, plus full-word controls on three holes. Not an all-lies or complete semantic-review claim.',counts,rows,bindings},null,2)+'\n');console.log(JSON.stringify({status:'passed',counts}));
+assert.equal(counts.holes,adminCollection.holes.length);assert.equal(counts.words,(adminCollection.holes.length-counts.entryFinished)*38128);assert(counts.held>0&&counts.geometryChecks>0);verifyCertificationBindings(bindings);fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify({status:'passed',scope:'One legal dogleg entry per active hole. All 38128 words considered from unfinished entry witnesses; already-finished native entry witnesses reported separately. Exact native finish/rescue filter, plus full-word controls on three holes. Not an all-lies or complete semantic-review claim.',counts,rows,bindings},null,2)+'\n');console.log(JSON.stringify({status:'passed',counts}));

@@ -1,5 +1,5 @@
 import {excludedFromHoleSelection} from './hole-selection-exclusions.mjs?v=wg19-combined-v13';
-import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=dec26-top500-v1';
+import {hybridCatalogue} from './hybrid-arrival-catalogue.mjs?v=dec26-top600-v1';
 import {HYBRID_POLICY_VERSION,PAIR_HYBRID_POLICY_VERSION,LEGACY_PAIR_HYBRID_POLICY_VERSION,hybridSettings,validHybridCertificate,validHybridRule} from './hybrid-arrival-certificate.mjs?v=combined-dec23-v1';
 export {hybridCatalogue};
 export function certifiedDefinition(h){
