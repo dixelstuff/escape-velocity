@@ -21,6 +21,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 3
+      - name: Fetch immutable baselines used by current release checks
+        run: git fetch --no-tags --depth=1 origin 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77
       - name: Check out the published release for its frozen evidence checks
         uses: actions/checkout@v4
         with:
