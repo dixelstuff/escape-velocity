@@ -1,5 +1,5 @@
 /** Completed-route semantic experiments. Never used by shots, strokes or ranks. */
-import {Game} from './engine.mjs?v=dogleg-placement-dec26-v1';
+import {Game} from './engine.mjs?v=dec26-top500-v1';
 import {withWordModel} from './word-model.mjs?v=wg19-combined-v13';
 import {withHeadwind} from './headwind.mjs?v=wg19-combined-v13';
 import {analyseJourney} from './semantic-journey.mjs?v=wg19-combined-v13';

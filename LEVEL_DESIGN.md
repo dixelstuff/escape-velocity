@@ -36,6 +36,10 @@ Make a short keep/reject judgment tied to the actual evidence. A plain sentence 
 
 These checks retain their existing force. Mechanical eligibility is separate from editorial quality. Run them with the published standard engine, model and rules, including current contact, arrival, breadth and setup-earned entry. Use the release bindings to identify the applicable rule versions. Keep saved rule versions, activation boundaries and retained thresholds unchanged.
 
+### Hole-specific very-poor lists
+
+For every new hole, enumerate its native eligible first-leg words and reuse exact word–target semantic reviews, owner allowances and holds. Reuse a completed matching target/pool review before commissioning more judgments; process genuinely new review needs through the established frozen shortcut-review workflow. Only a final, non-held **very poor** judgment for that actual target belongs on its list; poor and unreviewed words keep normal behaviour. Bind the list to the permanent ID, exact endpoints and threshold, and run final contextual probes with the published outside-dogleg placement and capped-lie recovery rules. Preserve native hybrid certification and retained thresholds; do not tune a triple or its settings to exploit the list. Moving an accepted hole preserves its existing ID-bound list and saved-rule compatibility.
+
 ### Dogleg-first and in context
 
 Before viewing the triple’s contact results, freeze six familiar dogleg-only guesses and their ordinary readings. Reuse existing independently written bank notes where available; identify reused notes honestly. Include different everyday uses where they arise naturally. Record their destinations assuming contact succeeds. Little useful inside or nearby, or a zone concentrated in an unlikely reading, warns of restriction. Do not replace failed guesses to improve the picture.

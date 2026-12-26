@@ -22,7 +22,7 @@ jobs:
         with:
           fetch-depth: 3
       - name: Fetch immutable baselines used by current release checks
-        run: git fetch --no-tags --depth=1 origin 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77
+        run: git fetch --no-tags --depth=1 origin f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77
       - name: Check out the published release for its frozen evidence checks
         uses: actions/checkout@v4
         with:
@@ -125,6 +125,16 @@ jobs:
       - name: Verify the frozen vocabulary cleanup
         working-directory: .published-vocabulary-dec25
         run: node scripts/verify-vocabulary-cleanup-release.mjs
+      - name: Check out the published dogleg mechanics for frozen scope checks
+        uses: actions/checkout@v4
+        with:
+          ref: f78168c768d946ce6a063d872c543a8452398626
+          fetch-depth: 3
+          path: .published-dogleg-dec26
+          persist-credentials: false
+      - name: Verify the frozen dogleg mechanics release
+        working-directory: .published-dogleg-dec26
+        run: node scripts/verify-dogleg-placement-release.mjs
       - name: Certify the current collection under both saved rule sets
         run: |
           node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
@@ -136,7 +146,7 @@ jobs:
           node scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"
           node scripts/certify-dogleg-placement.mjs --out "$RUNNER_TEMP/selection-certification/dogleg-placement.json"
           node scripts/verify-breadth-selection.mjs "$RUNNER_TEMP/selection-certification"
-          node scripts/verify-dec25-top600-thirty.mjs --out "$RUNNER_TEMP/selection-certification/finish-witnesses.json"
+          node scripts/verify-dec26-top500-thirty.mjs --out "$RUNNER_TEMP/selection-certification/finish-witnesses.json"
       - name: Check browser scoring against Python fixtures
         run: |
           node tests/test_fresh_top300_thirty.mjs
@@ -164,11 +174,13 @@ jobs:
           node tests/test_contact_adjustments.mjs
           node tests/test_outgoing_contact.mjs
           node tests/test_smooth_outgoing_support.mjs
-          node scripts/verify-dogleg-placement-release.mjs
+          node scripts/verify-dec26-top500-thirty.mjs
+          node scripts/verify-dec26-placement-extension.mjs
           node tests/test_dogleg_placement.mjs
           node tests/test_authoring_water.mjs
           node reports/dec25-top600-thirty/test-tee-comparison.mjs
           node reports/dec25-top600-thirty/test-tee-return.mjs
+          node reports/dec26-top500-thirty/release.mjs --verify
           node tests/test_authoring_pool_feedback.mjs
           node tests/test_contact_pairs_v2.mjs
           node tests/test_contact_pairs_v3.mjs

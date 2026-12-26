@@ -24,4 +24,4 @@ for(const h of adminCollection.holes){
  }
  counts.holes++;if(counts.holes%100===0)console.log(JSON.stringify(counts));
 }
-verifyCertificationBindings(bindings);assert.equal(counts.enumerated,914*38128);assert.equal(counts.contactChanges,0);assert.ok(counts.suppressedArrivals>0);fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify({status:'passed',counts,bindings},null,2)+'\n');console.log(JSON.stringify({status:'passed',counts}));
+verifyCertificationBindings(bindings);assert.equal(counts.enumerated,adminCollection.holes.length*38128);assert.equal(counts.contactChanges,0);assert.ok(counts.suppressedArrivals>0);fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify({status:'passed',counts,bindings},null,2)+'\n');console.log(JSON.stringify({status:'passed',counts}));

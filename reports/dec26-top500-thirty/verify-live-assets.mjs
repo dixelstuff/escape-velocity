@@ -1,0 +1,7 @@
+import fs from 'node:fs';import{createHash}from'node:crypto';import assert from'node:assert/strict';import{execFileSync}from'node:child_process';
+const R='reports/dec26-top500-thirty',commit=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),base='f78168c768d946ce6a063d872c543a8452398626';
+const paths=[...new Set([...Object.keys(JSON.parse(fs.readFileSync(R+'/runtime-scope.json')).scopes),...execFileSync('git',['diff','--name-only',base,commit,'--','static'],{encoding:'utf8'}).trim().split('\n'),'static/style.css'])].sort();
+const sha=b=>createHash('sha256').update(b).digest('hex'),results=[];
+let next=0;await Promise.all(Array.from({length:4},async()=>{while(next<paths.length){const file=paths[next++],url=new URL(file.slice(7),'https://dixelstuff.github.io/escape-velocity/');url.searchParams.set('release-check',commit);const response=await fetch(url,{signal:AbortSignal.timeout(90000),cache:'no-store'});assert(response.ok,file+':'+response.status);const received=Buffer.from(await response.arrayBuffer()),expected=fs.readFileSync(file);assert.equal(sha(received),sha(expected),'Published bytes differ: '+file);results.push({file,bytes:received.length,sha256:sha(received),matched:true});}}));
+const result={commit,url:'https://dixelstuff.github.io/escape-velocity/',checkedAt:new Date().toISOString(),files:results.sort((a,b)=>a.file.localeCompare(b.file)),matched:results.length};
+fs.writeFileSync(R+'/live-assets.json',JSON.stringify(result,null,2)+'\n');console.log('Verified published bytes:',results.length,'assets.');

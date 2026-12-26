@@ -1,6 +1,6 @@
 {
   "version": "shared-authoring-pool-v2",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "editorialBrief": "LEVEL_DESIGN.md",
   "source": {
     "path": "reports/visible-reading-thirty-2026-12-16/fixed-word-associations.json",
@@ -18,7 +18,7 @@
       "catalogue": "reports/hole-enjoyment/current-catalogue.json",
       "archiveWindow": 90,
       "rejectionCoefficient": 0.5,
-      "countIdentity": "Distinct permanent hole IDs; latest effective enjoyment1–3 rejected,4–5 kept; withdrawn holes retained, unrated omitted. Each word counts once per hole.",
+      "countIdentity": "Distinct permanent hole IDs; latest effective enjoyment1\u20133 rejected,4\u20135 kept; withdrawn holes retained, unrated omitted. Each word counts once per hole.",
       "interpretation": "A gentle nomination reduction, not an attribution of every failed combination to every endpoint. Fresh unrated words start without a feedback penalty. Successful uses temper negative feedback. Ordinary candidate mechanical rejections do not count as disliked play."
     }
   },
@@ -132,6 +132,7 @@
     "care",
     "carpet",
     "carrier",
+    "case",
     "cast",
     "catch",
     "cave",
@@ -207,6 +208,7 @@
     "counter",
     "country",
     "couple",
+    "course",
     "court",
     "cover",
     "crack",
@@ -1074,7 +1076,9 @@
     "behave",
     "billboard",
     "blink",
+    "blur",
     "blush",
+    "bond",
     "bonnet",
     "bracket",
     "broom",
@@ -1084,12 +1088,14 @@
     "chapel",
     "chart",
     "chatter",
+    "chisel",
     "chuckle",
     "chute",
     "clasp",
     "clatter",
     "clove",
     "cobweb",
+    "cork",
     "cough",
     "courtyard",
     "cradle",
@@ -1101,11 +1107,13 @@
     "dairy",
     "dangle",
     "dart",
+    "digest",
     "dimple",
     "diner",
     "dodge",
     "doorway",
     "doze",
+    "drip",
     "drizzle",
     "droop",
     "dune",
@@ -1122,6 +1130,7 @@
     "floss",
     "fluent",
     "flutter",
+    "fold",
     "frown",
     "funnel",
     "galley",
@@ -1129,6 +1138,7 @@
     "gentle",
     "giggle",
     "glacier",
+    "glide",
     "goblet",
     "graze",
     "grin",
@@ -1147,6 +1157,7 @@
     "jetty",
     "jingle",
     "jog",
+    "joint",
     "jostle",
     "keen",
     "kennel",
@@ -1165,6 +1176,7 @@
     "marsh",
     "meadow",
     "mingle",
+    "minute",
     "muffle",
     "murmur",
     "nestle",
@@ -1179,6 +1191,7 @@
     "pebble",
     "peep",
     "peg",
+    "pencil",
     "picket",
     "pier",
     "plait",
@@ -1199,6 +1212,7 @@
     "rivet",
     "rook",
     "rosette",
+    "row",
     "rustle",
     "saucer",
     "scaffold",
@@ -1224,11 +1238,14 @@
     "sleet",
     "sliver",
     "slouch",
+    "snag",
+    "sneak",
     "sniff",
     "snore",
     "snout",
     "sober",
     "solder",
+    "sole",
     "spool",
     "sprawl",
     "sprig",
@@ -1276,20 +1293,7 @@
     "wobble",
     "wring",
     "yarn",
-    "yawn",
-    "blur",
-    "bond",
-    "chisel",
-    "cork",
-    "digest",
-    "drip",
-    "fold",
-    "glide",
-    "pencil",
-    "row",
-    "snag",
-    "sneak",
-    "sole"
+    "yawn"
   ],
   "words": {
     "acre": {
@@ -11692,7 +11696,8 @@
         "chart"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "contextCaution": "26 December: RECORD/MAP/GROUND had an inherently close second leg. Keep other successful uses; avoid treating a near-topic onward journey as rewarding merely because the opening took effort."
     },
     "marble": {
       "ideas": [
@@ -17524,7 +17529,7 @@
       "origin": "visible-reading-bank-2026-12-16",
       "review": {
         "group": "playtest-breadth",
-        "basis": "Removed from active nomination at the player’s request after BALANCE–RASH–SKIM felt too restricted on the second leg."
+        "basis": "Removed from active nomination at the player\u2019s request after BALANCE\u2013RASH\u2013SKIM felt too restricted on the second leg."
       }
     },
     "skin": {
@@ -22052,7 +22057,8 @@
         "assess"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "contextCaution": "26 December: WEIGH/CANDLE/RING felt restricted and forced despite one working probe. Keep the word available, but judge usable ordinary starts in the actual combination; its recorded rejection also feeds the normal enjoyment weight."
     },
     "weight": {
       "ideas": [
@@ -22187,7 +22193,8 @@
         "complete"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "contextCaution": "26 December: KNOT/PHONE/WHOLE was Meh through CORD/LINE/COMPLETE. Preserve other ordinary uses and let the normal feedback weight reflect the rejected combination."
     },
     "wick": {
       "ideas": [
@@ -22805,7 +22812,7 @@
       "origin": "top450-pool-refresh-2026-12-18",
       "review": {
         "group": "playtest-breadth",
-        "basis": "Give YARN a rest after LIVE–YARN–FRONT. The ordinary storytelling guess STORY fell outside, while several textile guesses shared one reading."
+        "basis": "Give YARN a rest after LIVE\u2013YARN\u2013FRONT. The ordinary storytelling guess STORY fell outside, while several textile guesses shared one reading."
       },
       "prior_review": "Craft and storytelling."
     },
@@ -22930,6 +22937,106 @@
         "group": "new-familiar-breadth",
         "basis": "POCKET supports ordinary clothing/money and billiards cues. BUTTON supports clothing and familiar push/switch control cues. Review actual contextual landings and flag approaches in each nominated hole.",
         "source": "reports/dec23-top400-thirty/word-breadth-refresh.json"
+      }
+    },
+    "case": {
+      "ideas": [
+        "box",
+        "trial",
+        "example",
+        "cover",
+        "suit",
+        "condition"
+      ],
+      "synonyms": [
+        "instance",
+        "container"
+      ],
+      "status": "active",
+      "origin": "dec26-light-pool-refresh",
+      "ordinaryContexts": [
+        "container or protective cover",
+        "legal proceeding or argument",
+        "example or situation"
+      ],
+      "review": {
+        "source": "reports/dec26-top500-thirty/word-review-evidence.json",
+        "basis": "Fixed independent ideas span familiar everyday uses with usable native destinations; no replacement guesses."
+      }
+    },
+    "course": {
+      "ideas": [
+        "path",
+        "meal",
+        "study",
+        "golf",
+        "direction",
+        "flow"
+      ],
+      "synonyms": [
+        "route",
+        "path"
+      ],
+      "status": "active",
+      "origin": "dec26-light-pool-refresh",
+      "ordinaryContexts": [
+        "route or direction",
+        "teaching or study",
+        "part of a meal or sporting layout"
+      ],
+      "review": {
+        "source": "reports/dec26-top500-thirty/word-review-evidence.json",
+        "basis": "Fixed independent ideas span familiar everyday uses with usable native destinations; no replacement guesses."
+      }
+    },
+    "joint": {
+      "ideas": [
+        "bone",
+        "hinge",
+        "shared",
+        "union",
+        "meat",
+        "smoke"
+      ],
+      "synonyms": [
+        "shared",
+        "union"
+      ],
+      "status": "reserve",
+      "origin": "dec26-light-pool-refresh",
+      "ordinaryContexts": [
+        "connection between parts",
+        "shared activity or ownership",
+        "cut of meat or familiar cigarette sense"
+      ],
+      "review": {
+        "source": "reports/dec26-top500-thirty/word-review-evidence.json",
+        "basis": "Useful native destinations remain concentrated in one family despite several familiar listed meanings. Keep the original guesses and rest the word."
+      }
+    },
+    "minute": {
+      "ideas": [
+        "time",
+        "small",
+        "second",
+        "meeting",
+        "detail",
+        "note"
+      ],
+      "synonyms": [
+        "moment",
+        "tiny"
+      ],
+      "status": "reserve",
+      "origin": "dec26-light-pool-refresh",
+      "ordinaryContexts": [
+        "short time interval",
+        "very small or detailed",
+        "record of a meeting"
+      ],
+      "review": {
+        "source": "reports/dec26-top500-thirty/word-review-evidence.json",
+        "basis": "Useful native destinations remain concentrated in one family despite several familiar listed meanings. Keep the original guesses and rest the word."
       }
     }
   },

@@ -9463,5 +9463,285 @@ export const exampleRoutes={
    "traffic",
    "jam"
   ]
+ },
+ "daily-2032-11-23": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "archive",
+   "history",
+   "fate",
+   "future",
+   "play"
+  ]
+ },
+ "daily-2032-11-24": {
+  "strokes": 4,
+  "score": 81,
+  "route": [
+   "haunt",
+   "ghost",
+   "stone",
+   "stepping",
+   "signal"
+  ]
+ },
+ "daily-2032-11-25": {
+  "strokes": 4,
+  "score": 87,
+  "route": [
+   "rope",
+   "bind",
+   "difficult",
+   "road",
+   "track"
+  ]
+ },
+ "daily-2032-11-27": {
+  "strokes": 4,
+  "score": 90,
+  "route": [
+   "gate",
+   "car",
+   "direction",
+   "sense",
+   "smell"
+  ]
+ },
+ "daily-2032-11-28": {
+  "strokes": 3,
+  "score": 88,
+  "route": [
+   "disguise",
+   "dark",
+   "ring",
+   "wrestle"
+  ]
+ },
+ "daily-2032-11-29": {
+  "strokes": 3,
+  "score": 91,
+  "route": [
+   "field",
+   "water",
+   "boy",
+   "couple"
+  ]
+ },
+ "daily-2032-11-30": {
+  "strokes": 4,
+  "score": 85,
+  "route": [
+   "grease",
+   "cook",
+   "stock",
+   "session",
+   "studio"
+  ]
+ },
+ "daily-2032-12-01": {
+  "strokes": 3,
+  "score": 89,
+  "route": [
+   "mesh",
+   "network",
+   "music",
+   "fiddle"
+  ]
+ },
+ "daily-2032-12-02": {
+  "strokes": 4,
+  "score": 87,
+  "route": [
+   "margin",
+   "edge",
+   "view",
+   "board",
+   "school"
+  ]
+ },
+ "daily-2032-12-03": {
+  "strokes": 4,
+  "score": 85,
+  "route": [
+   "plunge",
+   "down",
+   "room",
+   "door",
+   "key"
+  ]
+ },
+ "daily-2032-12-04": {
+  "strokes": 3,
+  "score": 88,
+  "route": [
+   "index",
+   "number",
+   "complex",
+   "matter"
+  ]
+ },
+ "daily-2032-12-05": {
+  "strokes": 4,
+  "score": 88,
+  "route": [
+   "throw",
+   "ball",
+   "loop",
+   "hole",
+   "poke"
+  ]
+ },
+ "daily-2032-12-06": {
+  "strokes": 4,
+  "score": 88,
+  "route": [
+   "nail",
+   "store",
+   "memory",
+   "sound",
+   "echo"
+  ]
+ },
+ "daily-2032-12-07": {
+  "strokes": 4,
+  "score": 77,
+  "route": [
+   "pack",
+   "power",
+   "line",
+   "production",
+   "waste"
+  ]
+ },
+ "daily-2032-12-08": {
+  "strokes": 3,
+  "score": 89,
+  "route": [
+   "wire",
+   "hot",
+   "garden",
+   "shed"
+  ]
+ },
+ "daily-2032-12-09": {
+  "strokes": 4,
+  "score": 86,
+  "route": [
+   "lemon",
+   "drink",
+   "choose",
+   "early",
+   "bird"
+  ]
+ },
+ "daily-2032-12-10": {
+  "strokes": 4,
+  "score": 80,
+  "route": [
+   "boast",
+   "opportunity",
+   "paper",
+   "list",
+   "pick"
+  ]
+ },
+ "daily-2032-12-11": {
+  "strokes": 4,
+  "score": 81,
+  "route": [
+   "feed",
+   "electricity",
+   "time",
+   "jail",
+   "confess"
+  ]
+ },
+ "daily-2032-12-12": {
+  "strokes": 3,
+  "score": 99,
+  "route": [
+   "curve",
+   "ball",
+   "hand",
+   "raise"
+  ]
+ },
+ "daily-2032-12-13": {
+  "strokes": 4,
+  "score": 98,
+  "route": [
+   "mend",
+   "repair",
+   "roof",
+   "gutter",
+   "rain"
+  ]
+ },
+ "daily-2032-12-14": {
+  "strokes": 4,
+  "score": 83,
+  "route": [
+   "card",
+   "full",
+   "steam",
+   "wind",
+   "sail"
+  ]
+ },
+ "daily-2032-12-18": {
+  "strokes": 4,
+  "score": 86,
+  "route": [
+   "rash",
+   "skin",
+   "hand",
+   "food",
+   "staple"
+  ]
+ },
+ "daily-2032-12-19": {
+  "strokes": 4,
+  "score": 91,
+  "route": [
+   "school",
+   "pupil",
+   "eye",
+   "direction",
+   "compass"
+  ]
+ },
+ "daily-2032-12-20": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "compass",
+   "gauge",
+   "storm",
+   "thunder",
+   "bolt"
+  ]
+ },
+ "daily-2032-12-21": {
+  "strokes": 4,
+  "score": 83,
+  "route": [
+   "dial",
+   "phone",
+   "decide",
+   "direction",
+   "compass"
+  ]
+ },
+ "daily-2032-12-22": {
+  "strokes": 4,
+  "score": 82,
+  "route": [
+   "toast",
+   "spread",
+   "dirt",
+   "root",
+   "graft"
+  ]
  }
 };

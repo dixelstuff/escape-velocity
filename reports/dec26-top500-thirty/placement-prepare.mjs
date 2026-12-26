@@ -1,0 +1,9 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {createHash} from 'node:crypto';
+import {Game} from '../../static/engine.mjs';import {loadResearchModel} from '../../scripts/cleverness-research-utils.mjs';import {isBlockedPlayWord} from '../../static/playable-vocabulary.mjs';import {contextSettings} from './context.mjs';import {read} from './screen.mjs';
+const root='/Users/andrew/Documents/Codex/escape velocity/', sha=v=>createHash('sha256').update(v).digest('hex'), R=new URL('./',import.meta.url),write=(f,x)=>fs.writeFileSync(new URL(f,R),JSON.stringify(x)+'\n',{flag:'wx'});
+const regfile=root+'reports/dogleg-shortcut-progress-2026-12-25/ACTIVE.json',reg=JSON.parse(fs.readFileSync(regfile)), registry={...reg.fullReviewedTargets,...reg.shortcutReviewedTargets};
+const {e,config}=loadResearchModel(),allowed=e.words.filter(w=>!isBlockedPlayWord(w));assert.equal(allowed.length,38009);
+const plans=new Map(fs.readdirSync(R).filter(f=>/^frozen-\d+\.json$/.test(f)).flatMap(f=>read(f).plans.map(r=>[r.number,r.plan]))),targets=[];
+for(const n of read('provisional.json')){const plan=plans.get(n),s=contextSettings(plan.words),g=new Game(e,s.start,s.target,s.threshold,s),words=allowed.filter(w=>g.nativeDoglegAimInside(w,g.waypointDestination(w).destination,0)).sort(),hash=sha(JSON.stringify(words)),previous=registry[plan.words[1]]??null;targets.push({nomination:n,target:plan.words[1],words:plan.words,eligibleWords:words,eligibleSha256:hash,completedPool:previous,matched:previous?.eligibleSha256===hash});}
+write('placement-native.json',{model:config.vector_sha256,allowedInputs:allowed.length,allowedSha256:sha(JSON.stringify(allowed)),registrySha256:sha(fs.readFileSync(regfile)),targets});
+console.log(JSON.stringify(targets.map(t=>({nomination:t.nomination,target:t.target,eligible:t.eligibleWords.length,match:t.matched,prior:!!t.completedPool}))));

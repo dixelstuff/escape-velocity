@@ -1,5 +1,5 @@
-import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=dogleg-placement-dec26-v1';
-import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=dogleg-placement-dec26-v1';
+import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=dec26-top500-v1';
+import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=dec26-top500-v1';
 import {research} from './hooks.mjs?v=wg19-combined-v13';
 import {infer} from './inference.mjs?v=wg19-combined-v13';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';

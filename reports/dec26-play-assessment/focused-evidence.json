@@ -1,0 +1,133 @@
+{
+  "version": "unified-pairs-v10",
+  "catalogue": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+  "cases": [
+    {
+      "number": 893,
+      "pair": [
+        "network",
+        "music"
+      ],
+      "recognised": null,
+      "reverse": null,
+      "cosine": 0.2569958175336069,
+      "journeyId": "77c1d7e7-8be4-46ae-9468-79630ba6d930",
+      "contactRule": {
+        "version": "frequency-phrases-v17",
+        "after": 0,
+        "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+      },
+      "shot": {
+        "word": "music",
+        "origin": "network",
+        "launch": 0.2569958175336069,
+        "destination": 0.3286150046315015,
+        "required": 0.22154607843137253,
+        "trip_fraction": 1,
+        "boundary": true,
+        "success": true,
+        "inside": true,
+        "won": true,
+        "attempt": 2,
+        "hub_surcharge": 0.00919607843137255,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "green",
+        "backtrack": false,
+        "stage": 1,
+        "leg_target": "fiddle",
+        "leg_baseline": -0.10450657761248294,
+        "leg_threshold": 0.27,
+        "finish_reason": "green",
+        "automatic_shot": {
+          "word": "fiddle",
+          "origin": "music",
+          "automatic": true,
+          "outcome": "putt",
+          "attempt": 3,
+          "success": true,
+          "inside": true,
+          "won": true,
+          "finish_reason": "green",
+          "required": 0.095,
+          "trip_fraction": 0,
+          "hub_surcharge": 0,
+          "launch": 0.3286150046315015,
+          "destination": 1
+        }
+      }
+    },
+    {
+      "number": 900,
+      "pair": [
+        "hot",
+        "garden"
+      ],
+      "recognised": null,
+      "reverse": null,
+      "cosine": 0.2034918790386655,
+      "journeyId": "d359af74-1b66-4625-b54d-286e7b0e2eee",
+      "contactRule": {
+        "version": "frequency-phrases-v17",
+        "after": 0,
+        "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+      },
+      "shot": {
+        "word": "garden",
+        "origin": "hot",
+        "launch": 0.2034918790386655,
+        "destination": 0.22371780833782395,
+        "required": 0.16412719414488477,
+        "trip_fraction": 0.7515966715870217,
+        "boundary": true,
+        "success": true,
+        "inside": false,
+        "won": true,
+        "attempt": 2,
+        "hub_surcharge": 0,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "green",
+        "backtrack": false,
+        "stage": 1,
+        "leg_target": "shed",
+        "leg_baseline": 0.08368127408812143,
+        "leg_threshold": 0.27,
+        "finish_reason": "range",
+        "automatic_shot": {
+          "word": "shed",
+          "origin": "garden",
+          "automatic": true,
+          "outcome": "chip",
+          "attempt": 3,
+          "success": true,
+          "inside": true,
+          "won": true,
+          "finish_reason": "range",
+          "required": 0.1248083994095574,
+          "trip_fraction": 0.2484033284129783,
+          "hub_surcharge": 0,
+          "launch": 0.22371780833782395,
+          "destination": 0.9999875757061609
+        }
+      }
+    }
+  ],
+  "savedRuleCoverage": {
+    "totalJourneys": 395,
+    "placementRuleJourneys": 21,
+    "withoutPlacementRule": 374,
+    "holesWithSavedPlacement": [
+      911,
+      912,
+      913
+    ],
+    "placementEvents": [],
+    "followupEvents": [],
+    "ruleFreeNewBatchHole": 914,
+    "ruleFreeHoleHasEmptyPlacementList": true,
+    "remark": "Most play predates placement publication. Saved rules, rather than latest defaults, govern replay. No causal before/after quality claim is made."
+  }
+}

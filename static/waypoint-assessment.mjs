@@ -1,4 +1,4 @@
-import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=dogleg-placement-dec26-v1';
+import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=dec26-top500-v1';
 export const WAYPOINT_PAR_VERSION='waypoint-par-v1';
 const caches=new WeakMap();
 function similarityRow(e,word){

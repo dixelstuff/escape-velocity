@@ -1,0 +1,34 @@
+{
+  "candidate.mjs": {
+    "./scorer/vector-cleverness/index.mjs": "dogleg-placement-dec26-v1",
+    "../cleverness-live-score.mjs": "dogleg-placement-dec26-v1"
+  },
+  "removable-ceiling.mjs": {
+    "../engine.mjs": "dogleg-placement-dec26-v1"
+  },
+  "index.mjs": {
+    "../vector-cleverness/index.mjs": "dogleg-placement-dec26-v1",
+    "./candidate.mjs": "dogleg-placement-dec26-v1",
+    "./removable-ceiling.mjs": "dogleg-placement-dec26-v1"
+  },
+  "scorer/dogleg-continuation.mjs": {
+    "../../engine.mjs": "dogleg-placement-dec26-v1"
+  },
+  "scorer/dogleg-strategy-bonus.mjs": {
+    "../../engine.mjs": "dogleg-placement-dec26-v1"
+  },
+  "scorer/incoming-dogleg-credit.mjs": {
+    "./dogleg-strategy-bonus.mjs": "dogleg-placement-dec26-v1"
+  },
+  "scorer/cleverness-live-score.mjs": {
+    "./dogleg-continuation.mjs": "dogleg-placement-dec26-v1",
+    "./dogleg-strategy-bonus.mjs": "dogleg-placement-dec26-v1",
+    "../../finishing-role.mjs": "dogleg-placement-dec26-v1",
+    "./incoming-dogleg-credit.mjs": "dogleg-placement-dec26-v1"
+  },
+  "scorer/vector-cleverness/index.mjs": {
+    "../dogleg-continuation.mjs": "dogleg-placement-dec26-v1",
+    "../cleverness-live-score.mjs": "dogleg-placement-dec26-v1",
+    "../../../finishing-role.mjs": "dogleg-placement-dec26-v1"
+  }
+}

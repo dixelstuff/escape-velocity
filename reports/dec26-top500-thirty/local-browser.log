@@ -1,0 +1,237 @@
+Checking selector public desktop
+Opening public 1
+Opening public 2
+Opening public 3
+Opening public 4
+Opening public 5
+Opening public 10
+Opening public 16
+Replaying owner shot 16 1
+Replaying owner shot 16 2
+Replaying owner shot 16 3
+Checking owner example card 16
+Opening public 35
+Replaying owner shot 35 1
+Replaying owner shot 35 2
+Replaying owner shot 35 3
+Checking owner example card 35
+Opening public 491
+Opening public 500
+Opening public 910
+Passed selector public 910
+Checking selector public mobile
+Opening public 1
+Opening public 2
+Opening public 3
+Opening public 4
+Opening public 5
+Opening public 10
+Opening public 16
+Replaying owner shot 16 1
+Replaying owner shot 16 2
+Replaying owner shot 16 3
+Checking owner example card 16
+Opening public 35
+Replaying owner shot 35 1
+Replaying owner shot 35 2
+Replaying owner shot 35 3
+Checking owner example card 35
+Opening public 491
+Opening public 500
+Opening public 910
+Passed selector public 910
+Checking selector admin desktop
+Opening admin 1
+Opening admin 2
+Opening admin 3
+Opening admin 4
+Opening admin 5
+Opening admin 10
+Opening admin 16
+Opening admin 35
+Opening admin 491
+Opening admin 500
+Opening admin 940
+Opening admin 911
+Passed selector admin 940
+{
+  "target": "http://127.0.0.1:59628/",
+  "isolatedContexts": true,
+  "rows": [
+    {
+      "admin": false,
+      "mobile": false,
+      "selector": 910,
+      "retainedMatched": 910,
+      "proof": [
+        {
+          "number": 1,
+          "id": "daily-2032-06-12"
+        },
+        {
+          "number": 2,
+          "id": "daily-2032-06-09"
+        },
+        {
+          "number": 3,
+          "id": "daily-2029-08-23"
+        },
+        {
+          "number": 4,
+          "id": "daily-2032-06-14"
+        },
+        {
+          "number": 5,
+          "id": "daily-2032-08-05"
+        },
+        {
+          "number": 10,
+          "id": "daily-2030-04-16"
+        },
+        {
+          "number": 16,
+          "id": "daily-2032-12-07",
+          "ownerExampleMatched": true,
+          "strokes": 4,
+          "score": 77
+        },
+        {
+          "number": 35,
+          "id": "daily-2032-12-03",
+          "ownerExampleMatched": true,
+          "strokes": 4,
+          "score": 85
+        },
+        {
+          "number": 491,
+          "id": "daily-2032-12-11"
+        },
+        {
+          "number": 500,
+          "id": "daily-2032-06-02"
+        },
+        {
+          "number": 910,
+          "id": "daily-2029-09-15"
+        }
+      ],
+      "reload": true
+    },
+    {
+      "admin": false,
+      "mobile": true,
+      "selector": 910,
+      "retainedMatched": 910,
+      "proof": [
+        {
+          "number": 1,
+          "id": "daily-2032-06-12"
+        },
+        {
+          "number": 2,
+          "id": "daily-2032-06-09"
+        },
+        {
+          "number": 3,
+          "id": "daily-2029-08-23"
+        },
+        {
+          "number": 4,
+          "id": "daily-2032-06-14"
+        },
+        {
+          "number": 5,
+          "id": "daily-2032-08-05"
+        },
+        {
+          "number": 10,
+          "id": "daily-2030-04-16"
+        },
+        {
+          "number": 16,
+          "id": "daily-2032-12-07",
+          "ownerExampleMatched": true,
+          "strokes": 4,
+          "score": 77
+        },
+        {
+          "number": 35,
+          "id": "daily-2032-12-03",
+          "ownerExampleMatched": true,
+          "strokes": 4,
+          "score": 85
+        },
+        {
+          "number": 491,
+          "id": "daily-2032-12-11"
+        },
+        {
+          "number": 500,
+          "id": "daily-2032-06-02"
+        },
+        {
+          "number": 910,
+          "id": "daily-2029-09-15"
+        }
+      ],
+      "reload": true
+    },
+    {
+      "admin": true,
+      "mobile": false,
+      "selector": 940,
+      "retainedMatched": 940,
+      "proof": [
+        {
+          "number": 1,
+          "id": "daily-2032-06-12"
+        },
+        {
+          "number": 2,
+          "id": "daily-2032-06-09"
+        },
+        {
+          "number": 3,
+          "id": "daily-2029-08-23"
+        },
+        {
+          "number": 4,
+          "id": "daily-2032-06-14"
+        },
+        {
+          "number": 5,
+          "id": "daily-2032-08-05"
+        },
+        {
+          "number": 10,
+          "id": "daily-2030-04-16"
+        },
+        {
+          "number": 16,
+          "id": "daily-2032-12-07"
+        },
+        {
+          "number": 35,
+          "id": "daily-2032-12-03"
+        },
+        {
+          "number": 491,
+          "id": "daily-2032-12-11"
+        },
+        {
+          "number": 500,
+          "id": "daily-2032-06-02"
+        },
+        {
+          "number": 940,
+          "id": "daily-2033-01-21"
+        },
+        {
+          "number": 911,
+          "id": "daily-2032-12-23"
+        }
+      ],
+      "reload": true
+    }
+  ]
+}

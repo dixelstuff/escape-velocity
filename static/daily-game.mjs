@@ -4,7 +4,7 @@ import {mergeDailyRecords} from './play-record-merge.mjs?v=dogleg-placement-dec2
 import {isRetiredHole} from './hole-retirement.mjs?v=wg19-combined-v13';
 import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=dogleg-placement-dec26-v1';
 import {scoreVersionFor} from './active-cleverness.mjs?v=dogleg-placement-dec26-v1';
-import {hasActiveHoleSelection,isActiveHole} from './hole-selection-policy.mjs?v=dec25-top600-v1';
+import {hasActiveHoleSelection,isActiveHole} from './hole-selection-policy.mjs?v=dec26-top500-v1';
 /** Personal daily archive. No attempt budgets, submission state or scoring formulas. */
 export const DAILY_KEY='word-golf.personal-daily.v1';
 export const dayUTC=(date=new Date())=>date.toISOString().slice(0,10);
