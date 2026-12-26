@@ -1,5 +1,5 @@
 import {wordLieKey} from './word-lies.mjs?v=wg19-combined-v13';
-import {waypointPosition} from './waypoint-map.mjs?v=dogleg-placement-dec26-v1';
+import {waypointPosition} from './waypoint-map.mjs?v=flag-finish-dec26-v1';
 import {projectPoint} from './map.mjs?v=wg20-desktop-course-v1';
 import {usefulForwardMiss} from './play-feedback.mjs?v=wg19-combined-v13';
 /** Compare only retries in this challenge, including a completed attempt replayed within the same challenge. */
@@ -19,7 +19,10 @@ export function previousWordLabels(state,d,project){
   if(aim===null)continue;
   // A saved landing keeps its recorded position. Omit its ghost if the current
   // rules would draw it elsewhere on this map.
-  if(h.success&&aim&&(aim.inside!==!!h.waypoint_reached||Math.abs(aim.destination-h.destination)>1e-7))continue;
+  if(h.success&&aim){
+   const first=(h.stage??0)===0,recorded=h.flag_finish_held??h.flag_finish_aim,projected=aim.flag_finish_aim;
+   if(Math.abs(aim.destination-h.destination)>1e-7||(first?aim.inside!==!!h.waypoint_reached:!!recorded!==!!projected||recorded?.ball_widths!==projected?.ball_widths))continue;
+  }
   labels.push({key:wordLieKey(h.word,h,state),word:h.word,...(h.success&&!h.won&&(state.waypoint||state.challenge?.version==='stroke-play-v1')?{resumeThrough:h.attempt}:{}),pos:state.waypoint?waypointPosition(state,h.word,d,h,aim):projectPoint(h.destination,state.baseline,state.threshold,d,.88*[-62,54,-104,97,-28,15][(h.attempt-1)%6])});
  }
  return labels;

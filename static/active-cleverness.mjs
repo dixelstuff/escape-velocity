@@ -1,6 +1,6 @@
 /** Application score identity. The native v9 kernel remains available for historical/experimental play. */
 import {BAND_FREE_VERSION} from './cleverness-score-config.mjs?v=wg19-combined-v13';
-import {PLAYTEST_VERSION,playtestKey} from './cleverness-playtest-data.mjs?v=dogleg-placement-dec26-v1';
+import {PLAYTEST_VERSION,playtestKey} from './cleverness-playtest-data.mjs?v=flag-finish-dec26-v1';
 import {RELEASE} from './combined-cleverness/release.mjs?v=combined-dec23-v1';
 export const ACTIVE_CLEVERNESS_VERSION=RELEASE.score_version;
 export function usesCombinedCleverness(state){

@@ -55,6 +55,15 @@ export function waypointBoundaryPosition(point,d,inside){
  if((inside&&q>1)||(!inside&&q<1))return {x:bend.x+dx/q,y:bend.y+dy/q};
  return point;
 }
+/** Three full rendered ball widths of clear space; semantic progress is unchanged. */
+export function heldFlagPosition(d,start,fraction,offset,hold){
+ const point=finalLie(d,start,fraction,offset);if(!hold||hold.ball_widths!==3)return point;
+ const goal=waypointAnchors(d).flag,scale=d.artScale??1,minimum=(3*33+16.5+10)*scale,distance=p=>Math.hypot(p.x-goal.x,p.y-goal.y);
+ if(distance(point)>=minimum)return point;
+ if(distance(finalLie(d,start,0,offset))+1e-7<minimum)throw Error('Three-width flag clearance does not fit this approach.');
+ let lo=0,hi=Math.min(1,Math.max(0,fraction));for(let i=0;i<48;i++){const mid=(lo+hi)/2;if(distance(finalLie(d,start,mid,offset))>=minimum)lo=mid;else hi=mid;}
+ return finalLie(d,start,lo,offset);
+}
 /** Store each shot in its own leg, so switching target does not move earlier labels. */
 export function waypointPosition(state,word,d,event=null,aim){
  const a=waypointAnchors(d),semanticWord=stateSpelling(state,word),same=(a,b)=>stateSpelling(state,a)===stateSpelling(state,b);
@@ -87,7 +96,8 @@ export function waypointPosition(state,word,d,event=null,aim){
  const fraction=stage===1&&h.success&&h.dogleg_finish_followup&&h.automatic_shot?Math.max(1/3,normalFraction):assistedFinish?Math.min(.96,normalFraction+.035):normalFraction;
  const offset=[-24,26,-36,34,-12,14][Math.floor(appearanceUnit(semanticWord,':word-lie')*6)];
  if(stage===1){
-  const point=finalLie(d,start,fraction,offset);
+  const hold=aim&&Object.hasOwn(aim,'flag_finish_aim')?aim.flag_finish_aim:h.flag_finish_held??h.flag_finish_aim;
+  const point=heldFlagPosition(d,start,fraction,offset,hold);
   if(h.success&&h.dogleg_finish_followup&&h.automatic_shot){
    const maximumDistance=Math.hypot(goal.x-start.x,goal.y-start.y)*2/3,distance=Math.hypot(goal.x-point.x,goal.y-point.y);
    if(distance>maximumDistance)return {x:goal.x+(point.x-goal.x)*maximumDistance/distance,y:goal.y+(point.y-goal.y)*maximumDistance/distance};

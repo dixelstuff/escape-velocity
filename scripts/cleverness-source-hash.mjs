@@ -1,6 +1,7 @@
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 
+const flagFinishImports=JSON.parse(readFileSync(new URL('./flag-finish-cache-bindings.json',import.meta.url),'utf8'));
 const currentAuthoringImports=JSON.parse(readFileSync(new URL('./dec26-top500-cache-bindings.json',import.meta.url),'utf8'));
 const doglegPlacementImports=JSON.parse(readFileSync(new URL('./dogleg-placement-cache-bindings.json',import.meta.url),'utf8'));
 const decemberCombinedImports=JSON.parse(readFileSync(new URL('./combined-dec23-cache-bindings.json',import.meta.url),'utf8'));
@@ -39,6 +40,11 @@ export function clevernessSourceHash(bytes,file) {
   const approvedImports=combinedReleaseImports[file];
   const decemberImports=decemberCombinedImports[file];
   const source=bytes.toString('utf8').replace(
+    /(['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=flag-finish-dec26-v1(?=['"])/g,
+    (match,quote,path)=>flagFinishImports[file]&&Object.hasOwn(flagFinishImports[file],path)
+      ? quote+path+(flagFinishImports[file][path]?'?v='+flagFinishImports[file][path]:'')
+      : match,
+  ).replace(
     /(['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=dec26-top500-v1(?=['"])/g,
     (match,quote,path)=>currentAuthoringImports[file]&&Object.hasOwn(currentAuthoringImports[file],path)
       ? quote+path+(currentAuthoringImports[file][path]?'?v='+currentAuthoringImports[file][path]:'')

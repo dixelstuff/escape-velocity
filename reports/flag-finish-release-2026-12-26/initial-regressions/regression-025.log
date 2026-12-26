@@ -1,0 +1,9 @@
+file:///private/tmp/wg-flag-finish-release-20261226/scripts/release-certification-bindings.mjs:11
+export function verifyCertificationBindings(bindings){for(const[p,h]of Object.entries(bindings))if(certificationSha(p)!==h)throw Error('Certification input changed: '+p);}
+                                                                                                                                 ^
+
+Error: Certification input changed: static/flag-finish-catalogue.mjs
+    at verifyCertificationBindings (file:///private/tmp/wg-flag-finish-release-20261226/scripts/release-certification-bindings.mjs:11:130)
+    at file:///private/tmp/wg-flag-finish-release-20261226/scripts/verify-dec26-top500-thirty.mjs:54:1
+
+Node.js v26.5.0

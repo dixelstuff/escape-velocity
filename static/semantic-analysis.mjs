@@ -1,5 +1,5 @@
 /** Completed-route semantic experiments. Never used by shots, strokes or ranks. */
-import {Game} from './engine.mjs?v=dec26-top500-v1';
+import {Game} from './engine.mjs?v=flag-finish-dec26-v1';
 import {withWordModel} from './word-model.mjs?v=wg19-combined-v13';
 import {withHeadwind} from './headwind.mjs?v=wg19-combined-v13';
 import {analyseJourney} from './semantic-journey.mjs?v=wg19-combined-v13';
@@ -38,6 +38,7 @@ export function semanticRouteKey(saved){
  const key=[SEMANTIC_VERSION,saved.start,saved.final_target??saved.target,saved.waypoint??null,saved.final_threshold??saved.threshold,saved.mode,saved.rules,saved.launch_min,saved.launch_max,saved.word_model??'',saved.headwind??null,saved.plural_rescue,saved.plural_tolerance,saved.family_rescue,saved.allow_backtracking,saved.finish_mode,saved.waypoint_auto_finish,(saved.history??[]).map(h=>[h.word,!!h.success,!!h.automatic,!!h.waypoint_reached,h.scoring_word??null,h.stage??null,h.destination??null,h.leg_baseline??null,h.leg_threshold??null])];
  // Preserve identities of archived reports; only the new rule needs extra metadata.
  if(saved.second_leg_finish_span>0)key.push({second_leg_finish_span:saved.second_leg_finish_span,second_leg_finish_after:saved.second_leg_finish_after??0});
+ if(saved.flag_finish_hold)key.push({hole_id:saved.hole_id,flag_finish_hold:saved.flag_finish_hold});
  if(saved.dogleg_finish_rule)key.push({dogleg_finish_rule:saved.dogleg_finish_rule});
  if(saved.waypoint_rescue)key.push({waypoint_rescue:saved.waypoint_rescue});
  if(saved.pair_arrival)key.push({pair_arrival:saved.pair_arrival});

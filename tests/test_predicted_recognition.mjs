@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {fileURLToPath} from 'node:url';
-import {createBrowserClient} from '../static/engine.mjs';
+import {createBrowserClient,Game} from '../static/engine.mjs';
 import {dailyManifest} from '../static/public-manifest.mjs';
 import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/index.mjs';
 import {RECOGNITION_PREDICTIONS} from '../static/combined-cleverness/recognition/binding.mjs';
@@ -38,9 +38,11 @@ globalThis.fetch=fetcher;
 const client=await createBrowserClient({progressive:false});
 const hole=dailyManifest.holes.find(x=>x.settings.start==='flight'&&x.settings.waypoint.word==='roll'&&x.settings.target==='bird');
 const settings={...hole.settings,validate_waypoint:false,challenge:{id:hole.id,version:'stroke-play-v1',unlimited:true,par:5,attempt:1}};
-await client.request('new',settings);
-await client.request('submit',{word:'call'});
-const state=(await client.request('submit',{word:'mating'})).state;
+const fresh=(await client.request('new',settings)).state;
+// These fixed recognition coefficients are calibrated against the pre-flag
+// saved mechanics. Fresh-browser flag adoption has separate live-rule tests.
+const fixture=new Game(e,fresh.start,fresh.final_target,fresh.final_threshold,{...fresh,flag_finish_hold:null});
+fixture.submit('call');fixture.submit('mating');const state=fixture.state();
 assert(state.won);
 const options={modelSha:config.vector_sha256,fetcher};
 const make=(tag,predictedShare,approvedGrades)=>new CombinedClevernessAnalyser(e,{...options,release:{...RELEASE,

@@ -22,7 +22,7 @@ jobs:
         with:
           fetch-depth: 3
       - name: Fetch immutable baselines used by current release checks
-        run: git fetch --no-tags --depth=1 origin f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77
+        run: git fetch --no-tags --depth=1 origin 2819338bbde61211f2cb0c93ba1936a7652dd537 f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77
       - name: Check out the published release for its frozen evidence checks
         uses: actions/checkout@v4
         with:
@@ -135,6 +135,18 @@ jobs:
       - name: Verify the frozen dogleg mechanics release
         working-directory: .published-dogleg-dec26
         run: node scripts/verify-dogleg-placement-release.mjs
+      - name: Check out the December 26 authoring release for frozen receipts
+        uses: actions/checkout@v4
+        with:
+          ref: 2819338bbde61211f2cb0c93ba1936a7652dd537
+          fetch-depth: 2
+          path: .published-authoring-dec26
+          persist-credentials: false
+      - name: Verify the frozen December 26 authoring extension
+        working-directory: .published-authoring-dec26
+        run: |
+          node reports/dec26-top500-thirty/release.mjs --verify
+          node scripts/verify-dec26-placement-extension.mjs
       - name: Certify the current collection under both saved rule sets
         run: |
           node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
@@ -145,6 +157,7 @@ jobs:
           node scripts/certify-authored-breadth.mjs --outgoing-contact --contact-version frequency-phrases-v15 | tee "$RUNNER_TEMP/selection-certification/previous-outgoing.log"
           node scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"
           node scripts/certify-dogleg-placement.mjs --out "$RUNNER_TEMP/selection-certification/dogleg-placement.json"
+          node scripts/certify-flag-finish.mjs --out "$RUNNER_TEMP/selection-certification/flag-finish.json"
           node scripts/verify-breadth-selection.mjs "$RUNNER_TEMP/selection-certification"
           node scripts/verify-dec26-top500-thirty.mjs --out "$RUNNER_TEMP/selection-certification/finish-witnesses.json"
       - name: Check browser scoring against Python fixtures
@@ -175,12 +188,13 @@ jobs:
           node tests/test_outgoing_contact.mjs
           node tests/test_smooth_outgoing_support.mjs
           node scripts/verify-dec26-top500-thirty.mjs
-          node scripts/verify-dec26-placement-extension.mjs
+          node scripts/verify-flag-finish-release.mjs
+          node tests/test_flag_finish_hold.mjs
           node tests/test_dogleg_placement.mjs
           node tests/test_authoring_water.mjs
           node reports/dec25-top600-thirty/test-tee-comparison.mjs
           node reports/dec25-top600-thirty/test-tee-return.mjs
-          node reports/dec26-top500-thirty/release.mjs --verify
+          node tests/test_flag_scorer_compatibility.mjs
           node tests/test_authoring_pool_feedback.mjs
           node tests/test_contact_pairs_v2.mjs
           node tests/test_contact_pairs_v3.mjs
