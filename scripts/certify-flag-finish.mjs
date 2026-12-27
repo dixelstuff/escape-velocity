@@ -14,7 +14,7 @@ const copy=g=>Object.assign(Object.create(Game.prototype),g,{history:[...g.histo
 for(const h of adminCollection.holes){
  const {state:s}=await client.request('new',{...h.settings,challenge:{id:h.id,version:'stroke-play-v1',par:5,attempt:1,unlimited:true}});
  const make=()=>new Game(e,s.start,s.final_target,s.final_threshold,s),ex=exampleRoutes[h.id];let g=null;
- const prefixes=ex?[ex.route.slice(1,-1)]:JSON.parse(fs.readFileSync('reports/dec26-top600-thirty/publication-receipts/'+h.id+'.json')).plan.branches.map(b=>b.slice(0,2).filter(Boolean));
+ const prefixes=ex?[ex.route.slice(1,-1)]:JSON.parse(fs.readFileSync('reports/dec27-top600-thirty/publication-receipts/'+h.id+'.json')).plan.branches.map(b=>b.slice(0,2).filter(Boolean));
  for(const prefix of prefixes){const trial=make();try{for(const w of prefix){if(trial.stage===1||trial.won)break;const event=trial.submit(w);assert(event.success);}if(trial.stage===1){g=trial;break;}}catch{}}
  assert(g,h.id+' requires a legal dogleg witness');
  if(g.won){assert(!g.history.at(-1).flag_finish_held);counts.entryFinished++;counts.holes++;rows.push({id:h.id,entry:g.route,alreadyFinishedOnEntry:true});continue;}

@@ -1,0 +1,835 @@
+{
+  "productionCommit": "9b4e49e3ff2fed1e9b54924298e93b58615dd6e5",
+  "savedRuleCoverage": {
+    "totalJourneys": 334,
+    "batchJourneys": 333,
+    "placementRuleJourneys": 188,
+    "flagHoldRuleJourneys": 334,
+    "batchFlagHoldRuleJourneys": 333,
+    "placementEvents": [],
+    "flagHoldEvents": [],
+    "flagRecoveryEvents": []
+  },
+  "scoreCases": [
+    {
+      "number": 951,
+      "journeyId": "64192d62-06b8-482e-bea7-39ec0153f8c9",
+      "route": [
+        "muscle",
+        "hand",
+        "steel",
+        "forge"
+      ],
+      "score": 93,
+      "unrounded": 92.64823674316543,
+      "stored": 93,
+      "anchors": {
+        "current": 85.52729371061052,
+        "ingenuity": 90.13705844735169,
+        "expressions": 90.13705844735169
+      },
+      "baseline": 85,
+      "components": {
+        "semantic_ingenuity": 0.5179759566265539,
+        "strategic_effectiveness": 0.7960073110408639,
+        "route_elegance": 0.6191230192460689
+      },
+      "strongestSequence": [
+        "muscle",
+        "hand",
+        "steel"
+      ],
+      "routeReuse": {
+        "repeated_words": [],
+        "named_dogleg_on_second_leg": false,
+        "cross_leg_repeat_points": 0,
+        "named_dogleg_second_leg_points": 0,
+        "applied_points": 0
+      },
+      "connections": [
+        {
+          "origin": "muscle",
+          "word": "hand",
+          "raw": 0.2820903696647292,
+          "pair": null,
+          "required": 0.24806960784313725,
+          "launch": 0.2820903696647292,
+          "arrived": true,
+          "won": false
+        },
+        {
+          "origin": "hand",
+          "word": "steel",
+          "raw": 0.2449192643580318,
+          "pair": null,
+          "required": 0.14846516817256097,
+          "launch": 0.2449192643580318,
+          "arrived": false,
+          "won": true
+        }
+      ]
+    },
+    {
+      "number": 951,
+      "journeyId": "51f49e73-742e-4167-aee1-3fcb376930f8",
+      "route": [
+        "muscle",
+        "hand",
+        "document",
+        "forge"
+      ],
+      "score": 88,
+      "unrounded": 87.91868407281628,
+      "stored": 88,
+      "anchors": {
+        "current": 97.501176851898,
+        "ingenuity": 97.60260264343341,
+        "expressions": 97.60260264343341
+      },
+      "baseline": 95,
+      "components": {
+        "semantic_ingenuity": 0.699626470045799,
+        "strategic_effectiveness": 0.8137470066999444,
+        "route_elegance": 0.6577219021733582
+      },
+      "strongestSequence": [
+        "muscle",
+        "hand",
+        "document"
+      ],
+      "routeReuse": {
+        "repeated_words": [],
+        "named_dogleg_on_second_leg": false,
+        "cross_leg_repeat_points": 0,
+        "named_dogleg_second_leg_points": 0,
+        "applied_points": 0
+      },
+      "connections": [
+        {
+          "origin": "muscle",
+          "word": "hand",
+          "raw": 0.2820903696647292,
+          "pair": null,
+          "required": 0.24806960784313725,
+          "launch": 0.2820903696647292,
+          "arrived": true,
+          "won": false
+        },
+        {
+          "origin": "hand",
+          "word": "document",
+          "raw": 0.2534541934310255,
+          "pair": null,
+          "required": 0.20950445255257835,
+          "launch": 0.2534541934310255,
+          "arrived": false,
+          "won": true
+        }
+      ]
+    },
+    {
+      "number": 948,
+      "journeyId": "b7afcfc6-5e89-4271-a145-6a6ae1e5e336",
+      "route": [
+        "lodge",
+        "home",
+        "loan",
+        "time",
+        "talk"
+      ],
+      "score": 89,
+      "unrounded": 88.67712882179985,
+      "stored": 89,
+      "anchors": {
+        "current": 80.44114322232944,
+        "ingenuity": 80.44114322232944,
+        "expressions": 81.06202768918146
+      },
+      "baseline": 70,
+      "components": {
+        "semantic_ingenuity": 0.44711052878583285,
+        "strategic_effectiveness": 0.900011906052639,
+        "route_elegance": 0.6313383990385861
+      },
+      "strongestSequence": [
+        "lodge",
+        "home",
+        "loan"
+      ],
+      "routeReuse": {
+        "repeated_words": [],
+        "named_dogleg_on_second_leg": false,
+        "cross_leg_repeat_points": 0,
+        "named_dogleg_second_leg_points": 0,
+        "applied_points": 0
+      },
+      "connections": [
+        {
+          "origin": "lodge",
+          "word": "home",
+          "raw": 0.17931138238100175,
+          "pair": null,
+          "required": 0.1683865449491335,
+          "launch": 0.17931138238100175,
+          "arrived": false,
+          "won": false
+        },
+        {
+          "origin": "home",
+          "word": "loan",
+          "raw": 0.2814179225169937,
+          "pair": {
+            "grade": 5,
+            "basic": true,
+            "high": true
+          },
+          "required": 0.15722138664903626,
+          "launch": 0.2814179225169937,
+          "arrived": true,
+          "won": false
+        },
+        {
+          "origin": "loan",
+          "word": "time",
+          "raw": 0.21996047550237563,
+          "pair": {
+            "grade": null,
+            "basic": true,
+            "high": false
+          },
+          "required": 0.10350640791835095,
+          "launch": 0.21996047550237563,
+          "arrived": false,
+          "won": true
+        }
+      ]
+    },
+    {
+      "number": 948,
+      "journeyId": "ca4b42dc-c4d1-4b23-82c0-44e0119a8323",
+      "route": [
+        "lodge",
+        "home",
+        "loan",
+        "agreement",
+        "talk"
+      ],
+      "score": 99,
+      "unrounded": 99.15567651941497,
+      "stored": 99,
+      "anchors": {
+        "current": 89.87005992893162,
+        "ingenuity": 92.27799709070561,
+        "expressions": 93.95843675018496
+      },
+      "baseline": 73,
+      "components": {
+        "semantic_ingenuity": 0.5912816460371351,
+        "strategic_effectiveness": 0.900011906052639,
+        "route_elegance": 0.6484676949810214
+      },
+      "strongestSequence": [
+        "home",
+        "loan",
+        "agreement"
+      ],
+      "routeReuse": {
+        "repeated_words": [],
+        "named_dogleg_on_second_leg": false,
+        "cross_leg_repeat_points": 0,
+        "named_dogleg_second_leg_points": 0,
+        "applied_points": 0
+      },
+      "connections": [
+        {
+          "origin": "lodge",
+          "word": "home",
+          "raw": 0.17931138238100175,
+          "pair": null,
+          "required": 0.1683865449491335,
+          "launch": 0.17931138238100175,
+          "arrived": false,
+          "won": false
+        },
+        {
+          "origin": "home",
+          "word": "loan",
+          "raw": 0.2814179225169937,
+          "pair": {
+            "grade": 5,
+            "basic": true,
+            "high": true
+          },
+          "required": 0.15722138664903626,
+          "launch": 0.2814179225169937,
+          "arrived": true,
+          "won": false
+        },
+        {
+          "origin": "loan",
+          "word": "agreement",
+          "raw": 0.3346105501696002,
+          "pair": null,
+          "required": 0.23376960784313724,
+          "launch": 0.3346105501696002,
+          "arrived": false,
+          "won": true
+        }
+      ]
+    },
+    {
+      "number": 949,
+      "journeyId": "efc0033a-c34d-4e4b-8285-c452ce58d092",
+      "route": [
+        "free",
+        "run",
+        "legs",
+        "table"
+      ],
+      "score": 98,
+      "unrounded": 98.22684954279299,
+      "stored": 98,
+      "anchors": {
+        "current": 85.45646112511488,
+        "ingenuity": 89.04524980460504,
+        "expressions": 89.04524980460504
+      },
+      "baseline": 86,
+      "components": {
+        "semantic_ingenuity": 0.4858324137352776,
+        "strategic_effectiveness": 0.803997286381969,
+        "route_elegance": 0.657183846543944
+      },
+      "strongestSequence": [
+        "free",
+        "run",
+        "legs"
+      ],
+      "routeReuse": {
+        "repeated_words": [],
+        "named_dogleg_on_second_leg": false,
+        "cross_leg_repeat_points": 0,
+        "named_dogleg_second_leg_points": 0,
+        "applied_points": 0
+      },
+      "connections": [
+        {
+          "origin": "free",
+          "word": "run",
+          "raw": 0.3685319906735458,
+          "pair": null,
+          "required": 0.2357049019607843,
+          "launch": 0.3685319906735458,
+          "arrived": true,
+          "won": false
+        },
+        {
+          "origin": "run",
+          "word": "legs",
+          "raw": 0.20350041192068602,
+          "pair": null,
+          "required": 0.22416176470588234,
+          "launch": 0.28359914329848834,
+          "arrived": false,
+          "won": true
+        }
+      ]
+    }
+  ],
+  "actualPrefixes": [
+    {
+      "number": 937,
+      "openingWords": [
+        "soft"
+      ],
+      "arrival": "soft",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "neck",
+        "soft",
+        "band",
+        "swing"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 938,
+      "openingWords": [
+        "lines",
+        "words"
+      ],
+      "arrival": "words",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "train",
+        "lines",
+        "words",
+        "statement",
+        "warrant"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 939,
+      "openingWords": [
+        "note",
+        "money"
+      ],
+      "arrival": "money",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "chord",
+        "note",
+        "money",
+        "business",
+        "tie"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 940,
+      "openingWords": [
+        "bread"
+      ],
+      "arrival": "bread",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "warm",
+        "bread",
+        "spread",
+        "alarm"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 941,
+      "openingWords": [
+        "note"
+      ],
+      "arrival": "note",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "chord",
+        "note",
+        "record",
+        "stock"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 942,
+      "openingWords": [
+        "baseball",
+        "school"
+      ],
+      "arrival": "school",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "glove",
+        "baseball",
+        "school",
+        "kitchen",
+        "toast"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 943,
+      "openingWords": [
+        "arrangement",
+        "violin"
+      ],
+      "arrival": "violin",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "build",
+        "arrangement",
+        "violin",
+        "bow",
+        "swim"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 944,
+      "openingWords": [
+        "city",
+        "journey"
+      ],
+      "arrival": "journey",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "capital",
+        "city",
+        "journey",
+        "book"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 945,
+      "openingWords": [
+        "money"
+      ],
+      "arrival": "money",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "prize",
+        "money",
+        "lose",
+        "complain"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 946,
+      "openingWords": [
+        "price",
+        "bar"
+      ],
+      "arrival": "bar",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "plunge",
+        "price",
+        "bar",
+        "bouncer",
+        "bounce"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 947,
+      "openingWords": [
+        "suit"
+      ],
+      "arrival": "suit",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "judge",
+        "suit",
+        "lounge",
+        "bottle"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 948,
+      "openingWords": [
+        "home",
+        "loan"
+      ],
+      "arrival": "loan",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "lodge",
+        "home",
+        "loan",
+        "agreement",
+        "talk"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 949,
+      "openingWords": [
+        "run"
+      ],
+      "arrival": "run",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "free",
+        "run",
+        "legs",
+        "table"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 950,
+      "openingWords": [
+        "fur",
+        "farm"
+      ],
+      "arrival": "farm",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "seal",
+        "door",
+        "farm",
+        "produce",
+        "sample"
+      ],
+      "feedbackRouteDiffersFromBest": true
+    },
+    {
+      "number": 951,
+      "openingWords": [
+        "hand"
+      ],
+      "arrival": "hand",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "muscle",
+        "hand",
+        "document",
+        "forge"
+      ],
+      "feedbackRouteDiffersFromBest": true
+    },
+    {
+      "number": 952,
+      "openingWords": [
+        "sad",
+        "blue"
+      ],
+      "arrival": "blue",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "joke",
+        "sad",
+        "blue",
+        "paint",
+        "art"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 953,
+      "openingWords": [
+        "signal"
+      ],
+      "arrival": "signal",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "supply",
+        "signal",
+        "flag",
+        "fence"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 954,
+      "openingWords": [
+        "weight",
+        "support"
+      ],
+      "arrival": "support",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "ballast",
+        "weight",
+        "support",
+        "flock",
+        "shepherd",
+        "crook"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 955,
+      "openingWords": [
+        "canyon",
+        "river"
+      ],
+      "arrival": "river",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "echo",
+        "canyon",
+        "river",
+        "boat",
+        "rope"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 956,
+      "openingWords": [
+        "shepherd",
+        "flock",
+        "popular"
+      ],
+      "arrival": "popular",
+      "openingStrokes": 3,
+      "feedbackRoute": [
+        "crook",
+        "shepherd",
+        "flock",
+        "popular",
+        "magic",
+        "spell"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 957,
+      "openingWords": [
+        "thin"
+      ],
+      "arrival": "thin",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "layer",
+        "thin",
+        "slight",
+        "tilt"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 958,
+      "openingWords": [
+        "book"
+      ],
+      "arrival": "book",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "plot",
+        "book",
+        "cover",
+        "image"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 959,
+      "openingWords": [
+        "chest",
+        "break"
+      ],
+      "arrival": "break",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "drawer",
+        "chest",
+        "break",
+        "television",
+        "screen"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 960,
+      "openingWords": [
+        "production",
+        "money"
+      ],
+      "arrival": "money",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "studio",
+        "quality",
+        "money",
+        "book",
+        "poem"
+      ],
+      "feedbackRouteDiffersFromBest": true
+    },
+    {
+      "number": 961,
+      "openingWords": [
+        "plant",
+        "tree"
+      ],
+      "arrival": "tree",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "border",
+        "plant",
+        "tree",
+        "walk",
+        "wander"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 962,
+      "openingWords": [
+        "away",
+        "aside"
+      ],
+      "arrival": "aside",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "phone",
+        "away",
+        "aside",
+        "away",
+        "flight"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 963,
+      "openingWords": [
+        "chicken",
+        "eggs"
+      ],
+      "arrival": "eggs",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "cage",
+        "chicken",
+        "eggs",
+        "birth",
+        "chance"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 964,
+      "openingWords": [
+        "first",
+        "boat"
+      ],
+      "arrival": "boat",
+      "openingStrokes": 2,
+      "feedbackRoute": [
+        "register",
+        "first",
+        "boat",
+        "fish",
+        "snack"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 965,
+      "openingWords": [
+        "bay",
+        "window",
+        "entrance"
+      ],
+      "arrival": "entrance",
+      "openingStrokes": 3,
+      "feedbackRoute": [
+        "fleet",
+        "bay",
+        "window",
+        "entrance",
+        "enter",
+        "welcome",
+        "cheer"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    },
+    {
+      "number": 966,
+      "openingWords": [
+        "back"
+      ],
+      "arrival": "back",
+      "openingStrokes": 1,
+      "feedbackRoute": [
+        "exit",
+        "back",
+        "out",
+        "land"
+      ],
+      "feedbackRouteDiffersFromBest": false
+    }
+  ],
+  "scope": "Replay and inspection of already played routes and exact saved rules only; no new semantic grading, scoring fits or route search."
+}

@@ -935,6 +935,24 @@ daily-2033-01-20|party|chase|spring
 daily-2033-01-17|loop|breath|watch
 daily-2033-01-19|beach|loan|log
 daily-2033-01-21|wander|scale|seat
-daily-2033-01-06|voyage|market|wrap`.split('\n'));
+daily-2033-01-06|voyage|market|wrap
+daily-2033-02-07|supply|radio|fence
+daily-2033-02-03|free|chase|table
+daily-2033-02-12|plot|course|image
+daily-2033-02-05|muscle|hook|forge
+daily-2033-02-13|drawer|fall|screen
+daily-2033-02-02|lodge|deposit|talk
+daily-2033-02-04|seal|ranch|sample
+daily-2033-02-17|cage|scatter|chance
+daily-2033-01-23|train|page|warrant
+daily-2033-02-09|echo|canal|rope
+daily-2033-02-06|joke|sky|art
+daily-2033-01-22|neck|market|swing
+daily-2033-01-30|prize|pump|complain
+daily-2033-01-25|warm|grain|alarm
+daily-2033-01-24|chord|charge|tie
+daily-2033-02-11|layer|screen|tilt
+daily-2033-02-14|studio|exchange|poem
+daily-2033-02-01|judge|velvet|bottle`.split('\n'));
 export const approvedEntryHoleId='daily-2032-06-12';
 export const isApprovedHole=({id,settings:s})=>approved.has([id,s.start,s.waypoint.word,s.final_target??s.target].join('|'));

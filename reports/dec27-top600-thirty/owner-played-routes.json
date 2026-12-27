@@ -1,0 +1,4476 @@
+[
+  {
+    "id": "daily-2033-01-22",
+    "words": [
+      "neck",
+      "market",
+      "swing"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 937,
+    "attemptsBeforeFinish": 1,
+    "best": {
+      "journeyId": "58b47a3f-662d-4d4a-9170-48b470935175",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 3,
+      "score": 93,
+      "state": {
+        "start": "neck",
+        "current": "swing",
+        "target": "swing",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.20999100820336025,
+        "progress": 0.99997808835451,
+        "attempts": 3,
+        "route": [
+          "neck",
+          "soft",
+          "band",
+          "swing"
+        ],
+        "history": [
+          {
+            "word": "soft",
+            "origin": "neck",
+            "launch": 0.2246110086380213,
+            "destination": 0.250216093065319,
+            "required": 0.18234929463111113,
+            "trip_fraction": 0.8949776964367326,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "pair_arrival": {
+              "version": "graded-recognised-arrival-v11",
+              "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+              "allowance": 0.025,
+              "kind": "dogleg",
+              "word": "soft",
+              "target": "market",
+              "grade": 4,
+              "raw": 0.250216093065319,
+              "boundary": 0.265,
+              "gap": 0.014783906934681013
+            },
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "market",
+            "leg_baseline": 0.12423078781284858,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true
+          },
+          {
+            "word": "band",
+            "origin": "soft",
+            "launch": 0.15753268245407526,
+            "destination": 0.23659446099918569,
+            "required": 0.13333078311969315,
+            "trip_fraction": 0.443324441876644,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": true,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "swing",
+            "leg_baseline": 0.20999100820336025,
+            "leg_threshold": 0.27,
+            "finish_reason": "range",
+            "automatic_shot": {
+              "word": "swing",
+              "origin": "band",
+              "automatic": true,
+              "outcome": "chip",
+              "attempt": 3,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "range",
+              "required": 0.12840553900081433,
+              "trip_fraction": 0.2783794916734528,
+              "hub_surcharge": 0,
+              "launch": 0.23659446099918569,
+              "destination": 0.99997808835451
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-01-22",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-01-22",
+          "tee": "neck",
+          "dogleg": "market",
+          "flag": "swing",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "definitely",
+            "especially",
+            "every",
+            "guys",
+            "hopefully",
+            "hoping",
+            "weekend"
+          ],
+          "after": 0,
+          "data": "ffc3cc9ab194962a6bf995669ded61c7960dc6397081eb7b8f67ab208ae102f6"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 2,
+          "through": 1
+        },
+        "waypoint": {
+          "word": "market",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "swing",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "soft",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 3,
+          "id": "daily-2033-01-22",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "swing",
+            "origin": "band",
+            "automatic": true,
+            "outcome": "chip",
+            "attempt": 3,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "range",
+            "required": 0.12840553900081433,
+            "trip_fraction": 0.2783794916734528,
+            "hub_surcharge": 0,
+            "launch": 0.23659446099918569,
+            "destination": 0.99997808835451
+          }
+        ],
+        "best_progress": 0.23659446099918569,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-01-23",
+    "words": [
+      "train",
+      "page",
+      "warrant"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 938,
+    "attemptsBeforeFinish": 18,
+    "best": {
+      "journeyId": "9f605f6c-f761-4e98-847b-7790b545638a",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 4,
+      "score": 85,
+      "state": {
+        "start": "train",
+        "current": "warrant",
+        "target": "warrant",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.059457648249008344,
+        "progress": 1,
+        "attempts": 4,
+        "route": [
+          "train",
+          "lines",
+          "words",
+          "statement",
+          "warrant"
+        ],
+        "history": [
+          {
+            "word": "lines",
+            "origin": "train",
+            "launch": 0.3757401772891171,
+            "destination": 0.19878985511604697,
+            "required": 0.17643629239824254,
+            "trip_fraction": 0.6555345136099262,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.0027721507650513935,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "page",
+            "leg_baseline": 0.07278874081748654,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "words",
+            "origin": "lines",
+            "launch": 0.2938489825683064,
+            "destination": 0.344189284449385,
+            "required": 0.13908418714183207,
+            "trip_fraction": 0.34446548639007385,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0.001498328775023214,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "page",
+            "leg_baseline": 0.07278874081748654,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v9",
+              "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v9\",\"data\":\"11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda\",\"after\":0},\"train\",\"warrant\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"page\",\"threshold\":0.265,\"turn\":\"down\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"hole_id\":\"daily-2033-01-23\",\"dogleg_placement\":{\"version\":\"hole-specific-outside-dogleg-v1\",\"hole_id\":\"daily-2033-01-23\",\"start\":\"train\",\"dogleg\":\"page\",\"flag\":\"warrant\",\"threshold\":0.265,\"gap\":0.00001,\"words\":[\"today\"],\"after\":0,\"data\":\"6deb955cf70349a4d126e8a054bc52aceb2867f525f47f47b52e302ed13674c6\"},\"dogleg_followup\":{\"version\":\"capped-lie-dogleg-recovery-v1\",\"hole_id\":\"daily-2033-01-23\",\"placement_data\":\"6deb955cf70349a4d126e8a054bc52aceb2867f525f47f47b52e302ed13674c6\",\"mode\":\"raw-floor\",\"minimum\":0.1,\"after\":0,\"data\":\"7402b8f09d8fa6568f39f6d8211240ff6e9b8fd3e4236f9970554e6fe6cec8f3\"},\"contact_adjustment\":{\"version\":\"frequency-phrases-v16\",\"after\":0,\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v11\",\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"words\",\"words\",2]",
+              "setup_shots": 2,
+              "entered": "words",
+              "scoring_word": "words",
+              "flag": "warrant",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "statement",
+            "origin": "words",
+            "launch": 0.34633153856793797,
+            "destination": 0.3093879971675051,
+            "required": 0.23445588235294118,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0.02470588235294118,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "warrant",
+            "leg_baseline": 0.059457648249008344,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "warrant",
+              "origin": "statement",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.3093879971675051,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-01-23",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-01-23",
+          "start": "train",
+          "dogleg": "page",
+          "flag": "warrant",
+          "threshold": 0.265,
+          "gap": 1e-05,
+          "words": [
+            "today"
+          ],
+          "after": 0,
+          "data": "6deb955cf70349a4d126e8a054bc52aceb2867f525f47f47b52e302ed13674c6"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-01-23",
+          "placement_data": "6deb955cf70349a4d126e8a054bc52aceb2867f525f47f47b52e302ed13674c6",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "7402b8f09d8fa6568f39f6d8211240ff6e9b8fd3e4236f9970554e6fe6cec8f3"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-01-23",
+          "tee": "train",
+          "dogleg": "page",
+          "flag": "warrant",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "71f25abdc5e2ffee2b93cdc73f8106f7854107533bb9e4fa946c3bb3e3f28979"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 17,
+          "through": 2
+        },
+        "waypoint": {
+          "word": "page",
+          "threshold": 0.265,
+          "turn": "down"
+        },
+        "final_target": "warrant",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "words",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 18,
+          "id": "daily-2033-01-23",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "warrant",
+            "origin": "statement",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 4,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.3093879971675051,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.3093879971675051,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-01-24",
+    "words": [
+      "chord",
+      "charge",
+      "tie"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 939,
+    "attemptsBeforeFinish": 6,
+    "best": {
+      "journeyId": "6c764256-2468-43f6-8299-b950130564fc",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 4,
+      "score": 98,
+      "state": {
+        "start": "chord",
+        "current": "tie",
+        "target": "tie",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.19309373543364927,
+        "progress": 0.9999683156111843,
+        "attempts": 4,
+        "route": [
+          "chord",
+          "note",
+          "money",
+          "business",
+          "tie"
+        ],
+        "history": [
+          {
+            "word": "note",
+            "origin": "chord",
+            "launch": 0.3004969949088263,
+            "destination": 0.18292566770196572,
+            "required": 0.1878734890450562,
+            "trip_fraction": 0.7722790753754685,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "charge",
+            "leg_baseline": -0.09541629654086137,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "money",
+            "origin": "note",
+            "launch": 0.25067841702684746,
+            "destination": 0.39670025424197775,
+            "required": 0.12714932436554996,
+            "trip_fraction": 0.2277209246245315,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0.0016228134106061785,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "charge",
+            "leg_baseline": -0.09541629654086137,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v9",
+              "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v9\",\"data\":\"11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda\",\"after\":0},\"chord\",\"tie\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"charge\",\"threshold\":0.265,\"turn\":\"up\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"hole_id\":\"daily-2033-01-24\",\"dogleg_placement\":{\"version\":\"hole-specific-outside-dogleg-v1\",\"hole_id\":\"daily-2033-01-24\",\"start\":\"chord\",\"dogleg\":\"charge\",\"flag\":\"tie\",\"threshold\":0.265,\"gap\":0.00001,\"words\":[\"are\",\"been\",\"besides\",\"can\",\"despite\",\"did\",\"does\",\"has\",\"have\",\"his\",\"meanwhile\",\"might\",\"must\",\"neither\",\"regardless\",\"therefore\",\"though\",\"thus\",\"ultimately\",\"was\",\"were\",\"while\",\"will\"],\"after\":0,\"data\":\"a26a51a4d0ebf769133ef5c006923469870f7e4bb30246021cb4cd3efcc4f373\"},\"dogleg_followup\":{\"version\":\"capped-lie-dogleg-recovery-v1\",\"hole_id\":\"daily-2033-01-24\",\"placement_data\":\"a26a51a4d0ebf769133ef5c006923469870f7e4bb30246021cb4cd3efcc4f373\",\"mode\":\"raw-floor\",\"minimum\":0.1,\"after\":0,\"data\":\"d6addcc4be818d092c03e8ef6a88907877ebb9cd0e2d84cf6de36a7797487c19\"},\"contact_adjustment\":{\"version\":\"frequency-phrases-v16\",\"after\":0,\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v11\",\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"money\",\"money\",2]",
+              "setup_shots": 2,
+              "entered": "money",
+              "scoring_word": "money",
+              "flag": "tie",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "business",
+            "origin": "money",
+            "launch": 0.46809498160473595,
+            "destination": 0.1981629418993407,
+            "required": 0.10584565336309082,
+            "trip_fraction": 0.0659140902795763,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0.00013596252954166822,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "tie",
+            "leg_baseline": 0.19309373543364927,
+            "leg_threshold": 0.27,
+            "finish_reason": "range",
+            "automatic_shot": {
+              "word": "tie",
+              "origin": "business",
+              "automatic": true,
+              "outcome": "chip",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "range",
+              "required": 0.17756012320232975,
+              "trip_fraction": 0.5986421508388278,
+              "hub_surcharge": 0.010723065101670416,
+              "launch": 0.1981629418993407,
+              "destination": 0.9999683156111843
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-01-24",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-01-24",
+          "start": "chord",
+          "dogleg": "charge",
+          "flag": "tie",
+          "threshold": 0.265,
+          "gap": 1e-05,
+          "words": [
+            "are",
+            "been",
+            "besides",
+            "can",
+            "despite",
+            "did",
+            "does",
+            "has",
+            "have",
+            "his",
+            "meanwhile",
+            "might",
+            "must",
+            "neither",
+            "regardless",
+            "therefore",
+            "though",
+            "thus",
+            "ultimately",
+            "was",
+            "were",
+            "while",
+            "will"
+          ],
+          "after": 0,
+          "data": "a26a51a4d0ebf769133ef5c006923469870f7e4bb30246021cb4cd3efcc4f373"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-01-24",
+          "placement_data": "a26a51a4d0ebf769133ef5c006923469870f7e4bb30246021cb4cd3efcc4f373",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "d6addcc4be818d092c03e8ef6a88907877ebb9cd0e2d84cf6de36a7797487c19"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-01-24",
+          "tee": "chord",
+          "dogleg": "charge",
+          "flag": "tie",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "28b63870e801ef608f1829b4ea4805b59eab375337c9f90d6321e6668511dc0d"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 5,
+          "through": 1
+        },
+        "waypoint": {
+          "word": "charge",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "tie",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "money",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 6,
+          "id": "daily-2033-01-24",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "tie",
+            "origin": "business",
+            "automatic": true,
+            "outcome": "chip",
+            "attempt": 4,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "range",
+            "required": 0.17756012320232975,
+            "trip_fraction": 0.5986421508388278,
+            "hub_surcharge": 0.010723065101670416,
+            "launch": 0.1981629418993407,
+            "destination": 0.9999683156111843
+          }
+        ],
+        "best_progress": 0.1981629418993407,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-01-25",
+    "words": [
+      "warm",
+      "grain",
+      "alarm"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 940,
+    "attemptsBeforeFinish": 4,
+    "best": {
+      "journeyId": "e7238575-5ee4-4544-b7c5-4f3d390a4903",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 3,
+      "score": 87,
+      "state": {
+        "start": "warm",
+        "current": "alarm",
+        "target": "alarm",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.05004439375079528,
+        "progress": 0.999915150031228,
+        "attempts": 3,
+        "route": [
+          "warm",
+          "bread",
+          "spread",
+          "alarm"
+        ],
+        "history": [
+          {
+            "word": "bread",
+            "origin": "warm",
+            "launch": 0.2880589369306108,
+            "destination": 0.45260807478553033,
+            "required": 0.216921568627451,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.0019215686274509805,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "grain",
+            "leg_baseline": 0.13235235805041157,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true
+          },
+          {
+            "word": "spread",
+            "origin": "bread",
+            "launch": 0.28007919296032924,
+            "destination": 0.2586313765032173,
+            "required": 0.21111180019294484,
+            "trip_fraction": 0.948314008946413,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": true,
+            "attempt": 2,
+            "hub_surcharge": 0.006788829253571506,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "alarm",
+            "leg_baseline": 0.05004439375079528,
+            "leg_threshold": 0.27,
+            "finish_reason": "range",
+            "automatic_shot": {
+              "word": "alarm",
+              "origin": "spread",
+              "automatic": true,
+              "outcome": "chip",
+              "attempt": 3,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "range",
+              "required": 0.10122248569198747,
+              "trip_fraction": 0.05168599105358696,
+              "hub_surcharge": 2.016676555703366e-05,
+              "launch": 0.2586313765032173,
+              "destination": 0.999915150031228
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-01-25",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-01-25",
+          "tee": "warm",
+          "dogleg": "grain",
+          "flag": "alarm",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "b392636a426c49dbaf42ef39b67c2bfd97ba7ff489be4b263f0f6dc5fe46c88b"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 5,
+          "through": 1
+        },
+        "waypoint": {
+          "word": "grain",
+          "threshold": 0.265,
+          "turn": "down"
+        },
+        "final_target": "alarm",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "bread",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 6,
+          "id": "daily-2033-01-25",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "alarm",
+            "origin": "spread",
+            "automatic": true,
+            "outcome": "chip",
+            "attempt": 3,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "range",
+            "required": 0.10122248569198747,
+            "trip_fraction": 0.05168599105358696,
+            "hub_surcharge": 2.016676555703366e-05,
+            "launch": 0.2586313765032173,
+            "destination": 0.999915150031228
+          }
+        ],
+        "best_progress": 0.2586313765032173,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-01-30",
+    "words": [
+      "prize",
+      "pump",
+      "complain"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 945,
+    "attemptsBeforeFinish": 8,
+    "best": {
+      "journeyId": "478b50b9-3df0-45e1-843b-0462e918d817",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 3,
+      "score": 88,
+      "state": {
+        "start": "prize",
+        "current": "complain",
+        "target": "complain",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.28394091337577265,
+        "progress": 0.9999798790593672,
+        "attempts": 3,
+        "route": [
+          "prize",
+          "money",
+          "lose",
+          "complain"
+        ],
+        "history": [
+          {
+            "word": "money",
+            "origin": "prize",
+            "launch": 0.31700575300874334,
+            "destination": 0.35223661392592476,
+            "required": 0.24949411764705884,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "effective_contact": 0.44700575300874335,
+            "contact_floor": 0.18,
+            "hub_surcharge": 0.031294117647058826,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "pump",
+            "leg_baseline": 0.025164878313262307,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_finish_deferred": true
+          },
+          {
+            "word": "lose",
+            "origin": "money",
+            "launch": 0.43385539141809204,
+            "destination": 0.35147892309782947,
+            "required": 0.0954,
+            "trip_fraction": 0,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "dogleg_finish_followup": true,
+            "stage": 1,
+            "leg_target": "complain",
+            "leg_baseline": 0.28394091337577265,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "complain",
+              "origin": "lose",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 3,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.35147892309782947,
+              "destination": 0.9999798790593672
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-01-30",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-01-30",
+          "start": "prize",
+          "dogleg": "pump",
+          "flag": "complain",
+          "threshold": 0.265,
+          "gap": 1e-05,
+          "words": [
+            "normally"
+          ],
+          "after": 0,
+          "data": "6a1ba6fb81be5e8c8dd859f78cc30e9096014e4c46fb4734399c1174d59ef750"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-01-30",
+          "placement_data": "6a1ba6fb81be5e8c8dd859f78cc30e9096014e4c46fb4734399c1174d59ef750",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "ef3ef135e57efe39a130d6973742e787458e1d2c6c5ee9c6f8604075b9a13014"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-01-30",
+          "tee": "prize",
+          "dogleg": "pump",
+          "flag": "complain",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "7cca34321d75a186eacbfe41a8fd9d9432eb1c9d5e2273050b287f2a789f3377"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 7,
+          "through": 1
+        },
+        "waypoint": {
+          "word": "pump",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "complain",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "money",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 8,
+          "id": "daily-2033-01-30",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "complain",
+            "origin": "lose",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 3,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.35147892309782947,
+            "destination": 0.9999798790593672
+          }
+        ],
+        "best_progress": 0.35147892309782947,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-01",
+    "words": [
+      "judge",
+      "velvet",
+      "bottle"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 947,
+    "attemptsBeforeFinish": 9,
+    "best": {
+      "journeyId": "8915d162-11f8-4dc1-81c2-a1f1f122ff08",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 3,
+      "score": 88,
+      "state": {
+        "start": "judge",
+        "current": "bottle",
+        "target": "bottle",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.20222743864223958,
+        "progress": 1,
+        "attempts": 3,
+        "route": [
+          "judge",
+          "suit",
+          "lounge",
+          "bottle"
+        ],
+        "history": [
+          {
+            "word": "suit",
+            "origin": "judge",
+            "launch": 0.3500923868114114,
+            "destination": 0.28703978638714034,
+            "required": 0.215,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "velvet",
+            "leg_baseline": -0.08709467040534946,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true
+          },
+          {
+            "word": "lounge",
+            "origin": "suit",
+            "launch": 0.1490917924857058,
+            "destination": 0.20826926314475713,
+            "required": 0,
+            "trip_fraction": 0.08914853417777348,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": true,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "bottle",
+            "leg_baseline": 0.20222743864223958,
+            "leg_threshold": 0.27,
+            "finish_reason": "range",
+            "automatic_shot": {
+              "word": "bottle",
+              "origin": "lounge",
+              "automatic": true,
+              "outcome": "chip",
+              "attempt": 3,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "range",
+              "required": 0.15673073685524289,
+              "trip_fraction": 0.514422807127024,
+              "hub_surcharge": 0,
+              "launch": 0.20826926314475713,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-01",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-01",
+          "tee": "judge",
+          "dogleg": "velvet",
+          "flag": "bottle",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "instead"
+          ],
+          "after": 0,
+          "data": "4132580baaf8d486f7e7d1546ae75fb88fef75512af859b9f5f0501d47ada5a0"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 9,
+          "through": 1
+        },
+        "waypoint": {
+          "word": "velvet",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "bottle",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "suit",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 10,
+          "id": "daily-2033-02-01",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "bottle",
+            "origin": "lounge",
+            "automatic": true,
+            "outcome": "chip",
+            "attempt": 3,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "range",
+            "required": 0.15673073685524289,
+            "trip_fraction": 0.514422807127024,
+            "hub_surcharge": 0,
+            "launch": 0.20826926314475713,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.20826926314475713,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-02",
+    "words": [
+      "lodge",
+      "deposit",
+      "talk"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 948,
+    "attemptsBeforeFinish": 22,
+    "best": {
+      "journeyId": "ca4b42dc-c4d1-4b23-82c0-44e0119a8323",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 4,
+      "score": 99,
+      "state": {
+        "start": "lodge",
+        "current": "talk",
+        "target": "talk",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.0947761101724609,
+        "progress": 1,
+        "attempts": 4,
+        "route": [
+          "lodge",
+          "home",
+          "loan",
+          "agreement",
+          "talk"
+        ],
+        "history": [
+          {
+            "word": "home",
+            "origin": "lodge",
+            "launch": 0.17931138238100175,
+            "destination": 0.11955679179664003,
+            "required": 0.1683865449491335,
+            "trip_fraction": 0.5248679463613595,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.006352391385770333,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "deposit",
+            "leg_baseline": -0.041111126558462274,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "loan",
+            "origin": "home",
+            "launch": 0.2814179225169937,
+            "destination": 0.42717376136715757,
+            "required": 0.15722138664903626,
+            "trip_fraction": 0.47513205363864053,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "effective_contact": 0.4114179225169937,
+            "contact_floor": 0.18,
+            "hub_surcharge": 0.005205540212399402,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "deposit",
+            "leg_baseline": -0.041111126558462274,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v9",
+              "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v9\",\"data\":\"11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda\",\"after\":0},\"lodge\",\"talk\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"deposit\",\"threshold\":0.265,\"turn\":\"down\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v16\",\"after\":0,\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v11\",\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"loan\",\"loan\",2]",
+              "setup_shots": 2,
+              "entered": "loan",
+              "scoring_word": "loan",
+              "flag": "talk",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "agreement",
+            "origin": "loan",
+            "launch": 0.3346105501696002,
+            "destination": 0.29017897190169606,
+            "required": 0.23376960784313724,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0.024019607843137256,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "talk",
+            "leg_baseline": 0.0947761101724609,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "talk",
+              "origin": "agreement",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.29017897190169606,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-02",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-02",
+          "tee": "lodge",
+          "dogleg": "deposit",
+          "flag": "talk",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "all",
+            "any",
+            "anyway",
+            "apparently",
+            "are",
+            "being",
+            "besides",
+            "can",
+            "certainly",
+            "definitely",
+            "despite",
+            "did",
+            "does",
+            "even",
+            "ever",
+            "except",
+            "let",
+            "may",
+            "might",
+            "must",
+            "necessarily",
+            "neither",
+            "never",
+            "none",
+            "not",
+            "obviously",
+            "otherwise",
+            "possibly",
+            "probably",
+            "though",
+            "too",
+            "unfortunately",
+            "unlike",
+            "whatever",
+            "while",
+            "why",
+            "will",
+            "yet"
+          ],
+          "after": 0,
+          "data": "c1ea18e46e5ed940c0e903e249eee96f77b53698e31610820bc348f337382709"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 24,
+          "through": 2
+        },
+        "waypoint": {
+          "word": "deposit",
+          "threshold": 0.265,
+          "turn": "down"
+        },
+        "final_target": "talk",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "loan",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 25,
+          "id": "daily-2033-02-02",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "talk",
+            "origin": "agreement",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 4,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.29017897190169606,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.29017897190169606,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-03",
+    "words": [
+      "free",
+      "chase",
+      "table"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 949,
+    "attemptsBeforeFinish": 4,
+    "best": {
+      "journeyId": "efc0033a-c34d-4e4b-8285-c452ce58d092",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 3,
+      "score": 98,
+      "state": {
+        "start": "free",
+        "current": "table",
+        "target": "table",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.10041054313478526,
+        "progress": 0.9999738042488957,
+        "attempts": 3,
+        "route": [
+          "free",
+          "run",
+          "legs",
+          "table"
+        ],
+        "history": [
+          {
+            "word": "run",
+            "origin": "free",
+            "launch": 0.3685319906735458,
+            "destination": 0.2867618989166658,
+            "required": 0.2357049019607843,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.018254901960784317,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "chase",
+            "leg_baseline": 0.06345969116046035,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true
+          },
+          {
+            "word": "legs",
+            "origin": "run",
+            "launch": 0.28359914329848834,
+            "destination": 0.27920637691840966,
+            "required": 0.22416176470588234,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 2,
+            "hub_surcharge": 0.014411764705882353,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "scoring_word": "leg",
+            "stage": 1,
+            "leg_target": "table",
+            "leg_baseline": 0.10041054313478526,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "table",
+              "origin": "legs",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 3,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.27920637691840966,
+              "destination": 0.9999738042488957
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-03",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-03",
+          "tee": "free",
+          "dogleg": "chase",
+          "flag": "table",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "always",
+            "are",
+            "basically",
+            "can",
+            "directly",
+            "does",
+            "eight",
+            "ever",
+            "exactly",
+            "here",
+            "hoping",
+            "just",
+            "must",
+            "not",
+            "once",
+            "rather",
+            "simply",
+            "then",
+            "usually",
+            "while",
+            "yet"
+          ],
+          "after": 0,
+          "data": "d17c411aab6638c2daccfa39305802628e90a0f66f4fa7a8347d2e6686e468b0"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 3,
+          "through": 1
+        },
+        "waypoint": {
+          "word": "chase",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "table",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "run",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4041983398849516,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 4,
+          "id": "daily-2033-02-03",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "table",
+            "origin": "legs",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 3,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.27920637691840966,
+            "destination": 0.9999738042488957
+          }
+        ],
+        "best_progress": 0.27920637691840966,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-04",
+    "words": [
+      "seal",
+      "ranch",
+      "sample"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 950,
+    "attemptsBeforeFinish": 3,
+    "best": {
+      "journeyId": "0e169b5d-c559-4900-b03f-5e3051158295",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 4,
+      "score": 83,
+      "state": {
+        "start": "seal",
+        "current": "sample",
+        "target": "sample",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.051201837637563585,
+        "progress": 1,
+        "attempts": 4,
+        "route": [
+          "seal",
+          "door",
+          "farm",
+          "produce",
+          "sample"
+        ],
+        "history": [
+          {
+            "word": "door",
+            "origin": "seal",
+            "launch": 0.2416390075993604,
+            "destination": 0.20633152704431268,
+            "required": 0.05635187056352178,
+            "trip_fraction": 0.7162686490617813,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.004999632676108006,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "ranch",
+            "leg_baseline": 0.058225271857736516,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "farm",
+            "origin": "door",
+            "launch": 0.21444944219911122,
+            "destination": 0.45872415413214185,
+            "required": 0.12983227641286268,
+            "trip_fraction": 0.2837313509382187,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0.0007845143002764242,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "ranch",
+            "leg_baseline": 0.058225271857736516,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v9",
+              "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v9\",\"data\":\"11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda\",\"after\":0},\"seal\",\"sample\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"ranch\",\"threshold\":0.265,\"turn\":\"down\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v16\",\"after\":0,\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v11\",\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"farm\",\"farm\",2]",
+              "setup_shots": 2,
+              "entered": "farm",
+              "scoring_word": "farm",
+              "flag": "sample",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "produce",
+            "origin": "farm",
+            "launch": 0.36560785828078224,
+            "destination": 0.3032621009806462,
+            "required": 0.23802450980392156,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0.02827450980392157,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "sample",
+            "leg_baseline": 0.051201837637563585,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "sample",
+              "origin": "produce",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.3032621009806462,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-04",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-04",
+          "tee": "seal",
+          "dogleg": "ranch",
+          "flag": "sample",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "can",
+            "furthermore",
+            "therefore"
+          ],
+          "after": 0,
+          "data": "53aee2932fe6d82eb9c3619880b76867af28735757cc21672d218873187b9b77"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 5,
+          "through": 1
+        },
+        "waypoint": {
+          "word": "ranch",
+          "threshold": 0.265,
+          "turn": "down"
+        },
+        "final_target": "sample",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "farm",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 6,
+          "id": "daily-2033-02-04",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "sample",
+            "origin": "produce",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 4,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.3032621009806462,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.3032621009806462,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-05",
+    "words": [
+      "muscle",
+      "hook",
+      "forge"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 951,
+    "attemptsBeforeFinish": 1,
+    "best": {
+      "journeyId": "51f49e73-742e-4167-aee1-3fcb376930f8",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 3,
+      "score": 88,
+      "state": {
+        "start": "muscle",
+        "current": "forge",
+        "target": "forge",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.1303777259618073,
+        "progress": 1,
+        "attempts": 3,
+        "route": [
+          "muscle",
+          "hand",
+          "document",
+          "forge"
+        ],
+        "history": [
+          {
+            "word": "hand",
+            "origin": "muscle",
+            "launch": 0.2820903696647292,
+            "destination": 0.31441679256386124,
+            "required": 0.24806960784313725,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.031019607843137256,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "hook",
+            "leg_baseline": 0.08701912963715586,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true
+          },
+          {
+            "word": "document",
+            "origin": "hand",
+            "launch": 0.2534541934310255,
+            "destination": 0.2428889559869276,
+            "required": 0.20950445255257835,
+            "trip_fraction": 0.8058257953479804,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": true,
+            "attempt": 2,
+            "hub_surcharge": 0.020142744041040404,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "forge",
+            "leg_baseline": 0.1303777259618073,
+            "leg_threshold": 0.27,
+            "finish_reason": "range",
+            "automatic_shot": {
+              "word": "forge",
+              "origin": "document",
+              "automatic": true,
+              "outcome": "chip",
+              "attempt": 3,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "range",
+              "required": 0.1189840054699889,
+              "trip_fraction": 0.19417420465201968,
+              "hub_surcharge": 0.0006831009117465461,
+              "launch": 0.2428889559869276,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-05",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-05",
+          "tee": "muscle",
+          "dogleg": "hook",
+          "flag": "forge",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "d540cfe8832b2c7b3b4eccf070636b1d8316a1f1d7013960fac87c982cdc984b"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 5,
+          "through": 1
+        },
+        "waypoint": {
+          "word": "hook",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "forge",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "hand",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 6,
+          "id": "daily-2033-02-05",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "forge",
+            "origin": "document",
+            "automatic": true,
+            "outcome": "chip",
+            "attempt": 3,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "range",
+            "required": 0.1189840054699889,
+            "trip_fraction": 0.19417420465201968,
+            "hub_surcharge": 0.0006831009117465461,
+            "launch": 0.2428889559869276,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.2428889559869276,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-06",
+    "words": [
+      "joke",
+      "sky",
+      "art"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 952,
+    "attemptsBeforeFinish": 7,
+    "best": {
+      "journeyId": "83b549fb-e1d1-478f-9dd4-fcba042e7e1d",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 4,
+      "score": 89,
+      "state": {
+        "start": "joke",
+        "current": "art",
+        "target": "art",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.14160892538893677,
+        "progress": 1,
+        "attempts": 4,
+        "route": [
+          "joke",
+          "sad",
+          "blue",
+          "paint",
+          "art"
+        ],
+        "history": [
+          {
+            "word": "sad",
+            "origin": "joke",
+            "launch": 0.3842980855515634,
+            "destination": 0.16503306239087578,
+            "required": 0.15420222248629328,
+            "trip_fraction": 0.4933518540524439,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "sky",
+            "leg_baseline": 0.06768962117257615,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "blue",
+            "origin": "sad",
+            "launch": 0.15137546084042697,
+            "destination": 0.5000110615501399,
+            "required": 0.14372360713338622,
+            "trip_fraction": 0.5066481459475561,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "effective_contact": 0.28137546084042697,
+            "contact_floor": 0.18,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "sky",
+            "leg_baseline": 0.06768962117257615,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v9",
+              "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v9\",\"data\":\"11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda\",\"after\":0},\"joke\",\"art\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"sky\",\"threshold\":0.265,\"turn\":\"down\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v16\",\"after\":0,\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v11\",\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"blue\",\"blue\",2]",
+              "setup_shots": 2,
+              "entered": "blue",
+              "scoring_word": "blue",
+              "flag": "art",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "paint",
+            "origin": "blue",
+            "launch": 0.3703645938412592,
+            "destination": 0.2801846350521373,
+            "required": 0.20975,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "art",
+            "leg_baseline": 0.14160892538893677,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "art",
+              "origin": "paint",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.2801846350521373,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-06",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-06",
+          "tee": "joke",
+          "dogleg": "sky",
+          "flag": "art",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "besides",
+            "example",
+            "instance",
+            "rather",
+            "such"
+          ],
+          "after": 0,
+          "data": "b0bae230d47291946290ebc5f91710f88db9be58f9174c39503dc71a58da2ab4"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 6,
+          "through": 0
+        },
+        "waypoint": {
+          "word": "sky",
+          "threshold": 0.265,
+          "turn": "down"
+        },
+        "final_target": "art",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "blue",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 7,
+          "id": "daily-2033-02-06",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "art",
+            "origin": "paint",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 4,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.2801846350521373,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.2801846350521373,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-07",
+    "words": [
+      "supply",
+      "radio",
+      "fence"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 953,
+    "attemptsBeforeFinish": 1,
+    "best": {
+      "journeyId": "f7df7f0e-fe0f-4693-a979-95bb90870d00",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 3,
+      "score": 86,
+      "state": {
+        "start": "supply",
+        "current": "fence",
+        "target": "fence",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.12676956114955829,
+        "progress": 1,
+        "attempts": 3,
+        "route": [
+          "supply",
+          "signal",
+          "flag",
+          "fence"
+        ],
+        "history": [
+          {
+            "word": "signal",
+            "origin": "supply",
+            "launch": 0.26174161928247486,
+            "destination": 0.4110046391160722,
+            "required": 0.2120392156862745,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.020039215686274512,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "radio",
+            "leg_baseline": 0.11770057172179804,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true
+          },
+          {
+            "word": "flag",
+            "origin": "signal",
+            "launch": 0.2619489159810655,
+            "destination": 0.23706870458408957,
+            "required": 0.1856085811338528,
+            "trip_fraction": 0.7700817250843124,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": true,
+            "attempt": 2,
+            "effective_contact": 0.3919489159810655,
+            "contact_floor": 0.18,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "fence",
+            "leg_baseline": 0.12676956114955829,
+            "leg_threshold": 0.27,
+            "finish_reason": "range",
+            "automatic_shot": {
+              "word": "fence",
+              "origin": "flag",
+              "automatic": true,
+              "outcome": "chip",
+              "attempt": 3,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "range",
+              "required": 0.12259019298988251,
+              "trip_fraction": 0.22991827491568761,
+              "hub_surcharge": 0,
+              "launch": 0.23706870458408957,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-07",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-02-07",
+          "start": "supply",
+          "dogleg": "radio",
+          "flag": "fence",
+          "threshold": 0.265,
+          "gap": 1e-05,
+          "words": [
+            "did",
+            "has",
+            "was"
+          ],
+          "after": 0,
+          "data": "f4e7d26c3f151ea83a45f98eabbf3a8e53a0f67ba51a5cf44f1ed6a6b6626f7d"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-02-07",
+          "placement_data": "f4e7d26c3f151ea83a45f98eabbf3a8e53a0f67ba51a5cf44f1ed6a6b6626f7d",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "1cb75b96fb5bd8570399b557341ffad56350fb8d3efb6f88324a011c9a386477"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-07",
+          "tee": "supply",
+          "dogleg": "radio",
+          "flag": "fence",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "ca7dd75164479b3a7c22fc3e8680fb844ffeed4d577c9f7bb0268cec4e7e90ad"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "waypoint": {
+          "word": "radio",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "fence",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "signal",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "daily-2033-02-07",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "fence",
+            "origin": "flag",
+            "automatic": true,
+            "outcome": "chip",
+            "attempt": 3,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "range",
+            "required": 0.12259019298988251,
+            "trip_fraction": 0.22991827491568761,
+            "hub_surcharge": 0,
+            "launch": 0.23706870458408957,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.23706870458408957,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-09",
+    "words": [
+      "echo",
+      "canal",
+      "rope"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 955,
+    "attemptsBeforeFinish": 3,
+    "best": {
+      "journeyId": "5026a4bc-3abc-4935-8166-f0fd57517fff",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 4,
+      "score": 97,
+      "state": {
+        "start": "echo",
+        "current": "rope",
+        "target": "rope",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.16561748359526973,
+        "progress": 1,
+        "attempts": 4,
+        "route": [
+          "echo",
+          "canyon",
+          "river",
+          "boat",
+          "rope"
+        ],
+        "history": [
+          {
+            "word": "canyon",
+            "origin": "echo",
+            "launch": 0.22355988851450093,
+            "destination": 0.19342334266571015,
+            "required": 0.16135157101525469,
+            "trip_fraction": 0.5613742029049003,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "canal",
+            "leg_baseline": 0.10181612479630076,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "river",
+            "origin": "canyon",
+            "launch": 0.451429349242062,
+            "destination": 0.5142081199410313,
+            "required": 0.14778509565141199,
+            "trip_fraction": 0.4386257970950997,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "canal",
+            "leg_baseline": 0.10181612479630076,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v9",
+              "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v9\",\"data\":\"11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda\",\"after\":0},\"echo\",\"rope\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"canal\",\"threshold\":0.265,\"turn\":\"up\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v16\",\"after\":0,\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v11\",\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"river\",\"river\",2]",
+              "setup_shots": 2,
+              "entered": "river",
+              "scoring_word": "river",
+              "flag": "rope",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "boat",
+            "origin": "river",
+            "launch": 0.33468498174261185,
+            "destination": 0.3014152028954413,
+            "required": 0.07974999999999999,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "rope",
+            "leg_baseline": 0.16561748359526973,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "rope",
+              "origin": "boat",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.3014152028954413,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-09",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-09",
+          "tee": "echo",
+          "dogleg": "canal",
+          "flag": "rope",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "406e29df7710bb20ae86120272cdeae9a53e5c7bcf20bde530206b306379012e"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 2,
+          "through": 0
+        },
+        "waypoint": {
+          "word": "canal",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "rope",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "river",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 3,
+          "id": "daily-2033-02-09",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "rope",
+            "origin": "boat",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 4,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.3014152028954413,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.3014152028954413,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-11",
+    "words": [
+      "layer",
+      "screen",
+      "tilt"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 957,
+    "attemptsBeforeFinish": 4,
+    "best": {
+      "journeyId": "8cbd280c-3f34-4d85-ad10-17bc2ffac34b",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 3,
+      "score": 89,
+      "state": {
+        "start": "layer",
+        "current": "tilt",
+        "target": "tilt",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.04305576053229743,
+        "progress": 1,
+        "attempts": 3,
+        "route": [
+          "layer",
+          "thin",
+          "slight",
+          "tilt"
+        ],
+        "history": [
+          {
+            "word": "thin",
+            "origin": "layer",
+            "launch": 0.5199003317989082,
+            "destination": 0.26589699275791645,
+            "required": 0.08499999999999999,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "screen",
+            "leg_baseline": 0.20157021402940245,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true
+          },
+          {
+            "word": "slight",
+            "origin": "thin",
+            "launch": 0.24797024678628077,
+            "destination": 0.3081164706381969,
+            "required": 0.20975,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "tilt",
+            "leg_baseline": 0.04305576053229743,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "tilt",
+              "origin": "slight",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 3,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.3081164706381969,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-11",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-02-11",
+          "start": "layer",
+          "dogleg": "screen",
+          "flag": "tilt",
+          "threshold": 0.265,
+          "gap": 1e-05,
+          "words": [
+            "can",
+            "did",
+            "does",
+            "either",
+            "such",
+            "though",
+            "will",
+            "yet"
+          ],
+          "after": 0,
+          "data": "eabecc6400639fa13e534f872ca96b372e7e7b07d393c15d95f99f410732de5e"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-02-11",
+          "placement_data": "eabecc6400639fa13e534f872ca96b372e7e7b07d393c15d95f99f410732de5e",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "a612e4e47dd3ca5ae05ec26cdce61caffb13dc7e49cd898cd2eda58a6ff58d6c"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-11",
+          "tee": "layer",
+          "dogleg": "screen",
+          "flag": "tilt",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "f9307ec1d28786800eb35961b401d30e948bfcde1f5946c418eb8cd80e90a815"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 3,
+          "through": 0
+        },
+        "waypoint": {
+          "word": "screen",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "tilt",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "thin",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 4,
+          "id": "daily-2033-02-11",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "tilt",
+            "origin": "slight",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 3,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.3081164706381969,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.3081164706381969,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-12",
+    "words": [
+      "plot",
+      "course",
+      "image"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 958,
+    "attemptsBeforeFinish": 14,
+    "best": {
+      "journeyId": "b0c8547b-5132-4fce-a6b0-ac737d8f320e",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 3,
+      "score": 89,
+      "state": {
+        "start": "plot",
+        "current": "image",
+        "target": "image",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.2494989493770845,
+        "progress": 1,
+        "attempts": 3,
+        "route": [
+          "plot",
+          "book",
+          "cover",
+          "image"
+        ],
+        "history": [
+          {
+            "word": "book",
+            "origin": "plot",
+            "launch": 0.2948539224671549,
+            "destination": 0.27936709460300335,
+            "required": 0.2125029411764706,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.01647058823529412,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "course",
+            "leg_baseline": 0.1698281434692035,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_finish_deferred": true
+          },
+          {
+            "word": "cover",
+            "origin": "book",
+            "launch": 0.35999904735763266,
+            "destination": 0.28988011747242126,
+            "required": 0.22799313725490197,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 2,
+            "hub_surcharge": 0.017843137254901963,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "dogleg_finish_followup": true,
+            "stage": 1,
+            "leg_target": "image",
+            "leg_baseline": 0.2494989493770845,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "image",
+              "origin": "cover",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 3,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.28988011747242126,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-12",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-12",
+          "tee": "plot",
+          "dogleg": "course",
+          "flag": "image",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "been",
+            "can",
+            "does",
+            "has",
+            "hence",
+            "might",
+            "thus",
+            "was",
+            "will"
+          ],
+          "after": 0,
+          "data": "e9463eea70d6dc9d78ee3b675c9091355ebf6c42f6fc6f6f7bc568463db05589"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 13,
+          "through": 0
+        },
+        "waypoint": {
+          "word": "course",
+          "threshold": 0.265,
+          "turn": "down"
+        },
+        "final_target": "image",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "book",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.43656503034959315,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 14,
+          "id": "daily-2033-02-12",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "image",
+            "origin": "cover",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 3,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.28988011747242126,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.28988011747242126,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-13",
+    "words": [
+      "drawer",
+      "fall",
+      "screen"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 959,
+    "attemptsBeforeFinish": 11,
+    "best": {
+      "journeyId": "59c9f69d-eb22-4a09-95e6-8fae95517236",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 4,
+      "score": 79,
+      "state": {
+        "start": "drawer",
+        "current": "screen",
+        "target": "screen",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.21273650539660593,
+        "progress": 0.9999391093564505,
+        "attempts": 4,
+        "route": [
+          "drawer",
+          "chest",
+          "break",
+          "television",
+          "screen"
+        ],
+        "history": [
+          {
+            "word": "chest",
+            "origin": "drawer",
+            "launch": 0.25634969097882276,
+            "destination": 0.1495126614390756,
+            "required": 0.034506071895683665,
+            "trip_fraction": 0.579217265797364,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "fall",
+            "leg_baseline": -0.009458358610572759,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "break",
+            "origin": "chest",
+            "launch": 0.16443318593906042,
+            "destination": 0.43779685370463994,
+            "required": 0.150962721672442,
+            "trip_fraction": 0.42078273420263607,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0.004568793568125665,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "assumed": true,
+            "stage": 0,
+            "leg_target": "fall",
+            "leg_baseline": -0.009458358610572759,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v9",
+              "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v9\",\"data\":\"11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda\",\"after\":0},\"drawer\",\"screen\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"fall\",\"threshold\":0.265,\"turn\":\"up\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v16\",\"after\":0,\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v11\",\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"break\",\"break\",2]",
+              "setup_shots": 2,
+              "entered": "break",
+              "scoring_word": "break",
+              "flag": "screen",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "television",
+            "origin": "break",
+            "launch": 0.2594687433447689,
+            "destination": 0.4261174602834217,
+            "required": 0.23555392156862745,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0.025803921568627455,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "screen",
+            "leg_baseline": 0.21273650539660593,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "screen",
+              "origin": "television",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.4261174602834217,
+              "destination": 0.9999391093564505
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-13",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-13",
+          "tee": "drawer",
+          "dogleg": "fall",
+          "flag": "screen",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "98db074c4e9c93f9c5abfa1edeafe79c694c2d7e0c88b1b1211a99796f4a6ddb"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 10,
+          "through": 2
+        },
+        "waypoint": {
+          "word": "fall",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "screen",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "break",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 11,
+          "id": "daily-2033-02-13",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "screen",
+            "origin": "television",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 4,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.4261174602834217,
+            "destination": 0.9999391093564505
+          }
+        ],
+        "best_progress": 0.4261174602834217,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-14",
+    "words": [
+      "studio",
+      "exchange",
+      "poem"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 960,
+    "attemptsBeforeFinish": 5,
+    "best": {
+      "journeyId": "97d16b95-02bb-418e-84c4-810a2a2101a2",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 4,
+      "score": 81,
+      "state": {
+        "start": "studio",
+        "current": "poem",
+        "target": "poem",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.009240016795047268,
+        "progress": 1,
+        "attempts": 4,
+        "route": [
+          "studio",
+          "quality",
+          "money",
+          "book",
+          "poem"
+        ],
+        "history": [
+          {
+            "word": "quality",
+            "origin": "studio",
+            "launch": 0.219142981000914,
+            "destination": 0.18388764126211754,
+            "required": 0.1783610494167538,
+            "trip_fraction": 0.5969441915185274,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.01012431550832136,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "exchange",
+            "leg_baseline": 0.06375650708650937,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "money",
+            "origin": "quality",
+            "launch": 0.2700233666400891,
+            "destination": 0.3315993811675071,
+            "required": 0.15165055112879716,
+            "trip_fraction": 0.4030558084814726,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0.005083854111020451,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "exchange",
+            "leg_baseline": 0.06375650708650937,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v9",
+              "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v9\",\"data\":\"11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda\",\"after\":0},\"studio\",\"poem\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"exchange\",\"threshold\":0.265,\"turn\":\"down\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"hole_id\":\"daily-2033-02-14\",\"dogleg_placement\":{\"version\":\"hole-specific-outside-dogleg-v1\",\"hole_id\":\"daily-2033-02-14\",\"start\":\"studio\",\"dogleg\":\"exchange\",\"flag\":\"poem\",\"threshold\":0.265,\"gap\":0.00001,\"words\":[\"all\",\"any\",\"both\",\"despite\",\"may\",\"must\",\"noting\",\"saying\",\"such\",\"while\"],\"after\":0,\"data\":\"184abe0914234a386eeb22035ae970ff7e34ff82ae41ba28941e537a9493140c\"},\"dogleg_followup\":{\"version\":\"capped-lie-dogleg-recovery-v1\",\"hole_id\":\"daily-2033-02-14\",\"placement_data\":\"184abe0914234a386eeb22035ae970ff7e34ff82ae41ba28941e537a9493140c\",\"mode\":\"raw-floor\",\"minimum\":0.1,\"after\":0,\"data\":\"0662eea7efa482f0497828f44b7956c3e3b27c4830f1d511542019f575b8c8c3\"},\"contact_adjustment\":{\"version\":\"frequency-phrases-v16\",\"after\":0,\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v11\",\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"money\",\"money\",2]",
+              "setup_shots": 2,
+              "entered": "money",
+              "scoring_word": "money",
+              "flag": "poem",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "book",
+            "origin": "money",
+            "launch": 0.3161278187103562,
+            "destination": 0.4804483723537487,
+            "required": 0.2431941176470588,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0.031294117647058826,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "poem",
+            "leg_baseline": 0.009240016795047268,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "poem",
+              "origin": "book",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.4804483723537487,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-14",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-02-14",
+          "start": "studio",
+          "dogleg": "exchange",
+          "flag": "poem",
+          "threshold": 0.265,
+          "gap": 1e-05,
+          "words": [
+            "all",
+            "any",
+            "both",
+            "despite",
+            "may",
+            "must",
+            "noting",
+            "saying",
+            "such",
+            "while"
+          ],
+          "after": 0,
+          "data": "184abe0914234a386eeb22035ae970ff7e34ff82ae41ba28941e537a9493140c"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-02-14",
+          "placement_data": "184abe0914234a386eeb22035ae970ff7e34ff82ae41ba28941e537a9493140c",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "0662eea7efa482f0497828f44b7956c3e3b27c4830f1d511542019f575b8c8c3"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-14",
+          "tee": "studio",
+          "dogleg": "exchange",
+          "flag": "poem",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "bef713073fb5c2953d338bc211029cd1515f7811cfba7a027b559571e415914f"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 5,
+          "through": 0
+        },
+        "waypoint": {
+          "word": "exchange",
+          "threshold": 0.265,
+          "turn": "down"
+        },
+        "final_target": "poem",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "money",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 6,
+          "id": "daily-2033-02-14",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "poem",
+            "origin": "book",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 4,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.4804483723537487,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.4804483723537487,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  },
+  {
+    "id": "daily-2033-02-17",
+    "words": [
+      "cage",
+      "scatter",
+      "chance"
+    ],
+    "enjoyment": 4,
+    "previousNumber": 963,
+    "attemptsBeforeFinish": 6,
+    "best": {
+      "journeyId": "1d7972bc-3841-4de9-9ff9-80883d06a951",
+      "export": "data/play-exports/word-golf-play-2026-12-27T04-30-52-128Z.json",
+      "strokes": 4,
+      "score": 86,
+      "state": {
+        "start": "cage",
+        "current": "chance",
+        "target": "chance",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.10692409300440886,
+        "progress": 1,
+        "attempts": 4,
+        "route": [
+          "cage",
+          "chicken",
+          "eggs",
+          "birth",
+          "chance"
+        ],
+        "history": [
+          {
+            "word": "chicken",
+            "origin": "cage",
+            "launch": 0.19501266467523237,
+            "destination": 0.18617804770110524,
+            "required": 0.17914802966420684,
+            "trip_fraction": 0.701233580535057,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "landed",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "scatter",
+            "leg_baseline": 0.0011753290746128187,
+            "leg_threshold": 0.265
+          },
+          {
+            "word": "eggs",
+            "origin": "chicken",
+            "launch": 0.47972771992317575,
+            "destination": 0.2702417039909051,
+            "required": 0.13085197033579316,
+            "trip_fraction": 0.298766419464943,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "scatter",
+            "leg_baseline": 0.0011753290746128187,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_entry_finish": {
+              "version": "setup-earned-entry-v9",
+              "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+              "after": 0,
+              "key": "[{\"version\":\"setup-earned-entry-v9\",\"data\":\"11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda\",\"after\":0},\"cage\",\"chance\",0.27,{\"rules\":\"golf-distance-v3\",\"mode\":\"distance\",\"finish_mode\":\"range\",\"waypoint\":{\"word\":\"scatter\",\"threshold\":0.265,\"turn\":\"up\"},\"launch_min\":0.095,\"launch_max\":0.215,\"plural_rescue\":true,\"family_rescue\":true,\"plural_tolerance\":0.025,\"spelling_equivalence\":\"uk-us-v1\",\"allow_backtracking\":false,\"continuous_play\":true,\"waypoint_auto_finish\":false,\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0},\"contact_adjustment\":{\"version\":\"frequency-phrases-v16\",\"after\":0,\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\"},\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v11\",\"data\":\"8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3\",\"allowance\":0.025,\"after\":0},\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0},\"dogleg_entry\":null,\"history\":[]},\"eggs\",\"eggs\",2]",
+              "setup_shots": 2,
+              "entered": "eggs",
+              "scoring_word": "eggs",
+              "flag": "chance",
+              "direct_equivalent": false,
+              "listed": false,
+              "grade": null,
+              "threshold": 0.34,
+              "existing_threshold": 0.4
+            }
+          },
+          {
+            "word": "birth",
+            "origin": "eggs",
+            "launch": 0.2557289224214401,
+            "destination": 0.2266163366184628,
+            "required": 0.18181647665504283,
+            "trip_fraction": 0.7339664443337414,
+            "boundary": true,
+            "success": true,
+            "inside": false,
+            "won": true,
+            "attempt": 3,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "chance",
+            "leg_baseline": 0.10692409300440886,
+            "leg_threshold": 0.27,
+            "finish_reason": "range",
+            "automatic_shot": {
+              "word": "chance",
+              "origin": "birth",
+              "automatic": true,
+              "outcome": "chip",
+              "attempt": 4,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "range",
+              "required": 0.12895426484777953,
+              "trip_fraction": 0.2660335556662586,
+              "hub_surcharge": 0.0020302381678284796,
+              "launch": 0.2266163366184628,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-02-17",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-02-17",
+          "tee": "cage",
+          "dogleg": "scatter",
+          "flag": "chance",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "are",
+            "can",
+            "does",
+            "entire",
+            "had",
+            "has",
+            "have",
+            "may",
+            "meanwhile",
+            "millions",
+            "must",
+            "neither",
+            "nine",
+            "seven",
+            "smith",
+            "three",
+            "thus",
+            "was",
+            "will",
+            "yet"
+          ],
+          "after": 0,
+          "data": "9591692fcea093105123ff77a6ce95f29c494d19d4a9b73120691c4e3cfe1c4f"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "resumed_from": {
+          "attempt": 5,
+          "through": 0
+        },
+        "waypoint": {
+          "word": "scatter",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "chance",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "eggs",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 6,
+          "id": "daily-2033-02-17",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "chance",
+            "origin": "birth",
+            "automatic": true,
+            "outcome": "chip",
+            "attempt": 4,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "range",
+            "required": 0.12895426484777953,
+            "trip_fraction": 0.2660335556662586,
+            "hub_surcharge": 0.0020302381678284796,
+            "launch": 0.2266163366184628,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.2266163366184628,
+        "backward_allowance": 0.01
+      }
+    },
+    "alternatives": [],
+    "selectionReason": "Actual owner feedback route; #951 explicitly uses preferred DOCUMENT route rather than higher-scored STEEL."
+  }
+]

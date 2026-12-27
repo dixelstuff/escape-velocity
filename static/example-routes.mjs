@@ -10019,5 +10019,194 @@ export const exampleRoutes={
    "house",
    "seat"
   ]
+ },
+ "daily-2033-01-22": {
+  "strokes": 3,
+  "score": 93,
+  "route": [
+   "neck",
+   "soft",
+   "band",
+   "swing"
+  ]
+ },
+ "daily-2033-01-23": {
+  "strokes": 4,
+  "score": 85,
+  "route": [
+   "train",
+   "lines",
+   "words",
+   "statement",
+   "warrant"
+  ]
+ },
+ "daily-2033-01-24": {
+  "strokes": 4,
+  "score": 98,
+  "route": [
+   "chord",
+   "note",
+   "money",
+   "business",
+   "tie"
+  ]
+ },
+ "daily-2033-01-25": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "warm",
+   "bread",
+   "spread",
+   "alarm"
+  ]
+ },
+ "daily-2033-01-30": {
+  "strokes": 3,
+  "score": 88,
+  "route": [
+   "prize",
+   "money",
+   "lose",
+   "complain"
+  ]
+ },
+ "daily-2033-02-01": {
+  "strokes": 3,
+  "score": 88,
+  "route": [
+   "judge",
+   "suit",
+   "lounge",
+   "bottle"
+  ]
+ },
+ "daily-2033-02-02": {
+  "strokes": 4,
+  "score": 99,
+  "route": [
+   "lodge",
+   "home",
+   "loan",
+   "agreement",
+   "talk"
+  ]
+ },
+ "daily-2033-02-03": {
+  "strokes": 3,
+  "score": 98,
+  "route": [
+   "free",
+   "run",
+   "legs",
+   "table"
+  ]
+ },
+ "daily-2033-02-04": {
+  "strokes": 4,
+  "score": 83,
+  "route": [
+   "seal",
+   "door",
+   "farm",
+   "produce",
+   "sample"
+  ]
+ },
+ "daily-2033-02-05": {
+  "strokes": 3,
+  "score": 88,
+  "route": [
+   "muscle",
+   "hand",
+   "document",
+   "forge"
+  ]
+ },
+ "daily-2033-02-06": {
+  "strokes": 4,
+  "score": 89,
+  "route": [
+   "joke",
+   "sad",
+   "blue",
+   "paint",
+   "art"
+  ]
+ },
+ "daily-2033-02-07": {
+  "strokes": 3,
+  "score": 86,
+  "route": [
+   "supply",
+   "signal",
+   "flag",
+   "fence"
+  ]
+ },
+ "daily-2033-02-09": {
+  "strokes": 4,
+  "score": 97,
+  "route": [
+   "echo",
+   "canyon",
+   "river",
+   "boat",
+   "rope"
+  ]
+ },
+ "daily-2033-02-11": {
+  "strokes": 3,
+  "score": 89,
+  "route": [
+   "layer",
+   "thin",
+   "slight",
+   "tilt"
+  ]
+ },
+ "daily-2033-02-12": {
+  "strokes": 3,
+  "score": 89,
+  "route": [
+   "plot",
+   "book",
+   "cover",
+   "image"
+  ]
+ },
+ "daily-2033-02-13": {
+  "strokes": 4,
+  "score": 79,
+  "route": [
+   "drawer",
+   "chest",
+   "break",
+   "television",
+   "screen"
+  ]
+ },
+ "daily-2033-02-14": {
+  "strokes": 4,
+  "score": 81,
+  "route": [
+   "studio",
+   "quality",
+   "money",
+   "book",
+   "poem"
+  ]
+ },
+ "daily-2033-02-17": {
+  "strokes": 4,
+  "score": 86,
+  "route": [
+   "cage",
+   "chicken",
+   "eggs",
+   "birth",
+   "chance"
+  ]
  }
 };

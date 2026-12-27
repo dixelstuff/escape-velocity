@@ -1,6 +1,6 @@
 {
   "version": "shared-authoring-pool-v2",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "editorialBrief": "LEVEL_DESIGN.md",
   "source": {
     "path": "reports/visible-reading-thirty-2026-12-16/fixed-word-associations.json",
@@ -159,7 +159,6 @@
     "chimney",
     "chip",
     "chop",
-    "chord",
     "circle",
     "circuit",
     "claim",
@@ -179,6 +178,7 @@
     "club",
     "clue",
     "clump",
+    "clutch",
     "coach",
     "coast",
     "code",
@@ -191,6 +191,7 @@
     "compass",
     "complain",
     "complaint",
+    "compound",
     "concert",
     "conduct",
     "cone",
@@ -222,7 +223,6 @@
     "creek",
     "creep",
     "cricket",
-    "crook",
     "crop",
     "cross",
     "crowd",
@@ -297,6 +297,7 @@
     "drum",
     "dry",
     "dust",
+    "duty",
     "earn",
     "earth",
     "echo",
@@ -311,6 +312,7 @@
     "entry",
     "escape",
     "escort",
+    "estate",
     "even",
     "exchange",
     "excuse",
@@ -350,7 +352,6 @@
     "flash",
     "flat",
     "fleece",
-    "fleet",
     "flesh",
     "flicker",
     "flight",
@@ -564,6 +565,7 @@
     "money",
     "mood",
     "moss",
+    "motion",
     "motor",
     "mouse",
     "mouth",
@@ -591,6 +593,7 @@
     "open",
     "orchid",
     "order",
+    "organ",
     "oven",
     "pack",
     "packet",
@@ -712,6 +715,7 @@
     "reef",
     "reel",
     "reflect",
+    "refuse",
     "register",
     "relation",
     "relay",
@@ -1102,6 +1106,7 @@
     "chart",
     "chatter",
     "chisel",
+    "chord",
     "chuckle",
     "chute",
     "clasp",
@@ -1114,6 +1119,7 @@
     "cradle",
     "crease",
     "cringe",
+    "crook",
     "crouch",
     "cubby",
     "custard",
@@ -1139,6 +1145,7 @@
     "fetch",
     "fidget",
     "flannel",
+    "fleet",
     "flinch",
     "floss",
     "fluent",
@@ -1171,6 +1178,7 @@
     "jingle",
     "jog",
     "joint",
+    "jolt",
     "jostle",
     "keen",
     "kennel",
@@ -1215,7 +1223,9 @@
     "porridge",
     "pouch",
     "prairie",
+    "puff",
     "quarrel",
+    "quill",
     "quilt",
     "quiver",
     "rake",
@@ -1286,6 +1296,7 @@
     "trot",
     "trowel",
     "tuft",
+    "tumble",
     "twitch",
     "umbrella",
     "urn",
@@ -4074,8 +4085,13 @@
         "triad",
         "string"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "owner-excluded",
+        "basis": "Repeated CHORD/NOTE opening and explicit owner retirement; #939 remains an accepted4. Do not nominate in any endpoint position or reintroduce without explicit owner direction. Existing holes, saved routes and gameplay vocabulary are preserved.",
+        "source": "reports/dec27-play-assessment/word-retirements.json"
+      }
     },
     "chuckle": {
       "ideas": [
@@ -5310,12 +5326,17 @@
         "thief",
         "hook"
       ],
-      "status": "active",
+      "status": "reserve",
       "origin": "dogleg-pool-review-2026-12-19",
       "ordinaryContexts": [
         "a thief",
         "a hook or hook-shaped object"
-      ]
+      ],
+      "review": {
+        "group": "owner-excluded",
+        "basis": "Owner-requested retirement after two current failures. Earlier successful uses remain valid evidence. Do not nominate in any endpoint position or reintroduce without explicit owner direction. Existing holes, saved routes and gameplay vocabulary are preserved.",
+        "source": "reports/dec27-play-assessment/word-retirements.json"
+      }
     },
     "crop": {
       "ideas": [
@@ -7851,12 +7872,17 @@
         "flotilla",
         "swift"
       ],
-      "status": "active",
+      "status": "reserve",
       "origin": "flow-pool-repair-2026-12-17",
       "ordinaryContexts": [
         "groups of vehicles or vessels",
         "speed and fleeting movement"
-      ]
+      ],
+      "review": {
+        "group": "owner-excluded",
+        "basis": "Owner explicitly requests removal after both current uses. Do not nominate in any endpoint position or reintroduce without explicit owner direction. Existing holes, saved routes and gameplay vocabulary are preserved.",
+        "source": "reports/dec27-play-assessment/word-retirements.json"
+      }
     },
     "flesh": {
       "ideas": [
@@ -23100,6 +23126,14 @@
       "review": {
         "source": "reports/word-pool-refresh-proposal-2026-12-26/approved-word-review.json",
         "basis": "Owner approved this word for testing. Reuse the six fixed ordinary ideas and generic-link evidence; whole-hole approval remains separate."
+      },
+      "playtestReview": {
+        "source": "reports/dec27-play-assessment/assessment.json",
+        "holeId": "daily-2033-02-02",
+        "reviewNumber": 948,
+        "enjoyment": 4,
+        "basis": "Owner rated HOME/LOAN/AGREEMENT4. Preserve this positive housing/financial use.",
+        "weighting": "Use existing whole-archive and owner-feedback factors; no additional manual multiplier."
       }
     },
     "patent": {
@@ -23174,6 +23208,14 @@
       "review": {
         "source": "reports/word-pool-refresh-proposal-2026-12-26/approved-word-review.json",
         "basis": "Owner approved this word for testing. Reuse the six fixed ordinary ideas and generic-link evidence; whole-hole approval remains separate."
+      },
+      "playtestReview": {
+        "source": "reports/dec27-play-assessment/assessment.json",
+        "holeId": "daily-2033-01-23",
+        "reviewNumber": 938,
+        "enjoyment": 4,
+        "basis": "Owner rated LINES/WORDS/STATEMENT4. Preserve the positive written/legal route.",
+        "weighting": "Use existing whole-archive and owner-feedback factors; no additional manual multiplier."
       }
     },
     "deed": {
@@ -23272,7 +23314,15 @@
         "source": "reports/word-pool-refresh-proposal-2026-12-26/approved-word-review.json",
         "basis": "Owner approved this word for testing. Reuse the six fixed ordinary ideas and generic-link evidence; whole-hole approval remains separate."
       },
-      "contextCaution": "SCHOOL/HEAD/TEACHER/MAIN are inside; MONEY is near and LOAN outside. Do not rely on the finance reading without actual contextual evidence."
+      "contextCaution": "SCHOOL/HEAD/TEACHER/MAIN are inside; MONEY is near and LOAN outside. Do not rely on the finance reading without actual contextual evidence.",
+      "playtestReview": {
+        "source": "reports/dec27-play-assessment/assessment.json",
+        "holeId": "daily-2033-01-27",
+        "reviewNumber": 942,
+        "enjoyment": 1,
+        "basis": "GLOVE/PRINCIPAL/TOAST earned1. The played BASEBALL/SCHOOL/KITCHEN route did not provide a convincing opening. This rejects that combination, not every PRINCIPAL use; retain the existing school/head and finance cautions.",
+        "weighting": "Use existing whole-archive and owner-feedback factors; no additional manual multiplier."
+      }
     },
     "render": {
       "ideas": [
@@ -23376,6 +23426,310 @@
         "basis": "Owner approved this word for testing. Reuse the six fixed ordinary ideas and generic-link evidence; whole-hole approval remains separate."
       },
       "contextCaution": "MANAGE/OATH are inside and MEDICINE near; DOCTOR/EXAM/GOVERNMENT are outside. This is an owner-approved word trial, with actual-hole checks still mandatory."
+    },
+    "organ": {
+      "ideas": [
+        "body",
+        "music",
+        "piano",
+        "heart",
+        "church",
+        "newspaper"
+      ],
+      "synonyms": [
+        "instrument"
+      ],
+      "status": "active",
+      "origin": "connection-quality-refresh-2026-12-27",
+      "ordinaryContexts": [
+        "body organs",
+        "musical keyboard instrument"
+      ],
+      "contextCaution": "BODY/MUSIC/PIANO/HEART/CHURCH are inside; NEWSPAPER is outside. Do not rely on the publication sense.",
+      "review": {
+        "source": "reports/authoring-connection-refresh-2026-12-27/word-review.json",
+        "basis": "Everyday anatomical and musical links have useful places to aim. A targeted word trial under the owner-authorised refresh; complete hole approval is separate. Six prior independent ideas are reused without replacement."
+      }
+    },
+    "clutch": {
+      "ideas": [
+        "grip",
+        "car",
+        "egg",
+        "bag",
+        "hold",
+        "pedal"
+      ],
+      "synonyms": [
+        "grip",
+        "grasp"
+      ],
+      "status": "active",
+      "origin": "connection-quality-refresh-2026-12-27",
+      "ordinaryContexts": [
+        "a group of eggs",
+        "a small bag",
+        "a vehicle pedal or mechanism",
+        "gripping something"
+      ],
+      "contextCaution": "EGG/BAG/PEDAL are inside; GRIP/CAR/HOLD are outside. Do not assume the gripping sense provides a dogleg landing.",
+      "review": {
+        "source": "reports/authoring-connection-refresh-2026-12-27/word-review.json",
+        "basis": "Three familiar concrete contexts are usable; the failed gripping guesses remain a contextual caution. A targeted word trial under the owner-authorised refresh; complete hole approval is separate. Six prior independent ideas are reused without replacement."
+      }
+    },
+    "tumble": {
+      "ideas": [
+        "fall",
+        "roll",
+        "dryer",
+        "prices",
+        "hair",
+        "play"
+      ],
+      "synonyms": [
+        "fall",
+        "roll"
+      ],
+      "status": "reserve",
+      "origin": "connection-quality-refresh-2026-12-27",
+      "ordinaryContexts": [
+        "falling",
+        "a tumble dryer",
+        "falling prices"
+      ],
+      "contextCaution": "FALL/DRYER/PRICES are inside; ROLL/HAIR/PLAY are outside.",
+      "review": {
+        "group": "owner-excluded",
+        "basis": "Owner explicitly rejected this refresh addition on27 December2026. Do not nominate in any endpoint position or reintroduce without explicit owner direction. Preserve the earlier notes and historical game definitions.",
+        "source": "reports/authoring-connection-refresh-2026-12-27/owner-correction.json",
+        "priorReview": {
+          "source": "reports/authoring-connection-refresh-2026-12-27/word-review.json",
+          "basis": "Physical movement, laundry and economic movement offer familiar approaches. A targeted word trial under the owner-authorised refresh; complete hole approval is separate. Six prior independent ideas are reused without replacement."
+        }
+      }
+    },
+    "jolt": {
+      "ideas": [
+        "shock",
+        "bump",
+        "sudden",
+        "shake",
+        "wake",
+        "coffee"
+      ],
+      "synonyms": [
+        "shock",
+        "jerk"
+      ],
+      "status": "reserve",
+      "origin": "connection-quality-refresh-2026-12-27",
+      "ordinaryContexts": [
+        "a sudden physical movement",
+        "a surprise or shock",
+        "waking suddenly"
+      ],
+      "contextCaution": "SHOCK/BUMP/SUDDEN/SHAKE/WAKE are inside; COFFEE is outside.",
+      "review": {
+        "group": "owner-excluded",
+        "basis": "Owner explicitly rejected this refresh addition on27 December2026. Do not nominate in any endpoint position or reintroduce without explicit owner direction. Preserve the earlier notes and historical game definitions.",
+        "source": "reports/authoring-connection-refresh-2026-12-27/owner-correction.json",
+        "priorReview": {
+          "source": "reports/authoring-connection-refresh-2026-12-27/extra-word-review.json",
+          "basis": "Common physical and figurative shocks provide usable, understandable connections. A targeted word trial under the owner-authorised refresh; complete hole approval is separate. Six prior independent ideas are reused without replacement."
+        }
+      }
+    },
+    "puff": {
+      "ideas": [
+        "smoke",
+        "pastry",
+        "breath",
+        "air",
+        "boast",
+        "cloud"
+      ],
+      "synonyms": [
+        "blow",
+        "breath"
+      ],
+      "status": "reserve",
+      "origin": "connection-quality-refresh-2026-12-27",
+      "ordinaryContexts": [
+        "a small emission of smoke",
+        "puff pastry",
+        "a breath or blow"
+      ],
+      "contextCaution": "SMOKE/PASTRY/BREATH are inside; AIR/BOAST/CLOUD are outside.",
+      "review": {
+        "group": "owner-excluded",
+        "basis": "Owner explicitly rejected this refresh addition on27 December2026. Do not nominate in any endpoint position or reintroduce without explicit owner direction. Preserve the earlier notes and historical game definitions.",
+        "source": "reports/authoring-connection-refresh-2026-12-27/owner-correction.json",
+        "priorReview": {
+          "source": "reports/authoring-connection-refresh-2026-12-27/extra-word-review.json",
+          "basis": "Smoke, food and breath supply distinct familiar contexts without inventing a setting. A targeted word trial under the owner-authorised refresh; complete hole approval is separate. Six prior independent ideas are reused without replacement."
+        }
+      }
+    },
+    "quill": {
+      "ideas": [
+        "feather",
+        "pen",
+        "ink",
+        "porcupine",
+        "spine",
+        "bird"
+      ],
+      "synonyms": [
+        "feather",
+        "pen"
+      ],
+      "status": "reserve",
+      "origin": "connection-quality-refresh-2026-12-27",
+      "ordinaryContexts": [
+        "a writing pen",
+        "a feather",
+        "a porcupine quill"
+      ],
+      "contextCaution": "FEATHER/PEN/PORCUPINE are inside and INK near; SPINE/BIRD are outside.",
+      "review": {
+        "group": "owner-excluded",
+        "basis": "Owner explicitly rejected this refresh addition on27 December2026. Do not nominate in any endpoint position or reintroduce without explicit owner direction. Preserve the earlier notes and historical game definitions.",
+        "source": "reports/authoring-connection-refresh-2026-12-27/owner-correction.json",
+        "priorReview": {
+          "source": "reports/authoring-connection-refresh-2026-12-27/extra-word-review.json",
+          "basis": "Writing and two familiar natural objects give clear ordinary associations. A targeted word trial under the owner-authorised refresh; complete hole approval is separate. Six prior independent ideas are reused without replacement."
+        }
+      }
+    },
+    "estate": {
+      "ideas": [
+        "land",
+        "car",
+        "property",
+        "inheritance",
+        "house",
+        "wealth"
+      ],
+      "synonyms": [
+        "property",
+        "inheritance"
+      ],
+      "status": "active",
+      "origin": "owner-selected-refresh-correction-2026-12-27",
+      "ordinaryContexts": [
+        "land and property",
+        "estate car",
+        "inheritance and a deceased person’s estate"
+      ],
+      "contextCaution": "Fixed word-only generic arrivals: money, large, small. Preserve this evidence for actual-hole checks; it is not a word-level rejection. Keep all six original ideas and failures.",
+      "review": {
+        "source": "reports/authoring-connection-refresh-2026-12-27/owner-correction.json",
+        "basis": "Owner requested playtest admission after the earlier screen held this word back. Give these familiar meanings a fair trial; word-only generic geometry alone does not establish a bad hole. Existing mandatory hole checks still apply."
+      }
+    },
+    "duty": {
+      "ideas": [
+        "work",
+        "tax",
+        "obligation",
+        "job",
+        "customs",
+        "care"
+      ],
+      "synonyms": [
+        "obligation",
+        "responsibility"
+      ],
+      "status": "active",
+      "origin": "owner-selected-refresh-correction-2026-12-27",
+      "ordinaryContexts": [
+        "responsibility or work",
+        "customs and taxation"
+      ],
+      "contextCaution": "Fixed word-only generic arrivals: light, time, right, heavy, full. Preserve this evidence for actual-hole checks; it is not a word-level rejection. Keep all six original ideas and failures.",
+      "review": {
+        "source": "reports/authoring-connection-refresh-2026-12-27/owner-correction.json",
+        "basis": "Owner requested playtest admission after the earlier screen held this word back. Give these familiar meanings a fair trial; word-only generic geometry alone does not establish a bad hole. Existing mandatory hole checks still apply."
+      }
+    },
+    "motion": {
+      "ideas": [
+        "move",
+        "proposal",
+        "film",
+        "court",
+        "gesture",
+        "parliament"
+      ],
+      "synonyms": [
+        "movement",
+        "proposal"
+      ],
+      "status": "active",
+      "origin": "owner-selected-refresh-correction-2026-12-27",
+      "ordinaryContexts": [
+        "physical movement",
+        "a formal proposal",
+        "film or moving pictures"
+      ],
+      "contextCaution": "Fixed word-only generic arrivals: time, right, short. Preserve this evidence for actual-hole checks; it is not a word-level rejection. Keep all six original ideas and failures.",
+      "review": {
+        "source": "reports/authoring-connection-refresh-2026-12-27/owner-correction.json",
+        "basis": "Owner requested playtest admission after the earlier screen held this word back. Give these familiar meanings a fair trial; word-only generic geometry alone does not establish a bad hole. Existing mandatory hole checks still apply."
+      }
+    },
+    "compound": {
+      "ideas": [
+        "chemical",
+        "mixture",
+        "interest",
+        "fence",
+        "house",
+        "fracture"
+      ],
+      "synonyms": [
+        "mixture",
+        "enclosure"
+      ],
+      "status": "active",
+      "origin": "owner-selected-refresh-correction-2026-12-27",
+      "ordinaryContexts": [
+        "a chemical compound",
+        "a bounded group of buildings",
+        "compounding or combining"
+      ],
+      "contextCaution": "Fixed word-only generic arrivals: large, small. Preserve this evidence for actual-hole checks; it is not a word-level rejection. Keep all six original ideas and failures.",
+      "review": {
+        "source": "reports/authoring-connection-refresh-2026-12-27/owner-correction.json",
+        "basis": "Owner requested playtest admission after the earlier screen held this word back. Give these familiar meanings a fair trial; word-only generic geometry alone does not establish a bad hole. Existing mandatory hole checks still apply."
+      }
+    },
+    "refuse": {
+      "ideas": [
+        "rubbish",
+        "reject",
+        "waste",
+        "deny",
+        "bin",
+        "decline"
+      ],
+      "synonyms": [
+        "reject",
+        "rubbish",
+        "decline"
+      ],
+      "status": "active",
+      "origin": "owner-selected-refresh-correction-2026-12-27",
+      "ordinaryContexts": [
+        "declining or rejecting",
+        "rubbish and waste"
+      ],
+      "contextCaution": "Fixed word-only generic arrivals: money, right, many, hard. Preserve this evidence for actual-hole checks; it is not a word-level rejection. Keep all six original ideas and failures.",
+      "review": {
+        "source": "reports/authoring-connection-refresh-2026-12-27/owner-correction.json",
+        "basis": "Owner requested playtest admission after the earlier screen held this word back. Give these familiar meanings a fair trial; word-only generic geometry alone does not establish a bad hole. Existing mandatory hole checks still apply."
+      }
     }
   },
   "reviewQueue": [

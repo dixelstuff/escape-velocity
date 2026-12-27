@@ -1,0 +1,3364 @@
+{
+  "scope": "Eight targeted word-only rechecks with original fixed notes; no contact outcomes, routes, hole definitions or scoring analysis. Generic geometry assumes contact and does not guarantee any triple.",
+  "productionBase": "9b4e49e3ff2fed1e9b54924298e93b58615dd6e5",
+  "model": "27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1",
+  "archive": 2316,
+  "active": 966,
+  "frozenSha256": "e31d88e8d25d7b02ea060c421ab9f965ad917ea5be98b3f06bd0d8c7c70ff8f2",
+  "bindings": {
+    "static/engine.mjs": "cd53ebcc112bd861141148ac0cd2d239dda0125758e1448078d8c75ab83bcfe1",
+    "scripts/authoring-checks.mjs": "ef96744a67857fc8128e5c7531e103bba35a12b36334eefe8c4b49ce2cd2cc95",
+    "scripts/cleverness-research-utils.mjs": "76d9437c1bb0bfb25e468295f9b86940bf231858e5b96a0c35b7961556baa95f"
+  },
+  "genericGroups": {
+    "standardWatch": "light money love water time right left long short high low big large small good bad happy sad",
+    "basicColours": "red blue green yellow black white brown grey",
+    "otherObviousColourLinks": "orange purple pink gold silver dark bright",
+    "otherDimensionsAndAmounts": "wide narrow tall deep shallow thick thin heavy tiny huge little round full empty more less many much",
+    "temperatureAndQuality": "hot cold warm cool nice great better best easy hard"
+  },
+  "rows": [
+    {
+      "word": "estate",
+      "ideas": [
+        "land",
+        "car",
+        "property",
+        "inheritance",
+        "house",
+        "wealth"
+      ],
+      "allowed": true,
+      "settings": {
+        "start": "signal",
+        "target": "garden",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "estate",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v16",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": null
+      },
+      "results": [
+        {
+          "word": "land",
+          "destination": 0.4819219960099872,
+          "result": "inside"
+        },
+        {
+          "word": "car",
+          "destination": 0.2549069132519435,
+          "result": "inside"
+        },
+        {
+          "word": "property",
+          "destination": 0.7392198765217017,
+          "result": "inside"
+        },
+        {
+          "word": "inheritance",
+          "destination": 0.38332970114424825,
+          "result": "inside"
+        },
+        {
+          "word": "house",
+          "destination": 0.3933761364023667,
+          "result": "inside"
+        },
+        {
+          "word": "wealth",
+          "destination": 0.39914980572575587,
+          "result": "inside"
+        }
+      ],
+      "genericInside": [
+        "money",
+        "large",
+        "small"
+      ],
+      "genericResults": [
+        {
+          "word": "light",
+          "destination": 0.1072624634271051,
+          "inside": false
+        },
+        {
+          "word": "money",
+          "destination": 0.3532420109922896,
+          "inside": true
+        },
+        {
+          "word": "love",
+          "destination": 0.12243852024857915,
+          "inside": false
+        },
+        {
+          "word": "water",
+          "destination": 0.12648970485952304,
+          "inside": false
+        },
+        {
+          "word": "time",
+          "destination": 0.23104103893138017,
+          "inside": false
+        },
+        {
+          "word": "right",
+          "destination": 0.17625623203457508,
+          "inside": false
+        },
+        {
+          "word": "left",
+          "destination": 0.17288298115227008,
+          "inside": false
+        },
+        {
+          "word": "long",
+          "destination": 0.21159303138301766,
+          "inside": false
+        },
+        {
+          "word": "short",
+          "destination": 0.12848117832982098,
+          "inside": false
+        },
+        {
+          "word": "high",
+          "destination": 0.1751517067095847,
+          "inside": false
+        },
+        {
+          "word": "low",
+          "destination": 0.17994136679953954,
+          "inside": false
+        },
+        {
+          "word": "big",
+          "destination": 0.218747745757355,
+          "inside": false
+        },
+        {
+          "word": "large",
+          "destination": 0.29316913946763634,
+          "inside": true
+        },
+        {
+          "word": "small",
+          "destination": 0.26537518513941905,
+          "inside": true
+        },
+        {
+          "word": "good",
+          "destination": 0.19164420322340447,
+          "inside": false
+        },
+        {
+          "word": "bad",
+          "destination": 0.2449808146657233,
+          "inside": false
+        },
+        {
+          "word": "happy",
+          "destination": 0.10367531187603163,
+          "inside": false
+        },
+        {
+          "word": "sad",
+          "destination": -0.01577498575352365,
+          "inside": false
+        },
+        {
+          "word": "red",
+          "destination": 0.07141347750848581,
+          "inside": false
+        },
+        {
+          "word": "blue",
+          "destination": 0.10843669689529634,
+          "inside": false
+        },
+        {
+          "word": "green",
+          "destination": 0.20820252542355888,
+          "inside": false
+        },
+        {
+          "word": "yellow",
+          "destination": 0.06220850224531205,
+          "inside": false
+        },
+        {
+          "word": "black",
+          "destination": 0.1153440898970075,
+          "inside": false
+        },
+        {
+          "word": "white",
+          "destination": 0.1715222605357667,
+          "inside": false
+        },
+        {
+          "word": "brown",
+          "destination": 0.18920875590265496,
+          "inside": false
+        },
+        {
+          "word": "grey",
+          "destination": 0.11310954087002756,
+          "inside": false
+        },
+        {
+          "word": "orange",
+          "destination": 0.18512277199170057,
+          "inside": false
+        },
+        {
+          "word": "purple",
+          "destination": -0.00735019972853479,
+          "inside": false
+        },
+        {
+          "word": "pink",
+          "destination": 0.07249198294812231,
+          "inside": false
+        },
+        {
+          "word": "gold",
+          "destination": 0.1634019578104926,
+          "inside": false
+        },
+        {
+          "word": "silver",
+          "destination": 0.13290823598481438,
+          "inside": false
+        },
+        {
+          "word": "dark",
+          "destination": 0.08187357371753023,
+          "inside": false
+        },
+        {
+          "word": "bright",
+          "destination": 0.08416628251234215,
+          "inside": false
+        },
+        {
+          "word": "wide",
+          "destination": 0.08460155632928945,
+          "inside": false
+        },
+        {
+          "word": "narrow",
+          "destination": 0.1206843421823578,
+          "inside": false
+        },
+        {
+          "word": "tall",
+          "destination": 0.02369592972991086,
+          "inside": false
+        },
+        {
+          "word": "deep",
+          "destination": 0.08402138252313307,
+          "inside": false
+        },
+        {
+          "word": "shallow",
+          "destination": 0.013640256098369719,
+          "inside": false
+        },
+        {
+          "word": "thick",
+          "destination": 0.03690658218511089,
+          "inside": false
+        },
+        {
+          "word": "thin",
+          "destination": 0.009322425229584042,
+          "inside": false
+        },
+        {
+          "word": "heavy",
+          "destination": 0.14949896230018567,
+          "inside": false
+        },
+        {
+          "word": "tiny",
+          "destination": 0.08796149960289767,
+          "inside": false
+        },
+        {
+          "word": "huge",
+          "destination": 0.22991572249884484,
+          "inside": false
+        },
+        {
+          "word": "little",
+          "destination": 0.18184796420973726,
+          "inside": false
+        },
+        {
+          "word": "round",
+          "destination": 0.06869446840255478,
+          "inside": false
+        },
+        {
+          "word": "full",
+          "destination": 0.10077993001686991,
+          "inside": false
+        },
+        {
+          "word": "empty",
+          "destination": 0.11108950661719064,
+          "inside": false
+        },
+        {
+          "word": "more",
+          "destination": 0.21961486308282474,
+          "inside": false
+        },
+        {
+          "word": "less",
+          "destination": 0.21947082774750015,
+          "inside": false
+        },
+        {
+          "word": "many",
+          "destination": 0.2276683843047067,
+          "inside": false
+        },
+        {
+          "word": "much",
+          "destination": 0.2569222514498506,
+          "inside": false
+        },
+        {
+          "word": "hot",
+          "destination": 0.1516376752767883,
+          "inside": false
+        },
+        {
+          "word": "cold",
+          "destination": 0.030184957291567116,
+          "inside": false
+        },
+        {
+          "word": "warm",
+          "destination": 0.01834067632444203,
+          "inside": false
+        },
+        {
+          "word": "cool",
+          "destination": 0.15365839099649747,
+          "inside": false
+        },
+        {
+          "word": "nice",
+          "destination": 0.12495249870880798,
+          "inside": false
+        },
+        {
+          "word": "great",
+          "destination": 0.2283471204216312,
+          "inside": false
+        },
+        {
+          "word": "better",
+          "destination": 0.1523611940418732,
+          "inside": false
+        },
+        {
+          "word": "best",
+          "destination": 0.17920293452698388,
+          "inside": false
+        },
+        {
+          "word": "easy",
+          "destination": 0.09133614844176918,
+          "inside": false
+        },
+        {
+          "word": "hard",
+          "destination": 0.1503228426036003,
+          "inside": false
+        }
+      ],
+      "archiveUses": 1,
+      "activeUses": 1
+    },
+    {
+      "word": "duty",
+      "ideas": [
+        "work",
+        "tax",
+        "obligation",
+        "job",
+        "customs",
+        "care"
+      ],
+      "allowed": true,
+      "settings": {
+        "start": "signal",
+        "target": "garden",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "duty",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v16",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": null
+      },
+      "results": [
+        {
+          "word": "work",
+          "destination": 0.32359967707543547,
+          "result": "inside"
+        },
+        {
+          "word": "tax",
+          "destination": 0.2924862938298247,
+          "result": "inside"
+        },
+        {
+          "word": "obligation",
+          "destination": 0.49218454604306316,
+          "result": "inside"
+        },
+        {
+          "word": "job",
+          "destination": 0.3094416481872031,
+          "result": "inside"
+        },
+        {
+          "word": "customs",
+          "destination": 0.38667212051359456,
+          "result": "inside"
+        },
+        {
+          "word": "care",
+          "destination": 0.2477508025899624,
+          "result": "outside"
+        }
+      ],
+      "genericInside": [
+        "light",
+        "time",
+        "right",
+        "heavy",
+        "full"
+      ],
+      "genericResults": [
+        {
+          "word": "light",
+          "destination": 0.24681163292189012,
+          "inside": true
+        },
+        {
+          "word": "money",
+          "destination": 0.21914880210033516,
+          "inside": false
+        },
+        {
+          "word": "love",
+          "destination": 0.2125778464214818,
+          "inside": false
+        },
+        {
+          "word": "water",
+          "destination": 0.1547118088356001,
+          "inside": false
+        },
+        {
+          "word": "time",
+          "destination": 0.31609176179881615,
+          "inside": true
+        },
+        {
+          "word": "right",
+          "destination": 0.26839692248086067,
+          "inside": true
+        },
+        {
+          "word": "left",
+          "destination": 0.20456998066492815,
+          "inside": false
+        },
+        {
+          "word": "long",
+          "destination": 0.20911892691765388,
+          "inside": false
+        },
+        {
+          "word": "short",
+          "destination": 0.16324473565327935,
+          "inside": false
+        },
+        {
+          "word": "high",
+          "destination": 0.1920108150334272,
+          "inside": false
+        },
+        {
+          "word": "low",
+          "destination": 0.16942668623232748,
+          "inside": false
+        },
+        {
+          "word": "big",
+          "destination": 0.11615947021437023,
+          "inside": false
+        },
+        {
+          "word": "large",
+          "destination": 0.13612526478209475,
+          "inside": false
+        },
+        {
+          "word": "small",
+          "destination": 0.16711615785607137,
+          "inside": false
+        },
+        {
+          "word": "good",
+          "destination": 0.25141494225272254,
+          "inside": false
+        },
+        {
+          "word": "bad",
+          "destination": 0.1529825139532477,
+          "inside": false
+        },
+        {
+          "word": "happy",
+          "destination": 0.17384772918467206,
+          "inside": false
+        },
+        {
+          "word": "sad",
+          "destination": 0.14880471090486935,
+          "inside": false
+        },
+        {
+          "word": "red",
+          "destination": 0.08711482802937098,
+          "inside": false
+        },
+        {
+          "word": "blue",
+          "destination": 0.09813278742012699,
+          "inside": false
+        },
+        {
+          "word": "green",
+          "destination": 0.057887648876658204,
+          "inside": false
+        },
+        {
+          "word": "yellow",
+          "destination": 0.08071700891969158,
+          "inside": false
+        },
+        {
+          "word": "black",
+          "destination": 0.19316967950362596,
+          "inside": false
+        },
+        {
+          "word": "white",
+          "destination": 0.15375584398589126,
+          "inside": false
+        },
+        {
+          "word": "brown",
+          "destination": 0.10944153170203208,
+          "inside": false
+        },
+        {
+          "word": "grey",
+          "destination": 0.10379074377942743,
+          "inside": false
+        },
+        {
+          "word": "orange",
+          "destination": 0.1144571508093577,
+          "inside": false
+        },
+        {
+          "word": "purple",
+          "destination": 0.06992621633617091,
+          "inside": false
+        },
+        {
+          "word": "pink",
+          "destination": 0.003453358086744629,
+          "inside": false
+        },
+        {
+          "word": "gold",
+          "destination": 0.10496238746191011,
+          "inside": false
+        },
+        {
+          "word": "silver",
+          "destination": 0.07671474989456328,
+          "inside": false
+        },
+        {
+          "word": "dark",
+          "destination": 0.12077533953743114,
+          "inside": false
+        },
+        {
+          "word": "bright",
+          "destination": -0.003161493840707408,
+          "inside": false
+        },
+        {
+          "word": "wide",
+          "destination": 0.08783024919830495,
+          "inside": false
+        },
+        {
+          "word": "narrow",
+          "destination": 0.07985130677479901,
+          "inside": false
+        },
+        {
+          "word": "tall",
+          "destination": 0.08861904296827561,
+          "inside": false
+        },
+        {
+          "word": "deep",
+          "destination": 0.17887634970611543,
+          "inside": false
+        },
+        {
+          "word": "shallow",
+          "destination": 0.06931339086986554,
+          "inside": false
+        },
+        {
+          "word": "thick",
+          "destination": 0.05774104440570227,
+          "inside": false
+        },
+        {
+          "word": "thin",
+          "destination": 0.06378912848958862,
+          "inside": false
+        },
+        {
+          "word": "heavy",
+          "destination": 0.314762716826408,
+          "inside": true
+        },
+        {
+          "word": "tiny",
+          "destination": 0.02880235409247689,
+          "inside": false
+        },
+        {
+          "word": "huge",
+          "destination": 0.1412998555770173,
+          "inside": false
+        },
+        {
+          "word": "little",
+          "destination": 0.11867003068664417,
+          "inside": false
+        },
+        {
+          "word": "round",
+          "destination": 0.0978507543059095,
+          "inside": false
+        },
+        {
+          "word": "full",
+          "destination": 0.34461373279600593,
+          "inside": true
+        },
+        {
+          "word": "empty",
+          "destination": 0.15202839652738476,
+          "inside": false
+        },
+        {
+          "word": "more",
+          "destination": 0.23478463780816128,
+          "inside": false
+        },
+        {
+          "word": "less",
+          "destination": 0.2537870406977163,
+          "inside": false
+        },
+        {
+          "word": "many",
+          "destination": 0.211057465070553,
+          "inside": false
+        },
+        {
+          "word": "much",
+          "destination": 0.18270842538049692,
+          "inside": false
+        },
+        {
+          "word": "hot",
+          "destination": 0.11550950864057086,
+          "inside": false
+        },
+        {
+          "word": "cold",
+          "destination": 0.20310145103940158,
+          "inside": false
+        },
+        {
+          "word": "warm",
+          "destination": 0.12615534687938634,
+          "inside": false
+        },
+        {
+          "word": "cool",
+          "destination": 0.08024112823113683,
+          "inside": false
+        },
+        {
+          "word": "nice",
+          "destination": 0.10090666098403744,
+          "inside": false
+        },
+        {
+          "word": "great",
+          "destination": 0.23004405362144098,
+          "inside": false
+        },
+        {
+          "word": "better",
+          "destination": 0.1919766740702471,
+          "inside": false
+        },
+        {
+          "word": "best",
+          "destination": 0.1461606856828439,
+          "inside": false
+        },
+        {
+          "word": "easy",
+          "destination": 0.1023328700566708,
+          "inside": false
+        },
+        {
+          "word": "hard",
+          "destination": 0.2455399220907566,
+          "inside": false
+        }
+      ],
+      "archiveUses": 7,
+      "activeUses": 0
+    },
+    {
+      "word": "motion",
+      "ideas": [
+        "move",
+        "proposal",
+        "film",
+        "court",
+        "gesture",
+        "parliament"
+      ],
+      "allowed": true,
+      "settings": {
+        "start": "signal",
+        "target": "garden",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "motion",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v16",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": null
+      },
+      "results": [
+        {
+          "word": "move",
+          "destination": 0.34652480546719744,
+          "result": "inside"
+        },
+        {
+          "word": "proposal",
+          "destination": 0.2772933017478181,
+          "result": "inside"
+        },
+        {
+          "word": "film",
+          "destination": 0.3466547280128225,
+          "result": "inside"
+        },
+        {
+          "word": "court",
+          "destination": 0.35915069832299196,
+          "result": "inside"
+        },
+        {
+          "word": "gesture",
+          "destination": 0.1983923305291455,
+          "result": "outside"
+        },
+        {
+          "word": "parliament",
+          "destination": 0.342981683989791,
+          "result": "inside"
+        }
+      ],
+      "genericInside": [
+        "time",
+        "right",
+        "short"
+      ],
+      "genericResults": [
+        {
+          "word": "light",
+          "destination": 0.25198862023614765,
+          "inside": false
+        },
+        {
+          "word": "money",
+          "destination": 0.1293242085644124,
+          "inside": false
+        },
+        {
+          "word": "love",
+          "destination": 0.10365237529549631,
+          "inside": false
+        },
+        {
+          "word": "water",
+          "destination": 0.15920755242382256,
+          "inside": false
+        },
+        {
+          "word": "time",
+          "destination": 0.2652483004148962,
+          "inside": true
+        },
+        {
+          "word": "right",
+          "destination": 0.2789919937092691,
+          "inside": true
+        },
+        {
+          "word": "left",
+          "destination": 0.11651791871463502,
+          "inside": false
+        },
+        {
+          "word": "long",
+          "destination": 0.2057859265951265,
+          "inside": false
+        },
+        {
+          "word": "short",
+          "destination": 0.29750465019242256,
+          "inside": true
+        },
+        {
+          "word": "high",
+          "destination": 0.1762745209998684,
+          "inside": false
+        },
+        {
+          "word": "low",
+          "destination": 0.16877117218245985,
+          "inside": false
+        },
+        {
+          "word": "big",
+          "destination": 0.1154628927270096,
+          "inside": false
+        },
+        {
+          "word": "large",
+          "destination": 0.15646049381575722,
+          "inside": false
+        },
+        {
+          "word": "small",
+          "destination": 0.15873010011364386,
+          "inside": false
+        },
+        {
+          "word": "good",
+          "destination": 0.16713848651215812,
+          "inside": false
+        },
+        {
+          "word": "bad",
+          "destination": 0.11373926034048054,
+          "inside": false
+        },
+        {
+          "word": "happy",
+          "destination": 0.0627881223190343,
+          "inside": false
+        },
+        {
+          "word": "sad",
+          "destination": 0.022408050875583285,
+          "inside": false
+        },
+        {
+          "word": "red",
+          "destination": 0.03440622595599052,
+          "inside": false
+        },
+        {
+          "word": "blue",
+          "destination": 0.07200129166267288,
+          "inside": false
+        },
+        {
+          "word": "green",
+          "destination": 0.11393958999838105,
+          "inside": false
+        },
+        {
+          "word": "yellow",
+          "destination": 0.023816344404622214,
+          "inside": false
+        },
+        {
+          "word": "black",
+          "destination": 0.10326946682926064,
+          "inside": false
+        },
+        {
+          "word": "white",
+          "destination": 0.09139113842502411,
+          "inside": false
+        },
+        {
+          "word": "brown",
+          "destination": 0.17150355995909194,
+          "inside": false
+        },
+        {
+          "word": "grey",
+          "destination": 0.08855290056840204,
+          "inside": false
+        },
+        {
+          "word": "orange",
+          "destination": 0.08687605095292383,
+          "inside": false
+        },
+        {
+          "word": "purple",
+          "destination": 0.0750112061297159,
+          "inside": false
+        },
+        {
+          "word": "pink",
+          "destination": 0.007556006848972174,
+          "inside": false
+        },
+        {
+          "word": "gold",
+          "destination": 0.05481494994910463,
+          "inside": false
+        },
+        {
+          "word": "silver",
+          "destination": 0.07567221398221591,
+          "inside": false
+        },
+        {
+          "word": "dark",
+          "destination": 0.18530968087088695,
+          "inside": false
+        },
+        {
+          "word": "bright",
+          "destination": 0.11873648598634645,
+          "inside": false
+        },
+        {
+          "word": "wide",
+          "destination": 0.18855486990833015,
+          "inside": false
+        },
+        {
+          "word": "narrow",
+          "destination": 0.10036962883575029,
+          "inside": false
+        },
+        {
+          "word": "tall",
+          "destination": 0.028680579436695552,
+          "inside": false
+        },
+        {
+          "word": "deep",
+          "destination": 0.1565428960529971,
+          "inside": false
+        },
+        {
+          "word": "shallow",
+          "destination": 0.0956929716085142,
+          "inside": false
+        },
+        {
+          "word": "thick",
+          "destination": 0.08223678569447657,
+          "inside": false
+        },
+        {
+          "word": "thin",
+          "destination": 0.1406205630974,
+          "inside": false
+        },
+        {
+          "word": "heavy",
+          "destination": 0.12179141100659763,
+          "inside": false
+        },
+        {
+          "word": "tiny",
+          "destination": 0.16156059479118312,
+          "inside": false
+        },
+        {
+          "word": "huge",
+          "destination": 0.12087152202593643,
+          "inside": false
+        },
+        {
+          "word": "little",
+          "destination": 0.1495170019136367,
+          "inside": false
+        },
+        {
+          "word": "round",
+          "destination": 0.11441625978659431,
+          "inside": false
+        },
+        {
+          "word": "full",
+          "destination": 0.25219640384602826,
+          "inside": false
+        },
+        {
+          "word": "empty",
+          "destination": 0.06503134238164421,
+          "inside": false
+        },
+        {
+          "word": "more",
+          "destination": 0.20506319190644717,
+          "inside": false
+        },
+        {
+          "word": "less",
+          "destination": 0.16739580888430794,
+          "inside": false
+        },
+        {
+          "word": "many",
+          "destination": 0.1648390953141643,
+          "inside": false
+        },
+        {
+          "word": "much",
+          "destination": 0.22496257257637353,
+          "inside": false
+        },
+        {
+          "word": "hot",
+          "destination": 0.08947881397398305,
+          "inside": false
+        },
+        {
+          "word": "cold",
+          "destination": 0.1243815013854146,
+          "inside": false
+        },
+        {
+          "word": "warm",
+          "destination": 0.09905298531521112,
+          "inside": false
+        },
+        {
+          "word": "cool",
+          "destination": 0.14511685497427607,
+          "inside": false
+        },
+        {
+          "word": "nice",
+          "destination": 0.05407843365537701,
+          "inside": false
+        },
+        {
+          "word": "great",
+          "destination": 0.17644448971441307,
+          "inside": false
+        },
+        {
+          "word": "better",
+          "destination": 0.17940145004286023,
+          "inside": false
+        },
+        {
+          "word": "best",
+          "destination": 0.25330089423914615,
+          "inside": false
+        },
+        {
+          "word": "easy",
+          "destination": 0.15863077334870468,
+          "inside": false
+        },
+        {
+          "word": "hard",
+          "destination": 0.20334612673036645,
+          "inside": false
+        }
+      ],
+      "archiveUses": 2,
+      "activeUses": 1
+    },
+    {
+      "word": "organ",
+      "ideas": [
+        "body",
+        "music",
+        "piano",
+        "heart",
+        "church",
+        "newspaper"
+      ],
+      "allowed": true,
+      "settings": {
+        "start": "signal",
+        "target": "garden",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "organ",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v16",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": null
+      },
+      "results": [
+        {
+          "word": "body",
+          "destination": 0.3013718152005822,
+          "result": "inside"
+        },
+        {
+          "word": "music",
+          "destination": 0.32297430251855985,
+          "result": "inside"
+        },
+        {
+          "word": "piano",
+          "destination": 0.49912028729522717,
+          "result": "inside"
+        },
+        {
+          "word": "heart",
+          "destination": 0.3223311166948406,
+          "result": "inside"
+        },
+        {
+          "word": "church",
+          "destination": 0.33931233007388073,
+          "result": "inside"
+        },
+        {
+          "word": "newspaper",
+          "destination": 0.13551964993303045,
+          "result": "outside"
+        }
+      ],
+      "genericInside": [],
+      "genericResults": [
+        {
+          "word": "light",
+          "destination": 0.09873298848833656,
+          "inside": false
+        },
+        {
+          "word": "money",
+          "destination": 0.15868560708236146,
+          "inside": false
+        },
+        {
+          "word": "love",
+          "destination": 0.060291803248674114,
+          "inside": false
+        },
+        {
+          "word": "water",
+          "destination": 0.11330301935140596,
+          "inside": false
+        },
+        {
+          "word": "time",
+          "destination": 0.10275285958960012,
+          "inside": false
+        },
+        {
+          "word": "right",
+          "destination": 0.12909104424034012,
+          "inside": false
+        },
+        {
+          "word": "left",
+          "destination": 0.085111176735154,
+          "inside": false
+        },
+        {
+          "word": "long",
+          "destination": 0.05840347672278767,
+          "inside": false
+        },
+        {
+          "word": "short",
+          "destination": 0.037411967263324186,
+          "inside": false
+        },
+        {
+          "word": "high",
+          "destination": 0.12759934864698153,
+          "inside": false
+        },
+        {
+          "word": "low",
+          "destination": 0.08848690919967339,
+          "inside": false
+        },
+        {
+          "word": "big",
+          "destination": 0.11591037854304886,
+          "inside": false
+        },
+        {
+          "word": "large",
+          "destination": 0.21268978447187692,
+          "inside": false
+        },
+        {
+          "word": "small",
+          "destination": 0.1570550317519519,
+          "inside": false
+        },
+        {
+          "word": "good",
+          "destination": 0.07505556916657952,
+          "inside": false
+        },
+        {
+          "word": "bad",
+          "destination": 0.07217546154402044,
+          "inside": false
+        },
+        {
+          "word": "happy",
+          "destination": 0.021915087672482514,
+          "inside": false
+        },
+        {
+          "word": "sad",
+          "destination": 0.052139468885798124,
+          "inside": false
+        },
+        {
+          "word": "red",
+          "destination": 0.0797677604450655,
+          "inside": false
+        },
+        {
+          "word": "blue",
+          "destination": -0.01518340821712627,
+          "inside": false
+        },
+        {
+          "word": "green",
+          "destination": 0.033929395002815,
+          "inside": false
+        },
+        {
+          "word": "yellow",
+          "destination": 0.03234201422583283,
+          "inside": false
+        },
+        {
+          "word": "black",
+          "destination": 0.04980796287986777,
+          "inside": false
+        },
+        {
+          "word": "white",
+          "destination": 0.08553174936241703,
+          "inside": false
+        },
+        {
+          "word": "brown",
+          "destination": 0.023895284461104893,
+          "inside": false
+        },
+        {
+          "word": "grey",
+          "destination": 0.052067517392060836,
+          "inside": false
+        },
+        {
+          "word": "orange",
+          "destination": -0.0334216969154113,
+          "inside": false
+        },
+        {
+          "word": "purple",
+          "destination": 0.04654592475344543,
+          "inside": false
+        },
+        {
+          "word": "pink",
+          "destination": 0.06375949802122705,
+          "inside": false
+        },
+        {
+          "word": "gold",
+          "destination": -0.02561233670803631,
+          "inside": false
+        },
+        {
+          "word": "silver",
+          "destination": -0.04888006492637942,
+          "inside": false
+        },
+        {
+          "word": "dark",
+          "destination": 0.0002758185964921722,
+          "inside": false
+        },
+        {
+          "word": "bright",
+          "destination": -0.013384296025833464,
+          "inside": false
+        },
+        {
+          "word": "wide",
+          "destination": 0.08155396450638364,
+          "inside": false
+        },
+        {
+          "word": "narrow",
+          "destination": 0.06151973538908351,
+          "inside": false
+        },
+        {
+          "word": "tall",
+          "destination": 0.06975116806279402,
+          "inside": false
+        },
+        {
+          "word": "deep",
+          "destination": 0.08018721734697465,
+          "inside": false
+        },
+        {
+          "word": "shallow",
+          "destination": 0.038258284599578474,
+          "inside": false
+        },
+        {
+          "word": "thick",
+          "destination": -0.00823395257248194,
+          "inside": false
+        },
+        {
+          "word": "thin",
+          "destination": 0.029627841537148925,
+          "inside": false
+        },
+        {
+          "word": "heavy",
+          "destination": 0.09151496826598304,
+          "inside": false
+        },
+        {
+          "word": "tiny",
+          "destination": 0.09120654713115073,
+          "inside": false
+        },
+        {
+          "word": "huge",
+          "destination": 0.1458504919837651,
+          "inside": false
+        },
+        {
+          "word": "little",
+          "destination": 0.10145789901798707,
+          "inside": false
+        },
+        {
+          "word": "round",
+          "destination": 0.05051941425881523,
+          "inside": false
+        },
+        {
+          "word": "full",
+          "destination": 0.143319411065022,
+          "inside": false
+        },
+        {
+          "word": "empty",
+          "destination": 0.0653517042607632,
+          "inside": false
+        },
+        {
+          "word": "more",
+          "destination": 0.15092598487262876,
+          "inside": false
+        },
+        {
+          "word": "less",
+          "destination": 0.09297224659167114,
+          "inside": false
+        },
+        {
+          "word": "many",
+          "destination": 0.14312698377398192,
+          "inside": false
+        },
+        {
+          "word": "much",
+          "destination": 0.14429605751183772,
+          "inside": false
+        },
+        {
+          "word": "hot",
+          "destination": 0.021298347892297897,
+          "inside": false
+        },
+        {
+          "word": "cold",
+          "destination": 0.05085484866867773,
+          "inside": false
+        },
+        {
+          "word": "warm",
+          "destination": 0.042790333634911804,
+          "inside": false
+        },
+        {
+          "word": "cool",
+          "destination": 0.014312139508547261,
+          "inside": false
+        },
+        {
+          "word": "nice",
+          "destination": 0.025508596302643127,
+          "inside": false
+        },
+        {
+          "word": "great",
+          "destination": 0.1501441793061531,
+          "inside": false
+        },
+        {
+          "word": "better",
+          "destination": 0.09108382800604886,
+          "inside": false
+        },
+        {
+          "word": "best",
+          "destination": 0.08745464511139289,
+          "inside": false
+        },
+        {
+          "word": "easy",
+          "destination": 0.078389296192654,
+          "inside": false
+        },
+        {
+          "word": "hard",
+          "destination": 0.05885216512615443,
+          "inside": false
+        }
+      ],
+      "archiveUses": 4,
+      "activeUses": 3
+    },
+    {
+      "word": "compound",
+      "ideas": [
+        "chemical",
+        "mixture",
+        "interest",
+        "fence",
+        "house",
+        "fracture"
+      ],
+      "allowed": true,
+      "settings": {
+        "start": "signal",
+        "target": "garden",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "compound",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v16",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": null
+      },
+      "results": [
+        {
+          "word": "chemical",
+          "destination": 0.3487233100204321,
+          "result": "inside"
+        },
+        {
+          "word": "mixture",
+          "destination": 0.22787325985154894,
+          "result": "outside"
+        },
+        {
+          "word": "interest",
+          "destination": 0.06441288364021602,
+          "result": "outside"
+        },
+        {
+          "word": "fence",
+          "destination": 0.32859370854384906,
+          "result": "inside"
+        },
+        {
+          "word": "house",
+          "destination": 0.3194591938990925,
+          "result": "inside"
+        },
+        {
+          "word": "fracture",
+          "destination": 0.2553605427910952,
+          "result": "near"
+        }
+      ],
+      "genericInside": [
+        "large",
+        "small"
+      ],
+      "genericResults": [
+        {
+          "word": "light",
+          "destination": 0.15736248061693914,
+          "inside": false
+        },
+        {
+          "word": "money",
+          "destination": 0.07678835397200601,
+          "inside": false
+        },
+        {
+          "word": "love",
+          "destination": 0.01138373652156588,
+          "inside": false
+        },
+        {
+          "word": "water",
+          "destination": 0.2251952320439159,
+          "inside": false
+        },
+        {
+          "word": "time",
+          "destination": 0.14821020517229044,
+          "inside": false
+        },
+        {
+          "word": "right",
+          "destination": 0.13249644470124622,
+          "inside": false
+        },
+        {
+          "word": "left",
+          "destination": 0.23208635772061825,
+          "inside": false
+        },
+        {
+          "word": "long",
+          "destination": 0.17771686233299988,
+          "inside": false
+        },
+        {
+          "word": "short",
+          "destination": 0.14249839820331545,
+          "inside": false
+        },
+        {
+          "word": "high",
+          "destination": 0.19720844112271152,
+          "inside": false
+        },
+        {
+          "word": "low",
+          "destination": 0.15737075348442886,
+          "inside": false
+        },
+        {
+          "word": "big",
+          "destination": 0.06787963378610584,
+          "inside": false
+        },
+        {
+          "word": "large",
+          "destination": 0.2841382946835438,
+          "inside": true
+        },
+        {
+          "word": "small",
+          "destination": 0.2805978558881179,
+          "inside": true
+        },
+        {
+          "word": "good",
+          "destination": 0.0885107617182257,
+          "inside": false
+        },
+        {
+          "word": "bad",
+          "destination": 0.050143392491008854,
+          "inside": false
+        },
+        {
+          "word": "happy",
+          "destination": 0.03429673289065249,
+          "inside": false
+        },
+        {
+          "word": "sad",
+          "destination": 0.030478351303827367,
+          "inside": false
+        },
+        {
+          "word": "red",
+          "destination": 0.20632640663461643,
+          "inside": false
+        },
+        {
+          "word": "blue",
+          "destination": 0.11665557617175182,
+          "inside": false
+        },
+        {
+          "word": "green",
+          "destination": 0.1846956069493899,
+          "inside": false
+        },
+        {
+          "word": "yellow",
+          "destination": 0.14689751765945402,
+          "inside": false
+        },
+        {
+          "word": "black",
+          "destination": 0.075705300354457,
+          "inside": false
+        },
+        {
+          "word": "white",
+          "destination": 0.21194852992402957,
+          "inside": false
+        },
+        {
+          "word": "brown",
+          "destination": 0.01437245580018498,
+          "inside": false
+        },
+        {
+          "word": "grey",
+          "destination": 0.07700031745434899,
+          "inside": false
+        },
+        {
+          "word": "orange",
+          "destination": 0.17053884586857748,
+          "inside": false
+        },
+        {
+          "word": "purple",
+          "destination": 0.1035465685699819,
+          "inside": false
+        },
+        {
+          "word": "pink",
+          "destination": 0.17380703074786652,
+          "inside": false
+        },
+        {
+          "word": "gold",
+          "destination": 0.07749803274600708,
+          "inside": false
+        },
+        {
+          "word": "silver",
+          "destination": 0.09619609571018373,
+          "inside": false
+        },
+        {
+          "word": "dark",
+          "destination": 0.13164050158229657,
+          "inside": false
+        },
+        {
+          "word": "bright",
+          "destination": 0.10686770524262101,
+          "inside": false
+        },
+        {
+          "word": "wide",
+          "destination": 0.11547282594165154,
+          "inside": false
+        },
+        {
+          "word": "narrow",
+          "destination": 0.1987927010400199,
+          "inside": false
+        },
+        {
+          "word": "tall",
+          "destination": 0.1450206655463262,
+          "inside": false
+        },
+        {
+          "word": "deep",
+          "destination": 0.16671192646572308,
+          "inside": false
+        },
+        {
+          "word": "shallow",
+          "destination": 0.09302913082319719,
+          "inside": false
+        },
+        {
+          "word": "thick",
+          "destination": 0.2229319529424174,
+          "inside": false
+        },
+        {
+          "word": "thin",
+          "destination": 0.12797665828475147,
+          "inside": false
+        },
+        {
+          "word": "heavy",
+          "destination": 0.21856530961849785,
+          "inside": false
+        },
+        {
+          "word": "tiny",
+          "destination": 0.23265392165376397,
+          "inside": false
+        },
+        {
+          "word": "huge",
+          "destination": 0.19693626570733613,
+          "inside": false
+        },
+        {
+          "word": "little",
+          "destination": 0.11046958742372226,
+          "inside": false
+        },
+        {
+          "word": "round",
+          "destination": 0.0386688836005078,
+          "inside": false
+        },
+        {
+          "word": "full",
+          "destination": 0.09766682285044226,
+          "inside": false
+        },
+        {
+          "word": "empty",
+          "destination": 0.2604671626190793,
+          "inside": false
+        },
+        {
+          "word": "more",
+          "destination": 0.19489866406638612,
+          "inside": false
+        },
+        {
+          "word": "less",
+          "destination": 0.22010380335086666,
+          "inside": false
+        },
+        {
+          "word": "many",
+          "destination": 0.19407364328071708,
+          "inside": false
+        },
+        {
+          "word": "much",
+          "destination": 0.15882328880184104,
+          "inside": false
+        },
+        {
+          "word": "hot",
+          "destination": 0.12383373074590054,
+          "inside": false
+        },
+        {
+          "word": "cold",
+          "destination": 0.07734383169099601,
+          "inside": false
+        },
+        {
+          "word": "warm",
+          "destination": 0.060968477817368694,
+          "inside": false
+        },
+        {
+          "word": "cool",
+          "destination": 0.06510099646357048,
+          "inside": false
+        },
+        {
+          "word": "nice",
+          "destination": 0.030379477320821024,
+          "inside": false
+        },
+        {
+          "word": "great",
+          "destination": 0.030408902501221746,
+          "inside": false
+        },
+        {
+          "word": "better",
+          "destination": 0.11834234717275649,
+          "inside": false
+        },
+        {
+          "word": "best",
+          "destination": 0.01817526650847867,
+          "inside": false
+        },
+        {
+          "word": "easy",
+          "destination": 0.0709529399910025,
+          "inside": false
+        },
+        {
+          "word": "hard",
+          "destination": 0.11112448977655731,
+          "inside": false
+        }
+      ],
+      "archiveUses": 1,
+      "activeUses": 1
+    },
+    {
+      "word": "clutch",
+      "ideas": [
+        "grip",
+        "car",
+        "egg",
+        "bag",
+        "hold",
+        "pedal"
+      ],
+      "allowed": true,
+      "settings": {
+        "start": "signal",
+        "target": "garden",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "clutch",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v16",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": null
+      },
+      "results": [
+        {
+          "word": "grip",
+          "destination": 0.2116356247352087,
+          "result": "outside"
+        },
+        {
+          "word": "car",
+          "destination": 0.16971036355425895,
+          "result": "outside"
+        },
+        {
+          "word": "egg",
+          "destination": 0.2979629999927056,
+          "result": "inside"
+        },
+        {
+          "word": "bag",
+          "destination": 0.30107031813986396,
+          "result": "inside"
+        },
+        {
+          "word": "hold",
+          "destination": 0.11208753060964227,
+          "result": "outside"
+        },
+        {
+          "word": "pedal",
+          "destination": 0.41525654132146883,
+          "result": "inside"
+        }
+      ],
+      "genericInside": [],
+      "genericResults": [
+        {
+          "word": "light",
+          "destination": 0.045172136528890405,
+          "inside": false
+        },
+        {
+          "word": "money",
+          "destination": 0.08361478181080884,
+          "inside": false
+        },
+        {
+          "word": "love",
+          "destination": 0.014474588916527864,
+          "inside": false
+        },
+        {
+          "word": "water",
+          "destination": 0.09177983699191827,
+          "inside": false
+        },
+        {
+          "word": "time",
+          "destination": 0.0953554633672411,
+          "inside": false
+        },
+        {
+          "word": "right",
+          "destination": 0.14888291084940874,
+          "inside": false
+        },
+        {
+          "word": "left",
+          "destination": 0.10842627591409837,
+          "inside": false
+        },
+        {
+          "word": "long",
+          "destination": 0.06868263735714208,
+          "inside": false
+        },
+        {
+          "word": "short",
+          "destination": 0.1545770244920277,
+          "inside": false
+        },
+        {
+          "word": "high",
+          "destination": 0.09020784872689092,
+          "inside": false
+        },
+        {
+          "word": "low",
+          "destination": 0.14932898630559066,
+          "inside": false
+        },
+        {
+          "word": "big",
+          "destination": 0.22364328477124218,
+          "inside": false
+        },
+        {
+          "word": "large",
+          "destination": 0.11343697447591694,
+          "inside": false
+        },
+        {
+          "word": "small",
+          "destination": 0.12962844933827,
+          "inside": false
+        },
+        {
+          "word": "good",
+          "destination": 0.18429216191344722,
+          "inside": false
+        },
+        {
+          "word": "bad",
+          "destination": 0.1781329226159869,
+          "inside": false
+        },
+        {
+          "word": "happy",
+          "destination": 0.04666052706852497,
+          "inside": false
+        },
+        {
+          "word": "sad",
+          "destination": -0.03522850947229017,
+          "inside": false
+        },
+        {
+          "word": "red",
+          "destination": 0.09286445271754928,
+          "inside": false
+        },
+        {
+          "word": "blue",
+          "destination": 0.07125571553660848,
+          "inside": false
+        },
+        {
+          "word": "green",
+          "destination": 0.08322335856155405,
+          "inside": false
+        },
+        {
+          "word": "yellow",
+          "destination": 0.08812343715408133,
+          "inside": false
+        },
+        {
+          "word": "black",
+          "destination": 0.08228279311788356,
+          "inside": false
+        },
+        {
+          "word": "white",
+          "destination": 0.07366687712055864,
+          "inside": false
+        },
+        {
+          "word": "brown",
+          "destination": 0.11863441705645528,
+          "inside": false
+        },
+        {
+          "word": "grey",
+          "destination": 0.02742447932905634,
+          "inside": false
+        },
+        {
+          "word": "orange",
+          "destination": -0.06533847981086183,
+          "inside": false
+        },
+        {
+          "word": "purple",
+          "destination": 0.09409877192410931,
+          "inside": false
+        },
+        {
+          "word": "pink",
+          "destination": 0.06481615159871978,
+          "inside": false
+        },
+        {
+          "word": "gold",
+          "destination": 0.047129649793532735,
+          "inside": false
+        },
+        {
+          "word": "silver",
+          "destination": 0.052292021750417916,
+          "inside": false
+        },
+        {
+          "word": "dark",
+          "destination": 0.048460928119311575,
+          "inside": false
+        },
+        {
+          "word": "bright",
+          "destination": 0.058975496194761945,
+          "inside": false
+        },
+        {
+          "word": "wide",
+          "destination": 0.09635674362198188,
+          "inside": false
+        },
+        {
+          "word": "narrow",
+          "destination": 0.05495777740361518,
+          "inside": false
+        },
+        {
+          "word": "tall",
+          "destination": 0.1115679487147645,
+          "inside": false
+        },
+        {
+          "word": "deep",
+          "destination": 0.05185793170676334,
+          "inside": false
+        },
+        {
+          "word": "shallow",
+          "destination": 0.10731660669716803,
+          "inside": false
+        },
+        {
+          "word": "thick",
+          "destination": 0.1394602068594395,
+          "inside": false
+        },
+        {
+          "word": "thin",
+          "destination": 0.10051505070714484,
+          "inside": false
+        },
+        {
+          "word": "heavy",
+          "destination": 0.16238907265687885,
+          "inside": false
+        },
+        {
+          "word": "tiny",
+          "destination": 0.10542763713965542,
+          "inside": false
+        },
+        {
+          "word": "huge",
+          "destination": 0.09884617315083233,
+          "inside": false
+        },
+        {
+          "word": "little",
+          "destination": 0.08414200915649417,
+          "inside": false
+        },
+        {
+          "word": "round",
+          "destination": 0.13703184957739722,
+          "inside": false
+        },
+        {
+          "word": "full",
+          "destination": 0.07345703344435606,
+          "inside": false
+        },
+        {
+          "word": "empty",
+          "destination": 0.14242568800636946,
+          "inside": false
+        },
+        {
+          "word": "more",
+          "destination": 0.061976823082659394,
+          "inside": false
+        },
+        {
+          "word": "less",
+          "destination": 0.08257549327390734,
+          "inside": false
+        },
+        {
+          "word": "many",
+          "destination": 0.09300809933483833,
+          "inside": false
+        },
+        {
+          "word": "much",
+          "destination": 0.04863952440700814,
+          "inside": false
+        },
+        {
+          "word": "hot",
+          "destination": 0.16136892012764292,
+          "inside": false
+        },
+        {
+          "word": "cold",
+          "destination": 0.07705543720476271,
+          "inside": false
+        },
+        {
+          "word": "warm",
+          "destination": 0.13050656111954595,
+          "inside": false
+        },
+        {
+          "word": "cool",
+          "destination": 0.12005416479678388,
+          "inside": false
+        },
+        {
+          "word": "nice",
+          "destination": 0.14343221193848876,
+          "inside": false
+        },
+        {
+          "word": "great",
+          "destination": 0.13131282625181484,
+          "inside": false
+        },
+        {
+          "word": "better",
+          "destination": 0.14917639080886147,
+          "inside": false
+        },
+        {
+          "word": "best",
+          "destination": 0.20067362416102696,
+          "inside": false
+        },
+        {
+          "word": "easy",
+          "destination": 0.1935139894230815,
+          "inside": false
+        },
+        {
+          "word": "hard",
+          "destination": 0.20832050368881028,
+          "inside": false
+        }
+      ],
+      "archiveUses": 2,
+      "activeUses": 0
+    },
+    {
+      "word": "refuse",
+      "ideas": [
+        "rubbish",
+        "reject",
+        "waste",
+        "deny",
+        "bin",
+        "decline"
+      ],
+      "allowed": true,
+      "settings": {
+        "start": "signal",
+        "target": "garden",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "refuse",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v16",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": null
+      },
+      "results": [
+        {
+          "word": "rubbish",
+          "destination": 0.336825701617272,
+          "result": "inside"
+        },
+        {
+          "word": "reject",
+          "destination": 0.578786488456899,
+          "result": "inside"
+        },
+        {
+          "word": "waste",
+          "destination": 0.3723324321317705,
+          "result": "inside"
+        },
+        {
+          "word": "deny",
+          "destination": 0.5020186191359244,
+          "result": "inside"
+        },
+        {
+          "word": "bin",
+          "destination": 0.15494398526425357,
+          "result": "outside"
+        },
+        {
+          "word": "decline",
+          "destination": 0.1138247420440166,
+          "result": "outside"
+        }
+      ],
+      "genericInside": [
+        "money",
+        "right",
+        "many",
+        "hard"
+      ],
+      "genericResults": [
+        {
+          "word": "light",
+          "destination": -0.013407670114247594,
+          "inside": false
+        },
+        {
+          "word": "money",
+          "destination": 0.2838824748278057,
+          "inside": true
+        },
+        {
+          "word": "love",
+          "destination": 0.19316842292028014,
+          "inside": false
+        },
+        {
+          "word": "water",
+          "destination": 0.1870481519945315,
+          "inside": false
+        },
+        {
+          "word": "time",
+          "destination": 0.14462996440488496,
+          "inside": false
+        },
+        {
+          "word": "right",
+          "destination": 0.3037138865329325,
+          "inside": true
+        },
+        {
+          "word": "left",
+          "destination": 0.1581461125658734,
+          "inside": false
+        },
+        {
+          "word": "long",
+          "destination": 0.14402189981638003,
+          "inside": false
+        },
+        {
+          "word": "short",
+          "destination": 0.08294465055223554,
+          "inside": false
+        },
+        {
+          "word": "high",
+          "destination": 0.06325177038888796,
+          "inside": false
+        },
+        {
+          "word": "low",
+          "destination": 0.08368643904213968,
+          "inside": false
+        },
+        {
+          "word": "big",
+          "destination": 0.14722896832881815,
+          "inside": false
+        },
+        {
+          "word": "large",
+          "destination": 0.15513418791215372,
+          "inside": false
+        },
+        {
+          "word": "small",
+          "destination": 0.11287297640319593,
+          "inside": false
+        },
+        {
+          "word": "good",
+          "destination": 0.1703971788083436,
+          "inside": false
+        },
+        {
+          "word": "bad",
+          "destination": 0.1870255359121984,
+          "inside": false
+        },
+        {
+          "word": "happy",
+          "destination": 0.1732972806748876,
+          "inside": false
+        },
+        {
+          "word": "sad",
+          "destination": 0.11768083821516484,
+          "inside": false
+        },
+        {
+          "word": "red",
+          "destination": 0.038851846918987576,
+          "inside": false
+        },
+        {
+          "word": "blue",
+          "destination": 0.002555347195084323,
+          "inside": false
+        },
+        {
+          "word": "green",
+          "destination": 0.04197921162813145,
+          "inside": false
+        },
+        {
+          "word": "yellow",
+          "destination": 0.023132104375690687,
+          "inside": false
+        },
+        {
+          "word": "black",
+          "destination": 0.10008613530590083,
+          "inside": false
+        },
+        {
+          "word": "white",
+          "destination": 0.11915227914937532,
+          "inside": false
+        },
+        {
+          "word": "brown",
+          "destination": 0.006473018955148291,
+          "inside": false
+        },
+        {
+          "word": "grey",
+          "destination": -0.01161110735120019,
+          "inside": false
+        },
+        {
+          "word": "orange",
+          "destination": 0.046798052864687634,
+          "inside": false
+        },
+        {
+          "word": "purple",
+          "destination": -0.01674488646858663,
+          "inside": false
+        },
+        {
+          "word": "pink",
+          "destination": -0.01642827462273999,
+          "inside": false
+        },
+        {
+          "word": "gold",
+          "destination": 0.028379653302181396,
+          "inside": false
+        },
+        {
+          "word": "silver",
+          "destination": -0.017278957386224647,
+          "inside": false
+        },
+        {
+          "word": "dark",
+          "destination": 0.04146373250478064,
+          "inside": false
+        },
+        {
+          "word": "bright",
+          "destination": -0.04920538508304162,
+          "inside": false
+        },
+        {
+          "word": "wide",
+          "destination": 0.008263025276392,
+          "inside": false
+        },
+        {
+          "word": "narrow",
+          "destination": 0.06965044095159101,
+          "inside": false
+        },
+        {
+          "word": "tall",
+          "destination": -0.014774267552184028,
+          "inside": false
+        },
+        {
+          "word": "deep",
+          "destination": 0.07386315356416162,
+          "inside": false
+        },
+        {
+          "word": "shallow",
+          "destination": 0.024054166107816854,
+          "inside": false
+        },
+        {
+          "word": "thick",
+          "destination": -0.03205298151806346,
+          "inside": false
+        },
+        {
+          "word": "thin",
+          "destination": 0.011684444101774716,
+          "inside": false
+        },
+        {
+          "word": "heavy",
+          "destination": 0.11556023953380645,
+          "inside": false
+        },
+        {
+          "word": "tiny",
+          "destination": 0.03840453751763562,
+          "inside": false
+        },
+        {
+          "word": "huge",
+          "destination": 0.09212682507859427,
+          "inside": false
+        },
+        {
+          "word": "little",
+          "destination": 0.10055545176373926,
+          "inside": false
+        },
+        {
+          "word": "round",
+          "destination": 0.08536660927711637,
+          "inside": false
+        },
+        {
+          "word": "full",
+          "destination": 0.22588575642839714,
+          "inside": false
+        },
+        {
+          "word": "empty",
+          "destination": 0.1793842963888892,
+          "inside": false
+        },
+        {
+          "word": "more",
+          "destination": 0.20777163121965714,
+          "inside": false
+        },
+        {
+          "word": "less",
+          "destination": 0.17145153340425168,
+          "inside": false
+        },
+        {
+          "word": "many",
+          "destination": 0.29817214561717265,
+          "inside": true
+        },
+        {
+          "word": "much",
+          "destination": 0.1557001699675311,
+          "inside": false
+        },
+        {
+          "word": "hot",
+          "destination": 0.053678645929721824,
+          "inside": false
+        },
+        {
+          "word": "cold",
+          "destination": 0.09597486668644706,
+          "inside": false
+        },
+        {
+          "word": "warm",
+          "destination": 0.04515300569983083,
+          "inside": false
+        },
+        {
+          "word": "cool",
+          "destination": 0.056980669096446945,
+          "inside": false
+        },
+        {
+          "word": "nice",
+          "destination": 0.08405172966740793,
+          "inside": false
+        },
+        {
+          "word": "great",
+          "destination": 0.03479694178167847,
+          "inside": false
+        },
+        {
+          "word": "better",
+          "destination": 0.1904617038089782,
+          "inside": false
+        },
+        {
+          "word": "best",
+          "destination": 0.10108126120030647,
+          "inside": false
+        },
+        {
+          "word": "easy",
+          "destination": 0.19128808982532064,
+          "inside": false
+        },
+        {
+          "word": "hard",
+          "destination": 0.2707609344724915,
+          "inside": true
+        }
+      ],
+      "archiveUses": 1,
+      "activeUses": 1
+    },
+    {
+      "word": "tumble",
+      "ideas": [
+        "fall",
+        "roll",
+        "dryer",
+        "prices",
+        "hair",
+        "play"
+      ],
+      "allowed": true,
+      "settings": {
+        "start": "signal",
+        "target": "garden",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "tumble",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v16",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": null
+      },
+      "results": [
+        {
+          "word": "fall",
+          "destination": 0.4623721654243127,
+          "result": "inside"
+        },
+        {
+          "word": "roll",
+          "destination": 0.18792072086171174,
+          "result": "outside"
+        },
+        {
+          "word": "dryer",
+          "destination": 0.26729999385861447,
+          "result": "inside"
+        },
+        {
+          "word": "prices",
+          "destination": 0.3976999195515418,
+          "result": "inside"
+        },
+        {
+          "word": "hair",
+          "destination": 0.08432055750381551,
+          "result": "outside"
+        },
+        {
+          "word": "play",
+          "destination": 0.10110751818547214,
+          "result": "outside"
+        }
+      ],
+      "genericInside": [],
+      "genericResults": [
+        {
+          "word": "light",
+          "destination": 0.045683943250878656,
+          "inside": false
+        },
+        {
+          "word": "money",
+          "destination": 0.04636033460474209,
+          "inside": false
+        },
+        {
+          "word": "love",
+          "destination": 0.07731057423097809,
+          "inside": false
+        },
+        {
+          "word": "water",
+          "destination": 0.09716825330633583,
+          "inside": false
+        },
+        {
+          "word": "time",
+          "destination": 0.046863829100402654,
+          "inside": false
+        },
+        {
+          "word": "right",
+          "destination": 0.030181655260093976,
+          "inside": false
+        },
+        {
+          "word": "left",
+          "destination": 0.04385096156875079,
+          "inside": false
+        },
+        {
+          "word": "long",
+          "destination": 0.05611236778929651,
+          "inside": false
+        },
+        {
+          "word": "short",
+          "destination": 0.09984674487441225,
+          "inside": false
+        },
+        {
+          "word": "high",
+          "destination": 0.11904327141019166,
+          "inside": false
+        },
+        {
+          "word": "low",
+          "destination": 0.16297159881924017,
+          "inside": false
+        },
+        {
+          "word": "big",
+          "destination": 0.20168009426379285,
+          "inside": false
+        },
+        {
+          "word": "large",
+          "destination": 0.04196661819923975,
+          "inside": false
+        },
+        {
+          "word": "small",
+          "destination": 0.045320422487748147,
+          "inside": false
+        },
+        {
+          "word": "good",
+          "destination": 0.0642789445219023,
+          "inside": false
+        },
+        {
+          "word": "bad",
+          "destination": 0.23713751737432176,
+          "inside": false
+        },
+        {
+          "word": "happy",
+          "destination": -0.020452878467722257,
+          "inside": false
+        },
+        {
+          "word": "sad",
+          "destination": 0.051700155247999646,
+          "inside": false
+        },
+        {
+          "word": "red",
+          "destination": -0.021325215474007564,
+          "inside": false
+        },
+        {
+          "word": "blue",
+          "destination": 0.12730830001441973,
+          "inside": false
+        },
+        {
+          "word": "green",
+          "destination": -0.005119522516906727,
+          "inside": false
+        },
+        {
+          "word": "yellow",
+          "destination": -0.01647701551200953,
+          "inside": false
+        },
+        {
+          "word": "black",
+          "destination": -0.007207981376268435,
+          "inside": false
+        },
+        {
+          "word": "white",
+          "destination": -0.021339648656066856,
+          "inside": false
+        },
+        {
+          "word": "brown",
+          "destination": -0.033495240455522435,
+          "inside": false
+        },
+        {
+          "word": "grey",
+          "destination": -0.01499859432260564,
+          "inside": false
+        },
+        {
+          "word": "orange",
+          "destination": -0.013256492233267636,
+          "inside": false
+        },
+        {
+          "word": "purple",
+          "destination": -0.030246567764152132,
+          "inside": false
+        },
+        {
+          "word": "pink",
+          "destination": 0.05353334150595401,
+          "inside": false
+        },
+        {
+          "word": "gold",
+          "destination": 0.11143233341135783,
+          "inside": false
+        },
+        {
+          "word": "silver",
+          "destination": 0.013307112663824228,
+          "inside": false
+        },
+        {
+          "word": "dark",
+          "destination": 0.054506601612388295,
+          "inside": false
+        },
+        {
+          "word": "bright",
+          "destination": 0.06688853386276605,
+          "inside": false
+        },
+        {
+          "word": "wide",
+          "destination": -0.016484457078149717,
+          "inside": false
+        },
+        {
+          "word": "narrow",
+          "destination": 0.08857540787084872,
+          "inside": false
+        },
+        {
+          "word": "tall",
+          "destination": -0.01175011678969895,
+          "inside": false
+        },
+        {
+          "word": "deep",
+          "destination": 0.1378221679769922,
+          "inside": false
+        },
+        {
+          "word": "shallow",
+          "destination": 0.06592305411686539,
+          "inside": false
+        },
+        {
+          "word": "thick",
+          "destination": 0.08548621347472363,
+          "inside": false
+        },
+        {
+          "word": "thin",
+          "destination": 0.0986717159755699,
+          "inside": false
+        },
+        {
+          "word": "heavy",
+          "destination": 0.1663083086887127,
+          "inside": false
+        },
+        {
+          "word": "tiny",
+          "destination": 0.056245466530526755,
+          "inside": false
+        },
+        {
+          "word": "huge",
+          "destination": 0.12525049481263295,
+          "inside": false
+        },
+        {
+          "word": "little",
+          "destination": 0.13636822365879198,
+          "inside": false
+        },
+        {
+          "word": "round",
+          "destination": 0.137345358771654,
+          "inside": false
+        },
+        {
+          "word": "full",
+          "destination": 0.05697095379582606,
+          "inside": false
+        },
+        {
+          "word": "empty",
+          "destination": 0.0349974681121239,
+          "inside": false
+        },
+        {
+          "word": "more",
+          "destination": 0.10301673738831596,
+          "inside": false
+        },
+        {
+          "word": "less",
+          "destination": 0.07896977270866046,
+          "inside": false
+        },
+        {
+          "word": "many",
+          "destination": 0.058188224778859876,
+          "inside": false
+        },
+        {
+          "word": "much",
+          "destination": 0.138243081303699,
+          "inside": false
+        },
+        {
+          "word": "hot",
+          "destination": 0.08094596301498314,
+          "inside": false
+        },
+        {
+          "word": "cold",
+          "destination": 0.11435272947505837,
+          "inside": false
+        },
+        {
+          "word": "warm",
+          "destination": 0.11379174434750894,
+          "inside": false
+        },
+        {
+          "word": "cool",
+          "destination": 0.1613413635377583,
+          "inside": false
+        },
+        {
+          "word": "nice",
+          "destination": 0.0713303857100982,
+          "inside": false
+        },
+        {
+          "word": "great",
+          "destination": -0.0008151310994435335,
+          "inside": false
+        },
+        {
+          "word": "better",
+          "destination": 0.051445684018290194,
+          "inside": false
+        },
+        {
+          "word": "best",
+          "destination": 0.009622571977160987,
+          "inside": false
+        },
+        {
+          "word": "easy",
+          "destination": 0.07003198294296453,
+          "inside": false
+        },
+        {
+          "word": "hard",
+          "destination": 0.11247497042404575,
+          "inside": false
+        }
+      ],
+      "archiveUses": 2,
+      "activeUses": 0
+    }
+  ]
+}
