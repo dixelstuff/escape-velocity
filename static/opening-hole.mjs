@@ -1,15 +1,15 @@
-import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=dec27-top600-v1';
+import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=compound-v3-dec28-v1';
 import {PersonalPlayStorage} from './personal-play-storage.mjs?v=wg19-combined-v13';
-import {courseDimensions,courseScene,courseBall,COURSE_HEIGHT} from './course-scene.mjs?v=flag-finish-dec26-v1';
-import {waypointZone,waypointPosition} from './waypoint-map.mjs?v=flag-finish-dec26-v1';
-import {courseRouteLabelNodes,addCourseTargetLabels,packCourseLabels,courseLabelMarkup,courseLabelKeys,rememberOpeningLabelLayout,courseMapBounds} from './course-labels.mjs?v=flag-finish-dec26-v1';
-import {waypointRetryDisplay,previousAttempts,previousWordLabels,showPreviousLabels} from './attempt-ghosts.mjs?v=flag-finish-dec26-v1';
+import {courseDimensions,courseScene,courseBall,COURSE_HEIGHT} from './course-scene.mjs?v=compound-v3-dec28-v1';
+import {waypointZone,waypointPosition} from './waypoint-map.mjs?v=compound-v3-dec28-v1';
+import {courseRouteLabelNodes,addCourseTargetLabels,packCourseLabels,courseLabelMarkup,courseLabelKeys,rememberOpeningLabelLayout,courseMapBounds} from './course-labels.mjs?v=compound-v3-dec28-v1';
+import {waypointRetryDisplay,previousAttempts,previousWordLabels,showPreviousLabels} from './attempt-ghosts.mjs?v=compound-v3-dec28-v1';
 import {visibleAttempts} from './map.mjs?v=wg23-refresh-labels-v1';
 import {usefulForwardMiss} from './play-feedback.mjs?v=wg19-combined-v13';
 import {automaticFinishMotion} from './shot-motion.mjs?v=wg19-combined-v13';
 import {completedMapView} from './result-presentation.mjs?v=wg19-combined-v13';
-import {SPELLING_EQUIVALENCE} from './spelling-equivalence.mjs?v=wg19-combined-v13';
-import {isRetiredHole} from './hole-retirement.mjs?v=wg19-combined-v13';
+import {SPELLING_EQUIVALENCE} from './spelling-equivalence.mjs?v=compound-v3-dec28-v1';
+import {isRetiredHole} from './hole-retirement.mjs?v=compound-v3-dec28-v1';
 
 async function savedSelection(){
  let local;
@@ -139,4 +139,4 @@ if(document.getElementById('map')?.dataset.openingScene&&!document.hidden){
   requestAnimationFrame(()=>requestAnimationFrame(()=>{clearTimeout(fallback);resolve();}));
  });
 }
-await import('./app.js?v=dec27-top600-v1');
+await import('./app.js?v=compound-v3-dec28-v1');

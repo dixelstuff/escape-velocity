@@ -1,0 +1,105 @@
+{
+  "status": "passed_offline_preparation_only",
+  "verified_at_utc": "2026-12-27T23:53:06.823415+00:00",
+  "manifest_sha256": "d7452704454c1f13c5f78c9c2746662347f15e0988644debe288609adf66102e",
+  "preparation_script": {
+    "path": "reports/compound-coverage-recovery-2026-12-27/prepare-app-handoff-v3.py",
+    "sha256": "51252954f011e0f50ad31c084591762cf286600457fa15c129c76c675bfa3345"
+  },
+  "verifier_sha256": "7f493de1132346a20353173ac90bf8ae56414e59097922020f2945b8c346a022",
+  "counts": {
+    "approved_compound_candidates": 622,
+    "candidate_grade_counts": {
+      "5": 507,
+      "4": 109,
+      "3": 6
+    },
+    "owner_control_rulings": 35,
+    "numerical_whitelist": 657,
+    "membership_exclusions": 60,
+    "total_scope_keys": 717,
+    "new_basic_recognitions_against_captured_baseline": 622,
+    "control_grade_changes_against_captured_baseline": 15,
+    "selected_exclusions_present_in_primary_baseline": 4,
+    "selected_exclusions_already_absent_in_primary_baseline": 56,
+    "captured_primary_before": 50800,
+    "expected_primary_after_on_exact_captured_baseline": 51418,
+    "deferred_unapproved": 0,
+    "deferred_calibration_held": 0,
+    "older_registry_not_release_scope": true
+  },
+  "recognition_support": {
+    "rows": 657,
+    "predicted": 642,
+    "existing_direct_measured_cases": 15,
+    "existing_records_preserved_exact": 638,
+    "filled_control_metadata_records": 19,
+    "filled_prediction_keys": [
+      "agent|bot",
+      "award|ceremony",
+      "bricks|house",
+      "cheap|out",
+      "clip|movie",
+      "complain|salty",
+      "cookie|tracking",
+      "couple|golden",
+      "home|life",
+      "house|siding",
+      "image|viral",
+      "shell|snail"
+    ],
+    "filled_existing_direct_metadata_keys": [
+      "about|knock",
+      "bird|water",
+      "cartridge|printer",
+      "duck|out",
+      "firm|remain",
+      "lawn|sign",
+      "rape|stranger"
+    ],
+    "model_retrained": false,
+    "measured_norms_invented": false
+  },
+  "captured_primary_check": {
+    "captured_before": 50800,
+    "computed_after": 51418,
+    "exclusions_present": 4,
+    "exclusions_already_absent": 56,
+    "outside_scope_exact": true,
+    "not_native_runtime_certification": true
+  },
+  "comparison_self_test": {
+    "synthetic_positive_comparison": "passed",
+    "unrelated_grade_mutation_rejected": true,
+    "excluded_prediction_resurrection_rejected": true,
+    "wrong_recognition_prediction_rejected": true,
+    "not_app_certification": true
+  },
+  "final_owner_adjudications_verified": {
+    "status": "passed_separate_conservation_verification",
+    "approved_candidates": 12,
+    "retained_original_control_grades": {
+      "duck|out": 5,
+      "lawn|sign": 3
+    },
+    "numerical_locks": 1339,
+    "membership_exclusions": 333,
+    "candidate_and_calibration_queues_empty": true,
+    "all_other_master_rows_exact": true,
+    "original_failed_and_recovery_results_preserved": true,
+    "existing12_predictions_preserved_exact": true,
+    "protected_hash_checks": 317,
+    "live_changed": false
+  },
+  "canonical_state_unchanged_since_packet_freeze": true,
+  "active_reservations": 0,
+  "current_run_unresolved_owner_decisions": 0,
+  "original_CR12_failure_preserved": true,
+  "CR12R_whole_response_used_and_approved": true,
+  "app_files_changed": false,
+  "actual_candidate_runtime_exports_compared": false,
+  "current_hole_certification_performed": false,
+  "browser_release_checks_performed": false,
+  "publication": false,
+  "limitation": "Exact offline data scope is ready. Receiving app thread still owns native integration, complete runtime export comparison, current-hole/saved-rule certifications and actual browser/release checks."
+}

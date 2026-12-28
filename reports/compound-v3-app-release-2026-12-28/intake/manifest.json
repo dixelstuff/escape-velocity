@@ -1,0 +1,55 @@
+{
+  "version": "compound-recovery-app-handoff-v3",
+  "status": "approved_scope_prepared_offline_not_deployed",
+  "published_baseline": {
+    "path": "reports/compound-coverage-recovery-2026-12-27/app-handoff-v3-2026-12-28/published-baseline-verification-final.json",
+    "sha256": "4ca5a0cdace46842bb60c9fb120f7b38b373c679bf426fa4f2772bd4c4a5a79b"
+  },
+  "baseline_commit": "0c9cef586c0fd0d5c9ca58ef2d7993a62e9cc65c",
+  "delta": {
+    "path": "reports/compound-coverage-recovery-2026-12-27/app-handoff-v3-2026-12-28/approved-pair-delta.json",
+    "sha256": "422417fb7555f2db03a7e874ab1c8053efa93595f096ce2d81110deb47c42506"
+  },
+  "recognition_support": {
+    "path": "reports/compound-coverage-recovery-2026-12-27/app-handoff-v3-2026-12-28/recognition-predictions.json",
+    "sha256": "3ae4bccb02aa70d33eefd546cfc197afdd534425d904f050ff19fe1afc5637d1"
+  },
+  "linguistic_evidence": {
+    "path": "reports/compound-coverage-recovery-2026-12-27/app-handoff-v3-2026-12-28/linguistic-evidence.json",
+    "sha256": "6f94d958e7d59cbad4327384ddb4315ceb75c6f7deaaeb4c4e3f36cd59505233"
+  },
+  "owner_ledger": {
+    "path": "reports/compound-coverage-recovery-2026-12-27/app-handoff-v3-2026-12-28/approval-ledger.json",
+    "sha256": "93a10c6eef4d0ba5d33b53c1e6510349f8fc6db42e24f0542a0cafd2c5ee4f96"
+  },
+  "canonical_state": {
+    "path": "reports/compound-coverage-recovery-2026-12-27/app-handoff-v3-2026-12-28/canonical-state.json",
+    "sha256": "0352d142bdd87d497b98236c5316eecbfed88f6f71edeee62011d36a67ca2033"
+  },
+  "deferred": {
+    "path": "reports/compound-coverage-recovery-2026-12-27/app-handoff-v3-2026-12-28/DEFERRED-DO-NOT-IMPORT.json",
+    "sha256": "0759d46f623b7848cfbc16b25536c0fd037a7757540d1c9c3d73728c7ce1787b"
+  },
+  "counts": {
+    "approved_compound_candidates": 622,
+    "candidate_grade_counts": {
+      "5": 507,
+      "4": 109,
+      "3": 6
+    },
+    "owner_control_rulings": 35,
+    "numerical_whitelist": 657,
+    "membership_exclusions": 60,
+    "total_scope_keys": 717,
+    "new_basic_recognitions_against_captured_baseline": 622,
+    "control_grade_changes_against_captured_baseline": 15,
+    "selected_exclusions_present_in_primary_baseline": 4,
+    "selected_exclusions_already_absent_in_primary_baseline": 56,
+    "captured_primary_before": 50800,
+    "expected_primary_after_on_exact_captured_baseline": 51418,
+    "deferred_unapproved": 0,
+    "deferred_calibration_held": 0,
+    "older_registry_not_release_scope": true
+  },
+  "receiving_thread_requirements": "Rebase against actual current release, use existing versioned native readers/builders and unchanged fixed scoring model; certify every current hole, saved-rule compatibility, role-owned recognition support, exclusions across all fallbacks, actual browser entry points and served assets before publication. Do not bulk-publish shared research checkout."
+}

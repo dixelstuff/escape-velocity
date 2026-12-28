@@ -1,4 +1,4 @@
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=compound-v3-dec28-v1';
 
 /** Charge each use pattern once on a completed route, after the normal score. */
 export function routeReuseTreatment(state,policy,score){

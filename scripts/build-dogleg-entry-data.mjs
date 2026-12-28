@@ -3,6 +3,10 @@ import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'no
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
 import {UNIFIED_PAIR_ID,UNIFIED_PAIR_VERSION} from '../static/unified-pairs.mjs';
 import {RELEASE} from '../static/combined-cleverness/release.mjs';
+if(UNIFIED_PAIR_VERSION==='unified-pairs-v11'){
+ const old=(await import('../static/dogleg-entry-data-v9.mjs')).default,delta=JSON.parse(fs.readFileSync('reports/compound-v3-app-release-2026-12-28/intake/approved-pair-delta.json')),pairs=new Map(old.pairs);for(const k of Object.keys(delta.membership_exclusions))pairs.delete(k);for(const[k,v]of Object.entries(delta.numerical_updates)){if(v.grade>=2)pairs.set(k,v.grade);else pairs.delete(k);}
+ const payload={...old,version:'setup-earned-entry-data-v10',source:UNIFIED_PAIR_ID,pairs:[...pairs].sort(([a],[b])=>a.localeCompare(b)),bindings:{...old.bindings,approved_delta_sha256:crypto.createHash('sha256').update(fs.readFileSync('reports/compound-v3-app-release-2026-12-28/intake/approved-pair-delta.json')).digest('hex')}};delete payload.id;const id=crypto.createHash('sha256').update(JSON.stringify(payload)).digest('hex'),text='// Approved scoped grade updates; old entry readers retained.\nexport default '+JSON.stringify({...payload,id})+';\n';if(process.argv.includes('--check'))assert.equal(fs.readFileSync('static/dogleg-entry-data.mjs','utf8'),text);else fs.writeFileSync('static/dogleg-entry-data.mjs',text);console.log({id,pairs:pairs.size});process.exit(0);
+}
 if(UNIFIED_PAIR_VERSION==='unified-pairs-v10'){
  const removal=JSON.parse(fs.readFileSync('reports/pair-cleanup-runtime-2026-12-23/approved-removals.json')),excluded=new Set(removal.keys);
  const old=(await import('../static/dogleg-entry-data-v8.mjs')).default,data=(await import('../static/dogleg-entry-data.mjs')).default;

@@ -1,0 +1,110 @@
+{
+  "candidate.mjs": {
+    "./scorer/vector-cleverness/index.mjs": "dec27-top600-v1",
+    "../cleverness-live-score.mjs": "dec27-top600-v1",
+    "../unified-pairs.mjs": "combined-dec23-v1",
+    "./hooks.mjs": "wg19-combined-v13",
+    "../spelling-equivalence.mjs": "wg19-combined-v13",
+    "./scorer/vector-cleverness/cleverness-v6.mjs": "wg19-combined-v13"
+  },
+  "catalogue.mjs": {
+    "../pair-membership-exclusions.mjs": "combined-dec23-v1",
+    "./association-store.mjs": "wg19-combined-v13",
+    "../spelling-equivalence.mjs": "wg19-combined-v13"
+  },
+  "common-pivot.mjs": {
+    "../unified-pairs.mjs": "combined-dec23-v1"
+  },
+  "index.mjs": {
+    "../vector-cleverness/index.mjs": "dec27-top600-v1",
+    "../active-cleverness.mjs": "flag-finish-dec26-v1",
+    "./release.mjs": "combined-dec23-v1",
+    "./catalogue.mjs": "combined-dec23-v1",
+    "./candidate.mjs": "dec27-top600-v1",
+    "./linguistic-plans.mjs": "combined-dec23-v1",
+    "./common-pivot.mjs": "combined-dec23-v1",
+    "./removable-ceiling.mjs": "dec27-top600-v1",
+    "./recognition/catalogue.mjs": "combined-dec23-v1",
+    "./recognition/scoring.mjs": "combined-dec23-v1",
+    "../spelling-equivalence.mjs": "wg19-combined-v13",
+    "./route-reuse.mjs": "wg19-repeat-taper-v14"
+  },
+  "linguistic-plans.mjs": {
+    "../unified-pairs.mjs": "combined-dec23-v1",
+    "../spelling-equivalence.mjs": "wg19-combined-v13"
+  },
+  "recognition/catalogue.mjs": {
+    "../../pair-membership-exclusions.mjs": "combined-dec23-v1",
+    "../../unified-pairs.mjs": "combined-dec23-v1",
+    "./binding.mjs": "wg22-player-pairs-v17",
+    "../../spelling-equivalence.mjs": null
+  },
+  "recognition/scoring.mjs": {
+    "../../pair-membership-exclusions.mjs": "combined-dec23-v1",
+    "../../unified-pairs.mjs": "combined-dec23-v1",
+    "../../spelling-equivalence.mjs": "wg19-combined-v13"
+  },
+  "removable-ceiling.mjs": {
+    "../engine.mjs": "dec27-top600-v1"
+  },
+  "scorer/cleverness-live-score.mjs": {
+    "./dogleg-continuation.mjs": "dec27-top600-v1",
+    "./dogleg-strategy-bonus.mjs": "dec27-top600-v1",
+    "../../finishing-role.mjs": "dec27-top600-v1",
+    "./incoming-dogleg-credit.mjs": "dec27-top600-v1",
+    "./vector-cleverness/band-free.mjs": "wg19-combined-v13"
+  },
+  "scorer/dogleg-continuation.mjs": {
+    "../../engine.mjs": "dec27-top600-v1",
+    "./vector-cleverness/cleverness-v6.mjs": "wg19-combined-v13"
+  },
+  "scorer/dogleg-strategy-bonus.mjs": {
+    "../../engine.mjs": "dec27-top600-v1",
+    "./vector-cleverness/band-free.mjs": "wg19-combined-v13"
+  },
+  "scorer/incoming-dogleg-credit.mjs": {
+    "./dogleg-strategy-bonus.mjs": "dec27-top600-v1",
+    "./vector-cleverness/band-free.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/index.mjs": {
+    "../dogleg-continuation.mjs": "dec27-top600-v1",
+    "../cleverness-live-score.mjs": "dec27-top600-v1",
+    "../../../finishing-role.mjs": "dec27-top600-v1",
+    "./cleverness-v6.mjs": "wg19-combined-v13",
+    "./cleverness-v6.5.mjs": "wg19-combined-v13",
+    "./cleverness-v6.6.mjs": "wg19-combined-v13",
+    "./cleverness-v6.7.mjs": "wg19-combined-v13"
+  },
+  "association-store.mjs": {
+    "../spelling-equivalence.mjs": "wg19-combined-v13"
+  },
+  "hooks.mjs": {
+    "../spelling-equivalence.mjs": "wg19-combined-v13"
+  },
+  "route-reuse.mjs": {
+    "../spelling-equivalence.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/band-free.mjs": {
+    "./cleverness-v6.7.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/cleverness-v6.4.mjs": {
+    "../../hooks.mjs": "wg19-combined-v13",
+    "./cleverness-v6.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/cleverness-v6.5.mjs": {
+    "./cleverness-v6.mjs": "wg19-combined-v13",
+    "./cleverness-v6.4.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/cleverness-v6.6.mjs": {
+    "../../hooks.mjs": "wg19-combined-v13",
+    "./cleverness-v6.5.mjs": "wg19-combined-v13",
+    "./cleverness-v6.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/cleverness-v6.7.mjs": {
+    "./cleverness-v6.6.mjs": "wg19-combined-v13",
+    "./cleverness-v6.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/cleverness-v6.mjs": {
+    "../../hooks.mjs": "wg19-combined-v13"
+  }
+}

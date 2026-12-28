@@ -1,0 +1,11 @@
+# Preflight passed
+
+Baseline:0c9cef586c0fd0d5c9ca58ef2d7993a62e9cc65c, reconfirmed on remote and public served scorer. Exact622 additions,15 control grade changes,20 matching controls and60 exclusions (4 present/56 already absent); no outside717-identity permissions change. Original authority/hash/mutation verifier and portable native reader comparison passed. Approved WIND–WOOD5 retained; only former#928 withdrawn, as directly authorised by owner.
+
+All226 current release checks passed (225-command full final run plus the separately run compatible-reader rollback probe). All983×38128 complete current collection, archive/entry, legacy/current breadth, dogleg-placement and flag-finish audits passed with current source bindings. Zero endpoint or fixed-threshold conflicts remain. Flag proof covers1549 reachable holds,1549 finishing witnesses and6196 geometry checks. All953 unchanged example routes finish and rescore;48 displayed scores refresh under the approved data.
+
+Isolated public/admin desktop and iPhone13 Chrome-emulated tests passed:953/983 selectors, former#928 absent, ordinary finish/example/reload, new CLIFF–SIDE rescue and persisted grade4 recognition with existing50% predicted share, UK/US scoring of both previously failing examples, original v17 save restore exact, invalid input/reload preserve state, valid suffix adopts19 after1 while preserving its prefix, withdrawn928 saved finish remains exact. No personal storage accessed; zero page errors.
+
+Necessary compatibility fix and full scope are documented in HANDOFF.md. All fixed scoring models, weights, geometry, vocabulary, per-hole thresholds, existing placement/flag bindings and162 owner route picks remain exact. The historical v18 scorer successfully reads current saved histories using retained readers. Physical iPhone Safari and rendered/deployed rollback were not tested. Recovery must retain v19/data11/arrival12/entry10 readers and both saved placement/flag readers; do not wholesale revert to reader-blind0c9cef5.
+
+Only bounded intake/runtime data, source, tests, reproducible audit reports and summaries are committed. Full native exports and preliminary/debug evidence remain offline with hashes. Publication and post-deploy status are recorded separately after the commit exists.

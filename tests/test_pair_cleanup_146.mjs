@@ -1,8 +1,9 @@
+// The original146-case cleanup is historical; exercise its frozen v10 view on current readers.
 /** Probe actual readers, every approved identity/order/mask, including historical replay. */
 import assert from 'node:assert/strict';import fs from 'node:fs';
 import{loadResearchModel}from'../scripts/cleverness-research-utils.mjs';
-import{PAIR_EXCLUSION_KEYS,pairMembershipExcluded}from'../static/pair-membership-exclusions.mjs';
-import{unifiedPair,UNIFIED_PAIR_ID,V9_UNIFIED_PAIR_ID}from'../static/unified-pairs.mjs';
+import{PREVIOUS_PAIR_EXCLUSION_KEYS as PAIR_EXCLUSION_KEYS,pairMembershipExcluded}from'../static/pair-membership-exclusions.mjs';
+import{unifiedPair,V10_UNIFIED_PAIR_ID as UNIFIED_PAIR_ID,V9_UNIFIED_PAIR_ID}from'../static/unified-pairs.mjs';
 import{contactAdjustmentTerms,bindContactModel,contactWithoutOutgoingCut,contactRuleForRetry,newContactRule,isSmoothOutgoingContactVersion,PREVIOUS_OUTGOING_CONTACT_VERSION}from'../static/contact-adjustments.mjs';
 import{arrivalPair}from'../static/arrival-pairs.mjs';import{doglegEntryGrade}from'../static/dogleg-entry.mjs';
 import oldEntry from'../static/dogleg-entry-data-v8.mjs';
@@ -10,7 +11,7 @@ import{breadthRecognisedPair}from'../static/breadth-eligibility.mjs';
 import{SharedEvidenceStore}from'../static/combined-cleverness/catalogue.mjs';
 import{loadRecognitionPredictions}from'../static/combined-cleverness/recognition/catalogue.mjs';
 import{recognitionScoring}from'../static/combined-cleverness/recognition/scoring.mjs';
-import{RELEASE}from'../static/combined-cleverness/release.mjs';import{RELEASE as OLD}from'../static/combined-cleverness/release-v17.mjs';
+import{RELEASE}from'../static/combined-cleverness/release-v18.mjs';import{RELEASE as OLD}from'../static/combined-cleverness/release-v17.mjs';
 const{e}=loadResearchModel(),index=bindContactModel(e),fetcher=async u=>new Response(fs.readFileSync(u)),base=new URL('../static/combined-cleverness/',import.meta.url);
 const stores=await Promise.all([OLD,RELEASE].map(r=>new SharedEvidenceStore(new URL(r.catalogue.file,base),{fetcher,manifestSha:r.catalogue.sha256,pairVersion:r.pair_version,maxChunks:128}).init(e.words)));
 const catalogues=await Promise.all([OLD,RELEASE].map(r=>loadRecognitionPredictions({fetcher,binding:r.recognition_experiment.binding,pairVersion:r.pair_version})));

@@ -1,0 +1,152 @@
+{
+  "hole": "daily-2032-04-03",
+  "number": 928,
+  "publicNumber": 928,
+  "words": [
+    "clip",
+    "wind",
+    "wood"
+  ],
+  "grade": {
+    "grade": 5,
+    "basic": true,
+    "high": true,
+    "scope_kind": "approved_compound_candidate",
+    "owner_authority": {
+      "path": "reports/compound-coverage-recovery-2026-12-27/approval-479-2026-12-28/adjudications.json",
+      "sha256": "197ea83171aaa187a606c6967782fede3835eb439175851c85ba6822f86006f3"
+    },
+    "permanent_numerical_lock": false,
+    "prediction_key": "wind|wood"
+  },
+  "baseline": {
+    "allowed": true,
+    "legs": [
+      {
+        "start": "clip",
+        "target": "wind",
+        "direct": false,
+        "screen": "tee-submission",
+        "event": {
+          "word": "wind",
+          "origin": "clip",
+          "launch": 0.005449074176794966,
+          "destination": 0.9999494359647088,
+          "required": 0.215,
+          "trip_fraction": 1,
+          "boundary": true,
+          "success": false,
+          "inside": true,
+          "won": false,
+          "attempt": 1,
+          "hub_surcharge": 0,
+          "forward": true,
+          "connected": false,
+          "safe": true,
+          "outcome": "miss",
+          "backtrack": false,
+          "stage": 0,
+          "leg_target": "wind",
+          "leg_baseline": 0.005449074176794966,
+          "leg_threshold": 0.265
+        },
+        "won": false,
+        "strokes": 1
+      },
+      {
+        "start": "wind",
+        "target": "wood",
+        "direct": false,
+        "screen": "independent-endpoint-connection",
+        "hypothetical_lie": true,
+        "event": {
+          "word": "wood",
+          "origin": "wind",
+          "launch": 0.1856743708731301,
+          "destination": 1,
+          "required": 0.20975,
+          "trip_fraction": 1,
+          "boundary": true,
+          "success": false,
+          "inside": true,
+          "won": false,
+          "attempt": 1,
+          "hub_surcharge": 0,
+          "forward": true,
+          "connected": false,
+          "safe": true,
+          "outcome": "miss",
+          "backtrack": false
+        }
+      }
+    ],
+    "message": ""
+  },
+  "candidate": {
+    "allowed": false,
+    "legs": [
+      {
+        "start": "clip",
+        "target": "wind",
+        "direct": false,
+        "screen": "tee-submission",
+        "event": {
+          "word": "wind",
+          "origin": "clip",
+          "launch": 0.005449074176794966,
+          "destination": 0.9999494359647088,
+          "required": 0.215,
+          "trip_fraction": 1,
+          "boundary": true,
+          "success": false,
+          "inside": true,
+          "won": false,
+          "attempt": 1,
+          "hub_surcharge": 0,
+          "forward": true,
+          "connected": false,
+          "safe": true,
+          "outcome": "miss",
+          "backtrack": false,
+          "stage": 0,
+          "leg_target": "wind",
+          "leg_baseline": 0.005449074176794966,
+          "leg_threshold": 0.265
+        },
+        "won": false,
+        "strokes": 1
+      },
+      {
+        "start": "wind",
+        "target": "wood",
+        "direct": true,
+        "screen": "independent-endpoint-connection",
+        "hypothetical_lie": true,
+        "event": {
+          "word": "wood",
+          "origin": "wind",
+          "launch": 0.1856743708731301,
+          "destination": 1,
+          "required": 0.20975,
+          "trip_fraction": 1,
+          "boundary": true,
+          "success": true,
+          "inside": true,
+          "won": true,
+          "attempt": 1,
+          "effective_contact": 0.3156743708731301,
+          "contact_floor": 0.18,
+          "hub_surcharge": 0,
+          "forward": true,
+          "connected": true,
+          "safe": true,
+          "outcome": "green",
+          "backtrack": false
+        }
+      }
+    ],
+    "message": "WOOD can be played directly from WIND."
+  },
+  "currentRules": "frequency-phrases-v19",
+  "rawCosine": 0.1856743708731301
+}

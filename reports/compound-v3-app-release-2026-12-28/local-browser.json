@@ -1,0 +1,65 @@
+{
+  "base": "http://127.0.0.1:51297/",
+  "isolatedContexts": true,
+  "personalStorageAccessed": false,
+  "rows": [
+    {
+      "scenario": "fresh-public-admin",
+      "mobile": false,
+      "publicCount": 953,
+      "adminCount": 983,
+      "retiredAbsent": true,
+      "scorer": "combined-swow-monotone-target-norm-v19",
+      "standardReloadKeyPreserved": true,
+      "rescuedPair": "cliff|side",
+      "rescuedRoute": [
+        "cliff",
+        "side",
+        "happy",
+        "mood"
+      ],
+      "UKReplay": true,
+      "errors": [],
+      "oldRuleSuccess": false
+    },
+    {
+      "scenario": "old-save-upgrade",
+      "mobile": false,
+      "restoreExact": true,
+      "invalidInputAndReloadPreserved": true,
+      "oldPrefixExact": true,
+      "contactAdoptedAfter": 1,
+      "withdrawn928HistoryPreserved": true,
+      "errors": []
+    },
+    {
+      "scenario": "fresh-public-admin",
+      "mobile": true,
+      "publicCount": 953,
+      "adminCount": 983,
+      "retiredAbsent": true,
+      "scorer": "combined-swow-monotone-target-norm-v19",
+      "standardReloadKeyPreserved": true,
+      "rescuedPair": "cliff|side",
+      "rescuedRoute": [
+        "cliff",
+        "side",
+        "happy",
+        "mood"
+      ],
+      "UKReplay": false,
+      "errors": [],
+      "oldRuleSuccess": false
+    },
+    {
+      "scenario": "old-save-upgrade",
+      "mobile": true,
+      "restoreExact": true,
+      "invalidInputAndReloadPreserved": true,
+      "oldPrefixExact": true,
+      "contactAdoptedAfter": 1,
+      "withdrawn928HistoryPreserved": true,
+      "errors": []
+    }
+  ]
+}

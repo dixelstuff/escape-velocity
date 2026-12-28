@@ -1,8 +1,8 @@
-import {pairMembershipExcluded} from '../../pair-membership-exclusions.mjs?v=combined-dec23-v1';
-import {UNIFIED_PAIR_VERSION} from '../../unified-pairs.mjs?v=combined-dec23-v1';
+import {pairMembershipExcluded} from '../../pair-membership-exclusions.mjs?v=compound-v3-dec28-v1';
+import {UNIFIED_PAIR_VERSION} from '../../unified-pairs.mjs?v=compound-v3-dec28-v1';
 import {checkedBytes} from '../geometry-store.mjs';
-import {spellingIdentity} from '../../spelling-equivalence.mjs';
-import {RECOGNITION_PREDICTIONS} from './binding.mjs?v=wg22-player-pairs-v17';
+import {spellingIdentity} from '../../spelling-equivalence.mjs?v=compound-v3-dec28-v1';
+import {RECOGNITION_PREDICTIONS} from './binding.mjs?v=compound-v3-dec28-v1';
 
 export {RECOGNITION_PREDICTIONS};
 

@@ -1,7 +1,7 @@
-import {pairMembershipExcluded} from '../pair-membership-exclusions.mjs?v=combined-dec23-v1';
+import {pairMembershipExcluded} from '../pair-membership-exclusions.mjs?v=compound-v3-dec28-v1';
 /** Shared, versioned evidence catalogue. Gameplay allowances remain frozen in their existing view. */
-import {AssociationStore as BaseStore} from './association-store.mjs?v=wg19-combined-v13';
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
+import {AssociationStore as BaseStore} from './association-store.mjs?v=compound-v3-dec28-v1';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=compound-v3-dec28-v1';
 const hash=async bytes=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');
 const magic=(v,text)=>{if(new TextDecoder().decode(new Uint8Array(v.buffer,v.byteOffset,4))!==text)throw Error('Invalid '+text+' data');};
 const variable=(v,offset)=>{let value=0,multiplier=1,byte;do{byte=v.getUint8(offset++);value+=(byte&127)*multiplier;multiplier*=128;}while(byte&128);return [value,offset];};

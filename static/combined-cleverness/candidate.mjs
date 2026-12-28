@@ -1,10 +1,10 @@
-import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=dec27-top600-v1';
-import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=dec27-top600-v1';
-import {research} from './hooks.mjs?v=wg19-combined-v13';
+import {scoreVectorInput} from './scorer/vector-cleverness/index.mjs?v=compound-v3-dec28-v1';
+import {applyLiveCleverness} from '../cleverness-live-score.mjs?v=compound-v3-dec28-v1';
+import {research} from './hooks.mjs?v=compound-v3-dec28-v1';
 import {infer} from './inference.mjs?v=wg19-combined-v13';
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
-import {unifiedPair} from '../unified-pairs.mjs?v=combined-dec23-v1';
-import {pairCredibility} from './scorer/vector-cleverness/cleverness-v6.mjs?v=wg19-combined-v13';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=compound-v3-dec28-v1';
+import {unifiedPair} from '../unified-pairs.mjs?v=compound-v3-dec28-v1';
+import {pairCredibility} from './scorer/vector-cleverness/cleverness-v6.mjs?v=compound-v3-dec28-v1';
 import {correctNativeAnchor} from './generic-word-policy.mjs?v=wg19-combined-v13';
 import {linearPredictor,boundedTargetHead} from './bounded-head.mjs?v=wg19-combined-v13';
 const clip=x=>Math.max(0,Math.min(1,x)),mean=values=>values.reduce((a,b)=>a+b,0)/values.length;

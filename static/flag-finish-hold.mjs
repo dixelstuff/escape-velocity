@@ -1,6 +1,6 @@
 /** Versioned, hole-bound permission to withhold only an automatic finish. */
-import {sha256} from './dogleg-placement.mjs?v=dogleg-placement-dec26-v1';
-import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
+import {sha256} from './dogleg-placement.mjs?v=compound-v3-dec28-v1';
+import {spellingIdentity} from './spelling-equivalence.mjs?v=compound-v3-dec28-v1';
 export const FLAG_HOLD_VERSION='very-poor-flag-finish-v1',FLAG_HOLD_WIDTHS=3,FLAG_RECOVERY_CONTACT=.10;
 const valid=new WeakSet(),unsigned=r=>JSON.stringify([r.version,r.hole_id,r.tee,r.dogleg,r.flag,r.threshold,r.ball_widths,r.minimum_contact,r.words]);
 export function flagHoldSettings(value){

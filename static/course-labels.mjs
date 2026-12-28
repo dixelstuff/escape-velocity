@@ -1,7 +1,7 @@
 import {layoutLabels,visibleAttempts} from './map.mjs?v=wg23-refresh-labels-v1';
-import {waypointAnchors,waypointLabelObstacle} from './waypoint-map.mjs?v=flag-finish-dec26-v1';
-import {wordLieKey,currentLieKey} from './word-lies.mjs?v=wg19-combined-v13';
-import {stateSpelling} from './spelling-equivalence.mjs?v=wg19-combined-v13';
+import {waypointAnchors,waypointLabelObstacle} from './waypoint-map.mjs?v=compound-v3-dec28-v1';
+import {wordLieKey,currentLieKey} from './word-lies.mjs?v=compound-v3-dec28-v1';
+import {stateSpelling} from './spelling-equivalence.mjs?v=compound-v3-dec28-v1';
 import {usefulForwardMiss} from './play-feedback.mjs?v=wg19-combined-v13';
 
 const esc=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));

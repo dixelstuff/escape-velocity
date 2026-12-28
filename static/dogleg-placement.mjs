@@ -1,4 +1,4 @@
-import {spellingIdentity} from './spelling-equivalence.mjs?v=wg19-combined-v13';
+import {spellingIdentity} from './spelling-equivalence.mjs?v=compound-v3-dec28-v1';
 export const PLACEMENT_VERSION='hole-specific-outside-dogleg-v1';
 export const PLACEMENT_GAP=0.00001;
 // Browser-safe synchronous SHA-256: saved rule validation must complete before replay.

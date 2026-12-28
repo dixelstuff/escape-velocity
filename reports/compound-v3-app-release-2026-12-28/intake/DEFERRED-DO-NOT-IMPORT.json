@@ -1,0 +1,51 @@
+{
+  "scope": "All CR01–CR12R owner decisions in this recovery run are resolved. No pending candidate or calibration-held identities from the run are deferred. Older unrelated holds/queues remain outside release scope.",
+  "pending_pointer": {
+    "version": "pending-compound-owner-approvals-pointer-v10",
+    "path": "reports/compound-coverage-recovery-2026-12-27/cr12r-owner-approval-2026-12-28/pending-after-approval.json",
+    "sha256": "95c6727b61f08db40a30c7d586181f3a6223063d5956d5a884c62ecf974aad79",
+    "pending_pairs": 0,
+    "newly_added": 0,
+    "grade_counts": {},
+    "approval": {
+      "path": "reports/compound-coverage-recovery-2026-12-27/cr12r-owner-approval-2026-12-28/adjudications.json",
+      "sha256": "1161b657b55c27b6d324cbf6a6fba4c48147717f600a342d9c4be6732ac6ffbe"
+    },
+    "scope": "All12 former pending compounds approved by owner; retain archived pending source and approval evidence. No other historical queue changed."
+  },
+  "calibration_pointer": {
+    "version": "pending-compound-calibration-pointer-v6",
+    "path": "reports/compound-coverage-recovery-2026-12-27/cr12r-recovery-resolution-2026-12-28/active-calibration-hold-after-recovery.json",
+    "sha256": "e0924b2bd3030ece6af19a8730da2978ef05db3121006907ab9020e473adc907",
+    "batch_id": "CR12",
+    "status": "resolved_by_prospective_recovery",
+    "pairs": 0,
+    "scope": "No active numerical calibration hold remains. The original24-case CR12 failure remains immutable; its12 surviving candidates are now pending owner review from calibrated CR12R.",
+    "original_batch_fresh": 24,
+    "owner_removed_pairs": [
+      "air|soft",
+      "black|face",
+      "box|fire",
+      "cotton|wood",
+      "cruiser|weight",
+      "field|green",
+      "flag|staff",
+      "green|winter",
+      "land|wild",
+      "red|shirt",
+      "river|walk",
+      "tide|water"
+    ],
+    "recovery_resolution": {
+      "path": "reports/compound-coverage-recovery-2026-12-27/cr12r-recovery-resolution-2026-12-28/resolution.json",
+      "sha256": "6b63391c57d79818c3869d40e1f2dbba5c1e6c577224dfd2df91bc36a0276c88"
+    }
+  },
+  "pending_keys": [],
+  "calibration_held_keys": [],
+  "membership_keeps_pending_numeric_approval": [],
+  "existing_older_hold_registry": {
+    "path": "reports/pair-grading/pilot-pending-editorial-holds.json",
+    "sha256": "77d7cd0fc7e69c8b5c5fae7f28f3186cf72d5d43cacc6cfa81e5a04b69a1fbac"
+  }
+}

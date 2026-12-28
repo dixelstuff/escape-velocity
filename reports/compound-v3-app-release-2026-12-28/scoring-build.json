@@ -1,0 +1,36 @@
+{
+  "binding": {
+    "version": "word-golf-recognition-predictions-v1",
+    "file": "predictions-v1-00aa0c4e73298a59.json",
+    "sha256": "00aa0c4e73298a5922c05ababc047a5d656866ea3c9f0c6ddcbb9dcddb0ad461",
+    "bytes": 406037,
+    "gzip": "predictions-v1-00aa0c4e73298a59.json.gz",
+    "gzip_sha256": "76063d584cc37f8e9136a975d36d61e0d163b8b05c12d4caef19676e7f611186",
+    "gzip_bytes": 112632,
+    "rows": 10420
+  },
+  "sidecarBefore": 9798,
+  "sidecarAfter": 10420,
+  "numericalDecisions": 657,
+  "measuredPreserved": 15,
+  "predictedUpdated": 642,
+  "reviewed": 8828,
+  "positive": 6650,
+  "priorModel": {
+    "file": "model.json",
+    "sha256": "147cf9de1c4fdbf27ef2a84d21f07d221d085a241a344f6fb3687f7e0086830e"
+  },
+  "model": {
+    "file": "model.json",
+    "sha256": "147cf9de1c4fdbf27ef2a84d21f07d221d085a241a344f6fb3687f7e0086830e"
+  },
+  "priorCatalogue": {
+    "file": "data/manifest-unified-v12.json",
+    "sha256": "876ff1d008e79fc58f27d2912cb23734fe497dab7b1cebb86bd84ceac149a603"
+  },
+  "catalogue": {
+    "file": "data/manifest-unified-v12.json",
+    "sha256": "876ff1d008e79fc58f27d2912cb23734fe497dab7b1cebb86bd84ceac149a603"
+  },
+  "release_sha256": "484abca2322b95aa41f46dfd26499eb3f99439b17265301d1852bce592459db1"
+}

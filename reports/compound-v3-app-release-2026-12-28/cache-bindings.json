@@ -1,0 +1,223 @@
+{
+  "tag": "compound-v3-dec28-v1",
+  "changedModules": [
+    "static/active-cleverness.mjs",
+    "static/admin-hole-order.mjs",
+    "static/app.js",
+    "static/arrival-pairs.mjs",
+    "static/assessment-worker.mjs",
+    "static/assessment.mjs",
+    "static/association-core.mjs",
+    "static/association-key.mjs",
+    "static/association-panel.mjs",
+    "static/association.mjs",
+    "static/attempt-ghosts.mjs",
+    "static/best-route-card.mjs",
+    "static/best-route-selection.mjs",
+    "static/breadth-eligibility.mjs",
+    "static/cleverness-key.mjs",
+    "static/cleverness-live-score.mjs",
+    "static/cleverness-panel.mjs",
+    "static/cleverness-playtest-panel.mjs",
+    "static/cleverness-storage-upgrade.mjs",
+    "static/cleverness-v4-key.mjs",
+    "static/cleverness-v4-panel.mjs",
+    "static/cleverness-v4.mjs",
+    "static/cleverness-v5-key.mjs",
+    "static/cleverness-v5-panel.mjs",
+    "static/cleverness-v5.mjs",
+    "static/cleverness.mjs",
+    "static/combined-cleverness/association-store.mjs",
+    "static/combined-cleverness/candidate.mjs",
+    "static/combined-cleverness/catalogue.mjs",
+    "static/combined-cleverness/common-pivot.mjs",
+    "static/combined-cleverness/hooks.mjs",
+    "static/combined-cleverness/index.mjs",
+    "static/combined-cleverness/linguistic-plans.mjs",
+    "static/combined-cleverness/recognition/binding.mjs",
+    "static/combined-cleverness/recognition/catalogue.mjs",
+    "static/combined-cleverness/recognition/scoring.mjs",
+    "static/combined-cleverness/release.mjs",
+    "static/combined-cleverness/removable-ceiling.mjs",
+    "static/combined-cleverness/route-reuse.mjs",
+    "static/combined-cleverness/scorer/cleverness-live-score.mjs",
+    "static/combined-cleverness/scorer/dogleg-continuation.mjs",
+    "static/combined-cleverness/scorer/dogleg-strategy-bonus.mjs",
+    "static/combined-cleverness/scorer/incoming-dogleg-credit.mjs",
+    "static/combined-cleverness/scorer/vector-cleverness/band-free.mjs",
+    "static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.4.mjs",
+    "static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.5.mjs",
+    "static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.6.mjs",
+    "static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.7.mjs",
+    "static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.mjs",
+    "static/combined-cleverness/scorer/vector-cleverness/index.mjs",
+    "static/contact-adjustments.mjs",
+    "static/course-labels.mjs",
+    "static/course-scene.mjs",
+    "static/current-cleverness.mjs",
+    "static/daily-cleverness-panel.mjs",
+    "static/daily-game.mjs",
+    "static/daily-ui.mjs",
+    "static/dogleg-continuation.mjs",
+    "static/dogleg-entry-data.mjs",
+    "static/dogleg-entry.mjs",
+    "static/dogleg-followup.mjs",
+    "static/dogleg-placement-catalogue.mjs",
+    "static/dogleg-placement.mjs",
+    "static/dogleg-strategy-bonus.mjs",
+    "static/engine.mjs",
+    "static/example-route-card.mjs",
+    "static/example-routes.mjs",
+    "static/finishing-role.mjs",
+    "static/flag-contact-curve.mjs",
+    "static/flag-finish-catalogue.mjs",
+    "static/flag-finish-hold.mjs",
+    "static/flight-log.mjs",
+    "static/hole-retirement.mjs",
+    "static/hole-selection-exclusions.mjs",
+    "static/hole-selection-policy.mjs",
+    "static/hybrid-arrival-collection.mjs",
+    "static/hybrid-arrival-evaluator.mjs",
+    "static/hybrid-arrival-migration.mjs",
+    "static/hybrid-arrival-policy.mjs",
+    "static/incoming-dogleg-credit.mjs",
+    "static/new-best-finish.mjs",
+    "static/opening-hole.mjs",
+    "static/pair-membership-exclusions.mjs",
+    "static/play-archive.mjs",
+    "static/play-record-merge.mjs",
+    "static/public-course.mjs",
+    "static/public-manifest.mjs",
+    "static/reset-personal-play.mjs",
+    "static/route-review.mjs",
+    "static/semantic-analysis.mjs",
+    "static/semantic-bunker-map.mjs",
+    "static/semantic-panel.mjs",
+    "static/short-leg-recovery.mjs",
+    "static/simulation-panel.mjs",
+    "static/skill.mjs",
+    "static/spelling-equivalence.mjs",
+    "static/unified-pair-data.mjs",
+    "static/unified-pairs.mjs",
+    "static/vector-cleverness/association-core.mjs",
+    "static/vector-cleverness/cleverness-v4.mjs",
+    "static/vector-cleverness/cleverness-v5.mjs",
+    "static/vector-cleverness/cleverness.mjs",
+    "static/vector-cleverness/evidence.mjs",
+    "static/vector-cleverness/index.mjs",
+    "static/waypoint-assessment.mjs",
+    "static/waypoint-map.mjs",
+    "static/word-lies.mjs"
+  ],
+  "importerFilesChanged": 44,
+  "scorerBindings": {
+    "candidate.mjs": {
+      "./scorer/vector-cleverness/index.mjs": "dec27-top600-v1",
+      "../cleverness-live-score.mjs": "dec27-top600-v1",
+      "../unified-pairs.mjs": "combined-dec23-v1",
+      "./hooks.mjs": "wg19-combined-v13",
+      "../spelling-equivalence.mjs": "wg19-combined-v13",
+      "./scorer/vector-cleverness/cleverness-v6.mjs": "wg19-combined-v13"
+    },
+    "catalogue.mjs": {
+      "../pair-membership-exclusions.mjs": "combined-dec23-v1",
+      "./association-store.mjs": "wg19-combined-v13",
+      "../spelling-equivalence.mjs": "wg19-combined-v13"
+    },
+    "common-pivot.mjs": {
+      "../unified-pairs.mjs": "combined-dec23-v1"
+    },
+    "index.mjs": {
+      "../vector-cleverness/index.mjs": "dec27-top600-v1",
+      "../active-cleverness.mjs": "flag-finish-dec26-v1",
+      "./release.mjs": "combined-dec23-v1",
+      "./catalogue.mjs": "combined-dec23-v1",
+      "./candidate.mjs": "dec27-top600-v1",
+      "./linguistic-plans.mjs": "combined-dec23-v1",
+      "./common-pivot.mjs": "combined-dec23-v1",
+      "./removable-ceiling.mjs": "dec27-top600-v1",
+      "./recognition/catalogue.mjs": "combined-dec23-v1",
+      "./recognition/scoring.mjs": "combined-dec23-v1",
+      "../spelling-equivalence.mjs": "wg19-combined-v13",
+      "./route-reuse.mjs": "wg19-repeat-taper-v14"
+    },
+    "linguistic-plans.mjs": {
+      "../unified-pairs.mjs": "combined-dec23-v1",
+      "../spelling-equivalence.mjs": "wg19-combined-v13"
+    },
+    "recognition/catalogue.mjs": {
+      "../../pair-membership-exclusions.mjs": "combined-dec23-v1",
+      "../../unified-pairs.mjs": "combined-dec23-v1",
+      "./binding.mjs": "wg22-player-pairs-v17",
+      "../../spelling-equivalence.mjs": null
+    },
+    "recognition/scoring.mjs": {
+      "../../pair-membership-exclusions.mjs": "combined-dec23-v1",
+      "../../unified-pairs.mjs": "combined-dec23-v1",
+      "../../spelling-equivalence.mjs": "wg19-combined-v13"
+    },
+    "removable-ceiling.mjs": {
+      "../engine.mjs": "dec27-top600-v1"
+    },
+    "scorer/cleverness-live-score.mjs": {
+      "./dogleg-continuation.mjs": "dec27-top600-v1",
+      "./dogleg-strategy-bonus.mjs": "dec27-top600-v1",
+      "../../finishing-role.mjs": "dec27-top600-v1",
+      "./incoming-dogleg-credit.mjs": "dec27-top600-v1",
+      "./vector-cleverness/band-free.mjs": "wg19-combined-v13"
+    },
+    "scorer/dogleg-continuation.mjs": {
+      "../../engine.mjs": "dec27-top600-v1",
+      "./vector-cleverness/cleverness-v6.mjs": "wg19-combined-v13"
+    },
+    "scorer/dogleg-strategy-bonus.mjs": {
+      "../../engine.mjs": "dec27-top600-v1",
+      "./vector-cleverness/band-free.mjs": "wg19-combined-v13"
+    },
+    "scorer/incoming-dogleg-credit.mjs": {
+      "./dogleg-strategy-bonus.mjs": "dec27-top600-v1",
+      "./vector-cleverness/band-free.mjs": "wg19-combined-v13"
+    },
+    "scorer/vector-cleverness/index.mjs": {
+      "../dogleg-continuation.mjs": "dec27-top600-v1",
+      "../cleverness-live-score.mjs": "dec27-top600-v1",
+      "../../../finishing-role.mjs": "dec27-top600-v1",
+      "./cleverness-v6.mjs": "wg19-combined-v13",
+      "./cleverness-v6.5.mjs": "wg19-combined-v13",
+      "./cleverness-v6.6.mjs": "wg19-combined-v13",
+      "./cleverness-v6.7.mjs": "wg19-combined-v13"
+    },
+    "association-store.mjs": {
+      "../spelling-equivalence.mjs": "wg19-combined-v13"
+    },
+    "hooks.mjs": {
+      "../spelling-equivalence.mjs": "wg19-combined-v13"
+    },
+    "route-reuse.mjs": {
+      "../spelling-equivalence.mjs": "wg19-combined-v13"
+    },
+    "scorer/vector-cleverness/band-free.mjs": {
+      "./cleverness-v6.7.mjs": "wg19-combined-v13"
+    },
+    "scorer/vector-cleverness/cleverness-v6.4.mjs": {
+      "../../hooks.mjs": "wg19-combined-v13",
+      "./cleverness-v6.mjs": "wg19-combined-v13"
+    },
+    "scorer/vector-cleverness/cleverness-v6.5.mjs": {
+      "./cleverness-v6.mjs": "wg19-combined-v13",
+      "./cleverness-v6.4.mjs": "wg19-combined-v13"
+    },
+    "scorer/vector-cleverness/cleverness-v6.6.mjs": {
+      "../../hooks.mjs": "wg19-combined-v13",
+      "./cleverness-v6.5.mjs": "wg19-combined-v13",
+      "./cleverness-v6.mjs": "wg19-combined-v13"
+    },
+    "scorer/vector-cleverness/cleverness-v6.7.mjs": {
+      "./cleverness-v6.6.mjs": "wg19-combined-v13",
+      "./cleverness-v6.mjs": "wg19-combined-v13"
+    },
+    "scorer/vector-cleverness/cleverness-v6.mjs": {
+      "../../hooks.mjs": "wg19-combined-v13"
+    }
+  }
+}

@@ -1,4 +1,4 @@
-import {sha256} from './dogleg-placement.mjs?v=dogleg-placement-dec26-v1';
+import {sha256} from './dogleg-placement.mjs?v=compound-v3-dec28-v1';
 export const FOLLOWUP_VERSION='capped-lie-dogleg-recovery-v1';
 const validated=new WeakSet();
 const canonical=r=>JSON.stringify([r.version,r.hole_id,r.placement_data,r.mode,r.minimum]);

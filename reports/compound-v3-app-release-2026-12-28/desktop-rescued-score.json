@@ -1,0 +1,478 @@
+{
+  "version": "live-combined-cleverness-v19",
+  "key": "[\"live-combined-cleverness-v19\",\"1d458bb3f65e7988a8d5f6fe489ed1054c4fe4ef2b51480aa85b96f381f832cd\",\"27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1\",{\"allow_backtracking\":false,\"attempts\":3,\"automatic_shots\":[{\"attempt\":3,\"automatic\":true,\"destination\":0.999999046976427,\"finish_reason\":\"green\",\"hub_surcharge\":0,\"inside\":true,\"launch\":0.389791969972066,\"origin\":\"happy\",\"outcome\":\"putt\",\"required\":0.095,\"success\":true,\"trip_fraction\":0,\"won\":true,\"word\":\"mood\"}],\"backward_allowance\":0.01,\"baseline\":0.17390799303393578,\"best_progress\":0.389791969972066,\"breadth_eligibility\":{\"after\":0,\"data\":\"eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856\",\"version\":\"authored-breadth-v1\"},\"challenge\":{\"attempt\":1,\"id\":\"daily-2032-08-22\",\"par\":5,\"unlimited\":true,\"version\":\"stroke-play-v1\"},\"challenge_failed\":false,\"contact_adjustment\":{\"after\":0,\"data\":\"80b874b044e6e5f245e3e065f7fc6a1a6c57eb3bb58019278394f6712ea9e994\",\"version\":\"frequency-phrases-v19\"},\"continuous_play\":true,\"current\":\"mood\",\"dogleg_entry\":{\"after\":0,\"data\":\"cbdba39ed4999d292e939d487e9f822679c75477ac338b5f4be4a0d7e1ddf22c\",\"version\":\"setup-earned-entry-v10\"},\"dogleg_finish_rule\":{\"after\":0,\"threshold\":0.4,\"version\":\"hybrid-arrival-v2\"},\"dogleg_followup\":{\"after\":0,\"data\":\"09b18c382ea1b9616f4709bb296be69661ae0c8ed0f1bb9b7f96a8477f6dcd74\",\"hole_id\":\"daily-2032-08-22\",\"minimum\":0.1,\"mode\":\"raw-floor\",\"placement_data\":\"d6eb35ef4a6cf16a78d146bb7abd81baddb8f6d3d49173c33cdcddda990f0d52\",\"version\":\"capped-lie-dogleg-recovery-v1\"},\"dogleg_placement\":{\"after\":0,\"data\":\"d6eb35ef4a6cf16a78d146bb7abd81baddb8f6d3d49173c33cdcddda990f0d52\",\"dogleg\":\"surprise\",\"flag\":\"mood\",\"gap\":0.00001,\"hole_id\":\"daily-2032-08-22\",\"start\":\"cliff\",\"threshold\":0.265,\"version\":\"hole-specific-outside-dogleg-v1\",\"words\":[\"all\",\"any\",\"anyway\",\"apparently\",\"certainly\",\"definitely\",\"despite\",\"did\",\"does\",\"either\",\"even\",\"had\",\"have\",\"here\",\"likely\",\"may\",\"means\",\"might\",\"neither\",\"never\",\"none\",\"not\",\"said\",\"say\",\"saying\",\"seems\",\"simply\",\"somewhat\",\"such\",\"then\",\"there\",\"too\",\"was\",\"whatever\",\"why\",\"will\",\"yet\"]},\"family_rescue\":true,\"final_target\":\"mood\",\"final_threshold\":0.27,\"finish_mode\":\"range\",\"flag_contact_curve\":{\"after\":0,\"version\":\"gentle-flag-contact-v1\"},\"flag_finish_hold\":{\"after\":0,\"ball_widths\":3,\"data\":\"a8b8b721a8815fb6f463bd5e00f170bfd6d4bc711523403ca6d29919dc538ca2\",\"dogleg\":\"surprise\",\"flag\":\"mood\",\"hole_id\":\"daily-2032-08-22\",\"minimum_contact\":0.1,\"tee\":\"cliff\",\"threshold\":0.27,\"version\":\"very-poor-flag-finish-v1\",\"words\":[\"certainly\",\"definitely\"]},\"history\":[{\"attempt\":1,\"backtrack\":false,\"boundary\":true,\"connected\":true,\"contact_floor\":0.18,\"destination\":0.29218439922624384,\"effective_contact\":0.34059458471791004,\"forward\":true,\"hub_surcharge\":0.01935294117647059,\"inside\":true,\"launch\":0.21059458471791004,\"leg_baseline\":0.06231913176202397,\"leg_target\":\"surprise\",\"leg_threshold\":0.265,\"origin\":\"cliff\",\"outcome\":\"waypoint\",\"required\":0.2368529411764706,\"safe\":true,\"stage\":0,\"success\":true,\"trip_fraction\":1,\"waypoint_reached\":true,\"won\":false,\"word\":\"side\"},{\"attempt\":2,\"automatic_shot\":{\"attempt\":3,\"automatic\":true,\"destination\":0.999999046976427,\"finish_reason\":\"green\",\"hub_surcharge\":0,\"inside\":true,\"launch\":0.389791969972066,\"origin\":\"happy\",\"outcome\":\"putt\",\"required\":0.095,\"success\":true,\"trip_fraction\":0,\"won\":true,\"word\":\"mood\"},\"backtrack\":false,\"boundary\":true,\"connected\":true,\"destination\":0.389791969972066,\"finish_reason\":\"green\",\"forward\":true,\"hub_surcharge\":0.021411764705882356,\"inside\":true,\"launch\":0.31786915342354405,\"leg_baseline\":0.17390799303393578,\"leg_target\":\"mood\",\"leg_threshold\":0.27,\"origin\":\"side\",\"outcome\":\"green\",\"required\":0.23291176470588235,\"safe\":true,\"stage\":1,\"success\":true,\"trip_fraction\":1,\"won\":true,\"word\":\"happy\"}],\"hole_id\":\"daily-2032-08-22\",\"launch_max\":0.215,\"launch_min\":0.095,\"leg_start\":\"side\",\"mode\":\"distance\",\"no_direct_completion\":true,\"no_direct_completion_after\":0,\"no_direct_completion_version\":\"no-direct-completion-v1\",\"pair_arrival\":{\"after\":0,\"allowance\":0.025,\"data\":\"80b874b044e6e5f245e3e065f7fc6a1a6c57eb3bb58019278394f6712ea9e994\",\"version\":\"graded-recognised-arrival-v12\"},\"plural_rescue\":true,\"plural_tolerance\":0.025,\"progress\":0.999999046976427,\"route\":[\"cliff\",\"side\",\"happy\",\"mood\"],\"rules\":\"golf-distance-v3\",\"second_leg_finish_after\":0,\"second_leg_finish_span\":0.12,\"short_leg_recovery\":{\"after\":0,\"version\":\"short-leg-finishing-recovery-v1\"},\"spelling_equivalence\":\"uk-us-v1\",\"stage\":1,\"start\":\"cliff\",\"target\":\"mood\",\"threshold\":0.27,\"waypoint\":{\"threshold\":0.265,\"turn\":\"down\",\"word\":\"surprise\"},\"waypoint_auto_finish\":true,\"waypoint_rescue\":{\"after\":0,\"version\":\"fixed-destination-v1\"},\"won\":true}]",
+  "model_sha": "27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1",
+  "hole_key": "[{\"hole_id\":\"daily-2032-08-22\",\"flag_finish_hold\":{\"version\":\"very-poor-flag-finish-v1\",\"hole_id\":\"daily-2032-08-22\",\"tee\":\"cliff\",\"dogleg\":\"surprise\",\"flag\":\"mood\",\"threshold\":0.27,\"ball_widths\":3,\"minimum_contact\":0.1,\"words\":[\"certainly\",\"definitely\"],\"after\":0,\"data\":\"a8b8b721a8815fb6f463bd5e00f170bfd6d4bc711523403ca6d29919dc538ca2\"}},{\"hole_id\":\"daily-2032-08-22\",\"dogleg_placement\":{\"version\":\"hole-specific-outside-dogleg-v1\",\"hole_id\":\"daily-2032-08-22\",\"start\":\"cliff\",\"dogleg\":\"surprise\",\"flag\":\"mood\",\"threshold\":0.265,\"gap\":0.00001,\"words\":[\"all\",\"any\",\"anyway\",\"apparently\",\"certainly\",\"definitely\",\"despite\",\"did\",\"does\",\"either\",\"even\",\"had\",\"have\",\"here\",\"likely\",\"may\",\"means\",\"might\",\"neither\",\"never\",\"none\",\"not\",\"said\",\"say\",\"saying\",\"seems\",\"simply\",\"somewhat\",\"such\",\"then\",\"there\",\"too\",\"was\",\"whatever\",\"why\",\"will\",\"yet\"],\"after\":0,\"data\":\"d6eb35ef4a6cf16a78d146bb7abd81baddb8f6d3d49173c33cdcddda990f0d52\"}},{\"dogleg_followup\":{\"version\":\"capped-lie-dogleg-recovery-v1\",\"hole_id\":\"daily-2032-08-22\",\"placement_data\":\"d6eb35ef4a6cf16a78d146bb7abd81baddb8f6d3d49173c33cdcddda990f0d52\",\"mode\":\"raw-floor\",\"minimum\":0.1,\"after\":0,\"data\":\"09b18c382ea1b9616f4709bb296be69661ae0c8ed0f1bb9b7f96a8477f6dcd74\"}},{\"breadth_eligibility\":{\"version\":\"authored-breadth-v1\",\"data\":\"eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856\",\"after\":0}},{\"dogleg_entry\":{\"version\":\"setup-earned-entry-v10\",\"data\":\"cbdba39ed4999d292e939d487e9f822679c75477ac338b5f4be4a0d7e1ddf22c\",\"after\":0}},{\"flag_contact_curve\":{\"version\":\"gentle-flag-contact-v1\",\"after\":0}},{\"short_leg_recovery\":{\"version\":\"short-leg-finishing-recovery-v1\",\"after\":0}},{\"pair_arrival\":{\"version\":\"graded-recognised-arrival-v12\",\"data\":\"80b874b044e6e5f245e3e065f7fc6a1a6c57eb3bb58019278394f6712ea9e994\",\"allowance\":0.025,\"after\":0}},{\"no_direct_completion\":true,\"after\":0},\"cliff\",\"surprise\",\"mood\",5,\"current\",0.27,0.27,0.095,0.215,0.265,\"golf-distance-v3\",\"distance\",\"range\",null,null,false,true,true,0.025,true,{\"spelling_equivalence\":\"uk-us-v1\"},{\"dogleg_finish_rule\":{\"version\":\"hybrid-arrival-v2\",\"threshold\":0.4,\"after\":0}},{\"waypoint_rescue\":{\"version\":\"fixed-destination-v1\",\"after\":0}},{\"contact_adjustment\":{\"version\":\"frequency-phrases-v19\",\"after\":0,\"data\":\"80b874b044e6e5f245e3e065f7fc6a1a6c57eb3bb58019278394f6712ea9e994\"}}]",
+  "tee": "cliff",
+  "waypoint": "surprise",
+  "flag": "mood",
+  "par": 5,
+  "route": [
+    "cliff",
+    "side",
+    "happy",
+    "mood"
+  ],
+  "strokes": 3,
+  "golf_result": "Eagle",
+  "score": 86,
+  "unrounded_score": 85.9382595067359,
+  "baseline_score": 89,
+  "baseline_unrounded_score": 88.53886861551484,
+  "components": {
+    "semantic_ingenuity": 0.5438667663362258,
+    "strategic_effectiveness": 0.7534375,
+    "route_elegance": 0.6215334686615802
+  },
+  "corner_utility": 0,
+  "landing": "side",
+  "strongest_stage": "landing",
+  "strongest_sequence": [
+    "cliff",
+    "side",
+    "happy"
+  ],
+  "leg_efficiency": {
+    "available": true,
+    "legs": [
+      {
+        "name": "tee_to_dogleg",
+        "strokes": 1,
+        "factor": 1,
+        "ceiling": 1,
+        "hard": false
+      },
+      {
+        "name": "dogleg_to_flag",
+        "strokes": 2,
+        "factor": 1,
+        "ceiling": 1,
+        "hard": false
+      }
+    ],
+    "total_strokes": 3,
+    "dogleg_manual_stroke": 1,
+    "dogleg_route_position": 1,
+    "factor": 1,
+    "ceiling": 1,
+    "hard_ceiling": false,
+    "exempt_redundant_positions": [],
+    "applied_operator": "factor_then_ceiling",
+    "interpretation": "The worst-leg factor limits range earning once. No symmetry or balanced-split bonus."
+  },
+  "golf_range": [
+    70,
+    100
+  ],
+  "quality": {
+    "value": 0.7068664598880919,
+    "unbounded": 0.7068664598880919,
+    "terms": {
+      "baseline": 0.5,
+      "ingenuity": 0.012684645278226025,
+      "strategy_interaction": 0.12783699907143065,
+      "elegance": 0.06634481553843533
+    },
+    "before_leg": 0.7068664598880919,
+    "soft_factor_applied": 1,
+    "ceiling": 1,
+    "effective_quality_ceiling": 1,
+    "ceiling_binding": false,
+    "leg_reduction": 0,
+    "clipped": false,
+    "components_used": {
+      "I": 0.5097574194447893,
+      "S": 0.7534375,
+      "E": 0.6658620388460883
+    },
+    "joint_signal": 0.608093572576659,
+    "candidate": "harmonic",
+    "parameters": {
+      "semantic_gain": 1.3,
+      "strategy_gain": 1,
+      "elegance_gain": 0.4
+    },
+    "d_quality_d_strategy_before_clipping": 0.42340864262015604,
+    "uncertainty": []
+  },
+  "opportunity": {
+    "raw_ingenuity": 0.5873761076431239,
+    "pivot_positions": 2,
+    "extra_positions": 1,
+    "factor": 0.9259259259259258,
+    "adjusted_ingenuity": 0.5438667663362258,
+    "interpretation": "Count played intermediate positions once; sequences are not extra independent opportunities. Previous failed attempts are not part of this route.",
+    "rate": 0.08
+  },
+  "scorer_version": "combined-swow-monotone-target-norm-v19",
+  "baseline_version": "cleverness-score-v6.2",
+  "finishing_role": {
+    "version": "finishing-role-v1",
+    "available": true,
+    "applied": true,
+    "route": [
+      "cliff",
+      "side",
+      "happy",
+      "mood"
+    ],
+    "position": 2,
+    "word": "happy",
+    "bypass": {
+      "error": "Play another word to reach the flag."
+    },
+    "reason": "Nonremovable observed second-leg finisher has demonstrated role"
+  },
+  "dogleg_continuation": {
+    "version": "dogleg-continuation-v1",
+    "available": true,
+    "classification": "unchanged",
+    "route": [
+      "cliff",
+      "side",
+      "happy",
+      "mood"
+    ],
+    "position": 1,
+    "actual_strokes": 3,
+    "landing": "side",
+    "next": "happy",
+    "reason": "Observed next contact failed; existing role applies",
+    "skipped": {
+      "completed": false,
+      "strokes": 1,
+      "route": [
+        "cliff"
+      ],
+      "landing": null
+    }
+  },
+  "dogleg_access": {
+    "version": "dogleg-access-bonus-v1",
+    "evidence_version": "dogleg-access-evidence-v2",
+    "route": [
+      "cliff",
+      "side",
+      "happy",
+      "mood"
+    ],
+    "position": 1,
+    "available": true,
+    "eligible": true,
+    "incoming_gain": 1,
+    "outgoing_gain": 0,
+    "margin_span": 0.05,
+    "reason": "Alternative dogleg landing",
+    "landing": "side",
+    "waypoint": "surprise",
+    "prior": "cliff",
+    "next": "happy",
+    "next_automatic": false,
+    "incoming": {
+      "works": false,
+      "margin": 0.1661318486301329,
+      "gain": 1,
+      "event": {
+        "word": "surprise",
+        "origin": "cliff",
+        "launch": 0.06231913176202397,
+        "destination": 1,
+        "required": 0.22845098039215686,
+        "trip_fraction": 1,
+        "boundary": true,
+        "success": false,
+        "inside": true,
+        "won": false,
+        "attempt": 1,
+        "hub_surcharge": 0.013450980392156866,
+        "forward": true,
+        "connected": false,
+        "safe": true,
+        "outcome": "miss",
+        "backtrack": false,
+        "stage": 0,
+        "leg_target": "surprise",
+        "leg_baseline": 0.06231913176202397,
+        "leg_threshold": 0.265
+      }
+    },
+    "outgoing": {
+      "works": true,
+      "margin": 0,
+      "gain": 0,
+      "event": {
+        "word": "happy",
+        "origin": "surprise",
+        "launch": 0.3961737847330369,
+        "destination": 0.389791969972066,
+        "required": 0.23291176470588235,
+        "trip_fraction": 1,
+        "boundary": true,
+        "success": true,
+        "inside": true,
+        "won": true,
+        "attempt": 2,
+        "hub_surcharge": 0.021411764705882356,
+        "forward": true,
+        "connected": true,
+        "safe": true,
+        "outcome": "green",
+        "backtrack": false,
+        "stage": 1,
+        "leg_target": "mood",
+        "leg_baseline": 0.22169241937081097,
+        "leg_threshold": 0.27,
+        "finish_reason": "green",
+        "automatic_shot": {
+          "word": "mood",
+          "origin": "happy",
+          "automatic": true,
+          "outcome": "putt",
+          "attempt": 3,
+          "success": true,
+          "inside": true,
+          "won": true,
+          "finish_reason": "green",
+          "required": 0.095,
+          "trip_fraction": 0,
+          "hub_surcharge": 0,
+          "launch": 0.389791969972066,
+          "destination": 0.999999046976427
+        }
+      }
+    },
+    "removable": false,
+    "skip_error": null
+  },
+  "continuation_treatment": {
+    "version": "dogleg-continuation-v1",
+    "route": [
+      "cliff",
+      "side",
+      "happy",
+      "mood"
+    ],
+    "available": true,
+    "classification": "unchanged",
+    "applied": false,
+    "context": {
+      "position": 1,
+      "word": "side",
+      "base_strategy": 0.7534375,
+      "base_elegance": 0.6658620388460883,
+      "landing_effectiveness": 0.49374999999999997,
+      "relevance": 0.9874999999999999,
+      "role": 0.9874999999999999,
+      "necessary_next": true,
+      "objective_switch": true,
+      "removable": false,
+      "charged_positions": [],
+      "elegance_terms": {
+        "baseline": 0.5,
+        "credible_links": 0.18515673747922512,
+        "verified_redundancy": 0,
+        "generic_risk": -0.01929469863313682
+      },
+      "ordinary_role": 0.3,
+      "redundancy_penalty": 0.2,
+      "redundancy_saturation": 2
+    },
+    "before": {
+      "strategy": 0.7534375,
+      "elegance": 0.6658620388460883,
+      "landing": 0.49374999999999997
+    },
+    "after": {
+      "strategy": 0.7534375,
+      "elegance": 0.6658620388460883,
+      "landing": 0.49374999999999997
+    }
+  },
+  "incoming_dogleg_treatment": {
+    "version": "incoming-dogleg-credit-v1",
+    "available": true,
+    "applied": false,
+    "route": [
+      "cliff",
+      "side",
+      "happy",
+      "mood"
+    ],
+    "position": 1,
+    "reason": "One-shot dogleg retains existing scoring"
+  },
+  "band_free": {
+    "version": "combined-swow-monotone-target-norm-v19",
+    "score": 86,
+    "unrounded_score": 85.9382595067359,
+    "applied_factor": 1,
+    "maximum_for_legs": 100,
+    "legs": [
+      {
+        "leg": 1,
+        "strokes": 1,
+        "factor": 1
+      },
+      {
+        "leg": 2,
+        "strokes": 2,
+        "factor": 1
+      }
+    ],
+    "formula": "Fixed combined model within ±10 × leg factor of revised-ingenuity anchor, bounded by native leg ceiling. Apply the guarded high-score pivot reduction. Apply route reuse deductions calculated from the original combined score."
+  },
+  "primary_score": 86,
+  "primary_scorer": "combined-swow-monotone-target-norm-v19",
+  "evidence_mode": "vectors-associations-reviewed-expressions",
+  "formula_version": "combined-swow-monotone-target-norm-v19",
+  "baseline_label": "V6.2 vector-only comparison",
+  "spelling_equivalence": {
+    "version": "uk-us-v1",
+    "canonical_route": [
+      "cliff",
+      "side",
+      "happy",
+      "mood"
+    ],
+    "canonical_waypoint": "surprise"
+  },
+  "vocabulary_reference_model_sha": "3d9d067950da6a9f2d5de7edfb18087ab7cfb7f6acd4ce1d8181514e28a441f0",
+  "combined": {
+    "release_sha256": "1d458bb3f65e7988a8d5f6fe489ed1054c4fe4ef2b51480aa85b96f381f832cd",
+    "candidate_id": "combined-linguistic-approved-compound-recovery-v19",
+    "native_scorer": "band-free-harmonic-v9-finishing-role82",
+    "anchors": {
+      "current": 90.89429412164728,
+      "ingenuity": 89.57887835417824,
+      "expressions": 92.09545092253738
+    },
+    "native_components": {
+      "semantic_ingenuity": 0.5286373238686704,
+      "strategic_effectiveness": 0.7534375,
+      "route_elegance": 0.6658620388460883
+    },
+    "raw_ingenuity": {
+      "current": 0.570928309778164,
+      "ingenuity": 0.5790088089862835,
+      "expressions": 0.5873761076431239
+    },
+    "expression_credible_elegance_increment": 0.016376731182355053,
+    "mechanics_preserved": true,
+    "linguistic_treatment": {
+      "version": "watched-generic-target-soft6-v2",
+      "original_score": 87.26378361252645,
+      "original_anchor": 91.32604315109702,
+      "corrected_anchor": 89.57887835417824,
+      "generic": {
+        "occurrences": [
+          {
+            "position": 2,
+            "word": "happy",
+            "target": "mood",
+            "leg": 2,
+            "recognised_pairs": [],
+            "protected": false
+          }
+        ],
+        "affected": true,
+        "unprotected_positions": [
+          2
+        ],
+        "strength": 0.08,
+        "old_term": -0.01929469863313682,
+        "new_term": -0.08,
+        "elegance_delta": -0.06070530136686314,
+        "score_delta": -1.3255241057905494,
+        "corrected_native_components": {
+          "semantic_ingenuity": 0.536119267579892,
+          "strategic_effectiveness": 0.7534375,
+          "route_elegance": 0.6051567374792252
+        }
+      },
+      "target": {
+        "opportunities": [],
+        "raw_ingenuity": 0.5873761076431239,
+        "baseline_predictor": -0.38156047593620523,
+        "candidate_predictor": -0.38156047593620523,
+        "score": 85.9382595067359,
+        "delta": 0,
+        "original_predictor_increment": 0,
+        "bounded_predictor_increment": 0,
+        "max_new_points": 6,
+        "saturated": false
+      },
+      "retained_learned_evidence": true
+    },
+    "route_reuse": {
+      "repeated_words": [],
+      "named_dogleg_on_second_leg": false,
+      "cross_leg_repeat_points": 0,
+      "named_dogleg_second_leg_points": 0,
+      "applied_points": 0
+    },
+    "recognition_experiment": [
+      {
+        "pair": "cliff|side",
+        "grade": 4,
+        "weight": 0.17966525,
+        "source": "predicted",
+        "support": 0.718661,
+        "share": 0.5
+      }
+    ]
+  },
+  "diagnostics": {
+    "aggregation": {
+      "peak": 0.570928309778164,
+      "stage_support": 0.5446578744816922,
+      "raw_ingenuity": 0.570928309778164,
+      "dominant_stage_ingenuity": 0.570928309778164,
+      "strongest_stage": "landing",
+      "selected_stages": [
+        "landing"
+      ],
+      "dominant_contributions": [
+        {
+          "stage": "landing",
+          "contribution": 0.570928309778164,
+          "kind": "dominant strategically relevant stage"
+        }
+      ],
+      "contributions": [
+        {
+          "stage": "landing",
+          "contribution": 0.570928309778164,
+          "kind": "dominant strategically relevant stage"
+        }
+      ],
+      "rejected": [
+        {
+          "stage": "departure",
+          "reason": "shared association evidence"
+        }
+      ],
+      "weights": {
+        "approach": 0.3,
+        "landing": 0.4,
+        "departure": 0.3
+      },
+      "interpretation": "All three stages remain mandatory for strategic effectiveness and coherence. Positive originality preserves the strongest relevance-filtered stage; only disjoint stage bundles add diminishing credit. Ordinary effective stages never dilute it. V6.2 opportunity correction still follows."
+    },
+    "uncertainty": [
+      "One or both links lack lexical annotation; no deduction is applied for absence.",
+      "This is a first computational approximation, not a player percentile or validated human rating.",
+      "Low cosine is treated as uncertain, not proof an association is implausible.",
+      "Static vectors and limited WordNet coverage can miss familiar expressions and secondary senses.",
+      "The bounded replacement sample is not exhaustive uniqueness.",
+      "Total strokes choose the golf band; leg distribution and route opportunities restrict how much of it can be earned.",
+      "Direct validated leg has no interior semantic pivot: omit it from semantic support weights. Operational effectiveness is satisfied, not missing; no extra stroke-efficiency reward.",
+      "No supported lexical sense contrast; absence is neutral, vector context is not proof of senses.",
+      "A multifunctional candidate, not three separate originality rewards.",
+      "Local contrast, hubness and bounded replacement evidence are imperfect proxies for interesting relationships.",
+      "Geometric advantage is not originality; short-suffix replay is a stated-position counterfactual, not proof of human intention.",
+      "Stage bundles overlapping any association edge cannot earn an extra-stage bonus; this is conservative rather than proof of conceptual independence.",
+      "Functional access tests only the observed suffix. The 0.10 bound is an experimental design choice, not a learned probability.",
+      "V6.7 changes only final component interaction; I and S are correlated diagnostic evidence, not independent probability estimates."
+    ]
+  }
+}

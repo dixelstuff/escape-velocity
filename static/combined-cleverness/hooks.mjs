@@ -1,4 +1,4 @@
-import {spellingIdentity} from '../spelling-equivalence.mjs?v=wg19-combined-v13';
+import {spellingIdentity} from '../spelling-equivalence.mjs?v=compound-v3-dec28-v1';
 import {targetMoment} from './target-moment.mjs?v=wg19-combined-v13';
 let mode='baseline',roles=new Map(),expressions={},roleContext={};const clip=x=>Math.max(0,Math.min(1,x)),selectionAudit=[];
 const assert={ok(value,message){if(!value)throw Error(message??'Candidate invariant');}};

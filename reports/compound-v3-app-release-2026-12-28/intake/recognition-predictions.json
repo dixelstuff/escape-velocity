@@ -1,0 +1,4643 @@
+{
+  "version": "word-golf-approved-recognition-support-handoff-v1",
+  "model": {
+    "path": "reports/recognition-predictions-catalogue-2026-12-20/predictions.json",
+    "sha256": "eab021e3f0538a0d44474906333ec93399cb1d2ac8200f6be13ee53415377a39"
+  },
+  "master_recognition_evidence": {
+    "path": "reports/compound-coverage-recovery-2026-12-27/cr12r-original-controls-2026-12-28/master/recognition-evidence.json",
+    "sha256": "1f172a807e9c15c6f3c8bc43fa6153b48ae8af3b49c4d6af0c65124eb7133665"
+  },
+  "rule": "Existing frozen fitted model, approved effective grades and original measured norms only. Predictions are estimates, not new measured recognition. Direct survey support stays authoritative. No retraining, coefficient or formula change.",
+  "rows": {
+    "about|knock": {
+      "status": "direct_survey_available",
+      "grade": 4,
+      "reading": "knock about",
+      "direct_source_ids": [
+        "MWE31950"
+      ],
+      "predicted_support": null
+    },
+    "account|follower": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": null,
+      "direct_source_ids": [],
+      "predicted_support": 0.7560931950935823
+    },
+    "ache|ear": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "earache",
+      "direct_source_ids": [],
+      "predicted_support": 0.7064683798435298
+    },
+    "after|there": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "thereafter",
+      "direct_source_ids": [],
+      "predicted_support": 0.7251537910018065
+    },
+    "agent|bot": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": null,
+      "direct_source_ids": [],
+      "predicted_support": 0.7287098395824063
+    },
+    "air|brush": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "airbrush",
+      "direct_source_ids": [],
+      "predicted_support": 0.7069666716613069
+    },
+    "air|craft": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "aircraft",
+      "direct_source_ids": [],
+      "predicted_support": 0.7069592314316863
+    },
+    "air|fare": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "airfare",
+      "direct_source_ids": [],
+      "predicted_support": 0.7069974954697352
+    },
+    "air|field": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "airfield",
+      "direct_source_ids": [],
+      "predicted_support": 0.7068593197767804
+    },
+    "air|head": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "airhead",
+      "direct_source_ids": [],
+      "predicted_support": 0.7095839830277441
+    },
+    "air|line": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "airline",
+      "direct_source_ids": [],
+      "predicted_support": 0.7091927714819927
+    },
+    "air|play": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "airplay",
+      "direct_source_ids": [],
+      "predicted_support": 0.7115400407565006
+    },
+    "air|port": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "airport",
+      "direct_source_ids": [],
+      "predicted_support": 0.717848777820395
+    },
+    "air|strip": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "airstrip",
+      "direct_source_ids": [],
+      "predicted_support": 0.7069528540920114
+    },
+    "air|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "airway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7193642716715266
+    },
+    "along|side": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "alongside",
+      "direct_source_ids": [],
+      "predicted_support": 0.7267192765912689
+    },
+    "ant|eater": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "anteater",
+      "direct_source_ids": [],
+      "predicted_support": 0.6988777080177071
+    },
+    "any|place": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "anyplace",
+      "direct_source_ids": [],
+      "predicted_support": 0.6586053668791348
+    },
+    "any|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "anyway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7291358624654221
+    },
+    "apple|pine": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "pineapple",
+      "direct_source_ids": [],
+      "predicted_support": 0.6950485370851875
+    },
+    "arm|fire": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "firearm",
+      "direct_source_ids": [],
+      "predicted_support": 0.7055442867538869
+    },
+    "arm|pit": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "armpit",
+      "direct_source_ids": [],
+      "predicted_support": 0.6944436506374818
+    },
+    "arm|rest": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "armrest",
+      "direct_source_ids": [],
+      "predicted_support": 0.7041750463437574
+    },
+    "aroma|therapy": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "aromatherapy",
+      "direct_source_ids": [],
+      "predicted_support": 0.6904464699614571
+    },
+    "award|ceremony": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "award ceremony",
+      "direct_source_ids": [],
+      "predicted_support": 0.7582938275929928
+    },
+    "awe|struck": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "awestruck",
+      "direct_source_ids": [],
+      "predicted_support": 0.7073447034449896
+    },
+    "back|bare": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bareback",
+      "direct_source_ids": [],
+      "predicted_support": 0.7364804488782724
+    },
+    "back|board": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "backboard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7199649065594491
+    },
+    "back|breaking": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "backbreaking",
+      "direct_source_ids": [],
+      "predicted_support": 0.7254856763849287
+    },
+    "back|corner": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cornerback",
+      "predicted_support": 0.6489829484716088,
+      "direct_source_ids": []
+    },
+    "back|court": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "backcourt",
+      "predicted_support": 0.7199468374303704,
+      "direct_source_ids": []
+    },
+    "back|field": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "backfield",
+      "predicted_support": 0.6489308668642642,
+      "direct_source_ids": []
+    },
+    "back|green": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "greenback",
+      "direct_source_ids": [],
+      "predicted_support": 0.6489425586536681
+    },
+    "back|half": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "halfback",
+      "predicted_support": 0.7437013651087822,
+      "direct_source_ids": []
+    },
+    "back|hard": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hardback",
+      "direct_source_ids": [],
+      "predicted_support": 0.7199340827510207
+    },
+    "back|horse": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "horseback",
+      "direct_source_ids": [],
+      "predicted_support": 0.7200159252768479
+    },
+    "back|hump": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "humpback",
+      "direct_source_ids": [],
+      "predicted_support": 0.7201647298692608
+    },
+    "back|light": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "backlight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7199553405499368
+    },
+    "back|quarter": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "quarterback",
+      "direct_source_ids": [],
+      "predicted_support": 0.7200201768366311
+    },
+    "back|space": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "backspace",
+      "direct_source_ids": [],
+      "predicted_support": 0.719965969449395
+    },
+    "back|stroke": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "backstroke",
+      "direct_source_ids": [],
+      "predicted_support": 0.7255356322123816
+    },
+    "back|switch": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "switchback",
+      "direct_source_ids": [],
+      "predicted_support": 0.7200329315159807
+    },
+    "back|track": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "backtrack",
+      "direct_source_ids": [],
+      "predicted_support": 0.7199882901382568
+    },
+    "bag|pipes": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bagpipes",
+      "direct_source_ids": [],
+      "predicted_support": 0.6956512977530016
+    },
+    "bag|sand": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sandbag",
+      "direct_source_ids": [],
+      "predicted_support": 0.695599216145657
+    },
+    "ball|base": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "baseball",
+      "direct_source_ids": [],
+      "predicted_support": 0.7006211928436756
+    },
+    "ball|basket": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "basketball",
+      "direct_source_ids": [],
+      "predicted_support": 0.7005286873955432
+    },
+    "ball|eye": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "eyeball",
+      "direct_source_ids": [],
+      "predicted_support": 0.7004277128506916
+    },
+    "ball|fast": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "fastball",
+      "direct_source_ids": [],
+      "predicted_support": 0.7021860390266809
+    },
+    "ball|foot": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "football",
+      "direct_source_ids": [],
+      "predicted_support": 0.717775618426225
+    },
+    "ball|hand": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "handball",
+      "direct_source_ids": [],
+      "predicted_support": 0.7076630006671991
+    },
+    "ball|hard": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hardball",
+      "direct_source_ids": [],
+      "predicted_support": 0.7100102699417069
+    },
+    "ball|high": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "highball",
+      "predicted_support": 0.7197812222731605,
+      "direct_source_ids": []
+    },
+    "ball|kick": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "kickball",
+      "predicted_support": 0.6579088990218144,
+      "direct_source_ids": []
+    },
+    "ball|paint": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "paintball",
+      "direct_source_ids": [],
+      "predicted_support": 0.7004808573479819
+    },
+    "ball|pin": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "pinball",
+      "direct_source_ids": [],
+      "predicted_support": 0.7005063667066813
+    },
+    "ball|screw": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "screwball",
+      "direct_source_ids": [],
+      "predicted_support": 0.7245251013667507
+    },
+    "ball|soft": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "softball",
+      "direct_source_ids": [],
+      "predicted_support": 0.700463851108849
+    },
+    "ball|string": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "ball of string",
+      "direct_source_ids": [],
+      "predicted_support": 0.7701602363227074
+    },
+    "band|leader": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "bandleader",
+      "direct_source_ids": [],
+      "predicted_support": 0.7023479029897761
+    },
+    "band|wagon": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bandwagon",
+      "direct_source_ids": [],
+      "predicted_support": 0.7163625454401437
+    },
+    "bare|foot": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "barefoot",
+      "direct_source_ids": [],
+      "predicted_support": 0.713594573451821
+    },
+    "bare|thread": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "threadbare",
+      "direct_source_ids": [],
+      "predicted_support": 0.7061126114599465
+    },
+    "bar|handle": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "handlebar",
+      "direct_source_ids": [],
+      "predicted_support": 0.6984961015906886
+    },
+    "bar|maid": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "barmaid",
+      "direct_source_ids": [],
+      "predicted_support": 0.5789435144495314
+    },
+    "bar|room": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "barroom",
+      "direct_source_ids": [],
+      "predicted_support": 0.6526138243830687
+    },
+    "bar|side": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sidebar",
+      "direct_source_ids": [],
+      "predicted_support": 0.7094340815225381
+    },
+    "bar|tender": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bartender",
+      "direct_source_ids": [],
+      "predicted_support": 0.6985705038868951
+    },
+    "base|wheel": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "wheelbase",
+      "direct_source_ids": [],
+      "predicted_support": 0.7006785889007492
+    },
+    "bathe|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunbathe",
+      "direct_source_ids": [],
+      "predicted_support": 0.7047174179589965
+    },
+    "battle|field": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "battlefield",
+      "direct_source_ids": [],
+      "predicted_support": 0.7043483314277711
+    },
+    "battle|ground": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "battleground",
+      "direct_source_ids": [],
+      "predicted_support": 0.7025878794718903
+    },
+    "bay|side": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "bayside",
+      "predicted_support": 0.6654476046388496,
+      "direct_source_ids": []
+    },
+    "beach|front": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "beachfront",
+      "direct_source_ids": [],
+      "predicted_support": 0.7088028934946726
+    },
+    "beam|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunbeam",
+      "direct_source_ids": [],
+      "predicted_support": 0.718066882694993
+    },
+    "bean|soy": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "soybean",
+      "direct_source_ids": [],
+      "predicted_support": 0.6798412426283396
+    },
+    "bean|stalk": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "beanstalk",
+      "direct_source_ids": [],
+      "predicted_support": 0.7012207257324318
+    },
+    "bear|bug": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bugbear",
+      "direct_source_ids": [],
+      "predicted_support": 0.6940598793213512
+    },
+    "beat|box": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "beatbox",
+      "direct_source_ids": [],
+      "predicted_support": 0.7004287757406373
+    },
+    "beat|heart": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "heartbeat",
+      "direct_source_ids": [],
+      "predicted_support": 0.7307789887060209
+    },
+    "bed|death": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "deathbed",
+      "direct_source_ids": [],
+      "predicted_support": 0.7129318315526753
+    },
+    "bed|rock": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bedrock",
+      "direct_source_ids": [],
+      "predicted_support": 0.7010134672793727
+    },
+    "bed|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunbed",
+      "direct_source_ids": [],
+      "predicted_support": 0.6299858049238627
+    },
+    "beef|cake": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "beefcake",
+      "predicted_support": 0.6905294094000772,
+      "direct_source_ids": []
+    },
+    "beet|root": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "beetroot",
+      "direct_source_ids": [],
+      "predicted_support": 0.6487454674513732
+    },
+    "bell|blue": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bluebell",
+      "direct_source_ids": [],
+      "predicted_support": 0.7108998501874153
+    },
+    "bell|dumb": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "dumbbell",
+      "direct_source_ids": [],
+      "predicted_support": 0.691676471788686
+    },
+    "berry|black": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blackberry",
+      "direct_source_ids": [],
+      "predicted_support": 0.7301161727307922
+    },
+    "berry|blue": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blueberry",
+      "direct_source_ids": [],
+      "predicted_support": 0.7022997682508821
+    },
+    "bill|board": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "billboard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7097936360670984
+    },
+    "bird|lady": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "ladybird",
+      "direct_source_ids": [],
+      "predicted_support": 0.6386099245638908
+    },
+    "bird|snow": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "snowbird",
+      "predicted_support": 0.6220021064941184,
+      "direct_source_ids": []
+    },
+    "bird|water": {
+      "status": "direct_survey_available",
+      "grade": 3,
+      "reading": "waterbird",
+      "direct_source_ids": [
+        "MWE63824"
+      ],
+      "predicted_support": null
+    },
+    "birth|child": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "childbirth",
+      "direct_source_ids": [],
+      "predicted_support": 0.7055400351941037
+    },
+    "birth|place": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "birthplace",
+      "direct_source_ids": [],
+      "predicted_support": 0.7172298850775128
+    },
+    "birth|right": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "birthright",
+      "direct_source_ids": [],
+      "predicted_support": 0.723917641532086
+    },
+    "birth|still": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "stillbirth",
+      "direct_source_ids": [],
+      "predicted_support": 0.7231352184405835
+    },
+    "bite|frost": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "frostbite",
+      "direct_source_ids": [],
+      "predicted_support": 0.7109953625795409
+    },
+    "black|board": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blackboard",
+      "direct_source_ids": [],
+      "predicted_support": 0.728852389661007
+    },
+    "black|jack": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blackjack",
+      "direct_source_ids": [],
+      "predicted_support": 0.7086644131103851
+    },
+    "black|mail": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blackmail",
+      "direct_source_ids": [],
+      "predicted_support": 0.7086750420098432
+    },
+    "black|smith": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blacksmith",
+      "direct_source_ids": [],
+      "predicted_support": 0.7282582046503161
+    },
+    "black|top": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blacktop",
+      "direct_source_ids": [],
+      "predicted_support": 0.6397140119603008
+    },
+    "blazer|trail": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "trailblazer",
+      "direct_source_ids": [],
+      "predicted_support": 0.7017684108533846
+    },
+    "block|buster": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blockbuster",
+      "direct_source_ids": [],
+      "predicted_support": 0.7101582012881216
+    },
+    "blog|post": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "blog post",
+      "direct_source_ids": [],
+      "predicted_support": 0.7117571749967778
+    },
+    "blood|letting": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bloodletting",
+      "direct_source_ids": [],
+      "predicted_support": 0.7125886797516685
+    },
+    "blood|life": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "lifeblood",
+      "direct_source_ids": [],
+      "predicted_support": 0.7402717764903717
+    },
+    "blood|shot": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bloodshot",
+      "direct_source_ids": [],
+      "predicted_support": 0.7166355465047272
+    },
+    "blood|stained": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "bloodstained",
+      "direct_source_ids": [],
+      "predicted_support": 0.7054020961467871
+    },
+    "blood|thirsty": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bloodthirsty",
+      "direct_source_ids": [],
+      "predicted_support": 0.7017373974010087
+    },
+    "blowing|whistle": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "whistleblowing",
+      "direct_source_ids": [],
+      "predicted_support": 0.6841179973829588
+    },
+    "blow|fish": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blowfish",
+      "direct_source_ids": [],
+      "predicted_support": 0.6977349362981021
+    },
+    "blow|hole": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blowhole",
+      "direct_source_ids": [],
+      "predicted_support": 0.6930403977490864
+    },
+    "blue|print": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "blueprint",
+      "direct_source_ids": [],
+      "predicted_support": 0.7022391835239712
+    },
+    "board|card": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cardboard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7043377025283131
+    },
+    "board|fret": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "fretboard",
+      "predicted_support": 0.7045258340487208,
+      "direct_source_ids": []
+    },
+    "board|head": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headboard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7150654259252287
+    },
+    "board|long": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "longboard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7154659737833091
+    },
+    "board|score": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "scoreboard",
+      "direct_source_ids": [],
+      "predicted_support": 0.704360023217175
+    },
+    "board|sea": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "seaboard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7043355767484214
+    },
+    "board|ship": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "shipboard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7207148403750646
+    },
+    "board|snow": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "snowboard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7043780923462537
+    },
+    "board|walk": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "boardwalk",
+      "direct_source_ids": [],
+      "predicted_support": 0.7043334509685298
+    },
+    "boat|gun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gunboat",
+      "direct_source_ids": [],
+      "predicted_support": 0.6988958162560064
+    },
+    "boat|sail": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sailboat",
+      "direct_source_ids": [],
+      "predicted_support": 0.7295750946466975
+    },
+    "boat|speed": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "speedboat",
+      "direct_source_ids": [],
+      "predicted_support": 0.7051458646756982
+    },
+    "boat|yard": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "boatyard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7031581909170529
+    },
+    "body|every": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "everybody",
+      "direct_source_ids": [],
+      "predicted_support": 0.7150577559984249
+    },
+    "body|some": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "somebody",
+      "direct_source_ids": [],
+      "predicted_support": 0.7317435737994998
+    },
+    "body|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bodywork",
+      "direct_source_ids": [],
+      "predicted_support": 0.718383054137311
+    },
+    "bolt|thunder": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "thunderbolt",
+      "direct_source_ids": [],
+      "predicted_support": 0.6915933376197451
+    },
+    "bomb|fire": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "firebomb",
+      "direct_source_ids": [],
+      "predicted_support": 0.7055581043231824
+    },
+    "bone|cheek": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cheekbone",
+      "direct_source_ids": [],
+      "predicted_support": 0.7137733513984241
+    },
+    "bone|fish": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "fishbone",
+      "direct_source_ids": [],
+      "predicted_support": 0.7068853295011485
+    },
+    "book|cook": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cookbook",
+      "direct_source_ids": [],
+      "predicted_support": 0.7254276271471832
+    },
+    "book|end": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bookend",
+      "direct_source_ids": [],
+      "predicted_support": 0.7183705291551445
+    },
+    "book|hand": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "handbook",
+      "direct_source_ids": [],
+      "predicted_support": 0.7080148852849556
+    },
+    "book|list": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "book list",
+      "direct_source_ids": [],
+      "predicted_support": 0.7819264078537304
+    },
+    "book|maker": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bookmaker",
+      "direct_source_ids": [],
+      "predicted_support": 0.7081403062985607
+    },
+    "book|note": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "notebook",
+      "direct_source_ids": [],
+      "predicted_support": 0.7080542122129504
+    },
+    "book|photo": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "photo book",
+      "direct_source_ids": [],
+      "predicted_support": 0.7117316656380784
+    },
+    "book|play": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "playbook",
+      "direct_source_ids": [],
+      "predicted_support": 0.717001288745015
+    },
+    "book|shelf": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bookshelf",
+      "direct_source_ids": [],
+      "predicted_support": 0.740054684165412
+    },
+    "book|shop": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "bookshop",
+      "direct_source_ids": [],
+      "predicted_support": 0.7226764823039692
+    },
+    "book|song": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "songbook",
+      "direct_source_ids": [],
+      "predicted_support": 0.71170084182965
+    },
+    "book|store": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "bookstore",
+      "direct_source_ids": [],
+      "predicted_support": 0.7203923323015226
+    },
+    "book|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "workbook",
+      "direct_source_ids": [],
+      "predicted_support": 0.7310752983293138
+    },
+    "book|year": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "yearbook",
+      "direct_source_ids": [],
+      "predicted_support": 0.7183798654674736
+    },
+    "boot|leg": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bootleg",
+      "direct_source_ids": [],
+      "predicted_support": 0.7084324782239776
+    },
+    "boot|strap": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bootstrap",
+      "direct_source_ids": [],
+      "predicted_support": 0.6893995829477846
+    },
+    "bow|long": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "longbow",
+      "direct_source_ids": [],
+      "predicted_support": 0.715565885438215
+    },
+    "bow|rain": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "rainbow",
+      "direct_source_ids": [],
+      "predicted_support": 0.6940492504218931
+    },
+    "box|car": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "boxcar",
+      "direct_source_ids": [],
+      "predicted_support": 0.6483466347198953
+    },
+    "box|check": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "checkbox",
+      "direct_source_ids": [],
+      "predicted_support": 0.7057069429384426
+    },
+    "box|lock": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "lockbox",
+      "direct_source_ids": [],
+      "predicted_support": 0.7096195587616243
+    },
+    "box|sand": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sandbox",
+      "direct_source_ids": [],
+      "predicted_support": 0.7004893604675484
+    },
+    "boy|cow": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cowboy",
+      "direct_source_ids": [],
+      "predicted_support": 0.7085317475414953
+    },
+    "boy|fan": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "fanboy",
+      "direct_source_ids": [],
+      "predicted_support": 0.7029812167975331
+    },
+    "boy|friend": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "boyfriend",
+      "direct_source_ids": [],
+      "predicted_support": 0.706866760006401
+    },
+    "boy|play": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "playboy",
+      "direct_source_ids": [],
+      "predicted_support": 0.7224965492117952
+    },
+    "boy|school": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "schoolboy",
+      "direct_source_ids": [],
+      "predicted_support": 0.7361022454188806
+    },
+    "boy|tom": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "tomboy",
+      "direct_source_ids": [],
+      "predicted_support": 0.7029907828070454
+    },
+    "brain|child": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "brainchild",
+      "direct_source_ids": [],
+      "predicted_support": 0.7164572167214035
+    },
+    "bread|flat": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "flatbread",
+      "direct_source_ids": [],
+      "predicted_support": 0.6942235983958527
+    },
+    "bread|ginger": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gingerbread",
+      "direct_source_ids": [],
+      "predicted_support": 0.6899808561194993
+    },
+    "bread|short": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "shortbread",
+      "direct_source_ids": [],
+      "predicted_support": 0.7061555505412674
+    },
+    "bread|winner": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "breadwinner",
+      "direct_source_ids": [],
+      "predicted_support": 0.6957884445788579
+    },
+    "breaker|tie": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "tiebreaker",
+      "direct_source_ids": [],
+      "predicted_support": 0.6902115372605866
+    },
+    "breaker|wind": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "windbreaker",
+      "direct_source_ids": [],
+      "predicted_support": 0.7021341530936723
+    },
+    "breast|plate": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "breastplate",
+      "direct_source_ids": [],
+      "predicted_support": 0.6909142436061536
+    },
+    "bred|pure": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "purebred",
+      "direct_source_ids": [],
+      "predicted_support": 0.6927342173989997
+    },
+    "bricks|house": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "house bricks",
+      "direct_source_ids": [],
+      "predicted_support": 0.8985892606401944
+    },
+    "brick|layer": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bricklayer",
+      "direct_source_ids": [],
+      "predicted_support": 0.7093521998874904
+    },
+    "brick|laying": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "bricklaying",
+      "predicted_support": 0.6887362785243617,
+      "direct_source_ids": []
+    },
+    "brick|works": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "brickworks",
+      "direct_source_ids": [],
+      "predicted_support": 0.7090697128939174
+    },
+    "brick|yard": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "brickyard",
+      "direct_source_ids": [],
+      "predicted_support": 0.6949860972468704
+    },
+    "bridge|foot": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "footbridge",
+      "direct_source_ids": [],
+      "predicted_support": 0.6971289869604507
+    },
+    "broad|cast": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "broadcast",
+      "direct_source_ids": [],
+      "predicted_support": 0.6955896501361448
+    },
+    "broad|side": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "broadside",
+      "direct_source_ids": [],
+      "predicted_support": 0.7094776600103161
+    },
+    "broker|pawn": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "pawnbroker",
+      "direct_source_ids": [],
+      "predicted_support": 0.6780914195719168
+    },
+    "broker|stock": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "stockbroker",
+      "direct_source_ids": [],
+      "predicted_support": 0.7266633687956604
+    },
+    "broom|stick": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "broomstick",
+      "direct_source_ids": [],
+      "predicted_support": 0.717920401156038
+    },
+    "brown|stone": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "brownstone",
+      "direct_source_ids": [],
+      "predicted_support": 0.6288302394156875
+    },
+    "brow|eye": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "eyebrow",
+      "direct_source_ids": [],
+      "predicted_support": 0.7238234296451928
+    },
+    "building|out": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "outbuilding",
+      "direct_source_ids": [],
+      "predicted_support": 0.7266101883874923
+    },
+    "bulk|head": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bulkhead",
+      "direct_source_ids": [],
+      "predicted_support": 0.7097094040413492
+    },
+    "bull|fight": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bullfight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7195660639287027
+    },
+    "bull|frog": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "bullfrog",
+      "direct_source_ids": [],
+      "predicted_support": 0.6868554153132721
+    },
+    "bundle|together": {
+      "status": "direct_survey_available",
+      "grade": 2,
+      "reading": "bundle together",
+      "direct_source_ids": [
+        "MWE07734"
+      ],
+      "predicted_support": null
+    },
+    "burnt|sun": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "sunburnt",
+      "direct_source_ids": [],
+      "predicted_support": 0.7181832766177632
+    },
+    "burn|heart": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "heartburn",
+      "direct_source_ids": [],
+      "predicted_support": 0.7057611503256788
+    },
+    "burst|star": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "starburst",
+      "direct_source_ids": [],
+      "predicted_support": 0.7143895215254901
+    },
+    "butter|milk": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "buttermilk",
+      "direct_source_ids": [],
+      "predicted_support": 0.6930605926580568
+    },
+    "butt|head": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headbutt",
+      "direct_source_ids": [],
+      "predicted_support": 0.7270318002581833
+    },
+    "buzz|word": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "buzzword",
+      "direct_source_ids": [],
+      "predicted_support": 0.7048341401786992
+    },
+    "cake|cheese": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cheesecake",
+      "direct_source_ids": [],
+      "predicted_support": 0.6912863231328804
+    },
+    "cake|cup": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cupcake",
+      "direct_source_ids": [],
+      "predicted_support": 0.7018490348681657
+    },
+    "cam|shaft": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "camshaft",
+      "direct_source_ids": [],
+      "predicted_support": 0.6821598138743106
+    },
+    "candle|light": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "candlelight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7391845499509557
+    },
+    "candle|stick": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "candlestick",
+      "direct_source_ids": [],
+      "predicted_support": 0.7124038828903416
+    },
+    "card|holder": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "cardholder",
+      "direct_source_ids": [],
+      "predicted_support": 0.7128498012449824
+    },
+    "care|giving": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "caregiving",
+      "direct_source_ids": [],
+      "predicted_support": 0.7142554086664373
+    },
+    "carriage|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "carriageway",
+      "direct_source_ids": [],
+      "predicted_support": 0.6484917912481044
+    },
+    "cartridge|printer": {
+      "status": "direct_survey_available",
+      "grade": 5,
+      "reading": "printer cartridge",
+      "direct_source_ids": [
+        "MWE45356"
+      ],
+      "predicted_support": null
+    },
+    "cart|wheel": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cartwheel",
+      "direct_source_ids": [],
+      "predicted_support": 0.6899755416697703
+    },
+    "car|rail": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "railcar",
+      "direct_source_ids": [],
+      "predicted_support": 0.7231176496771734
+    },
+    "car|side": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sidecar",
+      "direct_source_ids": [],
+      "predicted_support": 0.7148474994634911
+    },
+    "case|stair": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "staircase",
+      "direct_source_ids": [],
+      "predicted_support": 0.7105906758978119
+    },
+    "case|suit": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "suitcase",
+      "direct_source_ids": [],
+      "predicted_support": 0.7104376197456157
+    },
+    "cat|walk": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "catwalk",
+      "direct_source_ids": [],
+      "predicted_support": 0.7012356453008936
+    },
+    "center|piece": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "centerpiece",
+      "direct_source_ids": [],
+      "predicted_support": 0.7033596736639348
+    },
+    "chair|push": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "pushchair",
+      "direct_source_ids": [],
+      "predicted_support": 0.6251254215204539
+    },
+    "change|horses": {
+      "status": "direct_survey_available",
+      "grade": 2,
+      "reading": "change horses",
+      "direct_source_ids": [
+        "MWE09695"
+      ],
+      "predicted_support": null
+    },
+    "char|coal": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "charcoal",
+      "direct_source_ids": [],
+      "predicted_support": 0.6898341432841307
+    },
+    "cheap|out": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cheap out",
+      "direct_source_ids": [],
+      "predicted_support": 0.7360539888806563
+    },
+    "check|point": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "checkpoint",
+      "direct_source_ids": [],
+      "predicted_support": 0.7211124283424243
+    },
+    "cheese|steak": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cheesesteak",
+      "direct_source_ids": [],
+      "predicted_support": 0.6203118052746607
+    },
+    "choir|master": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "choirmaster",
+      "direct_source_ids": [],
+      "predicted_support": 0.7130024826547672
+    },
+    "church|yard": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "churchyard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7028228121727608
+    },
+    "clad|iron": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "ironclad",
+      "direct_source_ids": [],
+      "predicted_support": 0.6947125958166182
+    },
+    "clam|shell": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "clamshell",
+      "direct_source_ids": [],
+      "predicted_support": 0.7087218480092675
+    },
+    "clap|thunder": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "thunderclap",
+      "direct_source_ids": [],
+      "predicted_support": 0.6983300658809212
+    },
+    "classroom|teacher": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "classroom teacher",
+      "direct_source_ids": [],
+      "predicted_support": 0.8459262606727218
+    },
+    "class|work": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "classwork",
+      "direct_source_ids": [],
+      "predicted_support": 0.7384601948771693
+    },
+    "cleaning|house": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "housecleaning",
+      "direct_source_ids": [],
+      "predicted_support": 0.6920159075806808
+    },
+    "cliff|side": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "cliffside",
+      "direct_source_ids": [],
+      "predicted_support": 0.7186610028016824
+    },
+    "clip|movie": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "movie clip",
+      "direct_source_ids": [],
+      "predicted_support": 0.7826668493570581
+    },
+    "cloth|wash": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "washcloth",
+      "direct_source_ids": [],
+      "predicted_support": 0.7065197663548849
+    },
+    "club|head": {
+      "status": "direct_survey_available",
+      "grade": 4,
+      "reading": "clubhead",
+      "direct_source_ids": [
+        "MWE11133"
+      ],
+      "predicted_support": null
+    },
+    "coast|line": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "coastline",
+      "direct_source_ids": [],
+      "predicted_support": 0.732876599497502
+    },
+    "coat|rain": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "raincoat",
+      "direct_source_ids": [],
+      "predicted_support": 0.6940428730822182
+    },
+    "coat|sugar": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sugarcoat",
+      "direct_source_ids": [],
+      "predicted_support": 0.6934560557635914
+    },
+    "coat|waist": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "waistcoat",
+      "direct_source_ids": [],
+      "predicted_support": 0.6959051677425759
+    },
+    "cock|pea": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "peacock",
+      "direct_source_ids": [],
+      "predicted_support": 0.6847409529597431
+    },
+    "coming|home": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "homecoming",
+      "direct_source_ids": [],
+      "predicted_support": 0.7362661577494243
+    },
+    "coming|short": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "shortcoming",
+      "direct_source_ids": [],
+      "predicted_support": 0.7074365710858951
+    },
+    "common|wealth": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "commonwealth",
+      "direct_source_ids": [],
+      "predicted_support": 0.7122775937171113
+    },
+    "complain|salty": {
+      "status": "provisional_prediction",
+      "grade": 2,
+      "reading": null,
+      "direct_source_ids": [],
+      "predicted_support": 0.6381218443255084
+    },
+    "cookie|tracking": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "tracking cookie",
+      "direct_source_ids": [],
+      "predicted_support": 0.7088303590167784
+    },
+    "copy|right": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "copyright",
+      "direct_source_ids": [],
+      "predicted_support": 0.7184500162038968
+    },
+    "copy|writer": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "copywriter",
+      "direct_source_ids": [],
+      "predicted_support": 0.6951814323512606
+    },
+    "corn|flower": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cornflower",
+      "predicted_support": 0.6938560001260923,
+      "direct_source_ids": []
+    },
+    "corn|pepper": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "peppercorn",
+      "direct_source_ids": [],
+      "predicted_support": 0.6948300071278706
+    },
+    "counter|top": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "countertop",
+      "direct_source_ids": [],
+      "predicted_support": 0.7417022028024782
+    },
+    "couple|golden": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "golden couple",
+      "direct_source_ids": [],
+      "predicted_support": 0.6926026116685305
+    },
+    "cow|girl": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "cowgirl",
+      "direct_source_ids": [],
+      "predicted_support": 0.7071718434436948
+    },
+    "cow|hide": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "cowhide",
+      "direct_source_ids": [],
+      "predicted_support": 0.7085445781590097
+    },
+    "crack|pot": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "crackpot",
+      "direct_source_ids": [],
+      "predicted_support": 0.6991056989925439
+    },
+    "craft|space": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "spacecraft",
+      "direct_source_ids": [],
+      "predicted_support": 0.7042207506114271
+    },
+    "crank|shaft": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "crankshaft",
+      "direct_source_ids": [],
+      "predicted_support": 0.6782785222252259
+    },
+    "crop|land": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "cropland",
+      "direct_source_ids": [],
+      "predicted_support": 0.7077111013832459
+    },
+    "cross|walk": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "crosswalk",
+      "direct_source_ids": [],
+      "predicted_support": 0.6301782220269009
+    },
+    "cutter|wood": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "woodcutter",
+      "direct_source_ids": [],
+      "predicted_support": 0.6991522774242784
+    },
+    "cut|upper": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "uppercut",
+      "direct_source_ids": [],
+      "predicted_support": 0.7043717150065788
+    },
+    "cut|wood": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "woodcut",
+      "direct_source_ids": [],
+      "predicted_support": 0.7170607705287444
+    },
+    "cycle|motor": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "motorcycle",
+      "direct_source_ids": [],
+      "predicted_support": 0.6918731404515074
+    },
+    "dare|devil": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "daredevil",
+      "direct_source_ids": [],
+      "predicted_support": 0.686225019506867
+    },
+    "day|dream": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "daydream",
+      "direct_source_ids": [],
+      "predicted_support": 0.7323731364131423
+    },
+    "day|every": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "everyday",
+      "direct_source_ids": [],
+      "predicted_support": 0.7421615416467809
+    },
+    "day|light": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "daylight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7390120787993041
+    },
+    "day|time": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "daytime",
+      "direct_source_ids": [],
+      "predicted_support": 0.7247795856951882
+    },
+    "dead|lock": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "deadlock",
+      "direct_source_ids": [],
+      "predicted_support": 0.7034160068310625
+    },
+    "decision|snap": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "snap decision",
+      "direct_source_ids": [],
+      "predicted_support": 0.7733422912786513
+    },
+    "deck|hand": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "deckhand",
+      "direct_source_ids": [],
+      "predicted_support": 0.7230795276108438
+    },
+    "dew|honey": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "honeydew",
+      "direct_source_ids": [],
+      "predicted_support": 0.7001769924217343
+    },
+    "dial|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sundial",
+      "direct_source_ids": [],
+      "predicted_support": 0.6991743274446549
+    },
+    "digger|grave": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "gravedigger",
+      "direct_source_ids": [],
+      "predicted_support": 0.7108323294714987
+    },
+    "dish|washing": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "dishwashing",
+      "direct_source_ids": [],
+      "predicted_support": 0.6879570441026965
+    },
+    "dock|yard": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "dockyard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7040391520517943
+    },
+    "dog|watch": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "watchdog",
+      "direct_source_ids": [],
+      "predicted_support": 0.7062873829173947
+    },
+    "doors|out": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "outdoors",
+      "direct_source_ids": [],
+      "predicted_support": 0.7393853379952681
+    },
+    "door|frame": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "doorframe",
+      "direct_source_ids": [],
+      "predicted_support": 0.7067245284279989
+    },
+    "door|step": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "doorstep",
+      "direct_source_ids": [],
+      "predicted_support": 0.7021817874668976
+    },
+    "door|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "doorway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7357979714645227
+    },
+    "dough|nut": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "doughnut",
+      "direct_source_ids": [],
+      "predicted_support": 0.6991534889868695
+    },
+    "dough|sour": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sourdough",
+      "direct_source_ids": [],
+      "predicted_support": 0.6865267195440026
+    },
+    "down|show": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "showdown",
+      "direct_source_ids": [],
+      "predicted_support": 0.7254544281489963
+    },
+    "down|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sundown",
+      "direct_source_ids": [],
+      "predicted_support": 0.7223315375501647
+    },
+    "drain|pipe": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "drainpipe",
+      "direct_source_ids": [],
+      "predicted_support": 0.7119719205986901
+    },
+    "dressing|hair": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hairdressing",
+      "direct_source_ids": [],
+      "predicted_support": 0.706768106915777
+    },
+    "dress|making": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "dressmaking",
+      "direct_source_ids": [],
+      "predicted_support": 0.7139056498285725
+    },
+    "drift|wood": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "driftwood",
+      "direct_source_ids": [],
+      "predicted_support": 0.6954695095494214
+    },
+    "drive|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "driveway",
+      "direct_source_ids": [],
+      "predicted_support": 0.719389781030226
+    },
+    "drop|tear": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "teardrop",
+      "direct_source_ids": [],
+      "predicted_support": 0.7148704624897413
+    },
+    "drum|stick": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "drumstick",
+      "direct_source_ids": [],
+      "predicted_support": 0.7241457830416498
+    },
+    "duck|out": {
+      "status": "direct_survey_available",
+      "grade": 5,
+      "reading": "duck out",
+      "direct_source_ids": [
+        "MWE17100"
+      ],
+      "predicted_support": null
+    },
+    "earth|quake": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "earthquake",
+      "direct_source_ids": [],
+      "predicted_support": 0.7324513667856433
+    },
+    "earth|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "earthwork",
+      "direct_source_ids": [],
+      "predicted_support": 0.7184191923954684
+    },
+    "earth|worm": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "earthworm",
+      "direct_source_ids": [],
+      "predicted_support": 0.7009517856396688
+    },
+    "ear|piece": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "earpiece",
+      "direct_source_ids": [],
+      "predicted_support": 0.7004904233574942
+    },
+    "ear|worm": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "earworm",
+      "direct_source_ids": [],
+      "predicted_support": 0.6886286219485026
+    },
+    "ego|super": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "superego",
+      "direct_source_ids": [],
+      "predicted_support": 0.7229103879125758
+    },
+    "end|week": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "weekend",
+      "direct_source_ids": [],
+      "predicted_support": 0.7352378016165125
+    },
+    "energy|unit": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "unit of energy",
+      "direct_source_ids": [],
+      "predicted_support": 0.7024606767082883
+    },
+    "entry|way": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "entryway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7231086871632405
+    },
+    "euro|zone": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "eurozone",
+      "predicted_support": 0.7180217045620425,
+      "direct_source_ids": []
+    },
+    "eye|glasses": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "eyeglasses",
+      "direct_source_ids": [],
+      "predicted_support": 0.7182718360112847
+    },
+    "eye|lid": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "eyelid",
+      "direct_source_ids": [],
+      "predicted_support": 0.7128605438502232
+    },
+    "eye|piece": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "eyepiece",
+      "direct_source_ids": [],
+      "predicted_support": 0.7058953381788808
+    },
+    "eye|sore": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "eyesore",
+      "direct_source_ids": [],
+      "predicted_support": 0.7001459789693584
+    },
+    "eye|witness": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "eyewitness",
+      "direct_source_ids": [],
+      "predicted_support": 0.7154392106792895
+    },
+    "fair|fun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "funfair",
+      "direct_source_ids": [],
+      "predicted_support": 0.6552998021253592
+    },
+    "fair|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "fairway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7194046614894674
+    },
+    "fall|foot": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "footfall",
+      "direct_source_ids": [],
+      "predicted_support": 0.6311700684605747
+    },
+    "fall|night": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "nightfall",
+      "direct_source_ids": [],
+      "predicted_support": 0.7170331754433892
+    },
+    "fan|girl": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "fangirl",
+      "direct_source_ids": [],
+      "predicted_support": 0.7125565633561111
+    },
+    "farm|land": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "farmland",
+      "direct_source_ids": [],
+      "predicted_support": 0.7076473279864974
+    },
+    "farm|stead": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "farmstead",
+      "direct_source_ids": [],
+      "predicted_support": 0.7090832607387427
+    },
+    "father|land": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "fatherland",
+      "direct_source_ids": [],
+      "predicted_support": 0.7101774073832291
+    },
+    "feather|weight": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "featherweight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7001778656677325
+    },
+    "felt|heart": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "heartfelt",
+      "direct_source_ids": [],
+      "predicted_support": 0.7111650022571195
+    },
+    "fighter|gun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gunfighter",
+      "direct_source_ids": [],
+      "predicted_support": 0.6989372689638929
+    },
+    "fight|gun": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "gunfight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7078206130705111
+    },
+    "figure|head": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "figurehead",
+      "direct_source_ids": [],
+      "predicted_support": 0.7205511203824967
+    },
+    "final|quarter": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "quarter-final",
+      "direct_source_ids": [],
+      "predicted_support": 0.7106217634262707
+    },
+    "finger|nail": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "fingernail",
+      "direct_source_ids": [],
+      "predicted_support": 0.7131905671734842
+    },
+    "finger|tip": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "fingertip",
+      "direct_source_ids": [],
+      "predicted_support": 0.7035958588986985
+    },
+    "fire|gun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gunfire",
+      "direct_source_ids": [],
+      "predicted_support": 0.7055198402851334
+    },
+    "fire|light": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "firelight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7152081578692995
+    },
+    "fire|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "firework",
+      "direct_source_ids": [],
+      "predicted_support": 0.718393683036769
+    },
+    "fire|works": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "fireworks",
+      "direct_source_ids": [],
+      "predicted_support": 0.7054847649169218
+    },
+    "firm|remain": {
+      "status": "direct_survey_available",
+      "grade": 3,
+      "reading": "remain firm",
+      "direct_source_ids": [
+        "MWE47891"
+      ],
+      "predicted_support": null
+    },
+    "fisher|king": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "kingfisher",
+      "direct_source_ids": [],
+      "predicted_support": 0.7030768768926557
+    },
+    "fish|gold": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "goldfish",
+      "direct_source_ids": [],
+      "predicted_support": 0.7029833425774248
+    },
+    "fish|jelly": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "jellyfish",
+      "direct_source_ids": [],
+      "predicted_support": 0.6978220932736583
+    },
+    "fish|silver": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "silverfish",
+      "direct_source_ids": [],
+      "predicted_support": 0.7063775338324676
+    },
+    "flag|pole": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "flagpole",
+      "direct_source_ids": [],
+      "predicted_support": 0.7180754355369517
+    },
+    "flap|jack": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "flapjack",
+      "direct_source_ids": [],
+      "predicted_support": 0.6252529683139507
+    },
+    "flat|head": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "flathead",
+      "predicted_support": 0.6386190311790365,
+      "direct_source_ids": []
+    },
+    "flat|line": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "flatline",
+      "direct_source_ids": [],
+      "predicted_support": 0.7092618593284702
+    },
+    "flood|water": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "floodwater",
+      "direct_source_ids": [],
+      "predicted_support": 0.7493127500012112
+    },
+    "flower|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunflower",
+      "direct_source_ids": [],
+      "predicted_support": 0.7077882269504836
+    },
+    "fly|wheel": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "flywheel",
+      "direct_source_ids": [],
+      "predicted_support": 0.6948104157144797
+    },
+    "folk|lore": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "folklore",
+      "direct_source_ids": [],
+      "predicted_support": 0.6998938491739806
+    },
+    "food|sea": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "seafood",
+      "direct_source_ids": [],
+      "predicted_support": 0.7074652691144319
+    },
+    "foot|hill": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "foothill",
+      "direct_source_ids": [],
+      "predicted_support": 0.6971236725107216
+    },
+    "foot|loose": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "footloose",
+      "direct_source_ids": [],
+      "predicted_support": 0.7058279176619439
+    },
+    "foot|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "footwork",
+      "direct_source_ids": [],
+      "predicted_support": 0.7184393873044387
+    },
+    "found|new": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "newfound",
+      "direct_source_ids": [],
+      "predicted_support": 0.7276958738277297
+    },
+    "four|square": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "four square",
+      "predicted_support": 0.7209667783970016,
+      "direct_source_ids": []
+    },
+    "fowl|water": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "waterfowl",
+      "direct_source_ids": [],
+      "predicted_support": 0.7100314937177759
+    },
+    "frame|main": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "mainframe",
+      "direct_source_ids": [],
+      "predicted_support": 0.7043865954658202
+    },
+    "free|standing": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "freestanding",
+      "direct_source_ids": [],
+      "predicted_support": 0.7156554728849953
+    },
+    "free|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "freeway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7248042618611249
+    },
+    "friend|girl": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "girlfriend",
+      "direct_source_ids": [],
+      "predicted_support": 0.7070411079803606
+    },
+    "frog|leap": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "leapfrog",
+      "direct_source_ids": [],
+      "predicted_support": 0.7044220501219266
+    },
+    "front|ocean": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "oceanfront",
+      "direct_source_ids": [],
+      "predicted_support": 0.7088262770734804
+    },
+    "front|sea": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "seafront",
+      "direct_source_ids": [],
+      "predicted_support": 0.6432215986684358
+    },
+    "front|store": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "storefront",
+      "direct_source_ids": [],
+      "predicted_support": 0.7160575020560858
+    },
+    "front|water": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "waterfront",
+      "direct_source_ids": [],
+      "predicted_support": 0.7097891548101319
+    },
+    "fruit|grape": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "grapefruit",
+      "direct_source_ids": [],
+      "predicted_support": 0.7146006190631985
+    },
+    "full|screen": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "full screen",
+      "direct_source_ids": [],
+      "predicted_support": 0.7138960838190603
+    },
+    "gang|land": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gangland",
+      "direct_source_ids": [],
+      "predicted_support": 0.7040038870396352
+    },
+    "gate|house": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gatehouse",
+      "direct_source_ids": [],
+      "predicted_support": 0.7299946345649474
+    },
+    "gate|keeper": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gatekeeper",
+      "direct_source_ids": [],
+      "predicted_support": 0.7003197234477385
+    },
+    "gem|stone": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gemstone",
+      "direct_source_ids": [],
+      "predicted_support": 0.7186549941999792
+    },
+    "gentle|man": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gentleman",
+      "direct_source_ids": [],
+      "predicted_support": 0.7339383669704157
+    },
+    "girl|show": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "showgirl",
+      "direct_source_ids": [],
+      "predicted_support": 0.7129082182766843
+    },
+    "giving|thanks": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "Thanksgiving",
+      "direct_source_ids": [],
+      "predicted_support": 0.6618007994891465
+    },
+    "glasses|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunglasses",
+      "direct_source_ids": [],
+      "predicted_support": 0.6991307489568769
+    },
+    "glass|house": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "glasshouse",
+      "direct_source_ids": [],
+      "predicted_support": 0.6511833101804273
+    },
+    "goal|keeper": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "goalkeeper",
+      "direct_source_ids": [],
+      "predicted_support": 0.7009252133910235
+    },
+    "gold|smith": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "goldsmith",
+      "direct_source_ids": [],
+      "predicted_support": 0.7116503865805437
+    },
+    "grass|hopper": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "grasshopper",
+      "direct_source_ids": [],
+      "predicted_support": 0.6876814168925528
+    },
+    "grass|sea": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "seagrass",
+      "direct_source_ids": [],
+      "predicted_support": 0.7008869493529745
+    },
+    "grass|skirt": {
+      "status": "direct_survey_available",
+      "grade": 4,
+      "reading": "grass skirt",
+      "direct_source_ids": [
+        "MWE24967"
+      ],
+      "predicted_support": null
+    },
+    "grave|yard": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "graveyard",
+      "direct_source_ids": [],
+      "predicted_support": 0.6913097067116882
+    },
+    "gray|hound": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "greyhound",
+      "direct_source_ids": [],
+      "predicted_support": 0.7133973167494501
+    },
+    "green|grocer": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "greengrocer",
+      "direct_source_ids": [],
+      "predicted_support": 0.6516003839188405
+    },
+    "group|think": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "groupthink",
+      "direct_source_ids": [],
+      "predicted_support": 0.7207122542827401
+    },
+    "grown|home": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "homegrown",
+      "direct_source_ids": [],
+      "predicted_support": 0.7155265585102201
+    },
+    "guard|house": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "guardhouse",
+      "direct_source_ids": [],
+      "predicted_support": 0.7172341366372961
+    },
+    "guard|life": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "lifeguard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7170850273535505
+    },
+    "guard|safe": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "safeguard",
+      "direct_source_ids": [],
+      "predicted_support": 0.7010453539777469
+    },
+    "guess|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "guesswork",
+      "direct_source_ids": [],
+      "predicted_support": 0.7311029334679049
+    },
+    "gun|hand": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "handgun",
+      "direct_source_ids": [],
+      "predicted_support": 0.7076715037867656
+    },
+    "gun|point": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "at gunpoint",
+      "direct_source_ids": [],
+      "predicted_support": 0.7250641570386456
+    },
+    "gun|powder": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gunpowder",
+      "direct_source_ids": [],
+      "predicted_support": 0.6989447091935135
+    },
+    "gun|ship": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gunship",
+      "direct_source_ids": [],
+      "predicted_support": 0.7075384137903717
+    },
+    "gun|smith": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "gunsmith",
+      "direct_source_ids": [],
+      "predicted_support": 0.7043443095651711
+    },
+    "hair|piece": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hairpiece",
+      "direct_source_ids": [],
+      "predicted_support": 0.7121432608186811
+    },
+    "hair|pin": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hairpin",
+      "direct_source_ids": [],
+      "predicted_support": 0.7012887897981839
+    },
+    "hammer|head": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hammerhead",
+      "direct_source_ids": [],
+      "predicted_support": 0.7183785738243598
+    },
+    "ham|string": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hamstring",
+      "direct_source_ids": [],
+      "predicted_support": 0.6880046034817724
+    },
+    "handle|man": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "manhandle",
+      "predicted_support": 0.7394639372821578,
+      "direct_source_ids": []
+    },
+    "hand|long": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "longhand",
+      "predicted_support": 0.7154479046542304,
+      "direct_source_ids": []
+    },
+    "hand|painted": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "hand-painted",
+      "predicted_support": 0.7956626771381764,
+      "direct_source_ids": []
+    },
+    "hand|picked": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hand-picked",
+      "direct_source_ids": [],
+      "predicted_support": 0.7170791660217721
+    },
+    "hand|print": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "handprint",
+      "direct_source_ids": [],
+      "predicted_support": 0.7077161451644894
+    },
+    "hand|set": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "handset",
+      "direct_source_ids": [],
+      "predicted_support": 0.7111445776509661
+    },
+    "hand|stand": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "handstand",
+      "direct_source_ids": [],
+      "predicted_support": 0.7163183528809142
+    },
+    "hand|under": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "underhand",
+      "direct_source_ids": [],
+      "predicted_support": 0.7138830584712251
+    },
+    "hand|washing": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "handwashing",
+      "direct_source_ids": [],
+      "predicted_support": 0.7114297368477749
+    },
+    "hand|writing": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "handwriting",
+      "direct_source_ids": [],
+      "predicted_support": 0.7185950626537402
+    },
+    "hand|written": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "handwritten",
+      "direct_source_ids": [],
+      "predicted_support": 0.7113276994129775
+    },
+    "hap|hazard": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "haphazard",
+      "direct_source_ids": [],
+      "predicted_support": 0.6799039531351422
+    },
+    "harassment|toxic": {
+      "status": "provisional_prediction",
+      "grade": 1,
+      "reading": null,
+      "direct_source_ids": [],
+      "predicted_support": 0.7448526071854735
+    },
+    "hash|tag": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hashtag",
+      "direct_source_ids": [],
+      "predicted_support": 0.6888391081806196
+    },
+    "haw|thorn": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hawthorn",
+      "direct_source_ids": [],
+      "predicted_support": 0.6701172871516846
+    },
+    "hay|stack": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "haystack",
+      "direct_source_ids": [],
+      "predicted_support": 0.7080097614231893
+    },
+    "hazel|nut": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hazelnut",
+      "direct_source_ids": [],
+      "predicted_support": 0.6810244432751057
+    },
+    "headed|red": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "redheaded",
+      "direct_source_ids": [],
+      "predicted_support": 0.7096246435141701
+    },
+    "head|hunter": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headhunter",
+      "direct_source_ids": [],
+      "predicted_support": 0.7206255226787032
+    },
+    "head|light": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headlight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7150558599157165
+    },
+    "head|liner": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headliner",
+      "direct_source_ids": [],
+      "predicted_support": 0.7097561711989647
+    },
+    "head|master": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headmaster",
+      "direct_source_ids": [],
+      "predicted_support": 0.7260336261699273
+    },
+    "head|phone": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "headphone",
+      "direct_source_ids": [],
+      "predicted_support": 0.713261436452872
+    },
+    "head|phones": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headphones",
+      "direct_source_ids": [],
+      "predicted_support": 0.7096817689027582
+    },
+    "head|pin": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "pinhead",
+      "direct_source_ids": [],
+      "predicted_support": 0.7261027140164047
+    },
+    "head|red": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "redhead",
+      "direct_source_ids": [],
+      "predicted_support": 0.709589297477473
+    },
+    "head|room": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headroom",
+      "direct_source_ids": [],
+      "predicted_support": 0.7095818572478524
+    },
+    "head|set": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headset",
+      "direct_source_ids": [],
+      "predicted_support": 0.7111339487515079
+    },
+    "head|shot": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headshot",
+      "direct_source_ids": [],
+      "predicted_support": 0.7095999263769311
+    },
+    "head|skin": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "skinhead",
+      "direct_source_ids": [],
+      "predicted_support": 0.7096328759652512
+    },
+    "head|space": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headspace",
+      "direct_source_ids": [],
+      "predicted_support": 0.7095988634869853
+    },
+    "head|spear": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "spearhead",
+      "direct_source_ids": [],
+      "predicted_support": 0.7251110505257526
+    },
+    "head|strong": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "headstrong",
+      "direct_source_ids": [],
+      "predicted_support": 0.7095999263769311
+    },
+    "heart|land": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "heartland",
+      "direct_source_ids": [],
+      "predicted_support": 0.705687810919418
+    },
+    "heart|sweet": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sweetheart",
+      "direct_source_ids": [],
+      "predicted_support": 0.705720760507738
+    },
+    "heavy|weight": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "heavyweight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7000428786446151
+    },
+    "high|stakes": {
+      "status": "direct_survey_available",
+      "grade": 5,
+      "reading": "high stakes",
+      "direct_source_ids": [
+        "MWE27439"
+      ],
+      "predicted_support": null
+    },
+    "high|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "highway",
+      "direct_source_ids": [],
+      "predicted_support": 0.719323881853586
+    },
+    "hike|hitch": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hitchhike",
+      "direct_source_ids": [],
+      "predicted_support": 0.7105948689537975
+    },
+    "hill|side": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "hillside",
+      "direct_source_ids": [],
+      "predicted_support": 0.7131168493973951
+    },
+    "hill|top": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "hilltop",
+      "direct_source_ids": [],
+      "predicted_support": 0.731818052033871
+    },
+    "hog|wash": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hogwash",
+      "direct_source_ids": [],
+      "predicted_support": 0.6892366970660457
+    },
+    "holder|place": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "placeholder",
+      "direct_source_ids": [],
+      "predicted_support": 0.7136193937189707
+    },
+    "holder|policy": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "policyholder",
+      "direct_source_ids": [],
+      "predicted_support": 0.7030566819836854
+    },
+    "holder|share": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "shareholder",
+      "direct_source_ids": [],
+      "predicted_support": 0.7036434993023124
+    },
+    "holder|stake": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "stakeholder",
+      "direct_source_ids": [],
+      "predicted_support": 0.6842849051272976
+    },
+    "holding|share": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "shareholding",
+      "predicted_support": 0.7072412359815049,
+      "direct_source_ids": []
+    },
+    "hold|lease": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "leasehold",
+      "direct_source_ids": [],
+      "predicted_support": 0.7230533768587716
+    },
+    "hole|man": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "manhole",
+      "direct_source_ids": [],
+      "predicted_support": 0.7266584778294201
+    },
+    "hole|pin": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "pinhole",
+      "direct_source_ids": [],
+      "predicted_support": 0.705409341646087
+    },
+    "hole|sink": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sinkhole",
+      "direct_source_ids": [],
+      "predicted_support": 0.7104127497933734
+    },
+    "home|life": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "home life",
+      "direct_source_ids": [],
+      "predicted_support": 0.7502359635414565
+    },
+    "home|making": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "homemaking",
+      "direct_source_ids": [],
+      "predicted_support": 0.7191041002804422
+    },
+    "home|ownership": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "home ownership",
+      "direct_source_ids": [],
+      "predicted_support": 0.7192252697342643
+    },
+    "home|sick": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "homesick",
+      "direct_source_ids": [],
+      "predicted_support": 0.7155042378213581
+    },
+    "home|sickness": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "homesickness",
+      "direct_source_ids": [],
+      "predicted_support": 0.7156158412656678
+    },
+    "home|spun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "homespun",
+      "direct_source_ids": [],
+      "predicted_support": 0.7156328475048007
+    },
+    "home|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "homework",
+      "direct_source_ids": [],
+      "predicted_support": 0.7183394756495329
+    },
+    "hook|worm": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "hookworm",
+      "direct_source_ids": [],
+      "predicted_support": 0.7020602511631345
+    },
+    "hop|scotch": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "hopscotch",
+      "direct_source_ids": [],
+      "predicted_support": 0.7062133659394717
+    },
+    "horse|man": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "horseman",
+      "direct_source_ids": [],
+      "predicted_support": 0.7248502367972801
+    },
+    "horse|power": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "horsepower",
+      "direct_source_ids": [],
+      "predicted_support": 0.7098444250873139
+    },
+    "horse|war": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "warhorse",
+      "direct_source_ids": [],
+      "predicted_support": 0.70867079045006
+    },
+    "house|keeping": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "housekeeping",
+      "direct_source_ids": [],
+      "predicted_support": 0.7299553076369526
+    },
+    "house|light": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "lighthouse",
+      "direct_source_ids": [],
+      "predicted_support": 0.7261957829068807
+    },
+    "house|road": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "roadhouse",
+      "direct_source_ids": [],
+      "predicted_support": 0.7189775413827418
+    },
+    "house|school": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "schoolhouse",
+      "direct_source_ids": [],
+      "predicted_support": 0.717129973422607
+    },
+    "house|siding": {
+      "status": "provisional_prediction",
+      "grade": 2,
+      "reading": "house siding",
+      "direct_source_ids": [],
+      "predicted_support": 0.9043033350947898
+    },
+    "house|store": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "storehouse",
+      "direct_source_ids": [],
+      "predicted_support": 0.7172033128288676
+    },
+    "house|wheel": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "wheelhouse",
+      "direct_source_ids": [],
+      "predicted_support": 0.7135885699105423
+    },
+    "house|wife": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "housewife",
+      "direct_source_ids": [],
+      "predicted_support": 0.7135109789444983
+    },
+    "image|viral": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "viral image",
+      "direct_source_ids": [],
+      "predicted_support": 0.7682381910722167
+    },
+    "inn|keeper": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "innkeeper",
+      "direct_source_ids": [],
+      "predicted_support": 0.6815602418763339
+    },
+    "jaw|lock": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "lockjaw",
+      "direct_source_ids": [],
+      "predicted_support": 0.7043047538840083
+    },
+    "jet|liner": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "jetliner",
+      "direct_source_ids": [],
+      "predicted_support": 0.6858922669081351
+    },
+    "job|site": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "job site",
+      "predicted_support": 0.7344504990939051,
+      "direct_source_ids": []
+    },
+    "junk|yard": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "junkyard",
+      "direct_source_ids": [],
+      "predicted_support": 0.6913394676301707
+    },
+    "keeper|peace": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "peacekeeper",
+      "direct_source_ids": [],
+      "predicted_support": 0.700142790299521
+    },
+    "keeping|peace": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "peacekeeping",
+      "direct_source_ids": [],
+      "predicted_support": 0.705523258652154
+    },
+    "keeping|time": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "timekeeping",
+      "direct_source_ids": [],
+      "predicted_support": 0.7412630125365204
+    },
+    "keep|sake": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "keepsake",
+      "direct_source_ids": [],
+      "predicted_support": 0.7212871510587953
+    },
+    "key|number": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "number key",
+      "direct_source_ids": [],
+      "predicted_support": 0.7496276742899043
+    },
+    "key|turn": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "turnkey",
+      "direct_source_ids": [],
+      "predicted_support": 0.7058940455917518
+    },
+    "kick|side": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sidekick",
+      "direct_source_ids": [],
+      "predicted_support": 0.7094574651013458
+    },
+    "knife|pen": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "penknife",
+      "direct_source_ids": [],
+      "predicted_support": 0.6968385552292302
+    },
+    "lace|neck": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "necklace",
+      "direct_source_ids": [],
+      "predicted_support": 0.7012014040694597
+    },
+    "lake|shore": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "lakeshore",
+      "direct_source_ids": [],
+      "predicted_support": 0.700063344222071
+    },
+    "landing|party": {
+      "status": "direct_survey_available",
+      "grade": 5,
+      "reading": "landing party",
+      "direct_source_ids": [
+        "MWE32338"
+      ],
+      "predicted_support": null
+    },
+    "land|lord": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "landlord",
+      "direct_source_ids": [],
+      "predicted_support": 0.7039401136428869
+    },
+    "land|low": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "lowland",
+      "direct_source_ids": [],
+      "predicted_support": 0.7097490356606767
+    },
+    "land|main": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "mainland",
+      "direct_source_ids": [],
+      "predicted_support": 0.7196681353863474
+    },
+    "land|marsh": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "marshland",
+      "direct_source_ids": [],
+      "predicted_support": 0.718676112958107
+    },
+    "land|over": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "overland",
+      "direct_source_ids": [],
+      "predicted_support": 0.7244194686263506
+    },
+    "land|park": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "parkland",
+      "direct_source_ids": [],
+      "predicted_support": 0.7162697306118926
+    },
+    "land|slide": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "landslide",
+      "direct_source_ids": [],
+      "predicted_support": 0.7040251448385514
+    },
+    "land|wet": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "wetland",
+      "direct_source_ids": [],
+      "predicted_support": 0.703999635479852
+    },
+    "lash|whip": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "whiplash",
+      "direct_source_ids": [],
+      "predicted_support": 0.7138537552333555
+    },
+    "lawn|sign": {
+      "status": "direct_survey_available",
+      "grade": 3,
+      "reading": "lawn sign",
+      "direct_source_ids": [
+        "MWE32664"
+      ],
+      "predicted_support": null
+    },
+    "law|maker": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "lawmaker",
+      "direct_source_ids": [],
+      "predicted_support": 0.7087271236171877
+    },
+    "law|making": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "lawmaking",
+      "direct_source_ids": [],
+      "predicted_support": 0.713831247532366
+    },
+    "lay|man": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "layman",
+      "direct_source_ids": [],
+      "predicted_support": 0.731074917829992
+    },
+    "lender|money": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "moneylender",
+      "direct_source_ids": [],
+      "predicted_support": 0.7159807512312595
+    },
+    "length|wave": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "wavelength",
+      "direct_source_ids": [],
+      "predicted_support": 0.7006564979090705
+    },
+    "life|saving": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "lifesaving",
+      "direct_source_ids": [],
+      "predicted_support": 0.7257658889259649
+    },
+    "life|wild": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "wildlife",
+      "direct_source_ids": [],
+      "predicted_support": 0.7170775871239298
+    },
+    "lifting|power": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "powerlifting",
+      "direct_source_ids": [],
+      "predicted_support": 0.7099188273835204
+    },
+    "light|moon": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "moonlight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7061342927423513
+    },
+    "light|star": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "starlight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7279152825205437
+    },
+    "lime|stone": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "limestone",
+      "direct_source_ids": [],
+      "predicted_support": 0.6958564695353895
+    },
+    "line|neck": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "neckline",
+      "direct_source_ids": [],
+      "predicted_support": 0.7179374064511556
+    },
+    "line|shore": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "shoreline",
+      "direct_source_ids": [],
+      "predicted_support": 0.7257061880209243
+    },
+    "line|stream": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "streamline",
+      "direct_source_ids": [],
+      "predicted_support": 0.7092724882279282
+    },
+    "line|waist": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "waistline",
+      "direct_source_ids": [],
+      "predicted_support": 0.7093426389643515
+    },
+    "line|zip": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "zip line",
+      "direct_source_ids": [],
+      "predicted_support": 0.7093522049738638
+    },
+    "list|set": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "set list",
+      "direct_source_ids": [],
+      "predicted_support": 0.7111583952202615
+    },
+    "lit|moon": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "moonlit",
+      "direct_source_ids": [],
+      "predicted_support": 0.7030029749621179
+    },
+    "lit|sun": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "sunlit",
+      "direct_source_ids": [],
+      "predicted_support": 0.7028167055015713
+    },
+    "live|stock": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "livestock",
+      "direct_source_ids": [],
+      "predicted_support": 0.7102175675039865
+    },
+    "load|pay": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "payload",
+      "direct_source_ids": [],
+      "predicted_support": 0.7075162878318306
+    },
+    "lock|smith": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "locksmith",
+      "direct_source_ids": [],
+      "predicted_support": 0.6975478336447929
+    },
+    "lord|war": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "warlord",
+      "direct_source_ids": [],
+      "predicted_support": 0.7141022775200918
+    },
+    "love|sick": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "lovesick",
+      "direct_source_ids": [],
+      "predicted_support": 0.7156998435942338
+    },
+    "lust|wander": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "wanderlust",
+      "direct_source_ids": [],
+      "predicted_support": 0.6888848474151518
+    },
+    "main|sail": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "mainsail",
+      "direct_source_ids": [],
+      "predicted_support": 0.7044471801927311
+    },
+    "main|stay": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "mainstay",
+      "direct_source_ids": [],
+      "predicted_support": 0.7060768966852777
+    },
+    "main|stream": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "mainstream",
+      "direct_source_ids": [],
+      "predicted_support": 0.7170777767678772
+    },
+    "maker|shoe": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "shoemaker",
+      "direct_source_ids": [],
+      "predicted_support": 0.6903308446545473
+    },
+    "maker|toy": {
+      "status": "provisional_prediction",
+      "grade": 3,
+      "reading": "toymaker",
+      "predicted_support": 0.7088137629102563,
+      "direct_source_ids": []
+    },
+    "making|match": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "matchmaking",
+      "direct_source_ids": [],
+      "predicted_support": 0.7101963097050703
+    },
+    "making|peace": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "peacemaking",
+      "direct_source_ids": [],
+      "predicted_support": 0.7138780146899816
+    },
+    "making|print": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "printmaking",
+      "direct_source_ids": [],
+      "predicted_support": 0.7102590202118729
+    },
+    "man|middle": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "middleman",
+      "direct_source_ids": [],
+      "predicted_support": 0.7156679568958596
+    },
+    "man|noble": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "nobleman",
+      "direct_source_ids": [],
+      "predicted_support": 0.7157678685507655
+    },
+    "man|power": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "manpower",
+      "direct_source_ids": [],
+      "predicted_support": 0.7283272514995425
+    },
+    "mason|stone": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "stonemason",
+      "direct_source_ids": [],
+      "predicted_support": 0.6958267086169069
+    },
+    "master|post": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "postmaster",
+      "direct_source_ids": [],
+      "predicted_support": 0.7080659040023543
+    },
+    "mean|while": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "meanwhile",
+      "direct_source_ids": [],
+      "predicted_support": 0.7250791599524321
+    },
+    "meat|mince": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "mincemeat",
+      "direct_source_ids": [],
+      "predicted_support": 0.7228212214047111
+    },
+    "melt|water": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "meltwater",
+      "direct_source_ids": [],
+      "predicted_support": 0.7277330759198481
+    },
+    "meme|picture": {
+      "status": "provisional_prediction",
+      "grade": 2,
+      "reading": null,
+      "direct_source_ids": [],
+      "predicted_support": 0.7717247337186538
+    },
+    "mid|point": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "midpoint",
+      "direct_source_ids": [],
+      "predicted_support": 0.7280328789302601
+    },
+    "mile|post": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "milepost",
+      "direct_source_ids": [],
+      "predicted_support": 0.7081020422605118
+    },
+    "mill|stone": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "millstone",
+      "direct_source_ids": [],
+      "predicted_support": 0.6958011992582075
+    },
+    "mint|pepper": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "peppermint",
+      "direct_source_ids": [],
+      "predicted_support": 0.697073717627284
+    },
+    "mint|spear": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "spearmint",
+      "direct_source_ids": [],
+      "predicted_support": 0.678660167761465
+    },
+    "moon|shine": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "moonshine",
+      "direct_source_ids": [],
+      "predicted_support": 0.7134686939878646
+    },
+    "moon|stone": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "moonstone",
+      "direct_source_ids": [],
+      "predicted_support": 0.701234812108131
+    },
+    "more|over": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "moreover",
+      "direct_source_ids": [],
+      "predicted_support": 0.7316026338642114
+    },
+    "motor|sport": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "motorsport",
+      "direct_source_ids": [],
+      "predicted_support": 0.6944160154988909
+    },
+    "mountain|side": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "mountainside",
+      "direct_source_ids": [],
+      "predicted_support": 0.7131264154069074
+    },
+    "mouth|wash": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "mouthwash",
+      "direct_source_ids": [],
+      "predicted_support": 0.696379513457268
+    },
+    "mud|slide": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "mudslide",
+      "direct_source_ids": [],
+      "predicted_support": 0.68604748286307
+    },
+    "nail|thumb": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "thumbnail",
+      "direct_source_ids": [],
+      "predicted_support": 0.711880642638912
+    },
+    "name|sake": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "namesake",
+      "direct_source_ids": [],
+      "predicted_support": 0.720309122194417
+    },
+    "neck|turtle": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "turtleneck",
+      "direct_source_ids": [],
+      "predicted_support": 0.7052212898086148
+    },
+    "newly|wed": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "newlywed",
+      "direct_source_ids": [],
+      "predicted_support": 0.6884447079650309
+    },
+    "news|print": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "newsprint",
+      "direct_source_ids": [],
+      "predicted_support": 0.7247058384676841
+    },
+    "news|wire": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "newswire",
+      "direct_source_ids": [],
+      "predicted_support": 0.7083146542725203
+    },
+    "night|over": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "overnight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7207080027229569
+    },
+    "night|week": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "weeknight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7151898590430376
+    },
+    "nit|pick": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "nitpick",
+      "direct_source_ids": [],
+      "predicted_support": 0.7068828990299242
+    },
+    "nut|pea": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "peanut",
+      "direct_source_ids": [],
+      "predicted_support": 0.6951580497164681
+    },
+    "nut|shell": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "nutshell",
+      "direct_source_ids": [],
+      "predicted_support": 0.7051494630548095
+    },
+    "out|through": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "throughout",
+      "direct_source_ids": [],
+      "predicted_support": 0.7467811586989812
+    },
+    "owner|ship": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "shipowner",
+      "direct_source_ids": [],
+      "predicted_support": 0.701966257453537
+    },
+    "pack|snow": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "snowpack",
+      "direct_source_ids": [],
+      "predicted_support": 0.6930329575194658
+    },
+    "pains|taking": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "painstaking",
+      "direct_source_ids": [],
+      "predicted_support": 0.7128669612431339
+    },
+    "paint|work": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "paintwork",
+      "direct_source_ids": [],
+      "predicted_support": 0.7330818523044278
+    },
+    "pant|suit": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "pantsuit",
+      "direct_source_ids": [],
+      "predicted_support": 0.6939726883229479
+    },
+    "park|way": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "parkway",
+      "direct_source_ids": [],
+      "predicted_support": 0.6520225658607111
+    },
+    "passage|way": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "passageway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7413142609511023
+    },
+    "pass|port": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "passport",
+      "direct_source_ids": [],
+      "predicted_support": 0.7006541424319956
+    },
+    "pass|word": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "password",
+      "direct_source_ids": [],
+      "predicted_support": 0.7047278511841185
+    },
+    "path|way": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "pathway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7231044356034573
+    },
+    "payer|rate": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "ratepayer",
+      "predicted_support": 0.6461463149263943,
+      "direct_source_ids": []
+    },
+    "peace|time": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "peacetime",
+      "direct_source_ids": [],
+      "predicted_support": 0.7248784344601482
+    },
+    "piano|thumb": {
+      "status": "direct_survey_available",
+      "grade": 4,
+      "reading": "thumb piano",
+      "direct_source_ids": [
+        "MWE59856"
+      ],
+      "predicted_support": null
+    },
+    "piece|show": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "showpiece",
+      "direct_source_ids": [],
+      "predicted_support": 0.7256397893966821
+    },
+    "pig|skin": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "pigskin",
+      "direct_source_ids": [],
+      "predicted_support": 0.6324119577515435
+    },
+    "pig|tail": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "pigtail",
+      "direct_source_ids": [],
+      "predicted_support": 0.6954948241778001
+    },
+    "pile|stock": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "stockpile",
+      "direct_source_ids": [],
+      "predicted_support": 0.6983695836642904
+    },
+    "pin|stripe": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "pinstripe",
+      "direct_source_ids": [],
+      "predicted_support": 0.6857221704939588
+    },
+    "pipe|wind": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "windpipe",
+      "direct_source_ids": [],
+      "predicted_support": 0.7020650652471949
+    },
+    "pit|sand": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sandpit",
+      "direct_source_ids": [],
+      "predicted_support": 0.617737043528903
+    },
+    "place|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "workplace",
+      "direct_source_ids": [],
+      "predicted_support": 0.718350104548991
+    },
+    "plane|sea": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "seaplane",
+      "direct_source_ids": [],
+      "predicted_support": 0.7008508110948171
+    },
+    "play|screen": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "screenplay",
+      "direct_source_ids": [],
+      "predicted_support": 0.7257289174750449
+    },
+    "play|set": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "playset",
+      "direct_source_ids": [],
+      "predicted_support": 0.7238526514863733
+    },
+    "play|through": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "playthrough",
+      "predicted_support": 0.6034308113795103,
+      "direct_source_ids": []
+    },
+    "play|time": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "playtime",
+      "direct_source_ids": [],
+      "predicted_support": 0.7458176993751993
+    },
+    "play|wright": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "playwright",
+      "direct_source_ids": [],
+      "predicted_support": 0.71166439888016
+    },
+    "point|view": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "viewpoint",
+      "direct_source_ids": [],
+      "predicted_support": 0.7243235388067579
+    },
+    "point|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "waypoint",
+      "direct_source_ids": [],
+      "predicted_support": 0.7248138278706372
+    },
+    "post|sign": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "signpost",
+      "direct_source_ids": [],
+      "predicted_support": 0.7282825785815129
+    },
+    "proof|read": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "proofread",
+      "direct_source_ids": [],
+      "predicted_support": 0.7157096393009292
+    },
+    "rail|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "railway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7457511246397615
+    },
+    "rain|storm": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "rainstorm",
+      "direct_source_ids": [],
+      "predicted_support": 0.7301080492610479
+    },
+    "rain|water": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "rainwater",
+      "direct_source_ids": [],
+      "predicted_support": 0.7135197527325503
+    },
+    "rape|seed": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "rapeseed",
+      "direct_source_ids": [],
+      "predicted_support": 0.6950105027443217
+    },
+    "rape|stranger": {
+      "status": "direct_survey_available",
+      "grade": 3,
+      "reading": "stranger rape",
+      "direct_source_ids": [
+        "MWE56108"
+      ],
+      "predicted_support": null
+    },
+    "rent|strike": {
+      "status": "direct_survey_available",
+      "grade": 4,
+      "reading": "rent strike",
+      "direct_source_ids": [
+        "MWE47937"
+      ],
+      "predicted_support": null
+    },
+    "ride|share": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "rideshare",
+      "direct_source_ids": [],
+      "predicted_support": 0.7072454875412881
+    },
+    "rise|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunrise",
+      "direct_source_ids": [],
+      "predicted_support": 0.699080793129424
+    },
+    "river|side": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "riverside",
+      "direct_source_ids": [],
+      "predicted_support": 0.7130945287085332
+    },
+    "road|way": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "roadway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7230481024363294
+    },
+    "road|work": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "roadwork",
+      "direct_source_ids": [],
+      "predicted_support": 0.7220700735719512
+    },
+    "rocket|sky": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "skyrocket",
+      "direct_source_ids": [],
+      "predicted_support": 0.694243793304823
+    },
+    "roof|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunroof",
+      "direct_source_ids": [],
+      "predicted_support": 0.6991084282680149
+    },
+    "roof|top": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "rooftop",
+      "direct_source_ids": [],
+      "predicted_support": 0.7145147878360615
+    },
+    "room|school": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "schoolroom",
+      "direct_source_ids": [],
+      "predicted_support": 0.722631611229062
+    },
+    "room|store": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "storeroom",
+      "direct_source_ids": [],
+      "predicted_support": 0.7250775345382092
+    },
+    "room|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "work the room",
+      "direct_source_ids": [],
+      "predicted_support": 0.727766269903564
+    },
+    "rope|tight": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "tightrope",
+      "direct_source_ids": [],
+      "predicted_support": 0.7102511548995334
+    },
+    "run|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "runway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7193515169921769
+    },
+    "sand|stone": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sandstone",
+      "direct_source_ids": [],
+      "predicted_support": 0.7012624472467219
+    },
+    "sand|storm": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sandstorm",
+      "direct_source_ids": [],
+      "predicted_support": 0.7017223222114467
+    },
+    "school|work": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "schoolwork",
+      "direct_source_ids": [],
+      "predicted_support": 0.7477203610010332
+    },
+    "screen|writing": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "screenwriting",
+      "direct_source_ids": [],
+      "predicted_support": 0.7010325992983972
+    },
+    "script|writer": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "scriptwriter",
+      "direct_source_ids": [],
+      "predicted_support": 0.6973216747319744
+    },
+    "sea|way": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "seaway",
+      "direct_source_ids": [],
+      "predicted_support": 0.723067234455354
+    },
+    "set|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunset",
+      "direct_source_ids": [],
+      "predicted_support": 0.7111913448085815
+    },
+    "set|type": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "typeset",
+      "direct_source_ids": [],
+      "predicted_support": 0.7220947087665858
+    },
+    "shape|shifter": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "shapeshifter",
+      "direct_source_ids": [],
+      "predicted_support": 0.6943809061078321
+    },
+    "shed|water": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "watershed",
+      "direct_source_ids": [],
+      "predicted_support": 0.7099007582544417
+    },
+    "sheet|spread": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "spreadsheet",
+      "direct_source_ids": [],
+      "predicted_support": 0.7046606603643647
+    },
+    "sheet|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "worksheet",
+      "direct_source_ids": [],
+      "predicted_support": 0.7184893431318916
+    },
+    "shell|snail": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "snail shell",
+      "direct_source_ids": [],
+      "predicted_support": 0.8515713637589093
+    },
+    "shield|wind": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "windshield",
+      "direct_source_ids": [],
+      "predicted_support": 0.6965921254692766
+    },
+    "shine|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunshine",
+      "direct_source_ids": [],
+      "predicted_support": 0.7311780633469663
+    },
+    "ship|yard": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "shipyard",
+      "direct_source_ids": [],
+      "predicted_support": 0.6983238793966207
+    },
+    "shop|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "workshop",
+      "direct_source_ids": [],
+      "predicted_support": 0.727104305527666
+    },
+    "side|walk": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sidewalk",
+      "direct_source_ids": [],
+      "predicted_support": 0.7094192010632968
+    },
+    "side|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "wayside",
+      "direct_source_ids": [],
+      "predicted_support": 0.7193504541022312
+    },
+    "silver|smith": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "silversmith",
+      "direct_source_ids": [],
+      "predicted_support": 0.6975159469464187
+    },
+    "site|work": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "worksite",
+      "direct_source_ids": [],
+      "predicted_support": 0.7330074500082213
+    },
+    "slap|stick": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "slapstick",
+      "direct_source_ids": [],
+      "predicted_support": 0.7132254128445126
+    },
+    "sleep|walk": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sleepwalk",
+      "direct_source_ids": [],
+      "predicted_support": 0.70987292838553
+    },
+    "smoke|stack": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "smokestack",
+      "direct_source_ids": [],
+      "predicted_support": 0.6932933995790357
+    },
+    "soft|wood": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "softwood",
+      "direct_source_ids": [],
+      "predicted_support": 0.695378101014082
+    },
+    "song|writer": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "songwriter",
+      "direct_source_ids": [],
+      "predicted_support": 0.7047661152221676
+    },
+    "space|work": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "workspace",
+      "direct_source_ids": [],
+      "predicted_support": 0.722071136461897
+    },
+    "speed|way": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "speedway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7248712239277108
+    },
+    "spin|tail": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "tailspin",
+      "direct_source_ids": [],
+      "predicted_support": 0.6875900083572134
+    },
+    "spot|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunspot",
+      "direct_source_ids": [],
+      "predicted_support": 0.7045399153380467
+    },
+    "spring|time": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "springtime",
+      "direct_source_ids": [],
+      "predicted_support": 0.742692682996476
+    },
+    "spring|well": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "wellspring",
+      "direct_source_ids": [],
+      "predicted_support": 0.7198033132648393
+    },
+    "steel|works": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "steelworks",
+      "direct_source_ids": [],
+      "predicted_support": 0.7231544263977727
+    },
+    "stone|tomb": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "tombstone",
+      "direct_source_ids": [],
+      "predicted_support": 0.7147681568047521
+    },
+    "storm|wind": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "windstorm",
+      "direct_source_ids": [],
+      "predicted_support": 0.7238545581449537
+    },
+    "story|telling": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "storytelling",
+      "direct_source_ids": [],
+      "predicted_support": 0.7084581784380514
+    },
+    "story|time": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "story time",
+      "direct_source_ids": [],
+      "predicted_support": 0.737168724501159
+    },
+    "stroke|sun": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "sunstroke",
+      "direct_source_ids": [],
+      "predicted_support": 0.6991381891864975
+    },
+    "sun|tan": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "suntan",
+      "direct_source_ids": [],
+      "predicted_support": 0.7288346069353583
+    },
+    "swept|wind": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "windswept",
+      "direct_source_ids": [],
+      "predicted_support": 0.700300402702833
+    },
+    "table|turn": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "turntable",
+      "direct_source_ids": [],
+      "predicted_support": 0.7059014858213725
+    },
+    "tap|wire": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "wiretap",
+      "direct_source_ids": [],
+      "predicted_support": 0.7012698474231068
+    },
+    "team|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "teamwork",
+      "direct_source_ids": [],
+      "predicted_support": 0.7365174142988038
+    },
+    "tight|water": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "watertight",
+      "direct_source_ids": [],
+      "predicted_support": 0.7098646199962843
+    },
+    "time|war": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "wartime",
+      "direct_source_ids": [],
+      "predicted_support": 0.72850168049804
+    },
+    "time|winter": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "wintertime",
+      "direct_source_ids": [],
+      "predicted_support": 0.7372282463381241
+    },
+    "top|work": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "worktop",
+      "direct_source_ids": [],
+      "predicted_support": 0.6473309453130474
+    },
+    "tram|way": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "tramway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7232372968466831
+    },
+    "tumble|weed": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "tumbleweed",
+      "direct_source_ids": [],
+      "predicted_support": 0.6855371936205412
+    },
+    "type|written": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "typewritten",
+      "direct_source_ids": [],
+      "predicted_support": 0.7103868307254002
+    },
+    "unicorn|venture": {
+      "status": "provisional_prediction",
+      "grade": 2,
+      "reading": null,
+      "direct_source_ids": [],
+      "predicted_support": 0.6668015126591181
+    },
+    "walk|way": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "walkway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7230651086754624
+    },
+    "waste|water": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "wastewater",
+      "direct_source_ids": [],
+      "predicted_support": 0.7098391106375849
+    },
+    "watch|word": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "watchword",
+      "direct_source_ids": [],
+      "predicted_support": 0.7149363577914349
+    },
+    "water|way": {
+      "status": "provisional_prediction",
+      "grade": 4,
+      "reading": "waterway",
+      "direct_source_ids": [],
+      "predicted_support": 0.7230183415178469
+    },
+    "water|works": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "waterworks",
+      "direct_source_ids": [],
+      "predicted_support": 0.7184540730333593
+    },
+    "wind|wood": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "woodwind",
+      "direct_source_ids": [],
+      "predicted_support": 0.6965411067518779
+    },
+    "wood|working": {
+      "status": "provisional_prediction",
+      "grade": 5,
+      "reading": "woodworking",
+      "direct_source_ids": [],
+      "predicted_support": 0.7084730588972927
+    }
+  }
+}

@@ -1,4 +1,4 @@
-import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=dec27-top600-v1';
+import {Game,restoreGame,waypointLegAccess} from './engine.mjs?v=compound-v3-dec28-v1';
 export const WAYPOINT_PAR_VERSION='waypoint-par-v1';
 const caches=new WeakMap();
 function similarityRow(e,word){

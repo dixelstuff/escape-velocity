@@ -17,6 +17,14 @@ if(release.common_pivot_policy){
  assert.deepEqual(release.common_pivot_policy,{score_floor:90,hub_start:.9,hub_full:.975,contrast_full:.15,share:.75});
  sourceFiles.push('common-pivot.mjs');
 }
+const compoundRelease=release.score_version==='combined-swow-monotone-target-norm-v19';
+if(compoundRelease){
+ release.reader_compatibility={version:'spelling-bound-hold-reader-v1',engine_sha256:sha(fs.readFileSync('static/engine.mjs')),spelling_sha256:sha(fs.readFileSync('static/spelling-equivalence.mjs'))};
+ const p='reports/compound-v3-app-release-2026-12-28/policy.json',bytes=fs.readFileSync(p),policy=JSON.parse(bytes),prior=(await import('../static/combined-cleverness/release-v18.mjs')).RELEASE;
+ assert.deepEqual(policy.recognitionExperiment.binding,RECOGNITION_PREDICTIONS);assert.equal(policy.removableCeiling,90);assert.equal(policy.recognitionExperiment.predictedShare,.5);assert.equal(policy.recognitionExperiment.variantShare,prior.recognition_experiment.variantShare);assert.equal(policy.recognitionExperiment.approvalHash,prior.recognition_experiment.approvalHash);
+ const delta=JSON.parse(fs.readFileSync('reports/compound-v3-app-release-2026-12-28/intake/approved-pair-delta.json')),expected={...prior.recognition_experiment.approvedGrades};for(const k of Object.keys(delta.membership_exclusions))delete expected[k];for(const[k,v]of Object.entries(delta.numerical_updates))expected[k]=v.grade;assert.deepEqual(policy.recognitionExperiment.approvedGrades,expected);
+ release.recognition_experiment=policy.recognitionExperiment;release.recognition_policy_binding={file:p,sha256:sha(bytes)};release.pair_exclusion_policy={...policy.pairExclusionPolicy,reader_sha256:sha(fs.readFileSync('static/pair-membership-exclusions.mjs'))};sourceFiles.push('removable-ceiling.mjs');visit('recognition');
+}
 const cleanupRelease=release.score_version==='combined-swow-monotone-target-norm-v18';
 const externalPairRelease=release.score_version==='combined-swow-monotone-target-norm-v17';
 const recognitionRelease=cleanupRelease||externalPairRelease||release.score_version==='combined-swow-monotone-target-norm-v16';
@@ -73,7 +81,7 @@ if(recognitionRelease){
 visit('scorer');sourceFiles.sort();
 const singletonRelease=release.swow_singleton_presence!==undefined;
 if(singletonRelease)assert.equal(release.swow_singleton_presence,0.5,'Expected the reviewed SWOW singleton weight');
-Object.assign(release,{candidate_id:cleanupRelease?'combined-linguistic-approved146-pair-cleanup-v18':externalPairRelease?'combined-linguistic-v16-approved-external-pairs-v17':recognitionRelease?'combined-linguistic-predicted-recognition50-removable90-v16':release.common_pivot_policy?'combined-linguistic-common-pivot-route-reuse-v15':release.route_reuse_policy?'combined-linguistic-route-reuse-taper-v14':singletonRelease?'combined-linguistic-swow-singleton50-v1':'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
+Object.assign(release,{candidate_id:compoundRelease?'combined-linguistic-approved-compound-recovery-v19':cleanupRelease?'combined-linguistic-approved146-pair-cleanup-v18':externalPairRelease?'combined-linguistic-v16-approved-external-pairs-v17':recognitionRelease?'combined-linguistic-predicted-recognition50-removable90-v16':release.common_pivot_policy?'combined-linguistic-common-pivot-route-reuse-v15':release.route_reuse_policy?'combined-linguistic-route-reuse-taper-v14':singletonRelease?'combined-linguistic-swow-singleton50-v1':'combined-linguistic-watched28-nr02-v1',pair_version:pairs.version,
  linguistic_policy:{version:'watched-generic-target-soft6-v2',generic_max:.08,target_soft_max:6},
  linguistic_code:Object.fromEntries(sourceFiles.map(f=>[f,clevernessSourceHash(fs.readFileSync(base+f),f)]))});
 delete release.release_sha256;release.release_sha256=sha(JSON.stringify(release));

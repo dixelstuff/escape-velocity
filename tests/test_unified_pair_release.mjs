@@ -8,6 +8,7 @@ import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/
 import {RELEASE as OLD} from '../static/combined-cleverness/release-v5.mjs';
 import {activeClevernessKey,matchesClevernessReport} from '../static/active-cleverness.mjs';
 import {scoreCandidate} from '../static/combined-cleverness/candidate.mjs';
+if(RELEASE.pair_version==='unified-pairs-v11'){await import('./test_compound_v3_native.mjs');process.exit(0);}
 if(RELEASE.pair_version==='unified-pairs-v10'){await import('./test_pair_cleanup_146.mjs');process.exit(0);}
 if(RELEASE.pair_version==='unified-pairs-v9'){await import('./test_external_pair_gameplay_release.mjs');process.exit(0);}
 if(RELEASE.pair_version==='unified-pairs-v8'){await import('./test_cc09_11_pair_release.mjs');process.exit(0);}

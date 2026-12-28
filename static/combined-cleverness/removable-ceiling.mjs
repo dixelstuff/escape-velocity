@@ -1,4 +1,4 @@
-import {Game} from '../engine.mjs?v=dec27-top600-v1';
+import {Game} from '../engine.mjs?v=compound-v3-dec28-v1';
 
 async function* shorterFinishes(embeddings,state,strokes){
   const words=state.history.map(shot=>shot.word);
