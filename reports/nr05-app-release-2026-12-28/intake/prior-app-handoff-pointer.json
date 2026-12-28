@@ -1,0 +1,23 @@
+{
+  "version": "current-approved-pair-app-handoff-v1",
+  "status": "final_approved_handoff_ready_for_app_update_thread",
+  "release_manifest_ready": true,
+  "handoff": "reports/compound-coverage-recovery-2026-12-27/app-handoff-v3-2026-12-28/HANDOFF.md",
+  "manifest": "reports/compound-coverage-recovery-2026-12-27/app-handoff-v3-2026-12-28/manifest.json",
+  "manifest_sha256": "d7452704454c1f13c5f78c9c2746662347f15e0988644debe288609adf66102e",
+  "approved_compounds": 622,
+  "owner_control_rulings": 35,
+  "membership_removals": 60,
+  "numerical_rows": 657,
+  "total_scope_keys": 717,
+  "current_run_pending_approvals": 0,
+  "current_run_active_calibration_holds": 0,
+  "current_run_unresolved_control_decisions": 0,
+  "app_updated": false,
+  "publication": false,
+  "verification": {
+    "path": "reports/compound-coverage-recovery-2026-12-27/app-handoff-v3-2026-12-28/verification.json",
+    "sha256": "9f9f8ef42a4b053d1a3db7c456081b38564135d3d3f5b1f76b8b05f38b2c86a6"
+  },
+  "scope": "Exactly the current bounded compound-coverage recovery run; no older queues, global master import, app publication or further grading."
+}

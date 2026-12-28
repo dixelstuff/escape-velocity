@@ -1,0 +1,31 @@
+{
+  "status": "passed_scoped_offline_handoff_verification",
+  "verified_at_utc": "2026-12-28T10:47:00.430685+00:00",
+  "manifest_sha256": "e655e5f0866041534c098e663ad02e7f31c946f1bd27cc9f8d27d976a26153fc",
+  "scope_keys": 15,
+  "new_recognitions": 11,
+  "control_rulings": 4,
+  "ONE_FLESH_effective_grade": 3,
+  "BITE_DOWN_effective_grade": 3,
+  "all_NR05_owner_decisions_resolved": true,
+  "scope_and_owner_evidence_verified": true,
+  "self_test": {
+    "positive_fixture_passed": true,
+    "unrelated_change_rejected": true,
+    "ONE_FLESH_high_tier_resurrection_rejected": true,
+    "BITE_DOWN_original4_resurrection_rejected": true,
+    "not_native_app_certification": true
+  },
+  "old_holds_exclusions_and_all_unrelated_catalogue_rows_preserved": true,
+  "no_KEY_alias_or_projection": true,
+  "published_baseline": {
+    "path": "reports/named-pair-review-nr05-2026-12-28/app-handoff/published-baseline.json",
+    "sha256": "a63875654f327e8f191906e131c783c0aee7a2d2d645e0ad754cfbeeff858486"
+  },
+  "candidate_runtime_export_comparison_done": false,
+  "current_hole_release_certifications_done": false,
+  "actual_candidate_browser_checks_done": false,
+  "app_files_changed": false,
+  "deployed": false,
+  "receiving_thread_responsibilities": "Native versioned data build, complete before/after export comparison, current-hole certifications, saved-rule compatibility, browser and served-asset release checks."
+}

@@ -1,10 +1,10 @@
-import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=compound-v3-dec28-v1';
+import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=dec28-top400-nr05-v1';
 import {bunkerExperimentId} from './semantic-bunker.mjs?v=wg19-combined-v13';
-import {mergeDailyRecords} from './play-record-merge.mjs?v=compound-v3-dec28-v1';
+import {mergeDailyRecords} from './play-record-merge.mjs?v=dec28-top400-nr05-v1';
 import {isRetiredHole} from './hole-retirement.mjs?v=compound-v3-dec28-v1';
-import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=compound-v3-dec28-v1';
-import {scoreVersionFor} from './active-cleverness.mjs?v=compound-v3-dec28-v1';
-import {hasActiveHoleSelection,isActiveHole} from './hole-selection-policy.mjs?v=dec28-top600-v1';
+import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=dec28-top400-nr05-v1';
+import {scoreVersionFor} from './active-cleverness.mjs?v=dec28-top400-nr05-v1';
+import {hasActiveHoleSelection,isActiveHole} from './hole-selection-policy.mjs?v=dec28-top400-nr05-v1';
 /** Personal daily archive. No attempt budgets, submission state or scoring formulas. */
 export const DAILY_KEY='word-golf.personal-daily.v1';
 export const dayUTC=(date=new Date())=>date.toISOString().slice(0,10);

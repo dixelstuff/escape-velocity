@@ -1,0 +1,720 @@
+{
+  "passed": true,
+  "scope": "Actual published holes; old and current browser-native rules",
+  "rows": [
+    {
+      "id": "daily-2033-03-23",
+      "words": [
+        "band",
+        "practice"
+      ],
+      "before": {
+        "start": "hair",
+        "current": "band",
+        "target": "discipline",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.08815105145913549,
+        "progress": 0.08815105145913549,
+        "attempts": 2,
+        "route": [
+          "hair",
+          "band"
+        ],
+        "history": [
+          {
+            "word": "band",
+            "origin": "hair",
+            "launch": 0.20827873725147583,
+            "destination": 0.32235365172527963,
+            "required": 0.215,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "effective_contact": 0.33827873725147584,
+            "contact_floor": 0.18,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "radio",
+            "leg_baseline": 0.060298424608618006,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true
+          },
+          {
+            "word": "practice",
+            "origin": "band",
+            "launch": 0.16156080064274647,
+            "destination": 0.41390795512415934,
+            "required": 0.2335205882352941,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": false,
+            "inside": true,
+            "won": false,
+            "attempt": 2,
+            "hub_surcharge": 0.023470588235294118,
+            "forward": true,
+            "connected": false,
+            "safe": true,
+            "outcome": "miss",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "discipline",
+            "leg_baseline": 0.08815105145913549,
+            "leg_threshold": 0.27
+          }
+        ],
+        "won": false,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-03-23",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-03-23",
+          "start": "hair",
+          "dogleg": "radio",
+          "flag": "discipline",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "did",
+            "has",
+            "was"
+          ],
+          "after": 0,
+          "data": "4ba96c0297c89bf8a93084901d8b46387f9dca15faf78a022fd693d3e7d73c35"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-03-23",
+          "placement_data": "4ba96c0297c89bf8a93084901d8b46387f9dca15faf78a022fd693d3e7d73c35",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "99de6a660516e000eca41e2619454ba76d048f9075d69992daba64622f35fa7b"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-23",
+          "tee": "hair",
+          "dogleg": "radio",
+          "flag": "discipline",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "1bd6eab64ed798e6495b4a9627f2209c043b578f027f8960e3bbd7d8046df172"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v12",
+          "data": "80b874b044e6e5f245e3e065f7fc6a1a6c57eb3bb58019278394f6712ea9e994",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v10",
+          "data": "cbdba39ed4999d292e939d487e9f822679c75477ac338b5f4be4a0d7e1ddf22c",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v19",
+          "after": 0,
+          "data": "80b874b044e6e5f245e3e065f7fc6a1a6c57eb3bb58019278394f6712ea9e994"
+        },
+        "waypoint": {
+          "word": "radio",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "discipline",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "band",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "daily-2033-03-23",
+          "unlimited": true
+        },
+        "challenge_failed": true,
+        "automatic_shots": [],
+        "best_progress": 0.08815105145913549,
+        "backward_allowance": 0.01
+      },
+      "after": {
+        "start": "hair",
+        "current": "discipline",
+        "target": "discipline",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.08815105145913549,
+        "progress": 1,
+        "attempts": 3,
+        "route": [
+          "hair",
+          "band",
+          "practice",
+          "discipline"
+        ],
+        "history": [
+          {
+            "word": "band",
+            "origin": "hair",
+            "launch": 0.20827873725147583,
+            "destination": 0.32235365172527963,
+            "required": 0.215,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "effective_contact": 0.33827873725147584,
+            "contact_floor": 0.18,
+            "hub_surcharge": 0,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "radio",
+            "leg_baseline": 0.060298424608618006,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true
+          },
+          {
+            "word": "practice",
+            "origin": "band",
+            "launch": 0.16156080064274647,
+            "destination": 0.41390795512415934,
+            "required": 0.10352058823529409,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "attempt": 2,
+            "hub_surcharge": 0.023470588235294118,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "green",
+            "backtrack": false,
+            "stage": 1,
+            "leg_target": "discipline",
+            "leg_baseline": 0.08815105145913549,
+            "leg_threshold": 0.27,
+            "finish_reason": "green",
+            "automatic_shot": {
+              "word": "discipline",
+              "origin": "practice",
+              "automatic": true,
+              "outcome": "putt",
+              "attempt": 3,
+              "success": true,
+              "inside": true,
+              "won": true,
+              "finish_reason": "green",
+              "required": 0.095,
+              "trip_fraction": 0,
+              "hub_surcharge": 0,
+              "launch": 0.41390795512415934,
+              "destination": 1
+            }
+          }
+        ],
+        "won": true,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-03-23",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-03-23",
+          "start": "hair",
+          "dogleg": "radio",
+          "flag": "discipline",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "did",
+            "has",
+            "was"
+          ],
+          "after": 0,
+          "data": "4ba96c0297c89bf8a93084901d8b46387f9dca15faf78a022fd693d3e7d73c35"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-03-23",
+          "placement_data": "4ba96c0297c89bf8a93084901d8b46387f9dca15faf78a022fd693d3e7d73c35",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "99de6a660516e000eca41e2619454ba76d048f9075d69992daba64622f35fa7b"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-23",
+          "tee": "hair",
+          "dogleg": "radio",
+          "flag": "discipline",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "1bd6eab64ed798e6495b4a9627f2209c043b578f027f8960e3bbd7d8046df172"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v13",
+          "data": "e50e996e6850929da853d898d0b1cdd12a1d9ea1f8807aa493e5370cf3af4d4b",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v11",
+          "data": "b36aeb1c0f2578f17eea493c23e2d8aa7c5948c78a2891362a0ebfc4baf0ae38",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v21",
+          "after": 0,
+          "data": "e50e996e6850929da853d898d0b1cdd12a1d9ea1f8807aa493e5370cf3af4d4b"
+        },
+        "waypoint": {
+          "word": "radio",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "discipline",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "band",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "daily-2033-03-23",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [
+          {
+            "word": "discipline",
+            "origin": "practice",
+            "automatic": true,
+            "outcome": "putt",
+            "attempt": 3,
+            "success": true,
+            "inside": true,
+            "won": true,
+            "finish_reason": "green",
+            "required": 0.095,
+            "trip_fraction": 0,
+            "hub_surcharge": 0,
+            "launch": 0.41390795512415934,
+            "destination": 1
+          }
+        ],
+        "best_progress": 0.41390795512415934,
+        "backward_allowance": 0.01
+      }
+    },
+    {
+      "id": "daily-2033-04-12",
+      "words": [
+        "control"
+      ],
+      "before": {
+        "start": "button",
+        "current": "button",
+        "target": "discipline",
+        "threshold": 0.265,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.07903725500909786,
+        "progress": 0.07903725500909786,
+        "attempts": 1,
+        "route": [
+          "button"
+        ],
+        "history": [
+          {
+            "word": "control",
+            "origin": "button",
+            "launch": 0.19471928327948262,
+            "destination": 0.3069896910819807,
+            "required": 0.24554901960784314,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": false,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.02854901960784314,
+            "forward": true,
+            "connected": false,
+            "safe": true,
+            "outcome": "miss",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "discipline",
+            "leg_baseline": 0.07903725500909786,
+            "leg_threshold": 0.265
+          }
+        ],
+        "won": false,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-04-12",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-12",
+          "start": "button",
+          "dogleg": "discipline",
+          "flag": "day",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "nonetheless"
+          ],
+          "after": 0,
+          "data": "c94c40ce3f5da3282420ffac17553bdf0fcc923f63926a49991c2180c301c4d7"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-12",
+          "placement_data": "c94c40ce3f5da3282420ffac17553bdf0fcc923f63926a49991c2180c301c4d7",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "8704c2ec311f1d94b639da433a05aeb1c2091f99b7025041b3289043b6e95783"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-12",
+          "tee": "button",
+          "dogleg": "discipline",
+          "flag": "day",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "dbbd80286ce04e3202de993231436b902fddc0b312a390f5bcfc70bded183b6f"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v12",
+          "data": "80b874b044e6e5f245e3e065f7fc6a1a6c57eb3bb58019278394f6712ea9e994",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v10",
+          "data": "cbdba39ed4999d292e939d487e9f822679c75477ac338b5f4be4a0d7e1ddf22c",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v19",
+          "after": 0,
+          "data": "80b874b044e6e5f245e3e065f7fc6a1a6c57eb3bb58019278394f6712ea9e994"
+        },
+        "waypoint": {
+          "word": "discipline",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "day",
+        "final_threshold": 0.27,
+        "stage": 0,
+        "leg_start": "button",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.403849955224141,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "daily-2033-04-12",
+          "unlimited": true
+        },
+        "challenge_failed": true,
+        "automatic_shots": [],
+        "best_progress": 0.07903725500909786,
+        "backward_allowance": 0.01
+      },
+      "after": {
+        "start": "button",
+        "current": "control",
+        "target": "day",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "baseline": 0.27531678504692536,
+        "progress": 0.27531678504692536,
+        "attempts": 1,
+        "route": [
+          "button",
+          "control"
+        ],
+        "history": [
+          {
+            "word": "control",
+            "origin": "button",
+            "launch": 0.19471928327948262,
+            "destination": 0.3069896910819807,
+            "required": 0.11817647058823529,
+            "trip_fraction": 1,
+            "boundary": true,
+            "success": true,
+            "inside": true,
+            "won": false,
+            "attempt": 1,
+            "hub_surcharge": 0.02854901960784314,
+            "forward": true,
+            "connected": true,
+            "safe": true,
+            "outcome": "waypoint",
+            "backtrack": false,
+            "stage": 0,
+            "leg_target": "discipline",
+            "leg_baseline": 0.07903725500909786,
+            "leg_threshold": 0.265,
+            "waypoint_reached": true,
+            "dogleg_finish_deferred": true
+          }
+        ],
+        "won": false,
+        "spelling_equivalence": "uk-us-v1",
+        "hole_id": "daily-2033-04-12",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-12",
+          "start": "button",
+          "dogleg": "discipline",
+          "flag": "day",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "nonetheless"
+          ],
+          "after": 0,
+          "data": "c94c40ce3f5da3282420ffac17553bdf0fcc923f63926a49991c2180c301c4d7"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-12",
+          "placement_data": "c94c40ce3f5da3282420ffac17553bdf0fcc923f63926a49991c2180c301c4d7",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "8704c2ec311f1d94b639da433a05aeb1c2091f99b7025041b3289043b6e95783"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-12",
+          "tee": "button",
+          "dogleg": "discipline",
+          "flag": "day",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "dbbd80286ce04e3202de993231436b902fddc0b312a390f5bcfc70bded183b6f"
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v13",
+          "data": "e50e996e6850929da853d898d0b1cdd12a1d9ea1f8807aa493e5370cf3af4d4b",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v11",
+          "data": "b36aeb1c0f2578f17eea493c23e2d8aa7c5948c78a2891362a0ebfc4baf0ae38",
+          "after": 0
+        },
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "contact_adjustment": {
+          "version": "frequency-phrases-v21",
+          "after": 0,
+          "data": "e50e996e6850929da853d898d0b1cdd12a1d9ea1f8807aa493e5370cf3af4d4b"
+        },
+        "waypoint": {
+          "word": "discipline",
+          "threshold": 0.265,
+          "turn": "up"
+        },
+        "final_target": "day",
+        "final_threshold": 0.27,
+        "stage": 1,
+        "leg_start": "control",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.403849955224141,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "continuous_play": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "finish_mode": "range",
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "daily-2033-04-12",
+          "unlimited": true
+        },
+        "challenge_failed": false,
+        "automatic_shots": [],
+        "best_progress": 0.27531678504692536,
+        "backward_allowance": 0.01
+      }
+    }
+  ],
+  "savedJourneysReplayed": 257,
+  "oldHistoriesExact": true,
+  "ONE_FLESH_old4_current3": true,
+  "BITE_DOWN_basic3": true
+}

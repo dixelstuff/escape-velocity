@@ -11,8 +11,8 @@ import {newDoglegEntry} from '../static/dogleg-entry.mjs';
 import {newBreadthEligibility} from '../static/breadth-eligibility.mjs';
 import {newShortLegRecovery} from '../static/short-leg-recovery.mjs';
 
-assert.equal(ACTIVE_OUTGOING_CONTACT_VERSION,'frequency-phrases-v19');
-assert.equal(contactWithoutOutgoingCut(ACTIVE_OUTGOING_CONTACT_VERSION),'frequency-phrases-v18');
+assert.equal(ACTIVE_OUTGOING_CONTACT_VERSION,'frequency-phrases-v21');
+assert.equal(contactWithoutOutgoingCut(ACTIVE_OUTGOING_CONTACT_VERSION),'frequency-phrases-v20');
 for(const h of [0,.5,1]){
   assert.equal(outgoingSupportMultiplier(0,h),1);
   assert.equal(outgoingSupportMultiplier(1/3,h),1);

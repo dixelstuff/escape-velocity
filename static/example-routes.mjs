@@ -1,5 +1,5 @@
-// Owner-selected recorded play; current native replay and v19 scoring.
-export const scoreVersion="combined-swow-monotone-target-norm-v19";
+// Owner-selected recorded play; current native replay and v20 scoring.
+export const scoreVersion="combined-swow-monotone-target-norm-v20";
 export const exampleRoutes={
  "daily-2032-06-12": {
   "strokes": 3,
@@ -178,6 +178,16 @@ export const exampleRoutes={
    "office",
    "window",
    "curtain"
+  ]
+ },
+ "daily-2033-03-05": {
+  "strokes": 3,
+  "score": 86,
+  "route": [
+   "call",
+   "quick",
+   "fire",
+   "smoke"
   ]
  },
  "daily-2033-02-07": {
@@ -404,6 +414,16 @@ export const exampleRoutes={
    "habit"
   ]
  },
+ "daily-2033-03-18": {
+  "strokes": 3,
+  "score": 93,
+  "route": [
+   "tool",
+   "hand",
+   "joints",
+   "crack"
+  ]
+ },
  "daily-2029-03-07": {
   "strokes": 3,
   "score": 86,
@@ -626,6 +646,16 @@ export const exampleRoutes={
    "energy",
    "direction",
    "compass"
+  ]
+ },
+ "daily-2033-03-07": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "plunge",
+   "value",
+   "food",
+   "feast"
   ]
  },
  "daily-2031-01-16": {
@@ -853,6 +883,16 @@ export const exampleRoutes={
    "grate"
   ]
  },
+ "daily-2033-02-22": {
+  "strokes": 3,
+  "score": 89,
+  "route": [
+   "album",
+   "family",
+   "children",
+   "author"
+  ]
+ },
  "daily-2029-08-06": {
   "strokes": 4,
   "score": 82,
@@ -1077,6 +1117,16 @@ export const exampleRoutes={
    "sermon"
   ]
  },
+ "daily-2033-03-10": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "mirror",
+   "angle",
+   "away",
+   "toss"
+  ]
+ },
  "daily-2030-11-27": {
   "strokes": 4,
   "score": 91,
@@ -1299,6 +1349,16 @@ export const exampleRoutes={
    "god",
    "charity",
    "loan"
+  ]
+ },
+ "daily-2033-03-08": {
+  "strokes": 3,
+  "score": 95,
+  "route": [
+   "dial",
+   "call",
+   "death",
+   "decay"
   ]
  },
  "daily-2032-09-09": {
@@ -1528,6 +1588,16 @@ export const exampleRoutes={
    "bouquet"
   ]
  },
+ "daily-2033-03-01": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "rain",
+   "fire",
+   "back",
+   "bend"
+  ]
+ },
  "daily-2032-02-25": {
   "strokes": 4,
   "score": 94,
@@ -1753,6 +1823,17 @@ export const exampleRoutes={
    "ink"
   ]
  },
+ "daily-2033-03-03": {
+  "strokes": 4,
+  "score": 87,
+  "route": [
+   "creek",
+   "dry",
+   "clothes",
+   "bag",
+   "pack"
+  ]
+ },
  "daily-2031-04-14": {
   "strokes": 4,
   "score": 89,
@@ -1976,6 +2057,16 @@ export const exampleRoutes={
    "sway",
    "topple",
    "statue"
+  ]
+ },
+ "daily-2033-03-04": {
+  "strokes": 3,
+  "score": 90,
+  "route": [
+   "swell",
+   "ocean",
+   "protect",
+   "swear"
   ]
  },
  "daily-2032-05-27": {
@@ -2204,6 +2295,16 @@ export const exampleRoutes={
    "perch"
   ]
  },
+ "daily-2033-03-06": {
+  "strokes": 3,
+  "score": 91,
+  "route": [
+   "river",
+   "branch",
+   "spring",
+   "dance"
+  ]
+ },
  "daily-2032-03-06": {
   "strokes": 4,
   "score": 86,
@@ -2429,6 +2530,17 @@ export const exampleRoutes={
    "enrol"
   ]
  },
+ "daily-2033-03-11": {
+  "strokes": 4,
+  "score": 83,
+  "route": [
+   "anchor",
+   "drop",
+   "ship",
+   "iron",
+   "waffle"
+  ]
+ },
  "daily-2030-05-02": {
   "strokes": 4,
   "score": 81,
@@ -2652,6 +2764,17 @@ export const exampleRoutes={
    "spike"
   ]
  },
+ "daily-2033-02-27": {
+  "strokes": 4,
+  "score": 97,
+  "route": [
+   "reel",
+   "fish",
+   "liquid",
+   "cider",
+   "apple"
+  ]
+ },
  "daily-2032-11-14": {
   "strokes": 3,
   "score": 93,
@@ -2873,6 +2996,16 @@ export const exampleRoutes={
    "table",
    "cake",
    "flour"
+  ]
+ },
+ "daily-2033-03-02": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "crawl",
+   "smoke",
+   "fire",
+   "chance"
   ]
  },
  "daily-2029-08-09": {
@@ -3100,6 +3233,17 @@ export const exampleRoutes={
    "warrant"
   ]
  },
+ "daily-2033-03-19": {
+  "strokes": 4,
+  "score": 86,
+  "route": [
+   "horn",
+   "car",
+   "danger",
+   "clear",
+   "floor"
+  ]
+ },
  "daily-2031-10-27": {
   "strokes": 4,
   "score": 88,
@@ -3323,6 +3467,16 @@ export const exampleRoutes={
    "bed",
    "sea",
    "shark"
+  ]
+ },
+ "daily-2033-03-16": {
+  "strokes": 3,
+  "score": 91,
+  "route": [
+   "creep",
+   "crawl",
+   "down",
+   "squeeze"
   ]
  },
  "daily-2030-04-25": {
@@ -3551,6 +3705,16 @@ export const exampleRoutes={
    "flight"
   ]
  },
+ "daily-2033-02-25": {
+  "strokes": 3,
+  "score": 88,
+  "route": [
+   "compound",
+   "fracture",
+   "leg",
+   "cricket"
+  ]
+ },
  "daily-2031-02-23": {
   "strokes": 4,
   "score": 89,
@@ -3777,6 +3941,16 @@ export const exampleRoutes={
    "spill"
   ]
  },
+ "daily-2033-03-21": {
+  "strokes": 3,
+  "score": 96,
+  "route": [
+   "walk",
+   "leave",
+   "shore",
+   "sink"
+  ]
+ },
  "daily-2032-03-17": {
   "strokes": 4,
   "score": 79,
@@ -3998,6 +4172,16 @@ export const exampleRoutes={
    "frame",
    "bar",
    "snack"
+  ]
+ },
+ "daily-2033-02-24": {
+  "strokes": 3,
+  "score": 98,
+  "route": [
+   "plug",
+   "sink",
+   "empty",
+   "echo"
   ]
  },
  "daily-2029-12-25": {
@@ -4227,6 +4411,16 @@ export const exampleRoutes={
    "fault"
   ]
  },
+ "daily-2033-02-21": {
+  "strokes": 3,
+  "score": 86,
+  "route": [
+   "station",
+   "time",
+   "holiday",
+   "observe"
+  ]
+ },
  "daily-2030-09-22": {
   "strokes": 4,
   "score": 87,
@@ -4449,6 +4643,16 @@ export const exampleRoutes={
    "edge",
    "tip",
    "tail"
+  ]
+ },
+ "daily-2033-03-17": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "slate",
+   "roof",
+   "bag",
+   "tie"
   ]
  },
  "daily-2032-05-10": {
@@ -4674,6 +4878,16 @@ export const exampleRoutes={
    "mask",
    "swim",
    "practice"
+  ]
+ },
+ "daily-2033-02-28": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "study",
+   "help",
+   "move",
+   "adjust"
   ]
  },
  "daily-2030-04-12": {
@@ -4902,6 +5116,17 @@ export const exampleRoutes={
    "asleep"
   ]
  },
+ "daily-2033-03-13": {
+  "strokes": 4,
+  "score": 74,
+  "route": [
+   "flash",
+   "news",
+   "network",
+   "decision",
+   "rash"
+  ]
+ },
  "daily-2032-07-10": {
   "strokes": 4,
   "score": 86,
@@ -5121,6 +5346,16 @@ export const exampleRoutes={
    "blade",
    "metal",
    "lead"
+  ]
+ },
+ "daily-2033-03-15": {
+  "strokes": 3,
+  "score": 91,
+  "route": [
+   "deposit",
+   "soil",
+   "shovel",
+   "heave"
   ]
  },
  "daily-2032-05-25": {
@@ -5348,6 +5583,16 @@ export const exampleRoutes={
    "lace"
   ]
  },
+ "daily-2033-03-22": {
+  "strokes": 3,
+  "score": 94,
+  "route": [
+   "feast",
+   "lunch",
+   "period",
+   "term"
+  ]
+ },
  "daily-2032-07-16": {
   "strokes": 3,
   "score": 85,
@@ -5571,6 +5816,17 @@ export const exampleRoutes={
    "clean",
    "ocean",
    "harbour"
+  ]
+ },
+ "daily-2033-02-26": {
+  "strokes": 4,
+  "score": 79,
+  "route": [
+   "issue",
+   "warning",
+   "sun",
+   "physics",
+   "obey"
   ]
  },
  "daily-2031-04-17": {
@@ -5797,6 +6053,17 @@ export const exampleRoutes={
    "write"
   ]
  },
+ "daily-2033-02-23": {
+  "strokes": 4,
+  "score": 84,
+  "route": [
+   "string",
+   "bag",
+   "airline",
+   "food",
+   "budget"
+  ]
+ },
  "daily-2030-02-04": {
   "strokes": 4,
   "score": 85,
@@ -6021,6 +6288,17 @@ export const exampleRoutes={
    "hard",
    "box",
    "letter"
+  ]
+ },
+ "daily-2033-03-14": {
+  "strokes": 4,
+  "score": 87,
+  "route": [
+   "film",
+   "shoot",
+   "hold",
+   "account",
+   "damage"
   ]
  },
  "daily-2033-01-19": {
@@ -10198,282 +10476,290 @@ export const exampleRoutes={
    "stain"
   ]
  },
- "daily-2033-02-21": {
+ "daily-2033-03-23": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "hair",
+   "band",
+   "performance",
+   "discipline"
+  ]
+ },
+ "daily-2033-03-24": {
   "strokes": 3,
   "score": 86,
   "route": [
-   "station",
-   "time",
-   "holiday",
-   "observe"
+   "guitar",
+   "air",
+   "service",
+   "admission"
   ]
  },
- "daily-2033-02-22": {
-  "strokes": 3,
-  "score": 89,
-  "route": [
-   "album",
-   "family",
-   "children",
-   "author"
-  ]
- },
- "daily-2033-02-23": {
-  "strokes": 4,
-  "score": 84,
-  "route": [
-   "string",
-   "bag",
-   "airline",
-   "food",
-   "budget"
-  ]
- },
- "daily-2033-02-24": {
-  "strokes": 3,
-  "score": 98,
-  "route": [
-   "plug",
-   "sink",
-   "empty",
-   "echo"
-  ]
- },
- "daily-2033-02-25": {
-  "strokes": 3,
-  "score": 88,
-  "route": [
-   "compound",
-   "fracture",
-   "leg",
-   "cricket"
-  ]
- },
- "daily-2033-02-26": {
-  "strokes": 4,
-  "score": 79,
-  "route": [
-   "issue",
-   "warning",
-   "sun",
-   "physics",
-   "obey"
-  ]
- },
- "daily-2033-02-27": {
-  "strokes": 4,
-  "score": 97,
-  "route": [
-   "reel",
-   "fish",
-   "liquid",
-   "cider",
-   "apple"
-  ]
- },
- "daily-2033-02-28": {
-  "strokes": 3,
-  "score": 87,
-  "route": [
-   "study",
-   "help",
-   "move",
-   "adjust"
-  ]
- },
- "daily-2033-03-01": {
-  "strokes": 3,
-  "score": 87,
-  "route": [
-   "rain",
-   "fire",
-   "back",
-   "bend"
-  ]
- },
- "daily-2033-03-02": {
-  "strokes": 3,
-  "score": 87,
-  "route": [
-   "crawl",
-   "smoke",
-   "fire",
-   "chance"
-  ]
- },
- "daily-2033-03-03": {
-  "strokes": 4,
-  "score": 87,
-  "route": [
-   "creek",
-   "dry",
-   "clothes",
-   "bag",
-   "pack"
-  ]
- },
- "daily-2033-03-04": {
-  "strokes": 3,
-  "score": 90,
-  "route": [
-   "swell",
-   "ocean",
-   "protect",
-   "swear"
-  ]
- },
- "daily-2033-03-05": {
-  "strokes": 3,
-  "score": 86,
-  "route": [
-   "call",
-   "quick",
-   "fire",
-   "smoke"
-  ]
- },
- "daily-2033-03-06": {
-  "strokes": 3,
-  "score": 91,
-  "route": [
-   "river",
-   "branch",
-   "spring",
-   "dance"
-  ]
- },
- "daily-2033-03-07": {
-  "strokes": 3,
-  "score": 87,
-  "route": [
-   "plunge",
-   "value",
-   "food",
-   "feast"
-  ]
- },
- "daily-2033-03-08": {
-  "strokes": 3,
-  "score": 95,
-  "route": [
-   "dial",
-   "call",
-   "death",
-   "decay"
-  ]
- },
- "daily-2033-03-10": {
-  "strokes": 3,
-  "score": 87,
-  "route": [
-   "mirror",
-   "angle",
-   "away",
-   "toss"
-  ]
- },
- "daily-2033-03-11": {
-  "strokes": 4,
-  "score": 83,
-  "route": [
-   "anchor",
-   "drop",
-   "ship",
-   "iron",
-   "waffle"
-  ]
- },
- "daily-2033-03-13": {
-  "strokes": 4,
-  "score": 74,
-  "route": [
-   "flash",
-   "news",
-   "network",
-   "decision",
-   "rash"
-  ]
- },
- "daily-2033-03-14": {
-  "strokes": 4,
-  "score": 87,
-  "route": [
-   "film",
-   "shoot",
-   "hold",
-   "account",
-   "damage"
-  ]
- },
- "daily-2033-03-15": {
-  "strokes": 3,
-  "score": 91,
-  "route": [
-   "deposit",
-   "soil",
-   "shovel",
-   "heave"
-  ]
- },
- "daily-2033-03-16": {
-  "strokes": 3,
-  "score": 91,
-  "route": [
-   "creep",
-   "crawl",
-   "down",
-   "squeeze"
-  ]
- },
- "daily-2033-03-17": {
-  "strokes": 3,
-  "score": 87,
-  "route": [
-   "slate",
-   "roof",
-   "bag",
-   "tie"
-  ]
- },
- "daily-2033-03-18": {
-  "strokes": 3,
-  "score": 93,
-  "route": [
-   "tool",
-   "hand",
-   "joints",
-   "crack"
-  ]
- },
- "daily-2033-03-19": {
-  "strokes": 4,
-  "score": 86,
-  "route": [
-   "horn",
-   "car",
-   "danger",
-   "clear",
-   "floor"
-  ]
- },
- "daily-2033-03-21": {
+ "daily-2033-03-25": {
   "strokes": 3,
   "score": 96,
   "route": [
-   "walk",
-   "leave",
-   "shore",
-   "sink"
+   "drum",
+   "stick",
+   "break",
+   "habit"
   ]
  },
- "daily-2033-03-22": {
+ "daily-2033-03-26": {
   "strokes": 3,
+  "score": 98,
+  "route": [
+   "coil",
+   "spring",
+   "ending",
+   "trick"
+  ]
+ },
+ "daily-2033-03-27": {
+  "strokes": 3,
+  "score": 98,
+  "route": [
+   "chalk",
+   "board",
+   "jury",
+   "sentence"
+  ]
+ },
+ "daily-2033-03-28": {
+  "strokes": 3,
+  "score": 83,
+  "route": [
+   "clock",
+   "strike",
+   "deal",
+   "host"
+  ]
+ },
+ "daily-2033-03-29": {
+  "strokes": 3,
+  "score": 85,
+  "route": [
+   "film",
+   "cast",
+   "break",
+   "sentence"
+  ]
+ },
+ "daily-2033-03-31": {
+  "strokes": 3,
+  "score": 87,
+  "route": [
+   "card",
+   "deck",
+   "board",
+   "hearing"
+  ]
+ },
+ "daily-2033-04-01": {
+  "strokes": 4,
+  "score": 81,
+  "route": [
+   "rash",
+   "skin",
+   "sample",
+   "chemical",
+   "compound"
+  ]
+ },
+ "daily-2033-04-02": {
+  "strokes": 4,
   "score": 94,
   "route": [
-   "feast",
-   "lunch",
-   "period",
+   "plate",
+   "water",
+   "wave",
+   "pattern",
+   "tile"
+  ]
+ },
+ "daily-2033-04-03": {
+  "strokes": 4,
+  "score": 94,
+  "route": [
+   "spray",
+   "water",
+   "boat",
+   "rope",
+   "slip"
+  ]
+ },
+ "daily-2033-04-04": {
+  "strokes": 4,
+  "score": 83,
+  "route": [
+   "ponder",
+   "think",
+   "doctor",
+   "dark",
+   "matter"
+  ]
+ },
+ "daily-2033-04-05": {
+  "strokes": 4,
+  "score": 82,
+  "route": [
+   "wrap",
+   "paste",
+   "click",
+   "mouse",
+   "drag"
+  ]
+ },
+ "daily-2033-04-06": {
+  "strokes": 4,
+  "score": 91,
+  "route": [
+   "growth",
+   "economy",
+   "expensive",
+   "necklace",
+   "chain"
+  ]
+ },
+ "daily-2033-04-07": {
+  "strokes": 4,
+  "score": 72,
+  "route": [
+   "straw",
+   "thin",
+   "deep",
+   "long",
+   "sentence"
+  ]
+ },
+ "daily-2033-04-09": {
+  "strokes": 4,
+  "score": 100,
+  "route": [
+   "silk",
+   "worm",
+   "fish",
+   "water",
+   "discharge"
+  ]
+ },
+ "daily-2033-04-10": {
+  "strokes": 3,
+  "score": 96,
+  "route": [
+   "pound",
+   "dog",
+   "species",
    "term"
+  ]
+ },
+ "daily-2033-04-12": {
+  "strokes": 4,
+  "score": 74,
+  "route": [
+   "button",
+   "enter",
+   "control",
+   "weather",
+   "day"
+  ]
+ },
+ "daily-2033-04-13": {
+  "strokes": 4,
+  "score": 90,
+  "route": [
+   "shock",
+   "fever",
+   "spring",
+   "back",
+   "class"
+  ]
+ },
+ "daily-2033-04-14": {
+  "strokes": 4,
+  "score": 87,
+  "route": [
+   "outlet",
+   "store",
+   "away",
+   "sleep",
+   "lull"
+  ]
+ },
+ "daily-2033-04-15": {
+  "strokes": 4,
+  "score": 95,
+  "route": [
+   "arrow",
+   "air",
+   "travel",
+   "map",
+   "scan"
+  ]
+ },
+ "daily-2033-04-16": {
+  "strokes": 4,
+  "score": 88,
+  "route": [
+   "bulb",
+   "pot",
+   "container",
+   "safe",
+   "shield"
+  ]
+ },
+ "daily-2033-04-17": {
+  "strokes": 4,
+  "score": 95,
+  "route": [
+   "organ",
+   "mouth",
+   "eye",
+   "view",
+   "beach"
+  ]
+ },
+ "daily-2033-04-18": {
+  "strokes": 4,
+  "score": 81,
+  "route": [
+   "rest",
+   "meat",
+   "ribs",
+   "sore",
+   "bother"
+  ]
+ },
+ "daily-2033-04-19": {
+  "strokes": 3,
+  "score": 93,
+  "route": [
+   "date",
+   "leave",
+   "bar",
+   "tool"
+  ]
+ },
+ "daily-2033-04-20": {
+  "strokes": 3,
+  "score": 93,
+  "route": [
+   "pattern",
+   "paper",
+   "wallpaper",
+   "cottage"
+  ]
+ },
+ "daily-2033-04-21": {
+  "strokes": 4,
+  "score": 89,
+  "route": [
+   "concert",
+   "drum",
+   "pedal",
+   "leg",
+   "chair"
   ]
  }
 };

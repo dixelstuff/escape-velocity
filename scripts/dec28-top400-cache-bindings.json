@@ -1,0 +1,421 @@
+{
+  "static/active-cleverness.mjs": {
+    "./combined-cleverness/release.mjs": "compound-v3-dec28-v1"
+  },
+  "static/admin-hole-order.mjs": {
+    "./hole-selection-policy.mjs": "dec28-top600-v1",
+    "./hybrid-arrival-collection.mjs": "dec28-top600-v1"
+  },
+  "static/app.js": {
+    "./hole-selection-policy.mjs": "dec28-top600-v1",
+    "./cleverness-storage-upgrade.mjs": "compound-v3-dec28-v1",
+    "./current-cleverness.mjs": "compound-v3-dec28-v1",
+    "./hybrid-arrival-collection.mjs": "dec28-top600-v1",
+    "./public-course.mjs": "dec28-top600-v1",
+    "./hybrid-arrival-policy.mjs": "compound-v3-dec28-v1",
+    "./hybrid-arrival-migration.mjs": "compound-v3-dec28-v1",
+    "./simulation-panel.mjs": "compound-v3-dec28-v1",
+    "./best-route-card.mjs": "compound-v3-dec28-v1",
+    "./active-cleverness.mjs": "compound-v3-dec28-v1",
+    "./best-route-selection.mjs": "compound-v3-dec28-v1",
+    "./reset-personal-play.mjs": "dec28-top600-v1",
+    "./daily-game.mjs": "dec28-top600-v1",
+    "./new-best-finish.mjs": "compound-v3-dec28-v1",
+    "./daily-ui.mjs": "dec28-top600-v1",
+    "./daily-cleverness-panel.mjs": "compound-v3-dec28-v1",
+    "./engine.mjs": "dec28-top600-v1",
+    "./flight-log.mjs": "dec28-top600-v1",
+    "./example-route-card.mjs": "dec28-top600-v1",
+    "./cleverness-playtest-panel.mjs": "compound-v3-dec28-v1",
+    "./daily-manifest.mjs": "dec28-top600-v1"
+  },
+  "static/arrival-pairs.mjs": {
+    "./unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "static/assessment-worker.mjs": {
+    "./active-cleverness.mjs": "compound-v3-dec28-v1",
+    "./waypoint-assessment.mjs": "dec28-top600-v1",
+    "./engine.mjs": "dec28-top600-v1",
+    "./assessment.mjs": "dec28-top600-v1",
+    "./skill.mjs": "dec28-top600-v1",
+    "./semantic-analysis.mjs": "dec28-top600-v1",
+    "./hybrid-arrival-evaluator.mjs": "dec28-top600-v1",
+    "./combined-cleverness/index.mjs": "dec28-top600-v1",
+    "./vector-cleverness/index.mjs": "dec28-top600-v1",
+    "./cleverness.mjs": "dec28-top600-v1",
+    "./association.mjs": "dec28-top600-v1",
+    "./cleverness-v4.mjs": "dec28-top600-v1",
+    "./cleverness-v5.mjs": "dec28-top600-v1"
+  },
+  "static/assessment.mjs": {
+    "./engine.mjs": "dec28-top600-v1"
+  },
+  "static/association-core.mjs": {
+    "./cleverness.mjs": "dec28-top600-v1",
+    "./association-key.mjs": "dec28-top600-v1"
+  },
+  "static/association-key.mjs": {
+    "./cleverness-key.mjs": "dec28-top600-v1"
+  },
+  "static/association-panel.mjs": {
+    "./association-key.mjs": "dec28-top600-v1"
+  },
+  "static/association.mjs": {
+    "./association-core.mjs": "dec28-top600-v1"
+  },
+  "static/best-route-card.mjs": {
+    "./best-route-selection.mjs": "compound-v3-dec28-v1"
+  },
+  "static/best-route-selection.mjs": {
+    "./current-cleverness.mjs": "compound-v3-dec28-v1"
+  },
+  "static/breadth-eligibility.mjs": {
+    "./arrival-pairs.mjs": "compound-v3-dec28-v1",
+    "./contact-adjustments.mjs": "compound-v3-dec28-v1",
+    "./dogleg-entry.mjs": "compound-v3-dec28-v1",
+    "./unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "static/cleverness-key.mjs": {
+    "./semantic-analysis.mjs": "dec28-top600-v1"
+  },
+  "static/cleverness-live-score.mjs": {
+    "./dogleg-continuation.mjs": "dec28-top600-v1",
+    "./dogleg-strategy-bonus.mjs": "dec28-top600-v1",
+    "./finishing-role.mjs": "dec28-top600-v1",
+    "./incoming-dogleg-credit.mjs": "dec28-top600-v1"
+  },
+  "static/cleverness-panel.mjs": {
+    "./cleverness-key.mjs": "dec28-top600-v1"
+  },
+  "static/cleverness-playtest-panel.mjs": {
+    "./active-cleverness.mjs": "compound-v3-dec28-v1"
+  },
+  "static/cleverness-storage-upgrade.mjs": {
+    "./active-cleverness.mjs": "compound-v3-dec28-v1"
+  },
+  "static/cleverness-v4-key.mjs": {
+    "./cleverness-key.mjs": "dec28-top600-v1"
+  },
+  "static/cleverness-v4-panel.mjs": {
+    "./cleverness-v4-key.mjs": "dec28-top600-v1"
+  },
+  "static/cleverness-v4.mjs": {
+    "./association-core.mjs": "dec28-top600-v1",
+    "./cleverness-v4-key.mjs": "dec28-top600-v1"
+  },
+  "static/cleverness-v5-key.mjs": {
+    "./cleverness-v4-key.mjs": "dec28-top600-v1"
+  },
+  "static/cleverness-v5-panel.mjs": {
+    "./cleverness-v5-key.mjs": "dec28-top600-v1"
+  },
+  "static/cleverness-v5.mjs": {
+    "./cleverness-v4.mjs": "dec28-top600-v1",
+    "./cleverness-v5-key.mjs": "dec28-top600-v1"
+  },
+  "static/cleverness.mjs": {
+    "./engine.mjs": "dec28-top600-v1",
+    "./semantic-analysis.mjs": "dec28-top600-v1",
+    "./cleverness-key.mjs": "dec28-top600-v1"
+  },
+  "static/combined-cleverness/candidate.mjs": {
+    "./scorer/vector-cleverness/index.mjs": "dec28-top600-v1",
+    "../cleverness-live-score.mjs": "dec28-top600-v1",
+    "../unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "candidate.mjs": {
+    "./scorer/vector-cleverness/index.mjs": "dec28-top600-v1",
+    "../cleverness-live-score.mjs": "dec28-top600-v1",
+    "../unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "static/combined-cleverness/common-pivot.mjs": {
+    "../unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "common-pivot.mjs": {
+    "../unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "static/combined-cleverness/index.mjs": {
+    "../vector-cleverness/index.mjs": "dec28-top600-v1",
+    "../active-cleverness.mjs": "compound-v3-dec28-v1",
+    "./release.mjs": "compound-v3-dec28-v1",
+    "./candidate.mjs": "dec28-top600-v1",
+    "./linguistic-plans.mjs": "compound-v3-dec28-v1",
+    "./common-pivot.mjs": "compound-v3-dec28-v1",
+    "./removable-ceiling.mjs": "dec28-top600-v1",
+    "./recognition/catalogue.mjs": "compound-v3-dec28-v1",
+    "./recognition/scoring.mjs": "compound-v3-dec28-v1"
+  },
+  "index.mjs": {
+    "../vector-cleverness/index.mjs": "dec28-top600-v1",
+    "../active-cleverness.mjs": "compound-v3-dec28-v1",
+    "./release.mjs": "compound-v3-dec28-v1",
+    "./candidate.mjs": "dec28-top600-v1",
+    "./linguistic-plans.mjs": "compound-v3-dec28-v1",
+    "./common-pivot.mjs": "compound-v3-dec28-v1",
+    "./removable-ceiling.mjs": "dec28-top600-v1",
+    "./recognition/catalogue.mjs": "compound-v3-dec28-v1",
+    "./recognition/scoring.mjs": "compound-v3-dec28-v1"
+  },
+  "static/combined-cleverness/linguistic-plans.mjs": {
+    "../unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "linguistic-plans.mjs": {
+    "../unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "static/combined-cleverness/recognition/catalogue.mjs": {
+    "../../unified-pairs.mjs": "compound-v3-dec28-v1",
+    "./binding.mjs": "compound-v3-dec28-v1"
+  },
+  "recognition/catalogue.mjs": {
+    "../../unified-pairs.mjs": "compound-v3-dec28-v1",
+    "./binding.mjs": "compound-v3-dec28-v1"
+  },
+  "static/combined-cleverness/recognition/scoring.mjs": {
+    "../../unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "recognition/scoring.mjs": {
+    "../../unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "static/combined-cleverness/removable-ceiling.mjs": {
+    "../engine.mjs": "dec28-top600-v1"
+  },
+  "removable-ceiling.mjs": {
+    "../engine.mjs": "dec28-top600-v1"
+  },
+  "static/combined-cleverness/scorer/cleverness-live-score.mjs": {
+    "./dogleg-continuation.mjs": "dec28-top600-v1",
+    "./dogleg-strategy-bonus.mjs": "dec28-top600-v1",
+    "../../finishing-role.mjs": "dec28-top600-v1",
+    "./incoming-dogleg-credit.mjs": "dec28-top600-v1"
+  },
+  "scorer/cleverness-live-score.mjs": {
+    "./dogleg-continuation.mjs": "dec28-top600-v1",
+    "./dogleg-strategy-bonus.mjs": "dec28-top600-v1",
+    "../../finishing-role.mjs": "dec28-top600-v1",
+    "./incoming-dogleg-credit.mjs": "dec28-top600-v1"
+  },
+  "static/combined-cleverness/scorer/dogleg-continuation.mjs": {
+    "../../engine.mjs": "dec28-top600-v1"
+  },
+  "scorer/dogleg-continuation.mjs": {
+    "../../engine.mjs": "dec28-top600-v1"
+  },
+  "static/combined-cleverness/scorer/dogleg-strategy-bonus.mjs": {
+    "../../engine.mjs": "dec28-top600-v1"
+  },
+  "scorer/dogleg-strategy-bonus.mjs": {
+    "../../engine.mjs": "dec28-top600-v1"
+  },
+  "static/combined-cleverness/scorer/incoming-dogleg-credit.mjs": {
+    "./dogleg-strategy-bonus.mjs": "dec28-top600-v1"
+  },
+  "scorer/incoming-dogleg-credit.mjs": {
+    "./dogleg-strategy-bonus.mjs": "dec28-top600-v1"
+  },
+  "static/combined-cleverness/scorer/vector-cleverness/index.mjs": {
+    "../dogleg-continuation.mjs": "dec28-top600-v1",
+    "../cleverness-live-score.mjs": "dec28-top600-v1",
+    "../../../finishing-role.mjs": "dec28-top600-v1"
+  },
+  "scorer/vector-cleverness/index.mjs": {
+    "../dogleg-continuation.mjs": "dec28-top600-v1",
+    "../cleverness-live-score.mjs": "dec28-top600-v1",
+    "../../../finishing-role.mjs": "dec28-top600-v1"
+  },
+  "static/contact-adjustments.mjs": {
+    "./unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "static/current-cleverness.mjs": {
+    "./active-cleverness.mjs": "compound-v3-dec28-v1"
+  },
+  "static/daily-cleverness-panel.mjs": {
+    "./active-cleverness.mjs": "compound-v3-dec28-v1"
+  },
+  "static/daily-game.mjs": {
+    "./hybrid-arrival-policy.mjs": "compound-v3-dec28-v1",
+    "./play-record-merge.mjs": "compound-v3-dec28-v1",
+    "./current-cleverness.mjs": "compound-v3-dec28-v1",
+    "./active-cleverness.mjs": "compound-v3-dec28-v1",
+    "./hole-selection-policy.mjs": "dec28-top600-v1"
+  },
+  "static/daily-ui.mjs": {
+    "./current-cleverness.mjs": "compound-v3-dec28-v1",
+    "./daily-game.mjs": "dec28-top600-v1"
+  },
+  "static/dogleg-continuation.mjs": {
+    "./engine.mjs": "dec28-top600-v1"
+  },
+  "static/dogleg-entry.mjs": {
+    "./unified-pairs.mjs": "compound-v3-dec28-v1",
+    "./dogleg-entry-data.mjs": "compound-v3-dec28-v1",
+    "./contact-adjustments.mjs": "compound-v3-dec28-v1"
+  },
+  "static/dogleg-placement-catalogue.mjs": {
+    "./dogleg-placement-data.mjs": "dec28-top600-v1",
+    "./dogleg-entry.mjs": "compound-v3-dec28-v1"
+  },
+  "static/dogleg-strategy-bonus.mjs": {
+    "./engine.mjs": "dec28-top600-v1"
+  },
+  "static/engine.mjs": {
+    "./flag-finish-catalogue.mjs": "dec28-top600-v1",
+    "./dogleg-placement-catalogue.mjs": "dec28-top600-v1",
+    "./breadth-eligibility.mjs": "compound-v3-dec28-v1",
+    "./dogleg-entry.mjs": "compound-v3-dec28-v1",
+    "./arrival-pairs.mjs": "compound-v3-dec28-v1",
+    "./short-leg-recovery.mjs": "compound-v3-dec28-v1",
+    "./flag-contact-curve.mjs": "compound-v3-dec28-v1",
+    "./hybrid-arrival-policy.mjs": "compound-v3-dec28-v1",
+    "./contact-adjustments.mjs": "compound-v3-dec28-v1",
+    "./hybrid-arrival-evaluator.mjs": "dec28-top600-v1",
+    "./waypoint-assessment.mjs": "dec28-top600-v1",
+    "./semantic-analysis.mjs": "dec28-top600-v1",
+    "./cleverness.mjs": "dec28-top600-v1",
+    "./cleverness-v4.mjs": "dec28-top600-v1",
+    "./cleverness-v5.mjs": "dec28-top600-v1",
+    "./association.mjs": "dec28-top600-v1",
+    "./skill.mjs": "dec28-top600-v1",
+    "./assessment.mjs": "dec28-top600-v1",
+    "./assessment-worker.mjs": "dec28-top600-v1",
+    "./route-review.mjs": "dec28-top600-v1"
+  },
+  "static/example-route-card.mjs": {
+    "./current-cleverness.mjs": "compound-v3-dec28-v1",
+    "./example-routes.mjs": "dec28-top600-v1"
+  },
+  "static/finishing-role.mjs": {
+    "./engine.mjs": "dec28-top600-v1"
+  },
+  "static/flag-contact-curve.mjs": {
+    "./contact-adjustments.mjs": "compound-v3-dec28-v1"
+  },
+  "static/flag-finish-catalogue.mjs": {
+    "./flag-finish-data.mjs": "dec28-top600-v1",
+    "./dogleg-entry.mjs": "compound-v3-dec28-v1"
+  },
+  "static/flight-log.mjs": {
+    "./active-cleverness.mjs": "compound-v3-dec28-v1",
+    "./play-record-merge.mjs": "compound-v3-dec28-v1",
+    "./cleverness-live-score.mjs": "dec28-top600-v1"
+  },
+  "static/hybrid-arrival-collection.mjs": {
+    "./hybrid-arrival-catalogue.mjs": "dec28-top600-v1"
+  },
+  "static/hybrid-arrival-evaluator.mjs": {
+    "./arrival-pairs.mjs": "compound-v3-dec28-v1",
+    "./engine.mjs": "dec28-top600-v1",
+    "./hybrid-arrival-policy.mjs": "compound-v3-dec28-v1"
+  },
+  "static/hybrid-arrival-migration.mjs": {
+    "./hybrid-arrival-policy.mjs": "compound-v3-dec28-v1"
+  },
+  "static/hybrid-arrival-policy.mjs": {
+    "./flag-contact-curve.mjs": "compound-v3-dec28-v1",
+    "./arrival-pairs.mjs": "compound-v3-dec28-v1",
+    "./contact-adjustments.mjs": "compound-v3-dec28-v1"
+  },
+  "static/incoming-dogleg-credit.mjs": {
+    "./dogleg-strategy-bonus.mjs": "dec28-top600-v1"
+  },
+  "static/new-best-finish.mjs": {
+    "./active-cleverness.mjs": "compound-v3-dec28-v1"
+  },
+  "static/opening-hole.mjs": {
+    "./public-course.mjs": "dec28-top600-v1",
+    "./app.js": "dec28-top600-v1"
+  },
+  "static/play-archive.mjs": {
+    "./play-record-merge.mjs": "compound-v3-dec28-v1"
+  },
+  "static/play-record-merge.mjs": {
+    "./current-cleverness.mjs": "compound-v3-dec28-v1",
+    "./active-cleverness.mjs": "compound-v3-dec28-v1"
+  },
+  "static/public-course.mjs": {
+    "./hole-selection-policy.mjs": "dec28-top600-v1",
+    "./hybrid-arrival-collection.mjs": "dec28-top600-v1",
+    "./public-manifest.mjs": "dec28-top600-v1",
+    "./play-archive.mjs": "compound-v3-dec28-v1",
+    "./hole-review-queue.mjs": "dec28-top600-v1"
+  },
+  "static/reset-personal-play.mjs": {
+    "./daily-game.mjs": "dec28-top600-v1"
+  },
+  "static/route-review.mjs": {
+    "./engine.mjs": "dec28-top600-v1"
+  },
+  "static/semantic-analysis.mjs": {
+    "./engine.mjs": "dec28-top600-v1"
+  },
+  "static/semantic-panel.mjs": {
+    "./semantic-analysis.mjs": "dec28-top600-v1"
+  },
+  "static/short-leg-recovery.mjs": {
+    "./contact-adjustments.mjs": "compound-v3-dec28-v1"
+  },
+  "static/simulation-panel.mjs": {
+    "./active-cleverness.mjs": "compound-v3-dec28-v1"
+  },
+  "static/skill.mjs": {
+    "./engine.mjs": "dec28-top600-v1"
+  },
+  "static/unified-pairs.mjs": {
+    "./combined-cleverness/release.mjs": "compound-v3-dec28-v1",
+    "./unified-pair-data.mjs": "compound-v3-dec28-v1"
+  },
+  "static/vector-cleverness/association-core.mjs": {
+    "./cleverness.mjs": "dec28-top600-v1",
+    "../association-key.mjs": "dec28-top600-v1"
+  },
+  "static/vector-cleverness/cleverness-v4.mjs": {
+    "./association-core.mjs": "dec28-top600-v1",
+    "../cleverness-v4-key.mjs": "dec28-top600-v1"
+  },
+  "static/vector-cleverness/cleverness-v5.mjs": {
+    "./cleverness-v4.mjs": "dec28-top600-v1",
+    "../cleverness-v5-key.mjs": "dec28-top600-v1"
+  },
+  "static/vector-cleverness/cleverness.mjs": {
+    "../engine.mjs": "dec28-top600-v1",
+    "../semantic-analysis.mjs": "dec28-top600-v1",
+    "../cleverness-key.mjs": "dec28-top600-v1"
+  },
+  "static/vector-cleverness/evidence.mjs": {
+    "../dogleg-strategy-bonus.mjs": "dec28-top600-v1",
+    "../dogleg-continuation.mjs": "dec28-top600-v1",
+    "../engine.mjs": "dec28-top600-v1",
+    "../finishing-role.mjs": "dec28-top600-v1"
+  },
+  "static/vector-cleverness/index.mjs": {
+    "../dogleg-continuation.mjs": "dec28-top600-v1",
+    "../cleverness-live-score.mjs": "dec28-top600-v1",
+    "./cleverness-v5.mjs": "dec28-top600-v1",
+    "./evidence.mjs": "dec28-top600-v1",
+    "../finishing-role.mjs": "dec28-top600-v1"
+  },
+  "static/waypoint-assessment.mjs": {
+    "./engine.mjs": "dec28-top600-v1"
+  },
+  "@engine": {
+    "./flag-finish-catalogue.mjs": "dec28-top600-v1",
+    "./dogleg-placement-catalogue.mjs": "dec28-top600-v1",
+    "./breadth-eligibility.mjs": "compound-v3-dec28-v1",
+    "./dogleg-entry.mjs": "compound-v3-dec28-v1",
+    "./arrival-pairs.mjs": "compound-v3-dec28-v1",
+    "./short-leg-recovery.mjs": "compound-v3-dec28-v1",
+    "./flag-contact-curve.mjs": "compound-v3-dec28-v1",
+    "./hybrid-arrival-policy.mjs": "compound-v3-dec28-v1",
+    "./contact-adjustments.mjs": "compound-v3-dec28-v1",
+    "./hybrid-arrival-evaluator.mjs": "dec28-top600-v1",
+    "./waypoint-assessment.mjs": "dec28-top600-v1",
+    "./semantic-analysis.mjs": "dec28-top600-v1",
+    "./cleverness.mjs": "dec28-top600-v1",
+    "./cleverness-v4.mjs": "dec28-top600-v1",
+    "./cleverness-v5.mjs": "dec28-top600-v1",
+    "./association.mjs": "dec28-top600-v1",
+    "./skill.mjs": "dec28-top600-v1",
+    "./assessment.mjs": "dec28-top600-v1",
+    "./assessment-worker.mjs": "dec28-top600-v1",
+    "./route-review.mjs": "dec28-top600-v1"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "scope": "Assessment, export archiving and enjoyment-catalogue records only. Selection, app, examples, pool, design, grades, scorer and saved progress unchanged; curation remains pending.",
+  "checks": {
+    "unchanged_archived_exports": 84,
+    "catalogue": {
+      "definitions": 2376,
+      "active": 1010,
+      "public": 980,
+      "latest_completed": 30,
+      "latest_fours": 27,
+      "latest_ones": 3,
+      "latest_pending_ratings": 0,
+      "owner_chat_ratings": 2,
+      "unrelated_rows_and_order_exact": true
+    },
+    "native_replay": {
+      "journeys": 257,
+      "finishes": 42,
+      "errors": 0,
+      "best_route_score_matches": 30,
+      "actual_two_shot_landings_checked_directly": 17,
+      "direct_arrivals": [
+        1007
+      ]
+    },
+    "saved_rules": {
+      "flag_bindings": 256,
+      "nonempty_placement_bindings": 172,
+      "empty_placement_bindings": 84
+    },
+    "brief_pool_agents_unchanged": true,
+    "owner_overrides": {
+      "prior_records_exact": true,
+      "new_explicit_fours": 2
+    },
+    "published_runtime_unchanged": {
+      "files_checked": 73,
+      "commit": "d6eb74ece385770126bd6eecaabcc4cf5b957654",
+      "no_deployment": true
+    }
+  }
+}

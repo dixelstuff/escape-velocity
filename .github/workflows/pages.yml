@@ -22,7 +22,7 @@ jobs:
         with:
           fetch-depth: 3
       - name: Fetch immutable baselines used by current release checks
-        run: git fetch --no-tags --depth=1 origin 9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 ebc07d779d8ea15d90fde9312b679e7993dd774a 2819338bbde61211f2cb0c93ba1936a7652dd537 f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77
+        run: git fetch --no-tags --depth=1 origin 9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 ebc07d779d8ea15d90fde9312b679e7993dd774a 2819338bbde61211f2cb0c93ba1936a7652dd537 f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77 d6eb74ece385770126bd6eecaabcc4cf5b957654
       - name: Check out the published release for its frozen evidence checks
         uses: actions/checkout@v4
         with:
@@ -186,11 +186,6 @@ jobs:
           node scripts/verify-dec27-top600-placement.mjs
           node scripts/verify-dec27-top600-flag.mjs
           node reports/dec27-top600-thirty/release.mjs --verify
-      - name: Compare complete native pair permissions against the published baseline
-        run: |
-          node scripts/export-compound-v3-native.mjs .published-authoring-dec27 "$RUNNER_TEMP/pairs-before.json"
-          node scripts/export-compound-v3-native.mjs . "$RUNNER_TEMP/pairs-after.json"
-          node scripts/compare-compound-v3-native.mjs "$RUNNER_TEMP/pairs-before.json" "$RUNNER_TEMP/pairs-after.json"
       - name: Check out the compound v3 release for frozen scope checks
         uses: actions/checkout@v4
         with:
@@ -204,10 +199,28 @@ jobs:
           node scripts/verify-compound-v3-release.mjs
           node scripts/verify-compound-v3-examples.mjs
           node scripts/verify-compound-v3-rollback-readers.mjs
-      - name: Preserve every compound release permission in the new collection
+      - name: Check out the preceding authoring release for frozen evidence
+        uses: actions/checkout@v4
+        with:
+          ref: d6eb74ece385770126bd6eecaabcc4cf5b957654
+          fetch-depth: 2
+          path: .published-authoring-dec28
+          persist-credentials: false
+      - name: Verify the preceding authoring evidence
+        working-directory: .published-authoring-dec28
         run: |
-          node scripts/export-compound-v3-native.mjs .published-compound-v3 "$RUNNER_TEMP/dec28-pairs-before.json"
-          node scripts/verify-dec28-runtime-permissions.mjs "$RUNNER_TEMP/dec28-pairs-before.json" "$RUNNER_TEMP/pairs-after.json"
+          node scripts/verify-dec28-top600-thirty.mjs
+          node scripts/verify-dec28-top600-placement.mjs
+          node scripts/verify-dec28-top600-flag.mjs
+          node reports/dec28-top600-thirty/release.mjs --verify
+      - name: Verify the exact fifteen-pair NR05 delta
+        run: |
+          node scripts/export-nr05-native.mjs .published-authoring-dec28 "$RUNNER_TEMP/nr05-before.json"
+          node scripts/export-nr05-native.mjs . "$RUNNER_TEMP/nr05-after.json"
+          node scripts/compare-nr05-native.mjs "$RUNNER_TEMP/nr05-before.json" "$RUNNER_TEMP/nr05-after.json"
+          node scripts/verify-nr05-release.mjs
+          node scripts/verify-nr05-gameplay.mjs
+          node scripts/verify-nr05-rollback-readers.mjs
       - name: Certify the current collection under both saved rule sets
         run: |
           node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
@@ -219,17 +232,17 @@ jobs:
           node scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"
           node scripts/certify-dogleg-placement.mjs --out "$RUNNER_TEMP/selection-certification/dogleg-placement.json"
           node scripts/certify-flag-finish.mjs --out "$RUNNER_TEMP/selection-certification/flag-finish.json"
-          node scripts/verify-dec28-top600-placement.mjs
-          node scripts/verify-dec28-top600-flag.mjs
-          node reports/dec28-top600-thirty/release.mjs --verify
+          node scripts/verify-dec28-top400-placement.mjs
+          node scripts/verify-dec28-top400-flag.mjs
+          node reports/dec28-top400-thirty/release.mjs --verify
           node scripts/verify-breadth-selection.mjs "$RUNNER_TEMP/selection-certification"
-          node scripts/verify-dec28-top600-thirty.mjs
-          node scripts/verify-dec28-top600-thirty.mjs
+          node scripts/verify-dec28-top400-thirty.mjs
+          node scripts/verify-dec28-top400-thirty.mjs
       - name: Check browser scoring against Python fixtures
         run: |
-          node scripts/verify-dec28-top600-thirty.mjs
+          node scripts/verify-dec28-top400-thirty.mjs
           node tests/test_placement_spelling_replay.mjs
-          node scripts/verify-compound-v3-rollback-readers.mjs
+          node scripts/verify-nr05-rollback-readers.mjs
           node tests/test_fresh_top300_thirty.mjs
           node tests/test_forward_opening_thirty.mjs
           node tests/test_familiar_forward_thirty.mjs
@@ -255,7 +268,7 @@ jobs:
           node tests/test_contact_adjustments.mjs
           node tests/test_outgoing_contact.mjs
           node tests/test_smooth_outgoing_support.mjs
-          node scripts/verify-dec28-top600-thirty.mjs
+          node scripts/verify-dec28-top400-thirty.mjs
           node tests/test_flag_finish_witnesses.mjs
           node tests/test_flag_finish_hold.mjs
           node tests/test_dogleg_placement.mjs

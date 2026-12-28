@@ -1,0 +1,48 @@
+{
+  "version": "NR05-approved-named-app-handoff-v1",
+  "status": "ready_for_scoped_native_integration_not_deployed",
+  "baseline": {
+    "path": "reports/named-pair-review-nr05-2026-12-28/app-handoff/published-baseline.json",
+    "sha256": "a63875654f327e8f191906e131c783c0aee7a2d2d645e0ad754cfbeeff858486"
+  },
+  "delta": {
+    "path": "reports/named-pair-review-nr05-2026-12-28/app-handoff/approved-pair-delta.json",
+    "sha256": "b67beb6e58002cb174b02aa5fb5db18934456091f6f4b7e1dd2c72c8d664bc2c"
+  },
+  "recognition_support": {
+    "path": "reports/named-pair-review-nr05-2026-12-28/app-handoff/recognition-support.json",
+    "sha256": "338d659511045e4ff57dc9365ad41f414104c8903f9864c22b920c733ba01c2a"
+  },
+  "linguistic_evidence": {
+    "path": "reports/named-pair-review-nr05-2026-12-28/app-handoff/linguistic-evidence.json",
+    "sha256": "ad3a63eca605c90a6533c50cfd52c0b640adcbe05508a959bfd939347bcc0cc0"
+  },
+  "canonical_state": {
+    "path": "reports/named-pair-review-nr05-2026-12-28/app-handoff/canonical-state.json",
+    "sha256": "f227ba868a16a084ab56f62dc66a7534b7c308e314a2f436f55f89f13d3cda10"
+  },
+  "owner_authority": {
+    "path": "reports/named-pair-review-nr05-2026-12-28/owner-adjudications/adjudications.json",
+    "sha256": "a383fa3f283a99206e334c1b11b4af7e8ab6d8320291535f81d4481428f78b95"
+  },
+  "owner_verification": {
+    "path": "reports/named-pair-review-nr05-2026-12-28/owner-adjudications/independent-verification.json",
+    "sha256": "80e28c1ae368184a4bd8d4c230f61fcecdd43ff2efac116129d117771074db6c"
+  },
+  "counts": {
+    "new_basic_recognitions": 11,
+    "new_named_grade_counts": {
+      "3": 9,
+      "2": 2
+    },
+    "control_rulings": 4,
+    "existing_numerical_changes": 1,
+    "high_tier_removals": 1,
+    "total_scope_keys": 15,
+    "new_membership_exclusions": 0,
+    "predicted_support_rows": 12,
+    "existing_direct_survey_rows": 3,
+    "unresolved_NR05_decisions": 0
+  },
+  "release_scope": "NR05 only. Prior compound-v3 already published; do not replay its additions or use its former baseline. Receiver owns native build, saved-rule compatibility, current-hole certifications, browser and release checks. No app deployment by coordinator."
+}

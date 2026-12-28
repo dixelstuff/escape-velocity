@@ -298,7 +298,6 @@
     "edge",
     "element",
     "embrace",
-    "empty",
     "end",
     "energy",
     "engagement",
@@ -413,7 +412,6 @@
     "guess",
     "guide",
     "guitar",
-    "habit",
     "hair",
     "hall",
     "hammer",
@@ -766,7 +764,6 @@
     "seed",
     "seek",
     "sense",
-    "sentence",
     "serve",
     "service",
     "set",
@@ -1126,6 +1123,7 @@
     "echo",
     "elbow",
     "ember",
+    "empty",
     "errand",
     "exit",
     "faucet",
@@ -1159,6 +1157,7 @@
     "grumble",
     "gully",
     "gulp",
+    "habit",
     "hallway",
     "hammock",
     "head",
@@ -1257,6 +1256,7 @@
     "scramble",
     "scream",
     "screen",
+    "sentence",
     "shack",
     "shingle",
     "ship",
@@ -5735,7 +5735,46 @@
         "twist"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "playtestReview": {
+        "source": "reports/dec28-second-play-assessment/assessment.json",
+        "ownerFollowUp": "reports/authoring-small-discovery-2026-12-28/decisions.json",
+        "holeId": "daily-2033-04-08",
+        "reviewNumber": 997,
+        "enjoyment": 1,
+        "ownerComment": "I think something that goes through twist to habit is good as strange is a fun word but the tee word curl is not good.",
+        "basis": "Owner dislikes CURL as the tee in this combination, while liking TWIST/STRANGE/HABIT. Preserve its three accepted uses in other positions; no word-wide exclusion or slot restriction is inferred.",
+        "acceptedUses": [
+          {
+            "holeId": "daily-2032-01-16",
+            "words": [
+              "step",
+              "curl",
+              "heat"
+            ],
+            "enjoyment": 4
+          },
+          {
+            "holeId": "daily-2032-08-13",
+            "words": [
+              "muscle",
+              "earth",
+              "curl"
+            ],
+            "enjoyment": 4
+          },
+          {
+            "holeId": "daily-2032-09-25",
+            "words": [
+              "budget",
+              "curl",
+              "table"
+            ],
+            "enjoyment": 4
+          }
+        ],
+        "weighting": "Keep active. Use existing usage and owner-feedback weights without an additional manual multiplier."
+      }
     },
     "current": {
       "ideas": [
@@ -7291,8 +7330,19 @@
         "vacant",
         "hollow"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "nominationReview": {
+        "kind": "temporary-freshness-rest",
+        "source": "reports/authoring-small-discovery-2026-12-28/decisions.json",
+        "basis": "Owner approved a short freshness rest after repeated endpoint appearances in the latest30. Existing accepted uses and independent word notes are preserved; this is not a negative word rating.",
+        "scope": "Rest from endpoint nomination for the next batch; remains playable and available in retained holes.",
+        "revisit": "Reconsider at the following pool refresh after that batch; reserve status changes only through a deliberate refresh.",
+        "latestBatchPermanentIds": [
+          "daily-2033-04-16",
+          "daily-2033-04-19"
+        ]
+      }
     },
     "end": {
       "ideas": [
@@ -9824,8 +9874,19 @@
         "routine",
         "custom"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "nominationReview": {
+        "kind": "temporary-freshness-rest",
+        "source": "reports/authoring-small-discovery-2026-12-28/decisions.json",
+        "basis": "Owner approved a short freshness rest after repeated endpoint appearances in the latest30. Existing accepted uses and independent word notes are preserved; this is not a negative word rating.",
+        "scope": "Rest from endpoint nomination for the next batch; remains playable and available in retained holes.",
+        "revisit": "Reconsider at the following pool refresh after that batch; reserve status changes only through a deliberate refresh.",
+        "latestBatchPermanentIds": [
+          "daily-2033-03-25",
+          "daily-2033-04-08"
+        ]
+      }
     },
     "hair": {
       "ideas": [
@@ -25215,7 +25276,7 @@
         "punishment",
         "statement"
       ],
-      "status": "active",
+      "status": "reserve",
       "origin": "freshness-refresh-2026-12-28",
       "ordinaryContexts": [
         "a grammatical sentence",
@@ -25230,6 +25291,18 @@
           "kind": "new ordinary word-only notes frozen before model results",
           "source": "reports/word-pool-freshness-2026-12-28/fixed-notes.json"
         }
+      },
+      "nominationReview": {
+        "kind": "temporary-freshness-rest",
+        "source": "reports/authoring-small-discovery-2026-12-28/decisions.json",
+        "basis": "Owner approved a short freshness rest after repeated endpoint appearances in the latest30. Existing accepted uses and independent word notes are preserved; this is not a negative word rating.",
+        "scope": "Rest from endpoint nomination for the next batch; remains playable and available in retained holes.",
+        "revisit": "Reconsider at the following pool refresh after that batch; reserve status changes only through a deliberate refresh.",
+        "latestBatchPermanentIds": [
+          "daily-2033-03-27",
+          "daily-2033-03-29",
+          "daily-2033-04-07"
+        ]
       }
     },
     "service": {

@@ -1,8 +1,10 @@
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 
+const currentImports=JSON.parse(readFileSync(new URL('./dec28-top400-cache-bindings.json',import.meta.url),'utf8'));
+const restoreCurrent=(bytes,file)=>bytes.toString('utf8').replace(/(['"])(\.{1,2}\/[\w./-]+\.(?:mjs|js))\?v=dec28-top400-nr05-v1(?=['"])/g,(match,quote,ref)=>currentImports[file]&&Object.hasOwn(currentImports[file],ref)?quote+ref+(currentImports[file][ref]?'?v='+currentImports[file][ref]:''):match);
 const dec28Imports=JSON.parse(readFileSync(new URL('./dec28-top600-cache-bindings.json',import.meta.url),'utf8'));
-export function authoringSourceBytes(bytes,file){return Buffer.from(bytes.toString('utf8').replace(/(['"])(\.{1,2}\/[\w./-]+\.(?:mjs|js))\?v=dec28-top600-v1(?=['"])/g,(match,quote,ref)=>dec28Imports[file]&&Object.hasOwn(dec28Imports[file],ref)?quote+ref+(dec28Imports[file][ref]?'?v='+dec28Imports[file][ref]:''):match));}
+export function authoringSourceBytes(bytes,file){return Buffer.from(restoreCurrent(bytes,file).replace(/(['"])(\.{1,2}\/[\w./-]+\.(?:mjs|js))\?v=dec28-top600-v1(?=['"])/g,(match,quote,ref)=>dec28Imports[file]&&Object.hasOwn(dec28Imports[file],ref)?quote+ref+(dec28Imports[file][ref]?'?v='+dec28Imports[file][ref]:''):match));}
 const compoundImports=JSON.parse(readFileSync(new URL('./compound-v3-cache-bindings.json',import.meta.url),'utf8'));
 const dec27Imports=JSON.parse(readFileSync(new URL('./dec27-top600-cache-bindings.json',import.meta.url),'utf8'));
 const top600Imports=JSON.parse(readFileSync(new URL('./dec26-top600-cache-bindings.json',import.meta.url),'utf8'));

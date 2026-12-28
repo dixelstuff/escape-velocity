@@ -1,4 +1,4 @@
-import {unifiedPair} from '../unified-pairs.mjs?v=compound-v3-dec28-v1';
+import {unifiedPair} from '../unified-pairs.mjs?v=dec28-top400-nr05-v1';
 
 const clampUnit = value => Math.max(0, Math.min(1, value));
 

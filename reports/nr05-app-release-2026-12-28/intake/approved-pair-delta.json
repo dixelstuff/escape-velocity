@@ -1,0 +1,169 @@
+{
+  "schema": "word-golf-approved-named-pair-delta-v1",
+  "numerical_updates": {
+    "button|return": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": false
+    },
+    "button|escape": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": false
+    },
+    "button|control": {
+      "grade": 2,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": false
+    },
+    "backspace|button": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": false
+    },
+    "button|space": {
+      "grade": 2,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": false
+    },
+    "button|enter": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": false
+    },
+    "bite|down": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": true
+    },
+    "band|practice": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": false
+    },
+    "button|shift": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": false
+    },
+    "button|delete": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": false
+    },
+    "button|tab": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_approved_named_pair",
+      "permanent_numerical_lock": false
+    },
+    "master|switch": {
+      "grade": 4,
+      "basic": true,
+      "high": true,
+      "scope_kind": "owner_control_ruling",
+      "permanent_numerical_lock": true
+    },
+    "flesh|one": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_control_ruling",
+      "permanent_numerical_lock": true
+    },
+    "eternal|student": {
+      "grade": 3,
+      "basic": true,
+      "high": false,
+      "scope_kind": "owner_control_ruling",
+      "permanent_numerical_lock": true
+    },
+    "pool|prize": {
+      "grade": 4,
+      "basic": true,
+      "high": true,
+      "scope_kind": "owner_control_ruling",
+      "permanent_numerical_lock": true
+    }
+  },
+  "recognition_addition_keys": [
+    "backspace|button",
+    "band|practice",
+    "bite|down",
+    "button|control",
+    "button|delete",
+    "button|enter",
+    "button|escape",
+    "button|return",
+    "button|shift",
+    "button|space",
+    "button|tab"
+  ],
+  "control_ruling_keys": [
+    "eternal|student",
+    "flesh|one",
+    "master|switch",
+    "pool|prize"
+  ],
+  "membership_exclusions": {},
+  "scope_rule": "Exactly15 identities:11 basic recognition admissions plus4 owner control rulings. ONE–FLESH loses grade4 high-tier permissions at owner3; no other key changes. No KEY/BUTTON alias or other pairing changes.",
+  "captured_primary_before": {
+    "button|return": null,
+    "button|escape": null,
+    "button|control": null,
+    "backspace|button": null,
+    "button|space": null,
+    "button|enter": null,
+    "bite|down": null,
+    "band|practice": null,
+    "button|shift": null,
+    "button|delete": null,
+    "button|tab": null,
+    "master|switch": {
+      "grade": 4,
+      "basic": true,
+      "high": true
+    },
+    "flesh|one": {
+      "grade": 4,
+      "basic": true,
+      "high": true
+    },
+    "eternal|student": {
+      "grade": 3,
+      "basic": true,
+      "high": false
+    },
+    "pool|prize": {
+      "grade": 4,
+      "basic": true,
+      "high": true
+    }
+  },
+  "expected_primary_after_on_exact_baseline": 51429,
+  "owner_authority": {
+    "path": "reports/named-pair-review-nr05-2026-12-28/owner-adjudications/adjudications.json",
+    "sha256": "a383fa3f283a99206e334c1b11b4af7e8ab6d8320291535f81d4481428f78b95"
+  }
+}
