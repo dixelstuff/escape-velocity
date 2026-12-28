@@ -953,6 +953,33 @@ daily-2033-01-25|warm|grain|alarm
 daily-2033-01-24|chord|charge|tie
 daily-2033-02-11|layer|screen|tilt
 daily-2033-02-14|studio|exchange|poem
-daily-2033-02-01|judge|velvet|bottle`.split('\n'));
+daily-2033-02-01|judge|velvet|bottle
+daily-2033-03-05|call|punch|smoke
+daily-2033-03-18|tool|clock|crack
+daily-2033-03-07|plunge|loan|feast
+daily-2033-02-22|album|estate|author
+daily-2033-03-10|mirror|degree|toss
+daily-2033-03-08|dial|rescue|decay
+daily-2033-03-01|rain|rifle|bend
+daily-2033-03-03|creek|comfort|pack
+daily-2033-03-04|swell|surface|swear
+daily-2033-03-06|river|office|dance
+daily-2033-03-11|anchor|sale|waffle
+daily-2033-02-27|reel|flow|apple
+daily-2033-03-02|crawl|air|chance
+daily-2033-03-19|horn|sense|floor
+daily-2033-03-16|creep|floor|squeeze
+daily-2033-02-25|compound|repair|cricket
+daily-2033-03-21|walk|excuse|sink
+daily-2033-02-24|plug|deck|echo
+daily-2033-02-21|station|goal|observe
+daily-2033-03-17|slate|slope|tie
+daily-2033-02-28|study|thank|adjust
+daily-2033-03-13|flash|studio|rash
+daily-2033-03-15|deposit|land|heave
+daily-2033-03-22|feast|pack|term
+daily-2033-02-26|issue|shadow|obey
+daily-2033-02-23|string|fly|budget
+daily-2033-03-14|film|cling|damage`.split('\n'));
 export const approvedEntryHoleId='daily-2032-06-12';
 export const isApprovedHole=({id,settings:s})=>approved.has([id,s.start,s.waypoint.word,s.final_target??s.target].join('|'));

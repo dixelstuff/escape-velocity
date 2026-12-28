@@ -1,0 +1,7 @@
+Typing layout passed: no focus enlargement, uniform aspect ratio and bounded keyboard-space sizing across phone widths and crowded map heights.
+Mobile anchor rollback passed: header navigation only, no page-top coordinator, no new keyboard transition state machine and unchanged desktop navigation.
+Chrome keyboard baseline passed: layout/visual height mismatch, no premature entry, Done with retained focus and browser toolbar changes.
+Course-card navigation passed: one smooth scroll with input locked until completion.
+Course-card transition passed: fade out, replace hole, fade in, then enable input.
+Tiny keyboard shortfalls preserve exact map width by tolerating at most 6px of bottom-padding shortfall; small screens retain uniform scaling and repeated fits do not oscillate.
+Integrated mobile fit passed: exact resting width, input gap remains fixed through a two-pixel shortage, repeated visual-viewport callbacks stay stable, and the existing keyboard guard remains active.

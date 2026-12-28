@@ -1,0 +1,7 @@
+{
+  "failedHole": "daily-2033-04-19",
+  "cause": "The only frozen legal arrival was the direct tee comparison. The old certificate considered only the three planned branches and omitted that recorded comparison.",
+  "fix": "Include the already-recorded directBranches alongside the frozen plans. No new words or continuation search, settings or hole repair.",
+  "scope": "Offline witness selection only; no runtime or rules change.",
+  "regression": "tests/test_flag_finish_witnesses.mjs"
+}

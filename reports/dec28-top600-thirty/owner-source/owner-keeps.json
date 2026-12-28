@@ -1,0 +1,316 @@
+{
+  "scope": "Explicit owner keep decisions for single-leg pair seeds; no full-hole approval or invented numerical grades",
+  "source_quote": "2, 4 and 6 are fine to keep.",
+  "pairs": [
+    {
+      "pilot_number": 2,
+      "id": "P103F",
+      "number": 2,
+      "tee": "hair",
+      "target": "radio",
+      "settings": {
+        "start": "hair",
+        "target": "signal",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "radio",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "hole_id": "pair-seed-P103F-signal",
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "pair-seed-P103F-signal",
+          "start": "hair",
+          "dogleg": "radio",
+          "flag": "signal",
+          "threshold": 0.265,
+          "gap": 1e-05,
+          "words": [
+            "did",
+            "has",
+            "was"
+          ],
+          "after": 0,
+          "data": "039d846e5d4d9d4b8f0feae26fa91b62d291a511cec76c9f7384cf1865be926f"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "pair-seed-P103F-signal",
+          "placement_data": "039d846e5d4d9d4b8f0feae26fa91b62d291a511cec76c9f7384cf1865be926f",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "2fc44bab2335e9cc94a1890829ea5c772aa47a87c8a2bb567a1110725d3655b5"
+        }
+      },
+      "owner_keep": true
+    },
+    {
+      "pilot_number": 4,
+      "id": "P021F",
+      "number": 4,
+      "tee": "guitar",
+      "target": "weather",
+      "settings": {
+        "start": "guitar",
+        "target": "signal",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "weather",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "hole_id": "pair-seed-P021F-signal",
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "pair-seed-P021F-signal",
+          "start": "guitar",
+          "dogleg": "weather",
+          "flag": "signal",
+          "threshold": 0.265,
+          "gap": 1e-05,
+          "words": [
+            "extremely",
+            "may",
+            "might",
+            "otherwise",
+            "will"
+          ],
+          "after": 0,
+          "data": "d1a7e34da2cf19fdad44c31ada8b0f51fe000629b9929ea7663b1f2493040d83"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "pair-seed-P021F-signal",
+          "placement_data": "d1a7e34da2cf19fdad44c31ada8b0f51fe000629b9929ea7663b1f2493040d83",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "ab6c2780296118057f447d054fa554b5c62828b56a3c4237bf4bf5329c026c17"
+        }
+      },
+      "owner_keep": true
+    },
+    {
+      "pilot_number": 6,
+      "id": "P001F",
+      "number": 6,
+      "tee": "drum",
+      "target": "bread",
+      "settings": {
+        "start": "drum",
+        "target": "signal",
+        "threshold": 0.27,
+        "mode": "distance",
+        "rules": "golf-distance-v3",
+        "launch_min": 0.095,
+        "launch_max": 0.215,
+        "finish_mode": "range",
+        "waypoint": {
+          "word": "bread",
+          "threshold": 0.265
+        },
+        "waypoint_auto_finish": true,
+        "plural_rescue": true,
+        "family_rescue": true,
+        "plural_tolerance": 0.025,
+        "allow_backtracking": false,
+        "continuous_play": true,
+        "challenge": {
+          "version": "stroke-play-v1",
+          "par": 5,
+          "attempt": 1,
+          "id": "local-research"
+        },
+        "contact_adjustment": {
+          "version": "frequency-phrases-v17",
+          "after": 0,
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3"
+        },
+        "spelling_equivalence": "uk-us-v1",
+        "waypoint_rescue": {
+          "version": "fixed-destination-v1",
+          "after": 0
+        },
+        "dogleg_finish_rule": {
+          "version": "hybrid-arrival-v2",
+          "threshold": 0.4,
+          "after": 0
+        },
+        "second_leg_finish_span": 0.12,
+        "second_leg_finish_after": 0,
+        "flag_contact_curve": {
+          "version": "gentle-flag-contact-v1",
+          "after": 0
+        },
+        "pair_arrival": {
+          "version": "graded-recognised-arrival-v11",
+          "data": "8c34ee5c8b0a2b2369d5331196ddf68346f1e911067632944626fe8dcbde72c3",
+          "allowance": 0.025,
+          "after": 0
+        },
+        "no_direct_completion": true,
+        "no_direct_completion_version": "no-direct-completion-v1",
+        "no_direct_completion_after": 0,
+        "short_leg_recovery": {
+          "version": "short-leg-finishing-recovery-v1",
+          "after": 0
+        },
+        "dogleg_entry": {
+          "version": "setup-earned-entry-v9",
+          "data": "11a9f4c7a706a1795f357f7379f7efb4441782533b3c99867a8f70035faddcda",
+          "after": 0
+        },
+        "hole_id": "pair-seed-P001F-signal",
+        "breadth_eligibility": {
+          "version": "authored-breadth-v1",
+          "data": "eaca7b830208531ff840e5051d04f9a72c9f5a8a1954da608430fdde95b04856",
+          "after": 0
+        },
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "pair-seed-P001F-signal",
+          "start": "drum",
+          "dogleg": "bread",
+          "flag": "signal",
+          "threshold": 0.265,
+          "gap": 1e-05,
+          "words": [],
+          "after": 0,
+          "data": "d0bed002668e88f2ad049f568c01bfae2f5a234d613ff005c365ffca703a4235"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "pair-seed-P001F-signal",
+          "placement_data": "d0bed002668e88f2ad049f568c01bfae2f5a234d613ff005c365ffca703a4235",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "107a1363c0fbc1f2e81b3759d033fc93fc0f6a45ed119256dfe2a3a9c48f569c"
+        }
+      },
+      "owner_keep": true
+    }
+  ]
+}

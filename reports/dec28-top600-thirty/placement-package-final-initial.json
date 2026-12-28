@@ -1,0 +1,2108 @@
+{
+  "schema": "authored-hole-specific-placement-extension-v1",
+  "sourceBaseline": "3081e5c294f303214bd6a5008c1e919667ddc2ab",
+  "model": "27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1",
+  "screen": {
+    "nativeSha256": "3302c82645a70bf0b1d39a53fed278be72194ca7a00d0e2e984021ffe6c8c8ed",
+    "seedCacheSha256": "f5a60743edccb19c7ec7e00e848072237eee596c753791276944f07020daeb55",
+    "ownerSha256": "91402ae5efe3f79d1efeb44683f9df69263a656717dfb6e01b87805ab4150494",
+    "selectorSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+    "completedPoolsReused": [
+      {
+        "target": "radio",
+        "eligibleSha256": "ac83e8b005071d049de1b8cee934aba6fd1eb22c83eb71cce8a8610025471139",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "ac83e8b005071d049de1b8cee934aba6fd1eb22c83eb71cce8a8610025471139",
+          "reviewBudgetPercent": 15,
+          "budgetUnit": "Pooled unknown pairs across18 frozen new-target pools; no per-target quota",
+          "reviewedPairs": 73,
+          "unknownKeptNormally": 298,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dec26-top600-thirty/placement-screen.json",
+          "selectionUnit": "dec26-second-authoring-fixed-shortlist",
+          "permanentHoleIds": [
+            "daily-2033-02-07"
+          ]
+        }
+      },
+      {
+        "target": "weather",
+        "eligibleSha256": "a54e327ec8a6ef4cd556ae3c8b6024e500e5bf3e974808df8fa604d1b637ef61",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "a54e327ec8a6ef4cd556ae3c8b6024e500e5bf3e974808df8fa604d1b637ef61",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 91,
+          "unknownKeptNormally": 481,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-completion-2026-12-25/STATUS.json",
+          "selectionUnit": "unit-05",
+          "permanentHoleIds": [
+            "daily-2032-06-21",
+            "daily-2032-12-20"
+          ]
+        }
+      },
+      {
+        "target": "company",
+        "eligibleSha256": "94c84ff44fc6e5f511d12b77410d4aceedfe559cfbe7e6719df38567a2a93c4f",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "94c84ff44fc6e5f511d12b77410d4aceedfe559cfbe7e6719df38567a2a93c4f",
+          "reviewBudgetPercent": 15,
+          "budgetUnit": "Pooled unknown pairs across17 fixed new-target pools; no per-target quota",
+          "reviewedPairs": 242,
+          "unknownKeptNormally": 959,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dec26-top500-thirty/placement-screen.json",
+          "selectionUnit": "dec26-authoring-fixed-shortlist",
+          "permanentHoleIds": [
+            "daily-2033-01-05"
+          ]
+        }
+      },
+      {
+        "target": "rebel",
+        "eligibleSha256": "8ee7c78566d9c58bbc7bfffb85b192e4018a6f4b4f5f31470ac886291087bf0c",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "8ee7c78566d9c58bbc7bfffb85b192e4018a6f4b4f5f31470ac886291087bf0c",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 50,
+          "unknownKeptNormally": 474,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-completion-2026-12-25/STATUS.json",
+          "selectionUnit": "unit-28",
+          "permanentHoleIds": [
+            "daily-2032-02-21"
+          ]
+        }
+      },
+      {
+        "target": "plaster",
+        "eligibleSha256": "ebc142b53f3afcb7c678ab315da8009bbcc113e3d7bcf1c7b8c95d9b3cc64e5b",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "ebc142b53f3afcb7c678ab315da8009bbcc113e3d7bcf1c7b8c95d9b3cc64e5b",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 0,
+          "unknownKeptNormally": 554,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-completion-2026-12-25/STATUS.json",
+          "selectionUnit": "unit-23",
+          "permanentHoleIds": [
+            "daily-2032-12-13"
+          ]
+        }
+      },
+      {
+        "target": "sandwich",
+        "eligibleSha256": "b6b05a9e6eb0036a2e02d59dc1724c8a0e5b1cb8140c9d2df2818f75514c9d0b",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "b6b05a9e6eb0036a2e02d59dc1724c8a0e5b1cb8140c9d2df2818f75514c9d0b",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 0,
+          "unknownKeptNormally": 444,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-completion-2026-12-25/STATUS.json",
+          "selectionUnit": "unit-08",
+          "permanentHoleIds": [
+            "daily-2032-10-30"
+          ]
+        }
+      },
+      {
+        "target": "ship",
+        "eligibleSha256": "0c8db60234258ae733bd861dcc49b37fd8fc916ab5cffd863ed6532ba8aeadf1",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "0c8db60234258ae733bd861dcc49b37fd8fc916ab5cffd863ed6532ba8aeadf1",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 52,
+          "unknownKeptNormally": 510,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-completion-2026-12-25/STATUS.json",
+          "selectionUnit": "unit-02",
+          "permanentHoleIds": [
+            "daily-2032-09-01",
+            "daily-2030-10-29"
+          ]
+        }
+      },
+      {
+        "target": "sample",
+        "eligibleSha256": "e1a5f43ac664628ddbc0d659b4e0d0f4aff14b67767cc517ee8a288a6aac79c6",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "e1a5f43ac664628ddbc0d659b4e0d0f4aff14b67767cc517ee8a288a6aac79c6",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 31,
+          "unknownKeptNormally": 384,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-batch01-2026-12-25/STATUS.json",
+          "permanentHoleIds": [
+            "daily-2030-01-10",
+            "daily-2032-05-02",
+            "daily-2030-12-29"
+          ]
+        }
+      },
+      {
+        "target": "tug",
+        "eligibleSha256": "4c651771efa5148f4b59b42b4771b6c457cfc10ae77302ee9fe7fd8172668177",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "4c651771efa5148f4b59b42b4771b6c457cfc10ae77302ee9fe7fd8172668177",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 0,
+          "unknownKeptNormally": 112,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-completion-2026-12-25/STATUS.json",
+          "selectionUnit": "unit-11",
+          "permanentHoleIds": [
+            "daily-2032-08-05"
+          ]
+        }
+      },
+      {
+        "target": "exchange",
+        "eligibleSha256": "6081d300af2dcbf533697aac71629043b20e900615ccb99bc4c56b600390ab9e",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "6081d300af2dcbf533697aac71629043b20e900615ccb99bc4c56b600390ab9e",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 165,
+          "unknownKeptNormally": 480,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-completion-2026-12-25/STATUS.json",
+          "selectionUnit": "unit-30",
+          "permanentHoleIds": [
+            "daily-2032-11-30",
+            "daily-2033-02-14"
+          ]
+        }
+      },
+      {
+        "target": "nurse",
+        "eligibleSha256": "48933255059bee660cce682bc51f39717eed5f23010b8e16077e7a8161b6e545",
+        "source": {
+          "coverage": "full-reviewed-target-pool",
+          "eligibleSha256": "48933255059bee660cce682bc51f39717eed5f23010b8e16077e7a8161b6e545",
+          "source": "../dogleg-full-shared-bank-2026-12-25/BANK-COMPLETE.json"
+        }
+      },
+      {
+        "target": "watch",
+        "eligibleSha256": "47ed8d0546494f64d1bb93455bd6f1312a6bad451bc639ecccc8b1a2cc186307",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "47ed8d0546494f64d1bb93455bd6f1312a6bad451bc639ecccc8b1a2cc186307",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 258,
+          "unknownKeptNormally": 584,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-completion-2026-12-25/STATUS.json",
+          "selectionUnit": "unit-13",
+          "permanentHoleIds": [
+            "daily-2032-08-24"
+          ]
+        }
+      },
+      {
+        "target": "deck",
+        "eligibleSha256": "f1be7112e7ecec2ccbc6ea182424a3e01c065f0c6f1c04a76475a9945792eda7",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "f1be7112e7ecec2ccbc6ea182424a3e01c065f0c6f1c04a76475a9945792eda7",
+          "reviewBudgetPercent": 15,
+          "budgetUnit": "Pooled unknown pairs across19 frozen new-target pools; no per-target quota",
+          "reviewedPairs": 2,
+          "unknownKeptNormally": 435,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dec27-top600-thirty/placement-screen.json",
+          "selectionUnit": "dec27-authoring-fixed-provisional-shortlist",
+          "permanentHoleIds": [
+            "daily-2033-02-24"
+          ]
+        }
+      },
+      {
+        "target": "fly",
+        "eligibleSha256": "732be67c3ce4cd8dcd17133e29c45f462361aa94cbb79565656c91e73c10d192",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "732be67c3ce4cd8dcd17133e29c45f462361aa94cbb79565656c91e73c10d192",
+          "reviewBudgetPercent": 15,
+          "budgetUnit": "Pooled unknown pairs across19 frozen new-target pools; no per-target quota",
+          "reviewedPairs": 111,
+          "unknownKeptNormally": 339,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dec27-top600-thirty/placement-screen.json",
+          "selectionUnit": "dec27-authoring-fixed-provisional-shortlist",
+          "permanentHoleIds": [
+            "daily-2033-02-23"
+          ]
+        }
+      },
+      {
+        "target": "stare",
+        "eligibleSha256": "f3518c535ba5a3a7de443e7117af39aa0f8dc48b41e46d862a3bcc5ad2e61c2f",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "f3518c535ba5a3a7de443e7117af39aa0f8dc48b41e46d862a3bcc5ad2e61c2f",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 3,
+          "unknownKeptNormally": 249,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-completion-2026-12-25/STATUS.json",
+          "selectionUnit": "unit-22",
+          "permanentHoleIds": [
+            "daily-2031-09-28"
+          ]
+        }
+      },
+      {
+        "target": "wrap",
+        "eligibleSha256": "1d3b812f25f5529be341c7487403ece6405be2b5882cf7dfebd2a84cc6942b8f",
+        "source": {
+          "coverage": "shortcut-pass-complete-not-fully-reviewed",
+          "eligibleSha256": "1d3b812f25f5529be341c7487403ece6405be2b5882cf7dfebd2a84cc6942b8f",
+          "reviewBudgetPercent": 15,
+          "reviewedPairs": 11,
+          "unknownKeptNormally": 392,
+          "modelSha256": "46f62ad3da85c60520aaabbca3c6a9a5df73037e24cb9ca23b439d60864ed83e",
+          "source": "../dogleg-shortcut-completion-2026-12-25/STATUS.json",
+          "selectionUnit": "unit-18",
+          "permanentHoleIds": [
+            "daily-2031-04-28"
+          ]
+        }
+      }
+    ],
+    "priorRecords": 1789,
+    "heldNotRegraded": [],
+    "newPoolUnknownPairs": 5657,
+    "selectedReviewPairs": 848,
+    "unselectedNormal": 4809,
+    "budget": "floor15% of pooled unknown pairs for fixed provisional candidates; unchanged completed pools spend zero",
+    "reviewPacketsSha256": "db157a45458feb6c543539492c5f7fae006fee8af9879976963b8f42de0e61ea",
+    "rankingSha256": "4d9ae4b2881f59243feb3087eb16b52ee42c1f954ddda277d0e646323dd82074"
+  },
+  "holds": [],
+  "items": [
+    {
+      "nomination": 1,
+      "id": "daily-2033-03-23",
+      "start": "hair",
+      "dogleg": "radio",
+      "flag": "discipline",
+      "threshold": 0.265,
+      "words": [
+        "did",
+        "has",
+        "was"
+      ],
+      "nativeEligibleSha256": "ac83e8b005071d049de1b8cee934aba6fd1eb22c83eb71cce8a8610025471139",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-03-23",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-03-23",
+          "start": "hair",
+          "dogleg": "radio",
+          "flag": "discipline",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "did",
+            "has",
+            "was"
+          ],
+          "after": 0,
+          "data": "4ba96c0297c89bf8a93084901d8b46387f9dca15faf78a022fd693d3e7d73c35"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-03-23",
+          "placement_data": "4ba96c0297c89bf8a93084901d8b46387f9dca15faf78a022fd693d3e7d73c35",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "99de6a660516e000eca41e2619454ba76d048f9075d69992daba64622f35fa7b"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-23",
+          "tee": "hair",
+          "dogleg": "radio",
+          "flag": "discipline",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "1bd6eab64ed798e6495b4a9627f2209c043b578f027f8960e3bbd7d8046df172"
+        }
+      }
+    },
+    {
+      "nomination": 6,
+      "id": "daily-2033-03-24",
+      "start": "guitar",
+      "dogleg": "weather",
+      "flag": "host",
+      "threshold": 0.265,
+      "words": [
+        "extremely",
+        "may",
+        "might",
+        "otherwise",
+        "will"
+      ],
+      "nativeEligibleSha256": "a54e327ec8a6ef4cd556ae3c8b6024e500e5bf3e974808df8fa604d1b637ef61",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-03-24",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-03-24",
+          "start": "guitar",
+          "dogleg": "weather",
+          "flag": "host",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "extremely",
+            "may",
+            "might",
+            "otherwise",
+            "will"
+          ],
+          "after": 0,
+          "data": "9c4dfc1c2499f2884ed82a8247080054975af60781b7740127319501377779ca"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-03-24",
+          "placement_data": "9c4dfc1c2499f2884ed82a8247080054975af60781b7740127319501377779ca",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "e48466545f8989c32d4c7953391b3b113cf5b1f25af439228e10d26f180f399c"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-24",
+          "tee": "guitar",
+          "dogleg": "weather",
+          "flag": "host",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "addition",
+            "another",
+            "before",
+            "besides",
+            "both",
+            "can",
+            "each",
+            "every",
+            "fifth",
+            "fourth",
+            "has",
+            "may",
+            "most",
+            "must",
+            "newly",
+            "notably",
+            "numerous",
+            "one",
+            "other",
+            "second",
+            "several",
+            "such",
+            "third",
+            "usually",
+            "will"
+          ],
+          "after": 0,
+          "data": "b4a36a77abc2b1ace2a4c139e0ea2bd72deaad8adf8742a788f13b0f3cfa6716"
+        }
+      }
+    },
+    {
+      "nomination": 11,
+      "id": "daily-2033-03-25",
+      "start": "drum",
+      "dogleg": "bread",
+      "flag": "habit",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "4c9cc3d35c6cb4f0e61e2f193134a5d90487ab61a86457768d09ee0968c452a2",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-03-25",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-25",
+          "tee": "drum",
+          "dogleg": "bread",
+          "flag": "habit",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "22c644c755a21c1ad8a7deebbbdeb9dbfe8c1e98dbf3a9074e6a1f3738cacd10"
+        }
+      }
+    },
+    {
+      "nomination": 17,
+      "id": "daily-2033-03-26",
+      "start": "coil",
+      "dogleg": "flower",
+      "flag": "trick",
+      "threshold": 0.265,
+      "words": [
+        "tail",
+        "usually"
+      ],
+      "nativeEligibleSha256": "720364199dcfc9091395b4e088186bb10926321b1f33ca1694844dfdf2e28d94",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-03-26",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-03-26",
+          "start": "coil",
+          "dogleg": "flower",
+          "flag": "trick",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "tail",
+            "usually"
+          ],
+          "after": 0,
+          "data": "56eab1700d21809f41bea488b98da926a92f86ac8551f329dca20db79d685efb"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-03-26",
+          "placement_data": "56eab1700d21809f41bea488b98da926a92f86ac8551f329dca20db79d685efb",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "f32e5f53a65939475b38e59f16f0b7738f353eba5fd65867114ab29c49e05f3f"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-26",
+          "tee": "coil",
+          "dogleg": "flower",
+          "flag": "trick",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "f0c7e9516e8ce3896b49eabf766bf28ab509911cdeb667726ef399b9f5a1c0f0"
+        }
+      }
+    },
+    {
+      "nomination": 21,
+      "id": "daily-2033-03-27",
+      "start": "chalk",
+      "dogleg": "company",
+      "flag": "sentence",
+      "threshold": 0.265,
+      "words": [
+        "according",
+        "besides",
+        "despite",
+        "essentially",
+        "his",
+        "instead",
+        "meanwhile",
+        "might",
+        "must",
+        "neither",
+        "not",
+        "off",
+        "rather",
+        "simply",
+        "sure",
+        "think",
+        "why",
+        "will",
+        "yet"
+      ],
+      "nativeEligibleSha256": "94c84ff44fc6e5f511d12b77410d4aceedfe559cfbe7e6719df38567a2a93c4f",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-03-27",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-03-27",
+          "start": "chalk",
+          "dogleg": "company",
+          "flag": "sentence",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "according",
+            "besides",
+            "despite",
+            "essentially",
+            "his",
+            "instead",
+            "meanwhile",
+            "might",
+            "must",
+            "neither",
+            "not",
+            "off",
+            "rather",
+            "simply",
+            "sure",
+            "think",
+            "why",
+            "will",
+            "yet"
+          ],
+          "after": 0,
+          "data": "a99a854514d4d878a1e6da87e8c3c1313b1b5f9798e405e20987fa34f1aeec62"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-03-27",
+          "placement_data": "a99a854514d4d878a1e6da87e8c3c1313b1b5f9798e405e20987fa34f1aeec62",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "45253b59004ba3b476441971c0873aabf53f887907f28c68389bef041de21edc"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-27",
+          "tee": "chalk",
+          "dogleg": "company",
+          "flag": "sentence",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "c15b5faedf72c3485c48bca46eddbd8c42948e1db6e61a427e6e43af7add997a"
+        }
+      }
+    },
+    {
+      "nomination": 26,
+      "id": "daily-2033-03-28",
+      "start": "clock",
+      "dogleg": "rebel",
+      "flag": "host",
+      "threshold": 0.265,
+      "words": [
+        "been",
+        "have",
+        "meanwhile"
+      ],
+      "nativeEligibleSha256": "8ee7c78566d9c58bbc7bfffb85b192e4018a6f4b4f5f31470ac886291087bf0c",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-03-28",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-03-28",
+          "start": "clock",
+          "dogleg": "rebel",
+          "flag": "host",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "been",
+            "have",
+            "meanwhile"
+          ],
+          "after": 0,
+          "data": "e44a7848ec82d39a7747444cc41a63f308207f18abded9ac928da0af190f72c9"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-03-28",
+          "placement_data": "e44a7848ec82d39a7747444cc41a63f308207f18abded9ac928da0af190f72c9",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "276a77d19ab149583dcf5626a8ca6affe6c551bb5824a67c5b2de00e7711789c"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-28",
+          "tee": "clock",
+          "dogleg": "rebel",
+          "flag": "host",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "addition",
+            "another",
+            "before",
+            "besides",
+            "both",
+            "can",
+            "each",
+            "every",
+            "fifth",
+            "fourth",
+            "has",
+            "may",
+            "most",
+            "must",
+            "newly",
+            "notably",
+            "numerous",
+            "one",
+            "other",
+            "second",
+            "several",
+            "such",
+            "third",
+            "usually",
+            "will"
+          ],
+          "after": 0,
+          "data": "6bace4ca2f7abf24d3ffe60b53c73a0db85ece2e481e63ca154b9efc54e4e61c"
+        }
+      }
+    },
+    {
+      "nomination": 31,
+      "id": "daily-2033-03-29",
+      "start": "film",
+      "dogleg": "plaster",
+      "flag": "sentence",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "ebc142b53f3afcb7c678ab315da8009bbcc113e3d7bcf1c7b8c95d9b3cc64e5b",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-03-29",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-29",
+          "tee": "film",
+          "dogleg": "plaster",
+          "flag": "sentence",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "70bb8e09d194c9b98f5f66670ac613e483dbb5eb6485d62dc9d33b70357b9732"
+        }
+      }
+    },
+    {
+      "nomination": 36,
+      "id": "daily-2033-03-30",
+      "start": "road",
+      "dogleg": "sandwich",
+      "flag": "reception",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "b6b05a9e6eb0036a2e02d59dc1724c8a0e5b1cb8140c9d2df2818f75514c9d0b",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-03-30",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-30",
+          "tee": "road",
+          "dogleg": "sandwich",
+          "flag": "reception",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "82c091e1d8bf2deada7cfb13fb88c434de876661c6bdf886e9921197a841e310"
+        }
+      }
+    },
+    {
+      "nomination": 42,
+      "id": "daily-2033-03-31",
+      "start": "card",
+      "dogleg": "ship",
+      "flag": "hearing",
+      "threshold": 0.265,
+      "words": [
+        "apparently",
+        "being",
+        "was"
+      ],
+      "nativeEligibleSha256": "0c8db60234258ae733bd861dcc49b37fd8fc916ab5cffd863ed6532ba8aeadf1",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-03-31",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-03-31",
+          "start": "card",
+          "dogleg": "ship",
+          "flag": "hearing",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "apparently",
+            "being",
+            "was"
+          ],
+          "after": 0,
+          "data": "ec252963e78af54433ac0264fa7d8046b250a6b6b49f81c8e9f93e487b191ce7"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-03-31",
+          "placement_data": "ec252963e78af54433ac0264fa7d8046b250a6b6b49f81c8e9f93e487b191ce7",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "0298504b510090891483f35407060984a5d6e2040a089ffac91fd05770962ad9"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-03-31",
+          "tee": "card",
+          "dogleg": "ship",
+          "flag": "hearing",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "all",
+            "anyway",
+            "apparently",
+            "are",
+            "been",
+            "certainly",
+            "despite",
+            "did",
+            "instead",
+            "may",
+            "might",
+            "must",
+            "neither",
+            "not",
+            "only",
+            "there",
+            "though",
+            "were",
+            "why",
+            "will",
+            "yet"
+          ],
+          "after": 0,
+          "data": "9807b4e085474f9cc6f9f27aed3f703c194bb685122b49a0d6dd3f0308e4ff86"
+        }
+      }
+    },
+    {
+      "nomination": 53,
+      "id": "daily-2033-04-01",
+      "start": "rash",
+      "dogleg": "sample",
+      "flag": "compound",
+      "threshold": 0.265,
+      "words": [
+        "can",
+        "furthermore",
+        "therefore"
+      ],
+      "nativeEligibleSha256": "e1a5f43ac664628ddbc0d659b4e0d0f4aff14b67767cc517ee8a288a6aac79c6",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-04-01",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-01",
+          "start": "rash",
+          "dogleg": "sample",
+          "flag": "compound",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "can",
+            "furthermore",
+            "therefore"
+          ],
+          "after": 0,
+          "data": "2facb4447731e0499980072e047ce0dd506d55f7f8a96addf49c3d2d53079c0e"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-01",
+          "placement_data": "2facb4447731e0499980072e047ce0dd506d55f7f8a96addf49c3d2d53079c0e",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "40d848e26ddcd4631626c7253981785b01928d91d0465e147f9f575ee2862aae"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-01",
+          "tee": "rash",
+          "dogleg": "sample",
+          "flag": "compound",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "307a63b91f7907a65c8ba9a1dd50a4f6619f2207d66e07fb634710317486a16b"
+        }
+      }
+    },
+    {
+      "nomination": 178,
+      "id": "daily-2033-04-02",
+      "start": "plate",
+      "dogleg": "shock",
+      "flag": "tile",
+      "threshold": 0.265,
+      "words": [
+        "barely",
+        "bit",
+        "despite",
+        "even",
+        "hardly",
+        "just",
+        "kind",
+        "might",
+        "nothing",
+        "obviously",
+        "such",
+        "win"
+      ],
+      "nativeEligibleSha256": "afb44e773b5128c1feb2026aabe54dcb0c1f653cb4fc439684cd583b8e341279",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-02",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-02",
+          "start": "plate",
+          "dogleg": "shock",
+          "flag": "tile",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "barely",
+            "bit",
+            "despite",
+            "even",
+            "hardly",
+            "just",
+            "kind",
+            "might",
+            "nothing",
+            "obviously",
+            "such",
+            "win"
+          ],
+          "after": 0,
+          "data": "fc582ee0fe9b994d168b59b7b411ce92469dafc1fe350f829af0b3c60a9bb788"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-02",
+          "placement_data": "fc582ee0fe9b994d168b59b7b411ce92469dafc1fe350f829af0b3c60a9bb788",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "83453a3d23da2fbdd1a3f81f554ddd71de6b2c25bbe62b9bff2774ec1a922041"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-02",
+          "tee": "plate",
+          "dogleg": "shock",
+          "flag": "tile",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "6cca8866dfa1935243fb0cec7027e261bd94b670cd87b738504ba51b3a23973a"
+        }
+      }
+    },
+    {
+      "nomination": 215,
+      "id": "daily-2033-04-03",
+      "start": "spray",
+      "dogleg": "tug",
+      "flag": "slip",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "4c651771efa5148f4b59b42b4771b6c457cfc10ae77302ee9fe7fd8172668177",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-04-03",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-03",
+          "tee": "spray",
+          "dogleg": "tug",
+          "flag": "slip",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "7e0bf583e4ae11a01b6c94c6f21b049d5c7ed268eaff0b0f09dcc1a1819d8598"
+        }
+      }
+    },
+    {
+      "nomination": 219,
+      "id": "daily-2033-04-04",
+      "start": "site",
+      "dogleg": "exchange",
+      "flag": "exercise",
+      "threshold": 0.265,
+      "words": [
+        "all",
+        "any",
+        "both",
+        "despite",
+        "may",
+        "must",
+        "noting",
+        "saying",
+        "such",
+        "while"
+      ],
+      "nativeEligibleSha256": "6081d300af2dcbf533697aac71629043b20e900615ccb99bc4c56b600390ab9e",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-04-04",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-04",
+          "start": "site",
+          "dogleg": "exchange",
+          "flag": "exercise",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "all",
+            "any",
+            "both",
+            "despite",
+            "may",
+            "must",
+            "noting",
+            "saying",
+            "such",
+            "while"
+          ],
+          "after": 0,
+          "data": "5f04045558f5ad6a2a129a36e35407001698eb60c50bb623d94b0036a5eb196f"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-04",
+          "placement_data": "5f04045558f5ad6a2a129a36e35407001698eb60c50bb623d94b0036a5eb196f",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "763c30f31fdf59bdda497c8e8b29f121e290dfd0944356e6322e6dee9a468e2d"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-04",
+          "tee": "site",
+          "dogleg": "exchange",
+          "flag": "exercise",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "according",
+            "any",
+            "anyway",
+            "assume",
+            "believe",
+            "beyond",
+            "can",
+            "certainly",
+            "consider",
+            "did",
+            "does",
+            "each",
+            "even",
+            "fairly",
+            "furthermore",
+            "here",
+            "instance",
+            "instead",
+            "just",
+            "may",
+            "merely",
+            "might",
+            "moreover",
+            "must",
+            "necessarily",
+            "not",
+            "only",
+            "otherwise",
+            "put",
+            "rather",
+            "realize",
+            "regardless",
+            "saying",
+            "seem",
+            "seems",
+            "such",
+            "there",
+            "therefore",
+            "think",
+            "too",
+            "whatever",
+            "while",
+            "will",
+            "wish"
+          ],
+          "after": 0,
+          "data": "4c412598bc9f209044d82d4e870872005e903a4217799c707a911af745d8350f"
+        }
+      }
+    },
+    {
+      "nomination": 268,
+      "id": "daily-2033-04-05",
+      "start": "ponder",
+      "dogleg": "nurse",
+      "flag": "matter",
+      "threshold": 0.265,
+      "words": [
+        "abducted",
+        "boyfriend",
+        "carol",
+        "divorced",
+        "fiancee",
+        "girlfriend",
+        "hostage",
+        "kidnapped",
+        "murdered",
+        "murdering",
+        "yap"
+      ],
+      "nativeEligibleSha256": "48933255059bee660cce682bc51f39717eed5f23010b8e16077e7a8161b6e545",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-04-05",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-05",
+          "start": "ponder",
+          "dogleg": "nurse",
+          "flag": "matter",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "abducted",
+            "boyfriend",
+            "carol",
+            "divorced",
+            "fiancee",
+            "girlfriend",
+            "hostage",
+            "kidnapped",
+            "murdered",
+            "murdering",
+            "yap"
+          ],
+          "after": 0,
+          "data": "bd30a7b6a6272531fc8b1e4769712c4d5010010e09e5a5a80c67eb9ad67efbd6"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-05",
+          "placement_data": "bd30a7b6a6272531fc8b1e4769712c4d5010010e09e5a5a80c67eb9ad67efbd6",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "3f526630e12064110e223eff7c950f4c3ad6b349271501f3dd739406e3ce200a"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-05",
+          "tee": "ponder",
+          "dogleg": "nurse",
+          "flag": "matter",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "all",
+            "any",
+            "anymore",
+            "anyway",
+            "apparently",
+            "are",
+            "besides",
+            "both",
+            "can",
+            "certainly",
+            "definitely",
+            "despite",
+            "did",
+            "either",
+            "even",
+            "ever",
+            "except",
+            "furthermore",
+            "hardly",
+            "has",
+            "hence",
+            "here",
+            "increasingly",
+            "instead",
+            "just",
+            "least",
+            "let",
+            "may",
+            "merely",
+            "might",
+            "necessarily",
+            "neither",
+            "never",
+            "nevertheless",
+            "not",
+            "obviously",
+            "otherwise",
+            "possibly",
+            "properly",
+            "say",
+            "says",
+            "sure",
+            "surely",
+            "there",
+            "therefore",
+            "thus",
+            "ultimately",
+            "unfortunately",
+            "was",
+            "whatever",
+            "will",
+            "yet"
+          ],
+          "after": 0,
+          "data": "4fcbe1b3f729d7faecd1391a432412ae6f9efafe3e8799c305f7c49ba37032eb"
+        }
+      }
+    },
+    {
+      "nomination": 461,
+      "id": "daily-2033-04-06",
+      "start": "wrap",
+      "dogleg": "copy",
+      "flag": "drag",
+      "threshold": 0.265,
+      "words": [
+        "according",
+        "basically",
+        "can",
+        "did",
+        "does",
+        "either",
+        "essentially",
+        "even",
+        "fact",
+        "merely",
+        "must",
+        "neither",
+        "not",
+        "only",
+        "probably",
+        "simply",
+        "whatever",
+        "yet"
+      ],
+      "nativeEligibleSha256": "1eebc5aabf0d15a64c212c45f066459001e42a694cda128e33b3fb567b8855c9",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-06",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-06",
+          "start": "wrap",
+          "dogleg": "copy",
+          "flag": "drag",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "according",
+            "basically",
+            "can",
+            "did",
+            "does",
+            "either",
+            "essentially",
+            "even",
+            "fact",
+            "merely",
+            "must",
+            "neither",
+            "not",
+            "only",
+            "probably",
+            "simply",
+            "whatever",
+            "yet"
+          ],
+          "after": 0,
+          "data": "13040ba08bf558ee0fdc1db15148b8d639f2ddfd7e5a82fd227e2d38da7273ef"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-06",
+          "placement_data": "13040ba08bf558ee0fdc1db15148b8d639f2ddfd7e5a82fd227e2d38da7273ef",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "c588c42db8d2bad5c97293f4386cf9346b36d4dbc4a6bf2b33b945fefc741669"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-06",
+          "tee": "wrap",
+          "dogleg": "copy",
+          "flag": "drag",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "bab32dcc04185b0a444df8992fe51c575d289bfca8864a032664e7e04cf298a9"
+        }
+      }
+    },
+    {
+      "nomination": 569,
+      "id": "daily-2033-04-07",
+      "start": "growth",
+      "dogleg": "complain",
+      "flag": "chain",
+      "threshold": 0.265,
+      "words": [
+        "are",
+        "continually",
+        "did",
+        "got",
+        "little",
+        "lot",
+        "rather",
+        "seems"
+      ],
+      "nativeEligibleSha256": "34089b43a972afec005c15eaf7e18d4cf07c639e3495128c948d34c720ac3a52",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-07",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-07",
+          "start": "growth",
+          "dogleg": "complain",
+          "flag": "chain",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "are",
+            "continually",
+            "did",
+            "got",
+            "little",
+            "lot",
+            "rather",
+            "seems"
+          ],
+          "after": 0,
+          "data": "f51e55c03af35cdd72e7f301df10ed977327c38be546d2440d6c449f03df6e95"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-07",
+          "placement_data": "f51e55c03af35cdd72e7f301df10ed977327c38be546d2440d6c449f03df6e95",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "06098fdaedcc66e4d63534fa3da75f8ff339b3f74ec62e8e5efba208d0a7ac70"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-07",
+          "tee": "growth",
+          "dogleg": "complain",
+          "flag": "chain",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "addition"
+          ],
+          "after": 0,
+          "data": "cee19bf4823d5568d97611c077a127dbaead67b4e7a3caa2d00f10fdc4fe2bcf"
+        }
+      }
+    },
+    {
+      "nomination": 756,
+      "id": "daily-2033-04-08",
+      "start": "straw",
+      "dogleg": "wound",
+      "flag": "sentence",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "854249a39505761b128e46a3440f813ca6d23a6e74c3aa0559b412b67f75d621",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-08",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-08",
+          "tee": "straw",
+          "dogleg": "wound",
+          "flag": "sentence",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "b452ebd9d764fc2112bfa2c183470e9c894f37c3c6dc0a9a818d2532258c6842"
+        }
+      }
+    },
+    {
+      "nomination": 800,
+      "id": "daily-2033-04-09",
+      "start": "curl",
+      "dogleg": "plot",
+      "flag": "habit",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "7d5f0b0c87bf4d3ebcdaba7a7477faaf1444e566fd76cd304f3d6f3928830a24",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-09",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-09",
+          "tee": "curl",
+          "dogleg": "plot",
+          "flag": "habit",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "60b4d803fd9a30d74b7f5c5ce279958d8498860e2fd248c94ea7c9afdafdc1c6"
+        }
+      }
+    },
+    {
+      "nomination": 907,
+      "id": "daily-2033-04-10",
+      "start": "silk",
+      "dogleg": "perch",
+      "flag": "discharge",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "afb1cafe1439cef2d621f520c2527240ee3c472caa488db6759dede92f669bdc",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-10",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-10",
+          "tee": "silk",
+          "dogleg": "perch",
+          "flag": "discharge",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "cb520a768c9ae9d534ef74719c6b4aa31d0435d3f6400baaa01681feb62134ba"
+        }
+      }
+    },
+    {
+      "nomination": 915,
+      "id": "daily-2033-04-11",
+      "start": "pound",
+      "dogleg": "watch",
+      "flag": "term",
+      "threshold": 0.265,
+      "words": [
+        "can",
+        "did",
+        "does",
+        "dozen",
+        "have",
+        "hundreds",
+        "meanwhile",
+        "might",
+        "millions",
+        "must",
+        "surely",
+        "will"
+      ],
+      "nativeEligibleSha256": "47ed8d0546494f64d1bb93455bd6f1312a6bad451bc639ecccc8b1a2cc186307",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-04-11",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-11",
+          "start": "pound",
+          "dogleg": "watch",
+          "flag": "term",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "can",
+            "did",
+            "does",
+            "dozen",
+            "have",
+            "hundreds",
+            "meanwhile",
+            "might",
+            "millions",
+            "must",
+            "surely",
+            "will"
+          ],
+          "after": 0,
+          "data": "0a480f0b64272eef3333a68f8f7b4a4e29ee243fc1267401cb8d80dccbf2a5d0"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-11",
+          "placement_data": "0a480f0b64272eef3333a68f8f7b4a4e29ee243fc1267401cb8d80dccbf2a5d0",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "21d77b569a51ccc8af6722382bb0a7ede434ae8c8f67b2e041be5520352695de"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-11",
+          "tee": "pound",
+          "dogleg": "watch",
+          "flag": "term",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "504e42a3f3ebe577c974f3c03d66b272506b0b27d747ad5421e1b8ca78979f94"
+        }
+      }
+    },
+    {
+      "nomination": 918,
+      "id": "daily-2033-04-12",
+      "start": "list",
+      "dogleg": "deck",
+      "flag": "audience",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "f1be7112e7ecec2ccbc6ea182424a3e01c065f0c6f1c04a76475a9945792eda7",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-04-12",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-12",
+          "tee": "list",
+          "dogleg": "deck",
+          "flag": "audience",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "622a1caa8288e3cb207385070d5992bef7d009d05273611471d6c2ab56c0e9aa"
+        }
+      }
+    },
+    {
+      "nomination": 924,
+      "id": "daily-2033-04-13",
+      "start": "button",
+      "dogleg": "discipline",
+      "flag": "day",
+      "threshold": 0.265,
+      "words": [
+        "nonetheless"
+      ],
+      "nativeEligibleSha256": "063cd102fcef80c0411005483ba7e274a12f1cf617e2a8d169c8f264a304ecea",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-13",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-13",
+          "start": "button",
+          "dogleg": "discipline",
+          "flag": "day",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "nonetheless"
+          ],
+          "after": 0,
+          "data": "16674940ccb31d084974d85883fff1bab4a79bc3b95eacadbd1e93bafda32f8a"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-13",
+          "placement_data": "16674940ccb31d084974d85883fff1bab4a79bc3b95eacadbd1e93bafda32f8a",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "cb7c045e0f8a4a9ca6bc1729b4a07384382777766c69395bbcc3a0585086bf77"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-13",
+          "tee": "button",
+          "dogleg": "discipline",
+          "flag": "day",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "4166357cdd8ad6fa2cce474a4d8601b8de47ae6443cbafa626618d36d48fe2d5"
+        }
+      }
+    },
+    {
+      "nomination": 976,
+      "id": "daily-2033-04-14",
+      "start": "shock",
+      "dogleg": "flower",
+      "flag": "class",
+      "threshold": 0.265,
+      "words": [
+        "tail",
+        "usually"
+      ],
+      "nativeEligibleSha256": "720364199dcfc9091395b4e088186bb10926321b1f33ca1694844dfdf2e28d94",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-14",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-14",
+          "start": "shock",
+          "dogleg": "flower",
+          "flag": "class",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "tail",
+            "usually"
+          ],
+          "after": 0,
+          "data": "67a89f69192cbc4efd896d664119a02b124117c23b86e2702f279c9231f79316"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-14",
+          "placement_data": "67a89f69192cbc4efd896d664119a02b124117c23b86e2702f279c9231f79316",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "57a8b20f7ebdd3beda3743f89c24867b4c0ef76435c605942e2bf2a0185d10f7"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-14",
+          "tee": "shock",
+          "dogleg": "flower",
+          "flag": "class",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "can",
+            "ever",
+            "fact",
+            "instead",
+            "just",
+            "most",
+            "much",
+            "must",
+            "not",
+            "rather",
+            "regardless",
+            "thus",
+            "yet"
+          ],
+          "after": 0,
+          "data": "685f3e21e641a11202b2177941efaed9caf65079222f04d2a117a9f9d41afec3"
+        }
+      }
+    },
+    {
+      "nomination": 1013,
+      "id": "daily-2033-04-15",
+      "start": "outlet",
+      "dogleg": "fly",
+      "flag": "lull",
+      "threshold": 0.265,
+      "words": [
+        "again",
+        "all",
+        "anyway",
+        "are",
+        "both",
+        "can",
+        "couple",
+        "did",
+        "does",
+        "either",
+        "enough",
+        "even",
+        "ever",
+        "every",
+        "except",
+        "few",
+        "first",
+        "half",
+        "have",
+        "instead",
+        "just",
+        "might",
+        "must",
+        "never",
+        "next",
+        "not",
+        "once",
+        "only",
+        "own",
+        "probably",
+        "rather",
+        "right",
+        "second",
+        "six",
+        "somebody",
+        "sure",
+        "then",
+        "though",
+        "three",
+        "too",
+        "two",
+        "united",
+        "usually",
+        "well",
+        "why",
+        "will",
+        "within"
+      ],
+      "nativeEligibleSha256": "732be67c3ce4cd8dcd17133e29c45f462361aa94cbb79565656c91e73c10d192",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-04-15",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-15",
+          "start": "outlet",
+          "dogleg": "fly",
+          "flag": "lull",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "again",
+            "all",
+            "anyway",
+            "are",
+            "both",
+            "can",
+            "couple",
+            "did",
+            "does",
+            "either",
+            "enough",
+            "even",
+            "ever",
+            "every",
+            "except",
+            "few",
+            "first",
+            "half",
+            "have",
+            "instead",
+            "just",
+            "might",
+            "must",
+            "never",
+            "next",
+            "not",
+            "once",
+            "only",
+            "own",
+            "probably",
+            "rather",
+            "right",
+            "second",
+            "six",
+            "somebody",
+            "sure",
+            "then",
+            "though",
+            "three",
+            "too",
+            "two",
+            "united",
+            "usually",
+            "well",
+            "why",
+            "will",
+            "within"
+          ],
+          "after": 0,
+          "data": "17b6116516c24464ee0cef5ea5507b341bdf218c4d48599b6930567577eab086"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-15",
+          "placement_data": "17b6116516c24464ee0cef5ea5507b341bdf218c4d48599b6930567577eab086",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "8cea87ad0383b544fa335baf6ef161585b8f7f4f8a76693d27c00f5943ef0b0a"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-15",
+          "tee": "outlet",
+          "dogleg": "fly",
+          "flag": "lull",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "6b5c78fe187c5a23afae52acbda7e7861a3a2d9edb84cdc3989c160f9d56aa54"
+        }
+      }
+    },
+    {
+      "nomination": 1084,
+      "id": "daily-2033-04-16",
+      "start": "arrow",
+      "dogleg": "voyage",
+      "flag": "scan",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "e5c735814acf5008d3c1e3d9fe58f1b973e5105d9ee652e9a4b93b2de450a38e",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-16",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-16",
+          "tee": "arrow",
+          "dogleg": "voyage",
+          "flag": "scan",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "8240aae4666b6aeda4347d39068cbad51fb33930bfdccb22b8536e9960f4e571"
+        }
+      }
+    },
+    {
+      "nomination": 1170,
+      "id": "daily-2033-04-17",
+      "start": "bulb",
+      "dogleg": "empty",
+      "flag": "shield",
+      "threshold": 0.265,
+      "words": [
+        "basically",
+        "essentially",
+        "every",
+        "four",
+        "just",
+        "literally",
+        "merely",
+        "one",
+        "only",
+        "simply",
+        "six",
+        "two"
+      ],
+      "nativeEligibleSha256": "8b0d465b789e8c3a6193689fd1d0d678e7653bca55d47ec09ae7d434302eb216",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-17",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-17",
+          "start": "bulb",
+          "dogleg": "empty",
+          "flag": "shield",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "basically",
+            "essentially",
+            "every",
+            "four",
+            "just",
+            "literally",
+            "merely",
+            "one",
+            "only",
+            "simply",
+            "six",
+            "two"
+          ],
+          "after": 0,
+          "data": "d11651ec72561eae92d914f827faab73df25bba22cf717464c56dffa788fe983"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-17",
+          "placement_data": "d11651ec72561eae92d914f827faab73df25bba22cf717464c56dffa788fe983",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "18d8d043aa3b2e17beece4e020c85a0160f5fa9ed13ecc15068dfc672303b72a"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-17",
+          "tee": "bulb",
+          "dogleg": "empty",
+          "flag": "shield",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "50d1452f0dc178afda662c29d2175b58764e00f157865efbc7ed74621ba54047"
+        }
+      }
+    },
+    {
+      "nomination": 1373,
+      "id": "daily-2033-04-18",
+      "start": "organ",
+      "dogleg": "stare",
+      "flag": "beach",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "f3518c535ba5a3a7de443e7117af39aa0f8dc48b41e46d862a3bcc5ad2e61c2f",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-04-18",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-18",
+          "tee": "organ",
+          "dogleg": "stare",
+          "flag": "beach",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "43b55556ed66e6e0049c1232470cff065ae1061044a92aaf79df7f1998d5d9ad"
+        }
+      }
+    },
+    {
+      "nomination": 1380,
+      "id": "daily-2033-04-19",
+      "start": "rest",
+      "dogleg": "glaze",
+      "flag": "bother",
+      "threshold": 0.265,
+      "words": [],
+      "nativeEligibleSha256": "a4101a8e3a5eceaef81e1dd74c6fb5f9949d1fdd8dd7baa9590a09116f64a0f6",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-19",
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-19",
+          "tee": "rest",
+          "dogleg": "glaze",
+          "flag": "bother",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "0cf0fed5660901e47d2e5852e46931c3978b26ddf32774e995742762a20b7276"
+        }
+      }
+    },
+    {
+      "nomination": 1425,
+      "id": "daily-2033-04-20",
+      "start": "date",
+      "dogleg": "empty",
+      "flag": "tool",
+      "threshold": 0.265,
+      "words": [
+        "basically",
+        "essentially",
+        "every",
+        "four",
+        "just",
+        "literally",
+        "merely",
+        "one",
+        "only",
+        "simply",
+        "six",
+        "two"
+      ],
+      "nativeEligibleSha256": "8b0d465b789e8c3a6193689fd1d0d678e7653bca55d47ec09ae7d434302eb216",
+      "completedPoolReused": false,
+      "rules": {
+        "hole_id": "daily-2033-04-20",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-20",
+          "start": "date",
+          "dogleg": "empty",
+          "flag": "tool",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "basically",
+            "essentially",
+            "every",
+            "four",
+            "just",
+            "literally",
+            "merely",
+            "one",
+            "only",
+            "simply",
+            "six",
+            "two"
+          ],
+          "after": 0,
+          "data": "36a5545e552f405017c0d626a57efe9ec4f210aaf32cfafa0c08369dab7f6d9f"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-20",
+          "placement_data": "36a5545e552f405017c0d626a57efe9ec4f210aaf32cfafa0c08369dab7f6d9f",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "dda192eeb53bdff38f55d5716276bbf7bd41204a839e953129319bdd70f5700e"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-20",
+          "tee": "date",
+          "dogleg": "empty",
+          "flag": "tool",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [
+            "can",
+            "extremely",
+            "highly",
+            "therefore",
+            "thus",
+            "whatever"
+          ],
+          "after": 0,
+          "data": "a9ae3141f0abc6d7044aa7ee2d56441023df235a623d5043719f581ee12f7fb6"
+        }
+      }
+    },
+    {
+      "nomination": 1437,
+      "id": "daily-2033-04-21",
+      "start": "pattern",
+      "dogleg": "wrap",
+      "flag": "cottage",
+      "threshold": 0.265,
+      "words": [
+        "can",
+        "will"
+      ],
+      "nativeEligibleSha256": "1d3b812f25f5529be341c7487403ece6405be2b5882cf7dfebd2a84cc6942b8f",
+      "completedPoolReused": true,
+      "rules": {
+        "hole_id": "daily-2033-04-21",
+        "dogleg_placement": {
+          "version": "hole-specific-outside-dogleg-v1",
+          "hole_id": "daily-2033-04-21",
+          "start": "pattern",
+          "dogleg": "wrap",
+          "flag": "cottage",
+          "threshold": 0.265,
+          "gap": 0.00001,
+          "words": [
+            "can",
+            "will"
+          ],
+          "after": 0,
+          "data": "0ed1c9e408693f69b2d362b07d17f9aeb502641452aae3ef2493d4ec6e0830ec"
+        },
+        "dogleg_followup": {
+          "version": "capped-lie-dogleg-recovery-v1",
+          "hole_id": "daily-2033-04-21",
+          "placement_data": "0ed1c9e408693f69b2d362b07d17f9aeb502641452aae3ef2493d4ec6e0830ec",
+          "mode": "raw-floor",
+          "minimum": 0.1,
+          "after": 0,
+          "data": "57dd8a6ee59fc4beb9d21c6c7afefd89b336fb32370d1730ddad19c1e5570592"
+        },
+        "flag_finish_hold": {
+          "version": "very-poor-flag-finish-v1",
+          "hole_id": "daily-2033-04-21",
+          "tee": "pattern",
+          "dogleg": "wrap",
+          "flag": "cottage",
+          "threshold": 0.27,
+          "ball_widths": 3,
+          "minimum_contact": 0.1,
+          "words": [],
+          "after": 0,
+          "data": "1b55ca9fba90231d4c01365cd47c8075aa61daf1c8746cc749f0a96a98b80384"
+        }
+      }
+    }
+  ]
+}

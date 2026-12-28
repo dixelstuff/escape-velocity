@@ -1,0 +1,8 @@
+[
+  {
+    "test": "node tests/test_unified_removals.mjs",
+    "originalExitCode": 1,
+    "exitCode": 0,
+    "cause": "Current collection certification pointer had not yet been rebound; rebound after all three current complete-vocabulary checks passed."
+  }
+]

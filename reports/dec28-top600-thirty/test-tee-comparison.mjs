@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import {loadResearchModel} from '../../scripts/cleverness-research-utils.mjs';
+import {pairedBranches} from './context.mjs';
+import {read} from './screen.mjs';
+const {e}=loadResearchModel();
+const check=(day, setup, second, onward)=>{
+  const {proof}=read(`../dec22-thirty/publication-receipts/daily-2032-08-${day}.json`);
+  return pairedBranches(e,proof.live.settings,{branches:[[setup,second,onward]]},proof.live.opening.shots);
+};
+const skipped=check('12','rain','sun','day');
+assert(skipped.comparisons[0].setupArrived);
+assert(!skipped.comparisons[0].secondSubmitted);
+assert(skipped.comparisons[0].direct.arrived);
+assert.equal(skipped.directBranches[0].actualLanding,'sun');
+const necessary=check('15','warm','clothes','costume');
+assert(necessary.comparisons[0].secondSubmitted);
+assert(necessary.branches[0].reached);
+assert(!necessary.comparisons[0].direct.arrived);
+const live=read('../first-thought-fifteen-2026-12-20/publication-receipts/'+read('../first-thought-fifteen-2026-12-20/new-holes.json')[1].id+'.json').proof.live;
+const alreadyDirect=pairedBranches(e,live.settings,{branches:[['head','sleep','night']]});
+assert(alreadyDirect.comparisons[0].secondSubmitted);
+assert(alreadyDirect.branches[0].reached);
+assert(alreadyDirect.comparisons[0].direct.arrived);
+console.log('Verified required setup, redundant setup and still-running tee check after a skipped second shot.');

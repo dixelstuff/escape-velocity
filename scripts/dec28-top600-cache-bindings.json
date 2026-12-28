@@ -1,0 +1,163 @@
+{
+  "bounded-head.mjs": {},
+  "candidate.mjs": {
+    "./scorer/vector-cleverness/index.mjs": "compound-v3-dec28-v1",
+    "../cleverness-live-score.mjs": "compound-v3-dec28-v1",
+    "./hooks.mjs": "compound-v3-dec28-v1",
+    "./inference.mjs": "wg19-combined-v13",
+    "../spelling-equivalence.mjs": "compound-v3-dec28-v1",
+    "../unified-pairs.mjs": "compound-v3-dec28-v1",
+    "./scorer/vector-cleverness/cleverness-v6.mjs": "compound-v3-dec28-v1",
+    "./generic-word-policy.mjs": "wg19-combined-v13",
+    "./bounded-head.mjs": "wg19-combined-v13"
+  },
+  "catalogue.mjs": {
+    "../pair-membership-exclusions.mjs": "compound-v3-dec28-v1",
+    "./association-store.mjs": "compound-v3-dec28-v1",
+    "../spelling-equivalence.mjs": "compound-v3-dec28-v1"
+  },
+  "common-pivot.mjs": {
+    "../unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "generic-word-policy.mjs": {},
+  "hooks.mjs": {
+    "../spelling-equivalence.mjs": "compound-v3-dec28-v1",
+    "./target-moment.mjs": "wg19-combined-v13"
+  },
+  "index.mjs": {
+    "../vector-cleverness/index.mjs": "compound-v3-dec28-v1",
+    "../vocabulary-release.mjs": "wg19-combined-v13",
+    "../active-cleverness.mjs": "compound-v3-dec28-v1",
+    "./release.mjs": "compound-v3-dec28-v1",
+    "./geometry-store.mjs": "wg19-combined-v13",
+    "./catalogue.mjs": "compound-v3-dec28-v1",
+    "./candidate.mjs": "compound-v3-dec28-v1",
+    "./linguistic-plans.mjs": "compound-v3-dec28-v1",
+    "../spelling-equivalence.mjs": "compound-v3-dec28-v1",
+    "./route-reuse.mjs": "compound-v3-dec28-v1",
+    "./common-pivot.mjs": "compound-v3-dec28-v1",
+    "./removable-ceiling.mjs": "compound-v3-dec28-v1",
+    "./recognition/catalogue.mjs": "compound-v3-dec28-v1",
+    "./recognition/scoring.mjs": "compound-v3-dec28-v1"
+  },
+  "linguistic-plans.mjs": {
+    "../spelling-equivalence.mjs": "compound-v3-dec28-v1",
+    "../unified-pairs.mjs": "compound-v3-dec28-v1",
+    "./generic-word-policy.mjs": "wg19-combined-v13"
+  },
+  "recognition/binding.mjs": {},
+  "recognition/catalogue.mjs": {
+    "../../pair-membership-exclusions.mjs": "compound-v3-dec28-v1",
+    "../../unified-pairs.mjs": "compound-v3-dec28-v1",
+    "../geometry-store.mjs": "",
+    "../../spelling-equivalence.mjs": "compound-v3-dec28-v1",
+    "./binding.mjs": "compound-v3-dec28-v1"
+  },
+  "recognition/scoring.mjs": {
+    "../../pair-membership-exclusions.mjs": "compound-v3-dec28-v1",
+    "../../spelling-equivalence.mjs": "compound-v3-dec28-v1",
+    "../../unified-pairs.mjs": "compound-v3-dec28-v1"
+  },
+  "removable-ceiling.mjs": {
+    "../engine.mjs": "compound-v3-dec28-v1"
+  },
+  "route-reuse.mjs": {
+    "../spelling-equivalence.mjs": "compound-v3-dec28-v1"
+  },
+  "scorer/cleverness-live-score.mjs": {
+    "./dogleg-continuation.mjs": "compound-v3-dec28-v1",
+    "./dogleg-strategy-bonus.mjs": "compound-v3-dec28-v1",
+    "../../score-stretch.mjs": "wg19-combined-v13",
+    "../../finishing-role.mjs": "compound-v3-dec28-v1",
+    "./incoming-dogleg-credit.mjs": "compound-v3-dec28-v1",
+    "./vector-cleverness/band-free.mjs": "compound-v3-dec28-v1",
+    "../../cleverness-score-config.mjs": "wg19-combined-v13"
+  },
+  "scorer/dogleg-continuation.mjs": {
+    "../../engine.mjs": "compound-v3-dec28-v1",
+    "./vector-cleverness/cleverness-v6.mjs": "compound-v3-dec28-v1"
+  },
+  "scorer/dogleg-strategy-bonus.mjs": {
+    "../../engine.mjs": "compound-v3-dec28-v1",
+    "./vector-cleverness/band-free.mjs": "compound-v3-dec28-v1"
+  },
+  "scorer/incoming-dogleg-credit.mjs": {
+    "./dogleg-strategy-bonus.mjs": "compound-v3-dec28-v1",
+    "./vector-cleverness/band-free.mjs": "compound-v3-dec28-v1"
+  },
+  "scorer/vector-cleverness/band-free.mjs": {
+    "./cleverness-v6.7.mjs": "compound-v3-dec28-v1",
+    "../../../cleverness-score-config.mjs": "wg19-combined-v13"
+  },
+  "scorer/vector-cleverness/cleverness-v6.4.mjs": {
+    "../../hooks.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v6.mjs": "compound-v3-dec28-v1"
+  },
+  "scorer/vector-cleverness/cleverness-v6.5.mjs": {
+    "./cleverness-v6.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v6.4.mjs": "compound-v3-dec28-v1"
+  },
+  "scorer/vector-cleverness/cleverness-v6.6.mjs": {
+    "../../hooks.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v6.5.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v6.mjs": "compound-v3-dec28-v1"
+  },
+  "scorer/vector-cleverness/cleverness-v6.7.mjs": {
+    "./cleverness-v6.6.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v6.mjs": "compound-v3-dec28-v1"
+  },
+  "scorer/vector-cleverness/cleverness-v6.mjs": {
+    "../../hooks.mjs": "compound-v3-dec28-v1"
+  },
+  "scorer/vector-cleverness/index.mjs": {
+    "../dogleg-continuation.mjs": "compound-v3-dec28-v1",
+    "../cleverness-live-score.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v6.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v6.5.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v6.6.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v6.7.mjs": "compound-v3-dec28-v1",
+    "../../../cleverness-playtest-data.mjs": "flag-finish-dec26-v1",
+    "../../../finishing-role.mjs": "compound-v3-dec28-v1"
+  },
+  "target-moment.mjs": {},
+  "@engine": {
+    "./flag-finish-hold.mjs": "compound-v3-dec28-v1",
+    "./flag-finish-catalogue.mjs": "compound-v3-dec28-v1",
+    "./dogleg-followup.mjs": "compound-v3-dec28-v1",
+    "./dogleg-placement-catalogue.mjs": "compound-v3-dec28-v1",
+    "./dogleg-placement.mjs": "compound-v3-dec28-v1",
+    "./outgoing-support-curve.mjs": "combined-dec23-v1",
+    "./breadth-eligibility.mjs": "compound-v3-dec28-v1",
+    "./dogleg-entry.mjs": "compound-v3-dec28-v1",
+    "./arrival-pairs.mjs": "compound-v3-dec28-v1",
+    "./short-leg-recovery.mjs": "compound-v3-dec28-v1",
+    "./flag-contact-curve.mjs": "compound-v3-dec28-v1",
+    "./vocabulary-release.mjs": "wg19-combined-v13",
+    "./semantic-bunker.mjs": "wg19-combined-v13",
+    "./playable-vocabulary.mjs": "vocabulary-cleanup-dec25-v1",
+    "./spelling-equivalence.mjs": "compound-v3-dec28-v1",
+    "./word-families.mjs": "wg19-combined-v13",
+    "./stroke-play.mjs": "wg19-combined-v13",
+    "./progressive-model.mjs": "wg19-combined-v13",
+    "./headwind.mjs": "wg19-combined-v13",
+    "./chip-range.mjs": "wg19-combined-v13",
+    "./hub-warning.mjs": "wg19-combined-v13",
+    "./word-model.mjs": "wg19-combined-v13",
+    "./local-scaling.mjs": "wg19-combined-v13",
+    "./hybrid-arrival-policy.mjs": "compound-v3-dec28-v1",
+    "./success-mode.mjs": "wg19-combined-v13",
+    "./contact-adjustments.mjs": "compound-v3-dec28-v1",
+    "./breadth-profiles-v1.mjs": "wg19-combined-v13",
+    "./hybrid-arrival-evaluator.mjs": "compound-v3-dec28-v1",
+    "./waypoint-assessment.mjs": "compound-v3-dec28-v1",
+    "./semantic-analysis.mjs": "compound-v3-dec28-v1",
+    "./cleverness.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v4.mjs": "compound-v3-dec28-v1",
+    "./cleverness-v5.mjs": "compound-v3-dec28-v1",
+    "./association.mjs": "compound-v3-dec28-v1",
+    "./skill.mjs": "compound-v3-dec28-v1",
+    "./assessment.mjs": "compound-v3-dec28-v1",
+    "./assessment-worker.mjs": "compound-v3-dec28-v1",
+    "./route-review.mjs": "compound-v3-dec28-v1"
+  }
+}

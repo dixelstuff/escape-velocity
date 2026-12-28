@@ -1,6 +1,8 @@
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 
+const dec28Imports=JSON.parse(readFileSync(new URL('./dec28-top600-cache-bindings.json',import.meta.url),'utf8'));
+export function authoringSourceBytes(bytes,file){return Buffer.from(bytes.toString('utf8').replace(/(['"])(\.{1,2}\/[\w./-]+\.(?:mjs|js))\?v=dec28-top600-v1(?=['"])/g,(match,quote,ref)=>dec28Imports[file]&&Object.hasOwn(dec28Imports[file],ref)?quote+ref+(dec28Imports[file][ref]?'?v='+dec28Imports[file][ref]:''):match));}
 const compoundImports=JSON.parse(readFileSync(new URL('./compound-v3-cache-bindings.json',import.meta.url),'utf8'));
 const dec27Imports=JSON.parse(readFileSync(new URL('./dec27-top600-cache-bindings.json',import.meta.url),'utf8'));
 const top600Imports=JSON.parse(readFileSync(new URL('./dec26-top600-cache-bindings.json',import.meta.url),'utf8'));
@@ -42,7 +44,7 @@ export function clevernessSourceHash(bytes,file) {
   // browser uses one fresh URL for each module shared with startup or play.
   const approvedImports=combinedReleaseImports[file];
   const decemberImports=decemberCombinedImports[file];
-  const source=bytes.toString('utf8').replace(/(['\"])(\.{1,2}\/[\w./-]+\.(?:mjs|js))\?v=compound-v3-dec28-v1(?=['\"])/g,(match,quote,ref)=>compoundImports[file]&&Object.hasOwn(compoundImports[file],ref)?quote+ref+(compoundImports[file][ref]?'?v='+compoundImports[file][ref]:''):match).replace(
+  const source=authoringSourceBytes(bytes,file).toString('utf8').replace(/(['\"])(\.{1,2}\/[\w./-]+\.(?:mjs|js))\?v=compound-v3-dec28-v1(?=['\"])/g,(match,quote,ref)=>compoundImports[file]&&Object.hasOwn(compoundImports[file],ref)?quote+ref+(compoundImports[file][ref]?'?v='+compoundImports[file][ref]:''):match).replace(
     /(['"])(\.{1,2}\/[\w./-]+\.mjs)\?v=dec27-top600-v1(?=['"])/g,
     (match,quote,path)=>dec27Imports[file]&&Object.hasOwn(dec27Imports[file],path)
       ? quote+path+(dec27Imports[file][path]?'?v='+dec27Imports[file][path]:'')

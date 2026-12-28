@@ -1,0 +1,18 @@
+{
+  "schema": "dogleg-owner-arrival-decisions-v1-offline",
+  "scope": "Exact word-target arrival decisions override offline placement candidates; no global pair grade, input policy or live change.",
+  "decisions": {
+    "[\"dogleg-five-buckets-pilot-v1\",\"provide\",\"capital\"]": {
+      "word": "provide",
+      "target": "capital",
+      "arrival": "allow_normal",
+      "ownerQuote": "Sounds fine. I agree the provide capital should be allowed.",
+      "reason": "Provide capital is an ordinary meaningful financial relationship.",
+      "replacementFiveBucketRating": null,
+      "historicalRating": "very poor",
+      "originalRecordSha256": "e15a645710679b3a7dd8a0edeb532fad0023108d7c06ea8fa86f362c97450d32",
+      "trainingTreatment": "The original VP label is superseded for placement. Exclude it on the next training revision unless a replacement rubric label is explicitly adjudicated. Current frozen model and historical evaluation are retained.",
+      "recordedAtUtc": "2026-12-25T09:37:03.952187+00:00"
+    }
+  }
+}

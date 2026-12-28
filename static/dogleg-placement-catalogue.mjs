@@ -1,5 +1,5 @@
 /** Attach approved hole-specific mechanics only to explicit fresh browser exploration. */
-import {DOGLEG_PLACEMENT_DATA} from './dogleg-placement-data.mjs?v=dec27-top600-v1';
+import {DOGLEG_PLACEMENT_DATA} from './dogleg-placement-data.mjs?v=dec28-top600-v1';
 import {newDoglegPlacement} from './dogleg-placement.mjs?v=compound-v3-dec28-v1';
 import {newFollowup} from './dogleg-followup.mjs?v=compound-v3-dec28-v1';
 import {doglegEntryEligible} from './dogleg-entry.mjs?v=compound-v3-dec28-v1';

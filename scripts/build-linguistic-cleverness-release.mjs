@@ -1,7 +1,7 @@
 /** Bind the reviewed linguistic policy and exact production code to its release. */
 import {RECOGNITION_PREDICTIONS} from '../static/combined-cleverness/recognition/binding.mjs';
 import {RELEASE as V15} from '../static/combined-cleverness/release-v15.mjs';
-import {clevernessSourceHash} from './cleverness-source-hash.mjs';
+import {clevernessSourceHash,authoringSourceBytes} from './cleverness-source-hash.mjs';
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import assert from 'node:assert/strict';
 const base='static/combined-cleverness/',file=base+'release.mjs',text=fs.readFileSync(file,'utf8'),release=JSON.parse(text.slice(text.indexOf('Object.freeze(')+14,text.lastIndexOf(');'))),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 const pairText=fs.readFileSync('static/unified-pair-data.mjs','utf8'),pairs=JSON.parse(pairText.slice(pairText.indexOf('export default ')+15).trim().replace(/;$/,''));
@@ -19,7 +19,7 @@ if(release.common_pivot_policy){
 }
 const compoundRelease=release.score_version==='combined-swow-monotone-target-norm-v19';
 if(compoundRelease){
- release.reader_compatibility={version:'spelling-bound-hold-reader-v1',engine_sha256:sha(fs.readFileSync('static/engine.mjs')),spelling_sha256:sha(fs.readFileSync('static/spelling-equivalence.mjs'))};
+ release.reader_compatibility={version:'spelling-bound-hold-reader-v1',engine_sha256:sha(authoringSourceBytes(fs.readFileSync('static/engine.mjs'),'@engine')),spelling_sha256:sha(fs.readFileSync('static/spelling-equivalence.mjs'))};
  const p='reports/compound-v3-app-release-2026-12-28/policy.json',bytes=fs.readFileSync(p),policy=JSON.parse(bytes),prior=(await import('../static/combined-cleverness/release-v18.mjs')).RELEASE;
  assert.deepEqual(policy.recognitionExperiment.binding,RECOGNITION_PREDICTIONS);assert.equal(policy.removableCeiling,90);assert.equal(policy.recognitionExperiment.predictedShare,.5);assert.equal(policy.recognitionExperiment.variantShare,prior.recognition_experiment.variantShare);assert.equal(policy.recognitionExperiment.approvalHash,prior.recognition_experiment.approvalHash);
  const delta=JSON.parse(fs.readFileSync('reports/compound-v3-app-release-2026-12-28/intake/approved-pair-delta.json')),expected={...prior.recognition_experiment.approvedGrades};for(const k of Object.keys(delta.membership_exclusions))delete expected[k];for(const[k,v]of Object.entries(delta.numerical_updates))expected[k]=v.grade;assert.deepEqual(policy.recognitionExperiment.approvedGrades,expected);

@@ -1,0 +1,25 @@
+{"holes":100,"words":3774672,"exactShots":385106,"held":339,"heldReachable":339,"normalEvents":384767,"missAims":146,"geometryChecks":1356,"recoveryWitnesses":109,"nativeFollowups":230,"weakRecoveryControls":0,"entryFinished":1}
+{"holes":200,"words":7511216,"exactShots":676462,"held":425,"heldReachable":425,"normalEvents":676037,"missAims":260,"geometryChecks":1700,"recoveryWitnesses":160,"nativeFollowups":265,"weakRecoveryControls":0,"entryFinished":3}
+{"holes":300,"words":11285888,"exactShots":968194,"held":578,"heldReachable":578,"normalEvents":967616,"missAims":480,"geometryChecks":2312,"recoveryWitnesses":276,"nativeFollowups":302,"weakRecoveryControls":0,"entryFinished":4}
+{"holes":400,"words":15060560,"exactShots":1241954,"held":714,"heldReachable":714,"normalEvents":1241240,"missAims":596,"geometryChecks":2856,"recoveryWitnesses":380,"nativeFollowups":334,"weakRecoveryControls":0,"entryFinished":5}
+{"holes":500,"words":18873360,"exactShots":1519999,"held":756,"heldReachable":756,"normalEvents":1519243,"missAims":686,"geometryChecks":3024,"recoveryWitnesses":419,"nativeFollowups":337,"weakRecoveryControls":0,"entryFinished":5}
+{"holes":600,"words":22648032,"exactShots":1798506,"held":1045,"heldReachable":1045,"normalEvents":1797461,"missAims":845,"geometryChecks":4180,"recoveryWitnesses":637,"nativeFollowups":408,"weakRecoveryControls":0,"entryFinished":6}
+{"holes":700,"words":26460832,"exactShots":2085105,"held":1262,"heldReachable":1262,"normalEvents":2083843,"missAims":1062,"geometryChecks":5048,"recoveryWitnesses":748,"nativeFollowups":514,"weakRecoveryControls":0,"entryFinished":6}
+{"holes":800,"words":30235504,"exactShots":2379293,"held":1346,"heldReachable":1346,"normalEvents":2377947,"missAims":1284,"geometryChecks":5384,"recoveryWitnesses":827,"nativeFollowups":519,"weakRecoveryControls":0,"entryFinished":7}
+{"holes":900,"words":33972048,"exactShots":2663414,"held":1482,"heldReachable":1482,"normalEvents":2661932,"missAims":1470,"geometryChecks":5928,"recoveryWitnesses":913,"nativeFollowups":569,"weakRecoveryControls":0,"entryFinished":9}
+{"holes":1000,"words":37746720,"exactShots":2941563,"held":1564,"heldReachable":1564,"normalEvents":2939999,"missAims":1608,"geometryChecks":6256,"recoveryWitnesses":968,"nativeFollowups":596,"weakRecoveryControls":0,"entryFinished":10}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: daily-2033-04-19 requires a legal dogleg witness
+    at file:///private/tmp/wg-dec28-top600-thirty/scripts/certify-flag-finish.mjs:19:2 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: null,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.5.0
