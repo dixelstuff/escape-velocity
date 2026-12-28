@@ -1,5 +1,5 @@
 {
-  "state": "ready-to-publish",
+  "state": "restarting-checks-in-independent-jobs",
   "source": "/private/tmp/wg-dec28-top400-thirty",
   "base": "d6eb74ece385770126bd6eecaabcc4cf5b957654",
   "curationPrepared": true,
@@ -64,5 +64,10 @@
   "oldUploadedJourneysReplayedExactly": 257,
   "localBrowserScenarios": 4,
   "compatibleReaderRollbackPassed": true,
-  "finalNativeScopeCompared": true
+  "finalNativeScopeCompared": true,
+  "appCommit": "4dfb4cc3de45c3139bb8435d4c67c420b9e73296",
+  "pagesRun": 52383073302,
+  "interruptedPagesRun": 52383073302,
+  "interruption": "Runner shutdown signal during regressions; deployment skipped. All collection/NR05 certifications passed before interruption.",
+  "requiredWorkflowNodeCommands": 282
 }

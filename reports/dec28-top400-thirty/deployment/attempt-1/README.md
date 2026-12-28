@@ -1,0 +1,1 @@
+The runner received a shutdown signal during regressions after all collection and NR05 certification steps passed. No deployment occurred. The asset comparison was made against the unchanged prior app before that cancellation was inspected; it is not a deployed-release verification. The subsequent workflow retains every check and separates independent jobs.

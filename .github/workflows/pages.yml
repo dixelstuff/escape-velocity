@@ -12,15 +12,13 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  frozen-evidence:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 3
+          fetch-depth: 0
       - name: Fetch immutable baselines used by current release checks
         run: git fetch --no-tags --depth=1 origin 9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 ebc07d779d8ea15d90fde9312b679e7993dd774a 2819338bbde61211f2cb0c93ba1936a7652dd537 f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77 d6eb74ece385770126bd6eecaabcc4cf5b957654
       - name: Check out the published release for its frozen evidence checks
@@ -213,6 +211,22 @@ jobs:
           node scripts/verify-dec28-top600-placement.mjs
           node scripts/verify-dec28-top600-flag.mjs
           node reports/dec28-top600-thirty/release.mjs --verify
+  current-certification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch immutable baselines used by current release checks
+        run: git fetch --no-tags --depth=1 origin 9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 ebc07d779d8ea15d90fde9312b679e7993dd774a 2819338bbde61211f2cb0c93ba1936a7652dd537 f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77 d6eb74ece385770126bd6eecaabcc4cf5b957654
+      - name: Check out the preceding authoring release for frozen evidence
+        uses: actions/checkout@v4
+        with:
+          ref: d6eb74ece385770126bd6eecaabcc4cf5b957654
+          fetch-depth: 2
+          path: .published-authoring-dec28
+          persist-credentials: false
       - name: Verify the exact fifteen-pair NR05 delta
         run: |
           node scripts/export-nr05-native.mjs .published-authoring-dec28 "$RUNNER_TEMP/nr05-before.json"
@@ -238,6 +252,15 @@ jobs:
           node scripts/verify-breadth-selection.mjs "$RUNNER_TEMP/selection-certification"
           node scripts/verify-dec28-top400-thirty.mjs
           node scripts/verify-dec28-top400-thirty.mjs
+  regressions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch immutable baselines used by current release checks
+        run: git fetch --no-tags --depth=1 origin 9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 ebc07d779d8ea15d90fde9312b679e7993dd774a 2819338bbde61211f2cb0c93ba1936a7652dd537 f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77 d6eb74ece385770126bd6eecaabcc4cf5b957654
       - name: Check browser scoring against Python fixtures
         run: |
           node scripts/verify-dec28-top400-thirty.mjs
@@ -467,6 +490,17 @@ jobs:
           node tests/test_route_review.mjs
           node tests/test_bridge_feedback.mjs
           node tests/test_skill_feedback.mjs
+  deploy:
+    needs: [frozen-evidence, current-certification, regressions]
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
