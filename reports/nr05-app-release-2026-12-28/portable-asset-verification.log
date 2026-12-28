@@ -1,0 +1,8 @@
+Frozen asset verifier runtime { node: '26.5.0', zlib: '1.2.12', icu: '78.3' }
+{
+  sidecar: 10431,
+  reviewed: 8828,
+  positive: 6650,
+  release: 'b080e72b6c5b4b042d46d05b9e63fa77c01d9f0eaac058be376b5e65cbd8b69e'
+}
+Frozen asset check is compressor-independent; corrupt data and rebinding an alternate gzip stream are rejected with bounded diagnostics.

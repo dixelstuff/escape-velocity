@@ -1,7 +1,8 @@
 /** Bounded data-only recognition overlay using the established fixed scoring pipeline. */
 import fs from 'node:fs';import crypto from 'node:crypto';import zlib from 'node:zlib';import assert from 'node:assert/strict';
 import {clevernessSourceHash} from './cleverness-source-hash.mjs';
-const emit=(p,b)=>process.argv.includes('--check')?assert.deepEqual(fs.readFileSync(p),Buffer.from(b)):fs.writeFileSync(p,b);
+const checking=process.argv.includes('--check');
+const emit=(p,b)=>{if(!checking)return fs.writeFileSync(p,b);const actual=fs.readFileSync(p),expected=Buffer.from(b);assert(actual.equals(expected),'Stale generated artifact '+p+'; actual SHA256 '+crypto.createHash('sha256').update(actual).digest('hex')+'; expected SHA256 '+crypto.createHash('sha256').update(expected).digest('hex'));};
 const R='reports/nr05-app-release-2026-12-28',read=p=>JSON.parse(fs.readFileSync(p)),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),json=d=>JSON.stringify(d,null,2)+'\n';
 const oldText=fs.readFileSync('static/combined-cleverness/release-v19.mjs','utf8'),prior=JSON.parse(oldText.split('Object.freeze(')[1].slice(0,-3));
 const delta=read(R+'/intake/approved-pair-delta.json'),support=read(R+'/intake/recognition-support.json').rows,policy=read('reports/compound-v3-app-release-2026-12-28/policy.json');
@@ -13,7 +14,12 @@ for(const [key,v]of Object.entries(delta.numerical_updates)){
  else rows.set(key,[key,v.grade,Math.round(s.predicted_support*old.scale),null,0,null]);
 }
 for(const r of old.rows)if(!Object.hasOwn(delta.numerical_updates,r[0]))assert.deepEqual(rows.get(r[0]),r,'Unrelated sidecar row '+r[0]);
-const payload={...old,rows:[...rows.values()].sort(([a],[b])=>a.localeCompare(b))},bytes=Buffer.from(JSON.stringify(payload)+'\n'),gz=zlib.gzipSync(bytes,{level:9}),file='predictions-v1-'+sha(bytes).slice(0,16)+'.json';
+const pairOrder=([a],[b])=>{const[x,y]=a.split('|'),[u,v]=b.split('|');return x<u?-1:x>u?1:y<v?-1:y>v?1:0;};
+const payload={...old,rows:[...rows.values()].sort(pairOrder)},bytes=Buffer.from(JSON.stringify(payload)+'\n'),file='predictions-v1-'+sha(bytes).slice(0,16)+'.json';
+// Gzip encodings are not canonical across zlib versions. Check the exact frozen
+// compressed bytes through the binding and their decoded content; never recompress.
+const gz=checking?fs.readFileSync('static/combined-cleverness/recognition/'+file+'.gz'):zlib.gzipSync(bytes,{level:9});
+assert(zlib.gunzipSync(gz).equals(bytes),'Frozen recognition gzip does not decode to the approved raw data');
 emit('static/combined-cleverness/recognition/'+file,bytes);emit('static/combined-cleverness/recognition/'+file+'.gz',gz);
 const binding={...oldAsset,file,sha256:sha(bytes),bytes:bytes.length,gzip:file+'.gz',gzip_sha256:sha(gz),gzip_bytes:gz.length,rows:rows.size};
 emit('static/combined-cleverness/recognition/binding.mjs','/** Versioned approved recognition data; frozen predictor and measured norms preserved. */\nexport const RECOGNITION_PREDICTIONS=Object.freeze('+JSON.stringify(binding)+');\n');

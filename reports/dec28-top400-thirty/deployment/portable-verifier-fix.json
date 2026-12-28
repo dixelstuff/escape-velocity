@@ -1,0 +1,17 @@
+{
+  "observedRuns": [
+    52383073302,
+    52395185332
+  ],
+  "point": "Release asset builder check immediately after Watched28/NR02; runner shutdown.",
+  "defect": "Checking mode recompressed a frozen gzip stream and used an unbounded buffer deep-diff when bytes differed. Gzip streams and ICU collation are not canonical across toolchain versions.",
+  "fix": "Read frozen compressed bytes, require lossless decoding to the reconstructed approved raw payload, recompute and verify every binding hash, use deterministic pair-token ordering, and emit bounded SHA diagnostics.",
+  "regressionControls": [
+    "No recompression or host-locale sorting in checking mode",
+    "Corrupt gzip rejected",
+    "Equivalent but changed gzip stream rejected by frozen binding",
+    "Frozen application bytes unchanged"
+  ],
+  "appStaticTree": "23d2a50f48d3042d0ab822d141e7e09dc9032a56",
+  "requiredNodeCommands": 283
+}

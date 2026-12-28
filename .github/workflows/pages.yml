@@ -312,6 +312,7 @@ jobs:
           node tests/test_removable_ceiling.mjs
           node tests/test_linguistic_cleverness.mjs
           node tests/test_watched28_nr02.mjs
+          node tests/test_nr05_frozen_assets.mjs
           node scripts/build-linguistic-cleverness-release.mjs --check
           node tests/test_reviewed_catalogue_497.mjs
           node tests/test_reviewed_catalogue_737.mjs
