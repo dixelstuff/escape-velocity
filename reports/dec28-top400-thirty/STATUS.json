@@ -1,5 +1,5 @@
 {
-  "state": "restarting-checks-in-independent-jobs",
+  "state": "published-live-verified",
   "source": "/private/tmp/wg-dec28-top400-thirty",
   "base": "d6eb74ece385770126bd6eecaabcc4cf5b957654",
   "curationPrepared": true,
@@ -11,7 +11,7 @@
   "authoringControlsPassed": 18,
   "frozenPlans": 286,
   "preliminaryPassingCandidates": 71,
-  "published": false,
+  "published": true,
   "public": 1007,
   "admin": 1037,
   "permanent": 2406,
@@ -47,8 +47,9 @@
   "physicalIPhoneSafariTested": false,
   "personalBrowserStorageAccessed": false,
   "currentWorkflowChecks": {
-    "completed": 226,
-    "failures": 0
+    "completed": 227,
+    "failures": 0,
+    "requiredNodeCommandsIncludingFrozenChecks": 283
   },
   "fullNativeCertificationsPassed": true,
   "placementCertificationPassed": true,
@@ -65,9 +66,17 @@
   "localBrowserScenarios": 4,
   "compatibleReaderRollbackPassed": true,
   "finalNativeScopeCompared": true,
-  "appCommit": "4dfb4cc3de45c3139bb8435d4c67c420b9e73296",
-  "pagesRun": 52383073302,
+  "appCommit": "21822154f5cca36a39da42dfa753861e7ad9d96f",
+  "pagesRun": 52397910064,
   "interruptedPagesRun": 52383073302,
   "interruption": "Runner shutdown signal during regressions; deployment skipped. All collection/NR05 certifications passed before interruption.",
-  "requiredWorkflowNodeCommands": 282
+  "requiredWorkflowNodeCommands": 283,
+  "publicationCommit": "21822154f5cca36a39da42dfa753861e7ad9d96f",
+  "staticGitTree": "23d2a50f48d3042d0ab822d141e7e09dc9032a56",
+  "stalledCheckoutRun": 52393102188,
+  "portableVerifierRegressionPassed": true,
+  "payloadCommit": "4dfb4cc3de45c3139bb8435d4c67c420b9e73296",
+  "liveAssetChecks": 105,
+  "liveBrowserScenarios": 4,
+  "pagesConclusion": "success"
 }

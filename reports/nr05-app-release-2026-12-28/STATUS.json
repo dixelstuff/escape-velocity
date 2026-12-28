@@ -1,5 +1,5 @@
 {
-  "state": "ready-to-publish",
+  "state": "published-live-verified",
   "base": "d6eb74ece385770126bd6eecaabcc4cf5b957654",
   "exactApprovedIdentities": 15,
   "newBasicPairs": 11,
@@ -11,6 +11,18 @@
   "oldReadersRetained": true,
   "fixedModelAndFormulas": true,
   "localBrowserScenarios": 4,
-  "published": false,
-  "collectionStatus": "reports/dec28-top400-thirty/STATUS.json"
+  "published": true,
+  "collectionStatus": "reports/dec28-top400-thirty/STATUS.json",
+  "publicationCommit": "21822154f5cca36a39da42dfa753861e7ad9d96f",
+  "payloadCommit": "4dfb4cc3de45c3139bb8435d4c67c420b9e73296",
+  "pagesRun": 52397910064,
+  "liveBrowserScenarios": 4,
+  "liveAssetChecks": 105,
+  "versions": {
+    "contact": 21,
+    "unified": 12,
+    "arrival": 13,
+    "entry": 11,
+    "scorer": 20
+  }
 }

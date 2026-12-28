@@ -1,0 +1,20 @@
+2026-12-28T22:27:16.7091934Z Frozen asset verifier runtime { node: '24.24.0', zlib: '1.4-02826db', icu: '78.3' }
+2026-12-28T22:27:16.8352907Z {
+2026-12-28T22:27:16.8353525Z   sidecar: 10431,
+2026-12-28T22:27:16.8353999Z   reviewed: 8828,
+2026-12-28T22:27:16.8354628Z   positive: 6650,
+2026-12-28T22:27:16.8355314Z   release: 'b080e72b6c5b4b042d46d05b9e63fa77c01d9f0eaac058be376b5e65cbd8b69e'
+2026-12-28T22:27:16.8356109Z }
+2026-12-28T22:27:16.8858854Z Frozen asset check is compressor-independent; corrupt data and rebinding an alternate gzip stream are rejected with bounded diagnostics.
+2026-12-28T22:27:17.0588864Z {
+2026-12-28T22:27:17.0589342Z   sidecar: 10431,
+2026-12-28T22:27:17.0589848Z   reviewed: 8828,
+2026-12-28T22:27:17.0590187Z   positive: 6650,
+2026-12-28T22:27:17.0590659Z   release: 'b080e72b6c5b4b042d46d05b9e63fa77c01d9f0eaac058be376b5e65cbd8b69e'
+2026-12-28T22:27:17.0591196Z }
+2026-12-28T22:27:26.9410365Z 497-pair catalogue passed: exact grades/weights and user corrections, unknown/flag holds, 263 norm-backed/inherited positives, unchanged fixed model/geometry, and 14 monotone observed-route replays.
+2026-12-28T22:27:35.5653449Z 737-pair release passed: exact grades/weights, all seven locks, 496 unchanged live weights, accepted STONE–THROW demotion, 86 new norm-backed positives, frozen nonpromotion streams, and 13 observed-route comparisons.
+2026-12-28T22:27:52.7682423Z 846-pair release verified: exact source/user grades, flags, norms/weights, all removed promotions absent, frozen nonpromotion streams, 25 replay comparisons and separate addition/removal monotonicity.
+2026-12-28T22:27:52.8507029Z Cleverness storage upgrade passed: all current/history/backup bytes preserved, original batch date unchanged, older cached tabs and queued writes isolated, idempotent reload and full transaction rollback.
+2026-12-28T22:27:53.2118623Z Combined Cleverness asset gate passed: 1096 losslessly packed assets; 12671376 gzip bytes across both geometry models and the full lazy evidence pack; 8855 raw reviewed / 6651 raw promoted pairs; 8828 effective reviewed / 6650 effective promoted; all vocabulary, model and hash bindings exact.
+2026-12-28T22:28:00.3036507Z ┌─────────┬───────────┬─────────────────
