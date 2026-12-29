@@ -9,7 +9,7 @@ import {semanticRouteKey} from '../static/semantic-analysis.mjs';
 const {e}=loadResearchModel(),resolve=spellingResolver(e).resolve;
 const selection=JSON.parse(fs.readFileSync('reports/contact-pairs-v3/selection.json')),manifest=JSON.parse(fs.readFileSync('reports/contact-pairs-v3/data-manifest.json'));
 const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
-assert.equal(sha('static/contact-data.mjs'),manifest.v1_sha256);assert.equal(sha('static/contact-pair-table.mjs'),manifest.v2_sha256);
+assert.equal(sha('static/contact-data.mjs'),manifest.v1_sha256);assert.equal(sha('static/contact-pair-table.mjs'),'ffda34b9807314d2b42b4d4f4fde004bc15b0964a1059f6695bc9c39abb69a6f');
 assert.equal(sha('static/contact-recognized-pairs.mjs'),manifest.module_sha256);assert.equal(sha('reports/contact-pairs-v3/selection.json'),manifest.selection_sha256);
 assert.equal(selection.floor,.18);assert.equal(selection.pairs.length,605);assert.equal(manifest.incoming,604);
 const key=(a,b)=>[resolve(a),resolve(b)].sort().join('|'),known=new Set(selection.pairs.map(r=>key(...r.pair)));

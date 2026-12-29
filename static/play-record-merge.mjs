@@ -1,5 +1,6 @@
-import {invalidateStaleCleverness} from './current-cleverness.mjs?v=outgoing-v2-dec29-v1';
-import {scoreVersionFor,matchesClevernessReport} from './active-cleverness.mjs?v=outgoing-v2-dec29-v1';
+import {removeOffDaily,removeOffFlight} from './off-removal.mjs?v=off-removed-dec29-v1';
+import {invalidateStaleCleverness} from './current-cleverness.mjs?v=off-removed-dec29-v1';
+import {scoreVersionFor,matchesClevernessReport} from './active-cleverness.mjs?v=off-removed-dec29-v1';
 import {mergeHoleFeedback} from './hole-feedback.mjs?v=wg19-combined-v13';
 const timestamp=o=>String(o?.updatedAt??o?.updated_at??o?.completedAt??o?.startedAt??'');
 const score=b=>Number.isFinite(b?.unrounded)?b.unrounded:Number.isFinite(b?.cleverness)?b.cleverness:Number.isFinite(b?.score)?b.score:-1;
@@ -14,6 +15,7 @@ function quality(a,b){
 function strokes(a,b){if(!a)return b;if(!b)return a;if(a.strokes!==b.strokes)return b.strokes<a.strokes?b:a;return quality(a,b);}
 /** Best achievements are monotone; current navigation belongs to the caller. */
 export function mergeDailyRecords(stored,incoming){
+ removeOffDaily(stored);removeOffDaily(incoming);
  invalidateStaleCleverness(stored);invalidateStaleCleverness(incoming);
  if(stored?.version!==1||!stored.holes||incoming?.version!==1||!incoming.holes)return incoming;
  const holes={...stored.holes};
@@ -31,6 +33,7 @@ export function mergeDailyRecords(stored,incoming){
  return result;
 }
 export function mergeFlightRecords(stored,incoming){
+ removeOffFlight(stored);removeOffFlight(incoming);
  if(stored?.version!==1||!Array.isArray(stored.journeys)||incoming?.version!==1||!Array.isArray(incoming.journeys))return incoming;
  const rows=new Map(stored.journeys.map(j=>[j.id,j]));
  for(const local of incoming.journeys){const old=rows.get(local.id);if(!old){rows.set(local.id,local);continue;}

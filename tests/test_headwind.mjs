@@ -35,7 +35,7 @@ assert.notEqual(puzzleKey(g.state()),puzzleKey({...g.state(),headwind:undefined}
 assert.deepEqual(restartSettings(g.state(),normal).headwind,g.headwind);
 assert.equal(reviewRoute(e,g.state()).complete,true);
 const preview=assessHole(e,p),legal=[];
-for(const word of e.words){if(word===p.start)continue;const test=new Game(e,p.start,p.target,p.threshold,p);if(test.submit(word).won)legal.push(word);}
+for(const word of e.words){if(word==='off')continue;if(word===p.start)continue;const test=new Game(e,p.start,p.target,p.threshold,p);if(test.submit(word).won)legal.push(word);}
 assert.deepEqual(preview.opening_bridges.map(b=>b.word).sort(),legal.sort(),'spoilers exactly match adjusted gameplay across the full vocabulary');
 assert.deepEqual(preview.settings.headwind,g.headwind);
 const report=new SkillAnalyser(e).analyse(g.state());assert.equal(report.complete,true);assert.equal(report.shots[0].contact,shot.launch);

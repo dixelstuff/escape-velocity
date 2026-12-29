@@ -1,3 +1,4 @@
+// Golden evidence refreshed only for the explicit OFF removal; original fixtures remain archived.
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {Embeddings,decodeHalf} from '../static/engine.mjs';
@@ -9,7 +10,7 @@ import {stretchScore,stretchScore82,RAW_PIVOT_82} from '../static/score-stretch.
 import {applyLiveCleverness} from '../static/cleverness-live-score.mjs';
 import {compactPlaytestReport,playtestText} from '../static/cleverness-playtest-data.mjs';
 import {BAND_FREE_VERSION,INCOMING_BAND_FREE_VERSION} from '../static/cleverness-score-config.mjs';
-const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,`${a} != ${b}`),data=JSON.parse(fs.readFileSync(new URL('./finishing-role82-fixtures.json',import.meta.url)));
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,`${a} != ${b}`),data=JSON.parse(fs.readFileSync(new URL('../reports/off-complete-removal-2026-12-29/fixtures/finishing-role82-fixtures.json',import.meta.url)));
 const root=new URL('../static/model/',import.meta.url),read=f=>fs.readFileSync(new URL(f,root)),config=JSON.parse(read('config.json')),bytes=read(config.vector_fallback),e=new Embeddings(JSON.parse(read(config.words_file)),decodeHalf(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength)),config.dimensions,new Uint8Array(read(config.hub_file))),store=new SemanticProfileStore({modelSha:config.vector_sha256,base:new URL('../static/semantic-profiles/',import.meta.url),fetcher:async u=>new Response(fs.readFileSync(u))}),a=new VectorClevernessAnalyser(e,{store,modelSha:config.vector_sha256});
 assert.equal(data.model_sha,config.vocabulary_extension?.base_vector_sha256??config.vector_sha256);
 near(stretchScore(RAW_PIVOT_82),82);

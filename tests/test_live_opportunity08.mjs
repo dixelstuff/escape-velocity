@@ -1,9 +1,10 @@
+// Golden evidence refreshed only for the explicit OFF removal; original fixtures remain archived.
 import {stretchScore} from '../static/score-stretch.mjs';
 import assert from 'node:assert/strict';import fs from 'node:fs';
 import {Embeddings,decodeHalf} from '../static/engine.mjs';import {SemanticProfileStore} from '../static/semantic-profile-store.mjs';import {VectorClevernessAnalyser} from '../static/vector-cleverness/index.mjs';
 import {BAND_FREE_VERSION,LEGACY_BAND_FREE_VERSION,OPPORTUNITY_RATE,ONE_STROKE_BONUS} from '../static/cleverness-score-config.mjs';import {applyLiveCleverness} from '../static/cleverness-live-score.mjs';
 import {FlightLog} from '../static/flight-log.mjs';import {DailyGame} from '../static/daily-game.mjs';import {dailyManifest} from '../static/daily-manifest.mjs';import {playtestKey,PLAYTEST_VERSION} from '../static/cleverness-playtest-data.mjs';
-const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,`${a} != ${b}`),fixture=JSON.parse(fs.readFileSync('tests/opportunity08-bonus2-fixtures.json'));
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,`${a} != ${b}`),fixture=JSON.parse(fs.readFileSync('reports/off-complete-removal-2026-12-29/fixtures/opportunity08-bonus2-fixtures.json'));
 assert.equal(OPPORTUNITY_RATE,.08);assert.equal(ONE_STROKE_BONUS,2);assert.equal(BAND_FREE_VERSION,'band-free-harmonic-v9-finishing-role82');
 const root=new URL('../static/model/',import.meta.url),read=f=>fs.readFileSync(new URL(f,root)),config=JSON.parse(read('config.json')),bytes=read(config.vector_fallback),e=new Embeddings(JSON.parse(read(config.words_file)),decodeHalf(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength)),config.dimensions,new Uint8Array(read(config.hub_file))),store=new SemanticProfileStore({modelSha:config.vector_sha256,base:new URL('../static/semantic-profiles/',import.meta.url),fetcher:async url=>new Response(fs.readFileSync(url))}),a=new VectorClevernessAnalyser(e,{store,modelSha:config.vector_sha256});
 assert.equal(config.vocabulary_extension?.base_vector_sha256??config.vector_sha256,fixture.modelSha);const rows=[];

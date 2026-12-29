@@ -10,12 +10,12 @@ import {RELEASE} from '../static/combined-cleverness/release-v6.mjs';
 import {RELEASE as OLD} from '../static/combined-cleverness/release-v5.mjs';
 const read=p=>JSON.parse(fs.readFileSync(p)),R='reports/graded-pairs-refresh-2026-12-11',prior=read('reports/unified-pairs-release-2026-12-09/membership.json'),current=read(R+'/catalogue.json'),removed=read(R+'/freeze/membership-exclusions.json').pairs,{e}=loadResearchModel(),index=bindContactModel(e);
 assert.notEqual(UNIFIED_PAIR_ID,PREVIOUS_UNIFIED_PAIR_ID);assert.equal(OLD.pair_catalogue_id,PREVIOUS_UNIFIED_PAIR_ID);assert.equal(RELEASE.score_version,'combined-swow-monotone-target-norm-v6');
-let checks=0;for(const[k,grade,flags]of prior.pairs){const[a,b]=k.split('|');for(const[x,y]of [[a,b],[b,a]]){
+let checks=0;for(const[k,grade,flags]of prior.pairs){const[a,b]=k.split('|');for(const[x,y]of [[a,b],[b,a]]){if([x,y].includes('off')){assert.equal(unifiedPair(x,y,index,'unified-pairs-v1'),null);assert.equal(arrivalPair(x,y,'graded-recognised-arrival-v2'),null);continue;}
  assert.deepEqual(unifiedPair(x,y,index,'unified-pairs-v1'),{grade,basic:true,high:!!(flags&2)});
  const terms=contactAdjustmentTerms(e,x,y,'grass',7,'frequency-phrases-v4');assert.equal(terms.incoming,.13);assert.equal(terms.contact_floor,flags&2?.18:undefined);assert.equal(arrivalPair(x,y,'graded-recognised-arrival-v2'),flags&2?grade:null);checks++;
 }}
 for(const k of Object.keys(removed)){assert.equal(unifiedPair(...k.split('|'),index),null);assert.equal(arrivalPair(...k.split('|')),null);assert.equal(doglegEntryGrade(...k.split('|')),null);}
-for(const[k,r]of Object.entries(current.rows))assert.equal(doglegEntryGrade(...k.split('|')),[2,3,4,5].includes(r.grade)&&!r.blockers.length?r.grade:null);
+for(const[k,r]of Object.entries(current.rows).filter(([k])=>!k.split('|').includes('off')))assert.equal(doglegEntryGrade(...k.split('|')),[2,3,4,5].includes(r.grade)&&!r.blockers.length?r.grade:null);
 assert.equal(DOGLEG_ENTRY_PENALTY_WORDS.length,66);assert(!DOGLEG_ENTRY_PENALTY_WORDS.includes('form'));assert(!DOGLEG_ENTRY_PENALTY_WORDS.includes('taken'));
 const oldContact={version:'frequency-phrases-v4',data:PREVIOUS_UNIFIED_PAIR_ID,after:0},oldArrival={version:PREVIOUS_ARRIVAL_VERSION,data:PREVIOUS_ARRIVAL_DATA_ID,allowance:.025,after:0};
 assert.deepEqual(contactAdjustmentSettings(oldContact),oldContact);assert.deepEqual(arrivalSettings(oldArrival),oldArrival);

@@ -1,5 +1,6 @@
+import {isRemovedWord} from './off-removal.mjs?v=off-removed-dec29-v1';
 /** Completed-route semantic experiments. Never used by shots, strokes or ranks. */
-import {Game} from './engine.mjs?v=outgoing-v2-dec29-v1';
+import {Game} from './engine.mjs?v=off-removed-dec29-v1';
 import {withWordModel} from './word-model.mjs?v=wg19-combined-v13';
 import {withHeadwind} from './headwind.mjs?v=wg19-combined-v13';
 import {analyseJourney} from './semantic-journey.mjs?v=wg19-combined-v13';
@@ -67,7 +68,7 @@ export class SemanticAnalyser{
  }
  nearest(word){
   if(this.neighbours.has(word))return this.neighbours.get(word);
-  const row=this.row(word),ids=Array.from({length:this.e.words.length},(_,i)=>i).filter(i=>this.e.words[i]!==word);
+  const row=this.row(word),ids=Array.from({length:this.e.words.length},(_,i)=>i).filter(i=>this.e.words[i]!==word&&!isRemovedWord(this.e.words[i]));
   ids.sort((a,b)=>row[b]-row[a]||lexical(this.e.words[a],this.e.words[b]));
   const result=ids.slice(0,NEIGHBOUR_COUNT).map(i=>({word:this.e.words[i],index:i,similarity:row[i]}));
   if(this.neighbours.size>=256)this.neighbours.delete(this.neighbours.keys().next().value);this.neighbours.set(word,result);return result;
@@ -98,7 +99,7 @@ export class SemanticAnalyser{
   const incoming=this.row(chosen.predecessor),outgoing=this.row(chosen.successor);this.row(game.target);this.row(game.current);
   const quality=chosen.quality,qualities=[],alternatives=[];let regionCount=0,chosenLegal=false;
   for(let i=0;i<e.words.length;i++){
-   const word=e.words[i];if(word===game.current||word===game.final_target)continue;
+   const word=e.words[i];if(isRemovedWord(word)||word===game.current||word===game.final_target)continue;
    const shot=game.pluralShot(word);if(!shot.success||!shot.inside)continue;
    regionCount++;if(word===chosen.word){chosenLegal=true;continue;}
    const q=bridgeQuality(incoming[i],outgoing[i]);qualities.push(q);alternatives.push({word,quality:q,incoming:incoming[i],outgoing:outgoing[i],scoring_word:shot.scoring_word??word});

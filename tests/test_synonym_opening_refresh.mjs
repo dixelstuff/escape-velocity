@@ -1,3 +1,5 @@
+// Frozen receipts include OFF; explicitly subtract only its recorded original arrival.
+import offProof from '../reports/off-complete-removal-2026-12-29/removed-proof-arrivals.json' with {type:'json'};
 // Historical receipt counts replay their frozen pre-cleanup input vocabulary.
 import {publishedPairBaselineBytes} from '../scripts/pair-data-baseline.mjs';
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
@@ -42,7 +44,7 @@ for(const h of holes){
  assert.equal(h.settings.contact_adjustment.version,'frequency-phrases-v5');assert.equal(h.settings.pair_arrival.version,'graded-recognised-arrival-v3');assert.equal(h.settings.dogleg_entry.version,'setup-earned-entry-v1');
  let maximum=null,arrivals=0;
  for(const word of e.words){if(isBlockedPlayWord(word))continue;const g=new Game(e,h.settings.start,h.settings.target,h.settings.threshold,h.settings);if(g.sameWord(word,h.settings.start))continue;const event=g.submit(word);assert(!g.won,'Independent direct albatross '+h.id+'/'+word);if(event.waypoint_reached){arrivals++;maximum=Math.max(maximum??-1,g.e.cosine(event.scoring_word??word,h.settings.target));}}
- assert.equal(maximum,receipt.result.certificate.maximum);assert.equal(arrivals,receipt.result.certificate.arrivals);assert.equal(h.settings.dogleg_finish_rule.threshold,Math.max(.4,(maximum??-1)+.01));replays.push({id:h.id,vocabulary:e.words.length,maximum,arrivals,directCompletions:0});
+ assert.equal(maximum,receipt.result.certificate.maximum);assert.equal(arrivals,receipt.result.certificate.arrivals-(offProof.rows[h.id]?.arrival?1:0));assert.equal(h.settings.dogleg_finish_rule.threshold,Math.max(.4,(maximum??-1)+.01));replays.push({id:h.id,vocabulary:e.words.length,maximum,arrivals,directCompletions:0});
 }
 fs.writeFileSync(d+'independent-new-hole-replays.json',JSON.stringify(replays,null,2)+'\n');
 console.log('Synonym refresh passed: exactly3 of17 unattempted holes replaced, 13 attempted unchanged, 580 retained slots exact, all1724 original definitions/certificates preserved,583 public/admin entries, memory-only progress/custom preservation, three current receipts and independent38128-word replays.');

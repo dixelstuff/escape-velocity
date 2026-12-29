@@ -29,7 +29,7 @@ for(let i=0;i<holes.length;i++){
  assert.equal(frozenCount(plain),expected[i][0]);assert.equal(frozenCount(preview),expected[i][1]);assert.equal(preview.direct_hole_in_one,false);
  // Check all candidates against the actual engine, not just displayed rows.
  const actual=[];
- for(const word of words){if(word===hole.start)continue;const g=new Game(base,hole.start,hole.target,settings.threshold,settings);if(g.submit(word).won)actual.push(word);}
+ for(const word of words){if(word==='off')continue;if(word===hole.start)continue;const g=new Game(base,hole.start,hole.target,settings.threshold,settings);if(g.submit(word).won)actual.push(word);}
  assert.deepEqual(preview.opening_bridges.map(b=>b.word).sort(),actual.sort());
  const g=new Game(base,hole.start,hole.target,settings.threshold,{...settings,challenge:{version:'par-challenge-v1',par:3,attempt:1,id:'ls-test'}});g.submit(preview.opening_bridges[0].word);assert.ok(g.won);assert.deepEqual(restoreGame(base,g.state()).state(),g.state());wonState=g.state();
 }

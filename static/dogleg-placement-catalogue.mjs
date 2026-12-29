@@ -2,7 +2,7 @@
 import {DOGLEG_PLACEMENT_DATA} from './dogleg-placement-data.mjs?v=dec28-top400-nr05-v1';
 import {newDoglegPlacement} from './dogleg-placement.mjs?v=compound-v3-dec28-v1';
 import {newFollowup} from './dogleg-followup.mjs?v=compound-v3-dec28-v1';
-import {doglegEntryEligible} from './dogleg-entry.mjs?v=outgoing-v2-dec29-v1';
+import {doglegEntryEligible} from './dogleg-entry.mjs?v=off-removed-dec29-v1';
 const rows=new Map(DOGLEG_PLACEMENT_DATA.holes.map(([id,start,dogleg,flag,threshold,words])=>[id,{start,dogleg,flag,threshold,words}])),cache=new Map();
 export const DOGLEG_PLACEMENT_LIST_ID=DOGLEG_PLACEMENT_DATA.id;
 export function currentDoglegRules(settings,after=0,modelSha=null){

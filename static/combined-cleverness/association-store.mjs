@@ -1,9 +1,10 @@
+import {isRemovedWord,OFF_REMOVAL_VERSION} from '../off-removal.mjs?v=off-removed-dec29-v1';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=compound-v3-dec28-v1';
 const digest=async data=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',data))].map(n=>n.toString(16).padStart(2,'0')).join('');
 const zero={flags:0,outmass:0,inmass:0,out:[],incoming:[]};
 function overlap(a,b){let i=0,j=0,sum=0;while(i<a.length&&j<b.length){if(a.ids[i]<b.ids[j])i++;else if(a.ids[i]>b.ids[j])j++;else{sum+=(a.weights[i++]/a.scale)*(b.weights[j++]/b.scale);}}return sum;}
 export class AssociationStore{
- constructor(manifestURL,{fetcher=(input,init)=>fetch(input,init),maxChunks=64,manifestSha=null}={}){this.url=new URL(manifestURL,import.meta.url);this.fetcher=fetcher;this.maxChunks=maxChunks;this.manifestSha=manifestSha;this.cache=new Map();this.metrics={requests:0,download_bytes:0,decoded_bytes:0,parse_ms:0};}
+ constructor(manifestURL,{fetcher=(input,init)=>fetch(input,init),maxChunks=64,manifestSha=null}={}){this.url=new URL(manifestURL,import.meta.url);this.url.searchParams.set('word_policy',OFF_REMOVAL_VERSION);this.fetcher=fetcher;this.maxChunks=maxChunks;this.manifestSha=manifestSha;this.cache=new Map();this.metrics={requests:0,download_bytes:0,decoded_bytes:0,parse_ms:0};}
  async bytes(url,hash){const response=await this.fetcher(url);if(!response.ok)throw Error('Cleverness asset fetch '+response.status);const bytes=await response.arrayBuffer();this.metrics.requests++;this.metrics.download_bytes+=bytes.byteLength;if(hash&&await digest(bytes)!==hash)throw Error('Cleverness asset hash mismatch: '+url);return bytes;}
  async init(words=null){
   this.manifest=JSON.parse(new TextDecoder().decode(await this.bytes(this.url,this.manifestSha)));
@@ -12,7 +13,7 @@ export class AssociationStore{
   else if(await digest(new TextEncoder().encode(JSON.stringify(words)))!==this.manifest.words_sha256)throw Error('Supplied vocabulary bytes must match frozen vocabulary');
   this.words=words;this.index=new Map(words.map((w,i)=>[w,i]));return this;
  }
- id(word){const canonical=spellingIdentity(word.toLowerCase());return this.index.get(canonical)??this.index.get(word.toLowerCase());}
+ id(word){if(isRemovedWord(word))return undefined;const canonical=spellingIdentity(word.toLowerCase());return this.index.get(canonical)??this.index.get(word.toLowerCase());}
  async pairFeatures(a,b,cosine,currentConfidence){
   const ai=this.id(a),bi=this.id(b),m=this.manifest;let aa=zero,bb=zero,d=null,n=null;
   if(ai!==undefined&&bi!==undefined){

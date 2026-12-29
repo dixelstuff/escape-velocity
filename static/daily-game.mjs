@@ -1,9 +1,10 @@
-import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=outgoing-v2-dec29-v1';
+import {removeOffDaily} from './off-removal.mjs?v=off-removed-dec29-v1';
+import {validHybridCertificate} from './hybrid-arrival-policy.mjs?v=off-removed-dec29-v1';
 import {bunkerExperimentId} from './semantic-bunker.mjs?v=wg19-combined-v13';
-import {mergeDailyRecords} from './play-record-merge.mjs?v=outgoing-v2-dec29-v1';
+import {mergeDailyRecords} from './play-record-merge.mjs?v=off-removed-dec29-v1';
 import {isRetiredHole} from './hole-retirement.mjs?v=compound-v3-dec28-v1';
-import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=outgoing-v2-dec29-v1';
-import {scoreVersionFor} from './active-cleverness.mjs?v=outgoing-v2-dec29-v1';
+import {invalidateStaleCleverness,hasCurrentCleverness,currentScore,currentBestCleverness,needsClevernessRefresh} from './current-cleverness.mjs?v=off-removed-dec29-v1';
+import {scoreVersionFor} from './active-cleverness.mjs?v=off-removed-dec29-v1';
 import {hasActiveHoleSelection,isActiveHole} from './hole-selection-policy.mjs?v=outgoing-v2-dec29-v1';
 /** Personal daily archive. No attempt budgets, submission state or scoring formulas. */
 export const DAILY_KEY='word-golf.personal-daily.v1';
@@ -21,6 +22,7 @@ export class DailyGame{
   this.storage=storage;this.manifest=manifest;this.hiddenStatsIds=new Set(manifest.hideFromStats);this.today=today;this.now=now;this.warning='';this.data={version:1,selected:null,holes:{}};
   try{const raw=storage?.getItem(DAILY_KEY);this.savedRaw=raw;if(raw){const saved=JSON.parse(raw);if(saved.version!==1||!saved.holes||typeof saved.holes!=='object'||Array.isArray(saved.holes))throw Error('Invalid daily history');this.data=saved;}}
   catch(error){this.saveError=error.name+': '+error.message;this.warning='Saved daily progress could not be read. Export your play data before closing this page.';this.unreadable=true;}
+  if(removeOffDaily(this.data))this.save();
   this.migrateDisplayScores();
  }
  migrateDisplayScores(){

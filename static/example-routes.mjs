@@ -1,5 +1,5 @@
 // Eleven verified owner replacements; all remaining example words retained.
-export const scoreVersion="combined-swow-monotone-target-norm-v20";
+export const scoreVersion="combined-swow-monotone-target-norm-v21";
 export const exampleRoutes={
  "daily-2032-06-12": {
   "strokes": 3,
@@ -44,7 +44,7 @@ export const exampleRoutes={
  },
  "daily-2032-08-05": {
   "strokes": 4,
-  "score": 88,
+  "score": 89,
   "route": [
    "sauce",
    "squeeze",
@@ -1494,7 +1494,7 @@ export const exampleRoutes={
  },
  "daily-2029-01-09": {
   "strokes": 5,
-  "score": 66,
+  "score": 67,
   "route": [
    "wash",
    "slip",
@@ -2330,7 +2330,7 @@ export const exampleRoutes={
  },
  "daily-2032-06-23": {
   "strokes": 4,
-  "score": 82,
+  "score": 81,
   "route": [
    "mirror",
    "television",
@@ -3268,7 +3268,7 @@ export const exampleRoutes={
  },
  "daily-2030-10-30": {
   "strokes": 4,
-  "score": 86,
+  "score": 87,
   "route": [
    "mine",
    "deep",
@@ -3428,7 +3428,7 @@ export const exampleRoutes={
  },
  "daily-2030-05-08": {
   "strokes": 4,
-  "score": 81,
+  "score": 82,
   "route": [
    "shove",
    "push",
@@ -4614,7 +4614,7 @@ export const exampleRoutes={
  },
  "daily-2032-02-07": {
   "strokes": 5,
-  "score": 80,
+  "score": 81,
   "route": [
    "shake",
    "bumpy",
@@ -6978,7 +6978,7 @@ export const exampleRoutes={
  },
  "daily-2030-12-31": {
   "strokes": 4,
-  "score": 85,
+  "score": 84,
   "route": [
    "brain",
    "train",
@@ -7353,7 +7353,7 @@ export const exampleRoutes={
  },
  "daily-2030-07-15": {
   "strokes": 4,
-  "score": 83,
+  "score": 84,
   "route": [
    "weight",
    "floor",
@@ -7386,7 +7386,7 @@ export const exampleRoutes={
  },
  "daily-2029-02-07": {
   "strokes": 3,
-  "score": 100,
+  "score": 99,
   "route": [
    "plot",
    "land",
@@ -9217,7 +9217,7 @@ export const exampleRoutes={
  },
  "daily-2031-01-07": {
   "strokes": 4,
-  "score": 92,
+  "score": 91,
   "route": [
    "station",
    "police",
@@ -9762,7 +9762,7 @@ export const exampleRoutes={
  },
  "daily-2031-02-12": {
   "strokes": 4,
-  "score": 82,
+  "score": 83,
   "route": [
    "owner",
    "dog",
@@ -9805,7 +9805,7 @@ export const exampleRoutes={
  },
  "daily-2032-02-06": {
   "strokes": 4,
-  "score": 83,
+  "score": 84,
   "route": [
    "horn",
    "noise",
@@ -10405,7 +10405,7 @@ export const exampleRoutes={
  },
  "daily-2030-10-09": {
   "strokes": 4,
-  "score": 85,
+  "score": 86,
   "route": [
    "dad",
    "help",

@@ -1,3 +1,4 @@
+import {removeOffDaily} from '../static/off-removal.mjs';
 import assert from 'node:assert/strict';import fs from 'node:fs';import crypto from 'node:crypto';
 import {dailyManifest as currentPublic} from '../static/public-manifest.mjs';
 import {dailyManifest as archive} from '../static/daily-manifest.mjs';
@@ -28,7 +29,7 @@ const admin=adminHoleOrder(archive,pub);assert.deepEqual(admin.holes.slice(0,844
 // survive public reorder/withdrawal, then the admin reopening exposes old IDs.
 const records=Object.fromEntries(a.holes.map(h=>[h.id,{id:h.id,date:map.get(h.id).date,tee:h.words[0],waypoint:h.words[1],flag:h.words[2],bestStrokes:{strokes:h.bestStrokes,route:a.finishes.find(j=>j.holeId===h.id).route},bestCleverness:{score:82,unrounded:82,version:scoreVersionFor(),route:a.finishes.find(j=>j.holeId===h.id).route}}]));
 const data={version:1,selected:map.get(c.promotedIds[0]).date,holes:records,customHoles:[{id:'custom-fixture',date:'fixture-date',settings:{start:'custom',target:'fixture'}}]},memory=new Map([[DAILY_KEY,JSON.stringify(data)]]),store={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,v)};
-const game=new DailyGame(store,pub);assert.deepEqual(game.data.holes,records);assert.deepEqual(game.data.customHoles,data.customHoles);game.save();assert.deepEqual(new DailyGame(store,admin).data.holes,records);assert.deepEqual(new DailyGame(store,admin).data.customHoles,data.customHoles);
+removeOffDaily(data);Object.assign(records,data.holes);for(const r of Object.values(records)){if(r.bestStrokes?.route.includes('off'))delete r.bestStrokes;if(r.bestCleverness?.route.includes('off'))delete r.bestCleverness;}const game=new DailyGame(store,pub);assert.deepEqual(game.data.holes,records);assert.deepEqual(game.data.customHoles,data.customHoles);game.save();assert.deepEqual(new DailyGame(store,admin).data.holes,records);assert.deepEqual(new DailyGame(store,admin).data.customHoles,data.customHoles);
 assert.match(fs.readFileSync('static/index.html','utf8'),/app\.js\?v=[a-z0-9-]+/);assert.ok(fs.readFileSync('static/public-course.mjs','utf8').includes('public-manifest.mjs?v='));
 console.log('Completed December batch curation passed: 18 top-240 promotions, 8 public withdrawals, 4 retained later, exact definitions/thresholds/archive, historical proof and isolated progress preservation.');
 

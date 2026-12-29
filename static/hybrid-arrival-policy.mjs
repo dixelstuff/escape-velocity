@@ -1,6 +1,6 @@
-import {newFlagContactCurve} from './flag-contact-curve.mjs?v=outgoing-v2-dec29-v1';
-import {newArrivalRule,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=outgoing-v2-dec29-v1';
-import {newContactRule} from './contact-adjustments.mjs?v=outgoing-v2-dec29-v1';
+import {newFlagContactCurve} from './flag-contact-curve.mjs?v=off-removed-dec29-v1';
+import {newArrivalRule,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=off-removed-dec29-v1';
+import {newContactRule} from './contact-adjustments.mjs?v=off-removed-dec29-v1';
 import {hybridSettings} from './hybrid-arrival-certificate.mjs?v=combined-dec23-v1';
 export * from './hybrid-arrival-certificate.mjs?v=combined-dec23-v1';
 

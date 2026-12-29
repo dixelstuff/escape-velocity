@@ -1,0 +1,18 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+19 !== 18
+
+    at file:///private/tmp/wg-off-completely-removed-20261229/tests/test_incoming_dogleg_credit.mjs:46:8 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 19,
+  expected: 18,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

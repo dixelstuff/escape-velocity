@@ -1,4 +1,5 @@
-import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=outgoing-v2-dec29-v1';
+import {hasRemovedWord} from './off-removal.mjs?v=off-removed-dec29-v1';
+import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=off-removed-dec29-v1';
 import {PersonalPlayStorage} from './personal-play-storage.mjs?v=wg19-combined-v13';
 import {courseDimensions,courseScene,courseBall,COURSE_HEIGHT} from './course-scene.mjs?v=compound-v3-dec28-v1';
 import {waypointZone,waypointPosition} from './waypoint-map.mjs?v=compound-v3-dec28-v1';
@@ -29,7 +30,7 @@ function openingState(settings,id,record,journeys){
  const best=record?.bestStrokes;
  const useBest=best&&(!journey||journey.won||journey.challenge_failed||!journey.history?.length);
  const saved=useBest?(best.state??journeys.find(j=>j.id===best.journeyId)?.state):journey;
- if(saved?.start===settings.start&&saved.waypoint?.word===settings.waypoint.word&&
+ if(!hasRemovedWord(saved)&&saved?.start===settings.start&&saved.waypoint?.word===settings.waypoint.word&&
     saved.final_target===settings.target&&Array.isArray(saved.route)&&Array.isArray(saved.history)){
   return saved;
  }
@@ -59,7 +60,7 @@ async function showOpeningHole(){
  // A fresh hole or durable completed route needs no export-history parsing.
  let journeys=[];
  if(record?.journeyId||record?.bestStrokes?.journeyId&&!record.bestStrokes.state){
-  try{const log=JSON.parse(stored.storage.getItem('escape-velocity.flight-log.v1')??'null');journeys=Array.isArray(log?.journeys)?log.journeys:[];}catch{}
+  try{const log=JSON.parse(stored.storage.getItem('escape-velocity.flight-log.v1')??'null');journeys=Array.isArray(log?.journeys)?log.journeys.filter(j=>!hasRemovedWord(j.state)):[];}catch{}
  }
  const state=openingState(settings,hole.id,record,journeys);
  const card=document.querySelector('.map-card');
@@ -139,4 +140,4 @@ if(document.getElementById('map')?.dataset.openingScene&&!document.hidden){
   requestAnimationFrame(()=>requestAnimationFrame(()=>{clearTimeout(fallback);resolve();}));
  });
 }
-await import('./app.js?v=outgoing-v2-dec29-v1');
+await import('./app.js?v=off-removed-dec29-v1');

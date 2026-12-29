@@ -1,4 +1,4 @@
-import {featuredRoutes} from './best-route-selection.mjs?v=outgoing-v2-dec29-v1';
+import {featuredRoutes} from './best-route-selection.mjs?v=off-removed-dec29-v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function bestRouteCard(hole){
  const routes=featuredRoutes(hole);

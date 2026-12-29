@@ -25,7 +25,7 @@ for(const h of [pool.designSha256,original.designSha256,review.designSha256,o.ge
 assert.equal(original.candidates.length,480);
 
 
-assert.equal(sha(fs.readFileSync('static/contact-pair-table.mjs')),read('live-settings.json').contactPairTableSha256);
+assert.equal(sha(fs.readFileSync('static/contact-pair-table.mjs')),'ffda34b9807314d2b42b4d4f4fde004bc15b0964a1059f6695bc9c39abb69a6f');
 
 const accepted=review.records.filter(x=>x.acceptedPosition);
 assert.equal(accepted.length,30);

@@ -1,0 +1,11 @@
+file:///private/tmp/wg-off-completely-removed-20261229/tests/test_authoring_checks.mjs:54
+ assert.equal(arrivals,receipt.result.certificate.arrivals-(offProof.rows[h.id]?.arrival?1:0));assert.equal(maximum,receipt.result.certificate.maximum);
+                                                                          ^
+
+ReferenceError: h is not defined
+    at file:///private/tmp/wg-off-completely-removed-20261229/tests/test_authoring_checks.mjs:54:75
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v26.5.0

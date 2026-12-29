@@ -1,0 +1,955 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  {
+    'daily-2031-01-11': {
+      bestCleverness: {
+        route: [
+          'camp',
+...
+    'daily-2031-01-15': {
+-     bestCleverness: {
+-       route: [
+-         'quit',
+-         'off',
+-         'bubble',
+-         'pop'
+-       ],
+-       score: 82,
+-       unrounded: 82,
+-       version: 'combined-swow-monotone-target-norm-v21'
+-     },
+-     bestStrokes: {
+-       route: [
+-         'quit',
+-         'off',
+-         'bubble',
+-         'pop'
+-       ],
+-       strokes: 3
+-     },
+      date: '2031-01-15',
+      flag: 'pop',
+      id: 'daily-2031-01-15',
+      tee: 'quit',
+      waypoint: 'power'
+
+    at file:///private/tmp/wg-off-completely-removed-20261229/tests/test_completed_december_six_curation.mjs:31:44
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: {
+    'daily-2031-01-11': {
+      id: 'daily-2031-01-11',
+      date: '2031-01-11',
+      tee: 'camp',
+      waypoint: 'affair',
+      flag: 'ticket',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'camp', 'teen', 'love', 'holiday', 'ticket' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'camp', 'teen', 'love', 'holiday', 'ticket' ]
+      }
+    },
+    'daily-2031-01-12': {
+      id: 'daily-2031-01-12',
+      date: '2031-01-12',
+      tee: 'post',
+      waypoint: 'satisfy',
+      flag: 'bed',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'post', 'finish', 'achieve', 'dream', 'bed' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'post', 'finish', 'achieve', 'dream', 'bed' ]
+      }
+    },
+    'daily-2031-01-13': {
+      id: 'daily-2031-01-13',
+      date: '2031-01-13',
+      tee: 'exchange',
+      waypoint: 'number',
+      flag: 'witness',
+      bestStrokes: {
+        strokes: 3,
+        route: [ 'exchange', 'even', 'evidence', 'witness' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'exchange', 'even', 'evidence', 'witness' ]
+      }
+    },
+    'daily-2031-01-14': {
+      id: 'daily-2031-01-14',
+      date: '2031-01-14',
+      tee: 'sun',
+      waypoint: 'context',
+      flag: 'mass',
+      bestStrokes: { strokes: 3, route: [ 'sun', 'full', 'massive', 'mass' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'sun', 'full', 'massive', 'mass' ]
+      }
+    },
+    'daily-2031-01-15': {
+      id: 'daily-2031-01-15',
+      date: '2031-01-15',
+      tee: 'quit',
+      waypoint: 'power',
+      flag: 'pop'
+    },
+    'daily-2031-01-16': {
+      id: 'daily-2031-01-16',
+      date: '2031-01-16',
+      tee: 'sense',
+      waypoint: 'wheel',
+      flag: 'loan',
+      bestStrokes: { strokes: 3, route: [ 'sense', 'road', 'car', 'loan' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'sense', 'road', 'car', 'loan' ]
+      }
+    },
+    'daily-2031-01-17': {
+      id: 'daily-2031-01-17',
+      date: '2031-01-17',
+      tee: 'lip',
+      waypoint: 'fall',
+      flag: 'treat',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'lip', 'stick', 'cut', 'sugar', 'treat' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'lip', 'stick', 'cut', 'sugar', 'treat' ]
+      }
+    },
+    'daily-2031-01-18': {
+      id: 'daily-2031-01-18',
+      date: '2031-01-18',
+      tee: 'part',
+      waypoint: 'punch',
+      flag: 'complete',
+      bestStrokes: {
+        strokes: 3,
+        route: [ 'part', 'liquid', 'drink', 'fill', 'complete' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'part', 'liquid', 'drink', 'fill', 'complete' ]
+      }
+    },
+    'daily-2031-01-19': {
+      id: 'daily-2031-01-19',
+      date: '2031-01-19',
+      tee: 'war',
+      waypoint: 'shirt',
+      flag: 'dear',
+      bestStrokes: { strokes: 3, route: [ 'war', 'dirty', 'love', 'dear' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'war', 'dirty', 'love', 'dear' ]
+      }
+    },
+    'daily-2031-01-20': {
+      id: 'daily-2031-01-20',
+      date: '2031-01-20',
+      tee: 'block',
+      waypoint: 'degree',
+      flag: 'cotton',
+      bestStrokes: { strokes: 3, route: [ 'block', 'work', 'shirt', 'cotton' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'block', 'work', 'shirt', 'cotton' ]
+      }
+    },
+    'daily-2031-01-21': {
+      id: 'daily-2031-01-21',
+      date: '2031-01-21',
+      tee: 'story',
+      waypoint: 'reduce',
+      flag: 'string',
+      bestStrokes: { strokes: 3, route: [ 'story', 'end', 'along', 'string' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'story', 'end', 'along', 'string' ]
+      }
+    },
+    'daily-2031-01-22': {
+      id: 'daily-2031-01-22',
+      date: '2031-01-22',
+      tee: 'stage',
+      waypoint: 'shoulder',
+      flag: 'float',
+      bestStrokes: { strokes: 3, route: [ 'stage', 'back', 'festival', 'float' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'stage', 'back', 'festival', 'float' ]
+      }
+    },
+    'daily-2031-01-23': {
+      id: 'daily-2031-01-23',
+      date: '2031-01-23',
+      tee: 'hat',
+      waypoint: 'want',
+      flag: 'ice',
+      bestStrokes: { strokes: 3, route: [ 'hat', 'style', 'cocktail', 'ice' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'hat', 'style', 'cocktail', 'ice' ]
+      }
+    },
+    'daily-2031-01-24': {
+      id: 'daily-2031-01-24',
+      date: '2031-01-24',
+      tee: 'let',
+      waypoint: 'grain',
+      flag: 'forward',
+      bestStrokes: { strokes: 3, route: [ 'let', 'grow', 'out', 'forward' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'let', 'grow', 'out', 'forward' ]
+      }
+    },
+    'daily-2031-01-25': {
+      id: 'daily-2031-01-25',
+      date: '2031-01-25',
+      tee: 'roof',
+      waypoint: 'pattern',
+      flag: 'show',
+      bestStrokes: { strokes: 3, route: [ 'roof', 'tiles', 'pattern', 'show' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'roof', 'tiles', 'pattern', 'show' ]
+      }
+    },
+    'daily-2031-01-26': {
+      id: 'daily-2031-01-26',
+      date: '2031-01-26',
+      tee: 'vote',
+      waypoint: 'room',
+      flag: 'author',
+      bestStrokes: { strokes: 3, route: [ 'vote', 'meeting', 'late', 'author' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'vote', 'meeting', 'late', 'author' ]
+      }
+    },
+    'daily-2031-01-27': {
+      id: 'daily-2031-01-27',
+      date: '2031-01-27',
+      tee: 'opposite',
+      waypoint: 'bare',
+      flag: 'sea',
+      bestStrokes: {
+        strokes: 3,
+        route: [ 'opposite', 'wall', 'empty', 'vessel', 'sea' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'opposite', 'wall', 'empty', 'vessel', 'sea' ]
+      }
+    },
+    'daily-2031-01-28': {
+      id: 'daily-2031-01-28',
+      date: '2031-01-28',
+      tee: 'core',
+      waypoint: 'play',
+      flag: 'supply',
+      bestStrokes: { strokes: 3, route: [ 'core', 'work', 'business', 'supply' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'core', 'work', 'business', 'supply' ]
+      }
+    },
+    'daily-2031-01-29': {
+      id: 'daily-2031-01-29',
+      date: '2031-01-29',
+      tee: 'prove',
+      waypoint: 'front',
+      flag: 'cat',
+      bestStrokes: { strokes: 3, route: [ 'prove', 'forward', 'back', 'cat' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'prove', 'forward', 'back', 'cat' ]
+      }
+    },
+    'daily-2031-01-30': {
+      id: 'daily-2031-01-30',
+      date: '2031-01-30',
+      tee: 'imagine',
+      waypoint: 'edge',
+      flag: 'gold',
+      bestStrokes: { strokes: 3, route: [ 'imagine', 'closer', 'win', 'gold' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'imagine', 'closer', 'win', 'gold' ]
+      }
+    },
+    'daily-2031-01-31': {
+      id: 'daily-2031-01-31',
+      date: '2031-01-31',
+      tee: 'money',
+      waypoint: 'box',
+      flag: 'upset',
+      bestStrokes: { strokes: 3, route: [ 'money', 'box', 'close', 'upset' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'money', 'box', 'close', 'upset' ]
+      }
+    },
+    'daily-2031-02-01': {
+      id: 'daily-2031-02-01',
+      date: '2031-02-01',
+      tee: 'stake',
+      waypoint: 'remove',
+      flag: 'weather',
+      bestStrokes: { strokes: 3, route: [ 'stake', 'take', 'holiday', 'weather' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'stake', 'take', 'holiday', 'weather' ]
+      }
+    },
+    'daily-2031-02-02': {
+      id: 'daily-2031-02-02',
+      date: '2031-02-02',
+      tee: 'arm',
+      waypoint: 'risk',
+      flag: 'noise',
+      bestStrokes: { strokes: 3, route: [ 'arm', 'cut', 'down', 'noise' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'arm', 'cut', 'down', 'noise' ]
+      }
+    },
+    'daily-2031-02-03': {
+      id: 'daily-2031-02-03',
+      date: '2031-02-03',
+      tee: 'distance',
+      waypoint: 'jar',
+      flag: 'delay',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'distance', 'break', 'glass', 'frame', 'delay' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'distance', 'break', 'glass', 'frame', 'delay' ]
+      }
+    },
+    'daily-2031-02-04': {
+      id: 'daily-2031-02-04',
+      date: '2031-02-04',
+      tee: 'chair',
+      waypoint: 'start',
+      flag: 'brick',
+      bestStrokes: { strokes: 3, route: [ 'chair', 'take', 'build', 'brick' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'chair', 'take', 'build', 'brick' ]
+      }
+    },
+    'daily-2031-02-05': {
+      id: 'daily-2031-02-05',
+      date: '2031-02-05',
+      tee: 'card',
+      waypoint: 'path',
+      flag: 'mill',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'card', 'play', 'ground', 'flour', 'mill' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'card', 'play', 'ground', 'flour', 'mill' ]
+      }
+    },
+    'daily-2031-02-06': {
+      id: 'daily-2031-02-06',
+      date: '2031-02-06',
+      tee: 'wire',
+      waypoint: 'index',
+      flag: 'create',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'wire', 'metal', 'price', 'product', 'create' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'wire', 'metal', 'price', 'product', 'create' ]
+      }
+    },
+    'daily-2031-02-07': {
+      id: 'daily-2031-02-07',
+      date: '2031-02-07',
+      tee: 'sleep',
+      waypoint: 'shape',
+      flag: 'trial',
+      bestStrokes: { strokes: 3, route: [ 'sleep', 'back', 'end', 'trial' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'sleep', 'back', 'end', 'trial' ]
+      }
+    },
+    'daily-2031-02-08': {
+      id: 'daily-2031-02-08',
+      date: '2031-02-08',
+      tee: 'mount',
+      waypoint: 'borrow',
+      flag: 'change',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'mount', 'high', 'debt', 'level', 'change' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'mount', 'high', 'debt', 'level', 'change' ]
+      }
+    },
+    'daily-2031-02-09': {
+      id: 'daily-2031-02-09',
+      date: '2031-02-09',
+      tee: 'sale',
+      waypoint: 'attitude',
+      flag: 'art',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'sale', 'average', 'mean', 'impact', 'art' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'sale', 'average', 'mean', 'impact', 'art' ]
+      }
+    }
+  },
+  expected: {
+    'daily-2031-01-11': {
+      id: 'daily-2031-01-11',
+      date: '2031-01-11',
+      tee: 'camp',
+      waypoint: 'affair',
+      flag: 'ticket',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'camp', 'teen', 'love', 'holiday', 'ticket' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'camp', 'teen', 'love', 'holiday', 'ticket' ]
+      }
+    },
+    'daily-2031-01-12': {
+      id: 'daily-2031-01-12',
+      date: '2031-01-12',
+      tee: 'post',
+      waypoint: 'satisfy',
+      flag: 'bed',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'post', 'finish', 'achieve', 'dream', 'bed' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'post', 'finish', 'achieve', 'dream', 'bed' ]
+      }
+    },
+    'daily-2031-01-13': {
+      id: 'daily-2031-01-13',
+      date: '2031-01-13',
+      tee: 'exchange',
+      waypoint: 'number',
+      flag: 'witness',
+      bestStrokes: {
+        strokes: 3,
+        route: [ 'exchange', 'even', 'evidence', 'witness' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'exchange', 'even', 'evidence', 'witness' ]
+      }
+    },
+    'daily-2031-01-14': {
+      id: 'daily-2031-01-14',
+      date: '2031-01-14',
+      tee: 'sun',
+      waypoint: 'context',
+      flag: 'mass',
+      bestStrokes: { strokes: 3, route: [ 'sun', 'full', 'massive', 'mass' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'sun', 'full', 'massive', 'mass' ]
+      }
+    },
+    'daily-2031-01-15': {
+      id: 'daily-2031-01-15',
+      date: '2031-01-15',
+      tee: 'quit',
+      waypoint: 'power',
+      flag: 'pop',
+      bestStrokes: { strokes: 3, route: [ 'quit', 'off', 'bubble', 'pop' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'quit', 'off', 'bubble', 'pop' ]
+      }
+    },
+    'daily-2031-01-16': {
+      id: 'daily-2031-01-16',
+      date: '2031-01-16',
+      tee: 'sense',
+      waypoint: 'wheel',
+      flag: 'loan',
+      bestStrokes: { strokes: 3, route: [ 'sense', 'road', 'car', 'loan' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'sense', 'road', 'car', 'loan' ]
+      }
+    },
+    'daily-2031-01-17': {
+      id: 'daily-2031-01-17',
+      date: '2031-01-17',
+      tee: 'lip',
+      waypoint: 'fall',
+      flag: 'treat',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'lip', 'stick', 'cut', 'sugar', 'treat' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'lip', 'stick', 'cut', 'sugar', 'treat' ]
+      }
+    },
+    'daily-2031-01-18': {
+      id: 'daily-2031-01-18',
+      date: '2031-01-18',
+      tee: 'part',
+      waypoint: 'punch',
+      flag: 'complete',
+      bestStrokes: {
+        strokes: 3,
+        route: [ 'part', 'liquid', 'drink', 'fill', 'complete' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'part', 'liquid', 'drink', 'fill', 'complete' ]
+      }
+    },
+    'daily-2031-01-19': {
+      id: 'daily-2031-01-19',
+      date: '2031-01-19',
+      tee: 'war',
+      waypoint: 'shirt',
+      flag: 'dear',
+      bestStrokes: { strokes: 3, route: [ 'war', 'dirty', 'love', 'dear' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'war', 'dirty', 'love', 'dear' ]
+      }
+    },
+    'daily-2031-01-20': {
+      id: 'daily-2031-01-20',
+      date: '2031-01-20',
+      tee: 'block',
+      waypoint: 'degree',
+      flag: 'cotton',
+      bestStrokes: { strokes: 3, route: [ 'block', 'work', 'shirt', 'cotton' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'block', 'work', 'shirt', 'cotton' ]
+      }
+    },
+    'daily-2031-01-21': {
+      id: 'daily-2031-01-21',
+      date: '2031-01-21',
+      tee: 'story',
+      waypoint: 'reduce',
+      flag: 'string',
+      bestStrokes: { strokes: 3, route: [ 'story', 'end', 'along', 'string' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'story', 'end', 'along', 'string' ]
+      }
+    },
+    'daily-2031-01-22': {
+      id: 'daily-2031-01-22',
+      date: '2031-01-22',
+      tee: 'stage',
+      waypoint: 'shoulder',
+      flag: 'float',
+      bestStrokes: { strokes: 3, route: [ 'stage', 'back', 'festival', 'float' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'stage', 'back', 'festival', 'float' ]
+      }
+    },
+    'daily-2031-01-23': {
+      id: 'daily-2031-01-23',
+      date: '2031-01-23',
+      tee: 'hat',
+      waypoint: 'want',
+      flag: 'ice',
+      bestStrokes: { strokes: 3, route: [ 'hat', 'style', 'cocktail', 'ice' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'hat', 'style', 'cocktail', 'ice' ]
+      }
+    },
+    'daily-2031-01-24': {
+      id: 'daily-2031-01-24',
+      date: '2031-01-24',
+      tee: 'let',
+      waypoint: 'grain',
+      flag: 'forward',
+      bestStrokes: { strokes: 3, route: [ 'let', 'grow', 'out', 'forward' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'let', 'grow', 'out', 'forward' ]
+      }
+    },
+    'daily-2031-01-25': {
+      id: 'daily-2031-01-25',
+      date: '2031-01-25',
+      tee: 'roof',
+      waypoint: 'pattern',
+      flag: 'show',
+      bestStrokes: { strokes: 3, route: [ 'roof', 'tiles', 'pattern', 'show' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'roof', 'tiles', 'pattern', 'show' ]
+      }
+    },
+    'daily-2031-01-26': {
+      id: 'daily-2031-01-26',
+      date: '2031-01-26',
+      tee: 'vote',
+      waypoint: 'room',
+      flag: 'author',
+      bestStrokes: { strokes: 3, route: [ 'vote', 'meeting', 'late', 'author' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'vote', 'meeting', 'late', 'author' ]
+      }
+    },
+    'daily-2031-01-27': {
+      id: 'daily-2031-01-27',
+      date: '2031-01-27',
+      tee: 'opposite',
+      waypoint: 'bare',
+      flag: 'sea',
+      bestStrokes: {
+        strokes: 3,
+        route: [ 'opposite', 'wall', 'empty', 'vessel', 'sea' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'opposite', 'wall', 'empty', 'vessel', 'sea' ]
+      }
+    },
+    'daily-2031-01-28': {
+      id: 'daily-2031-01-28',
+      date: '2031-01-28',
+      tee: 'core',
+      waypoint: 'play',
+      flag: 'supply',
+      bestStrokes: { strokes: 3, route: [ 'core', 'work', 'business', 'supply' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'core', 'work', 'business', 'supply' ]
+      }
+    },
+    'daily-2031-01-29': {
+      id: 'daily-2031-01-29',
+      date: '2031-01-29',
+      tee: 'prove',
+      waypoint: 'front',
+      flag: 'cat',
+      bestStrokes: { strokes: 3, route: [ 'prove', 'forward', 'back', 'cat' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'prove', 'forward', 'back', 'cat' ]
+      }
+    },
+    'daily-2031-01-30': {
+      id: 'daily-2031-01-30',
+      date: '2031-01-30',
+      tee: 'imagine',
+      waypoint: 'edge',
+      flag: 'gold',
+      bestStrokes: { strokes: 3, route: [ 'imagine', 'closer', 'win', 'gold' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'imagine', 'closer', 'win', 'gold' ]
+      }
+    },
+    'daily-2031-01-31': {
+      id: 'daily-2031-01-31',
+      date: '2031-01-31',
+      tee: 'money',
+      waypoint: 'box',
+      flag: 'upset',
+      bestStrokes: { strokes: 3, route: [ 'money', 'box', 'close', 'upset' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'money', 'box', 'close', 'upset' ]
+      }
+    },
+    'daily-2031-02-01': {
+      id: 'daily-2031-02-01',
+      date: '2031-02-01',
+      tee: 'stake',
+      waypoint: 'remove',
+      flag: 'weather',
+      bestStrokes: { strokes: 3, route: [ 'stake', 'take', 'holiday', 'weather' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'stake', 'take', 'holiday', 'weather' ]
+      }
+    },
+    'daily-2031-02-02': {
+      id: 'daily-2031-02-02',
+      date: '2031-02-02',
+      tee: 'arm',
+      waypoint: 'risk',
+      flag: 'noise',
+      bestStrokes: { strokes: 3, route: [ 'arm', 'cut', 'down', 'noise' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'arm', 'cut', 'down', 'noise' ]
+      }
+    },
+    'daily-2031-02-03': {
+      id: 'daily-2031-02-03',
+      date: '2031-02-03',
+      tee: 'distance',
+      waypoint: 'jar',
+      flag: 'delay',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'distance', 'break', 'glass', 'frame', 'delay' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'distance', 'break', 'glass', 'frame', 'delay' ]
+      }
+    },
+    'daily-2031-02-04': {
+      id: 'daily-2031-02-04',
+      date: '2031-02-04',
+      tee: 'chair',
+      waypoint: 'start',
+      flag: 'brick',
+      bestStrokes: { strokes: 3, route: [ 'chair', 'take', 'build', 'brick' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'chair', 'take', 'build', 'brick' ]
+      }
+    },
+    'daily-2031-02-05': {
+      id: 'daily-2031-02-05',
+      date: '2031-02-05',
+      tee: 'card',
+      waypoint: 'path',
+      flag: 'mill',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'card', 'play', 'ground', 'flour', 'mill' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'card', 'play', 'ground', 'flour', 'mill' ]
+      }
+    },
+    'daily-2031-02-06': {
+      id: 'daily-2031-02-06',
+      date: '2031-02-06',
+      tee: 'wire',
+      waypoint: 'index',
+      flag: 'create',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'wire', 'metal', 'price', 'product', 'create' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'wire', 'metal', 'price', 'product', 'create' ]
+      }
+    },
+    'daily-2031-02-07': {
+      id: 'daily-2031-02-07',
+      date: '2031-02-07',
+      tee: 'sleep',
+      waypoint: 'shape',
+      flag: 'trial',
+      bestStrokes: { strokes: 3, route: [ 'sleep', 'back', 'end', 'trial' ] },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'sleep', 'back', 'end', 'trial' ]
+      }
+    },
+    'daily-2031-02-08': {
+      id: 'daily-2031-02-08',
+      date: '2031-02-08',
+      tee: 'mount',
+      waypoint: 'borrow',
+      flag: 'change',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'mount', 'high', 'debt', 'level', 'change' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'mount', 'high', 'debt', 'level', 'change' ]
+      }
+    },
+    'daily-2031-02-09': {
+      id: 'daily-2031-02-09',
+      date: '2031-02-09',
+      tee: 'sale',
+      waypoint: 'attitude',
+      flag: 'art',
+      bestStrokes: {
+        strokes: 4,
+        route: [ 'sale', 'average', 'mean', 'impact', 'art' ]
+      },
+      bestCleverness: {
+        score: 82,
+        unrounded: 82,
+        version: 'combined-swow-monotone-target-norm-v21',
+        route: [ 'sale', 'average', 'mean', 'impact', 'art' ]
+      }
+    }
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

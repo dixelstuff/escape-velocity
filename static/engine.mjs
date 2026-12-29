@@ -1,17 +1,18 @@
+import {isRemovedWord,hasRemovedWord} from './off-removal.mjs?v=off-removed-dec29-v1';
 import {flagHoldSettings,flagListed,flagMarker,flagFinishDenied,recoverFlagFollowup,applyFlagHold} from './flag-finish-hold.mjs?v=compound-v3-dec28-v1';
-import {currentFlagRule} from './flag-finish-catalogue.mjs?v=outgoing-v2-dec29-v1';
+import {currentFlagRule} from './flag-finish-catalogue.mjs?v=off-removed-dec29-v1';
 import {followupSettings,recoverDoglegFollowup} from './dogleg-followup.mjs?v=compound-v3-dec28-v1';
-import {currentDoglegRules} from './dogleg-placement-catalogue.mjs?v=outgoing-v2-dec29-v1';
+import {currentDoglegRules} from './dogleg-placement-catalogue.mjs?v=off-removed-dec29-v1';
 import {placementSettings,placementListed,placementDestination,applyDoglegPlacement,projectDoglegMiss} from './dogleg-placement.mjs?v=compound-v3-dec28-v1';
 import {outgoingSupportForShot,OUTGOING_SUPPORT_CURVE_VERSION,STRONGER_OUTGOING_SUPPORT_CURVE_VERSION} from './outgoing-support-curve.mjs?v=outgoing-v2-dec29-v1';
-import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,clearsBreadthDogleg,newBreadthEligibility} from './breadth-eligibility.mjs?v=outgoing-v2-dec29-v1';
-import {doglegEntrySettings,newDoglegEntry,doglegEntryEligible,doglegEntryThreshold,activeDoglegEntryRule,DOGLEG_ENTRY_VERSION,DOGLEG_ENTRY_DATA_ID} from './dogleg-entry.mjs?v=outgoing-v2-dec29-v1';
-import {arrivalSettings,newArrivalRule,arrivalEvidence,arrivalRuleForRetry,activeArrivalRule,arrivalPair,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=outgoing-v2-dec29-v1';
-import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,shortLegRecoveryEvidence} from './short-leg-recovery.mjs?v=outgoing-v2-dec29-v1';
-import {flagContactCurveSettings,newFlagContactCurve,flagContactCurveEligible,flagContactReduction} from './flag-contact-curve.mjs?v=outgoing-v2-dec29-v1';
+import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,clearsBreadthDogleg,newBreadthEligibility} from './breadth-eligibility.mjs?v=off-removed-dec29-v1';
+import {doglegEntrySettings,newDoglegEntry,doglegEntryEligible,doglegEntryThreshold,activeDoglegEntryRule,DOGLEG_ENTRY_VERSION,DOGLEG_ENTRY_DATA_ID} from './dogleg-entry.mjs?v=off-removed-dec29-v1';
+import {arrivalSettings,newArrivalRule,arrivalEvidence,arrivalRuleForRetry,activeArrivalRule,arrivalPair,ARRIVAL_VERSION,ARRIVAL_DATA_ID} from './arrival-pairs.mjs?v=off-removed-dec29-v1';
+import {shortLegRecoverySettings,newShortLegRecovery,shortLegRecoveryEligible,shortLegRecoveryEvidence} from './short-leg-recovery.mjs?v=off-removed-dec29-v1';
+import {flagContactCurveSettings,newFlagContactCurve,flagContactCurveEligible,flagContactReduction} from './flag-contact-curve.mjs?v=off-removed-dec29-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from './vocabulary-release.mjs?v=wg19-combined-v13';
 import {bunkerSettings,bunkerCatch,bunkerActive} from './semantic-bunker.mjs?v=wg19-combined-v13';
-import {checkLiveVocabulary,isBlockedPlayWord,isBlockedProofWord} from './playable-vocabulary.mjs?v=outgoing-v2-dec29-v1';
+import {checkLiveVocabulary,isBlockedPlayWord,isBlockedProofWord} from './playable-vocabulary.mjs?v=off-removed-dec29-v1';
 import {SPELLING_EQUIVALENCE,spellingIdentity,spellingResolver} from './spelling-equivalence.mjs?v=compound-v3-dec28-v1';
 import {familyVariants} from './word-families.mjs?v=wg19-combined-v13';
 import {STROKE_PLAY,maximumStrokes,retryPrefix} from './stroke-play.mjs?v=wg19-combined-v13';
@@ -21,9 +22,9 @@ import { chipRange } from './chip-range.mjs?v=wg19-combined-v13';
 import { endpointHubs } from './hub-warning.mjs?v=wg19-combined-v13';
 import {withWordModel} from './word-model.mjs?v=wg19-combined-v13';
 import {localScalingModel} from './local-scaling.mjs?v=wg19-combined-v13';
-import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=outgoing-v2-dec29-v1';
+import {isHybridRule,validHybridRule} from './hybrid-arrival-policy.mjs?v=off-removed-dec29-v1';
 import {successSettings,parUnreachable,challengeFailure} from './success-mode.mjs?v=wg19-combined-v13';
-import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,ACTIVE_OUTGOING_CONTACT_VERSION,STRONGER_OUTGOING_CONTACT_VERSION,SMOOTH_OUTGOING_CONTACT_VERSION,isSmoothOutgoingContactVersion,contactWithoutOutgoingCut,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=outgoing-v2-dec29-v1';
+import {contactAdjustmentSettings,contactAdjustmentTerms,submittedContact,standardContactEligible,newContactRule,CONTACT_ADJUSTMENT_VERSION,ACTIVE_OUTGOING_CONTACT_VERSION,STRONGER_OUTGOING_CONTACT_VERSION,SMOOTH_OUTGOING_CONTACT_VERSION,isSmoothOutgoingContactVersion,contactWithoutOutgoingCut,activeContactVersion,contactRuleForRetry,bindContactModel} from './contact-adjustments.mjs?v=off-removed-dec29-v1';
 import {REACH_PROFILES} from './breadth-profiles-v1.mjs?v=wg19-combined-v13';
 /** GloVe cosine scoring, independent of the map and animations. */
 export class Embeddings {
@@ -91,6 +92,7 @@ export class Game {
     if(options.bunker_experiment)this.bunker_experiment=structuredClone(options.bunker_experiment);
     const same=(a,b)=>embeddings.resolveSpelling?embeddings.resolveSpelling(a)===embeddings.resolveSpelling(b):a===b;
     const launch_min=options.launch_min??(legacy?.25:golf?(rules?.10:.095):.08),launch_max=options.launch_max??(legacy?.40:modern?(rules ? .21 : .215):golf?.20:.18);
+    if([start,target,finalTarget].some(isRemovedWord))throw Error('Word not allowed. Try another.');
     if(!embeddings.index.has(start)||!embeddings.index.has(target))throw Error('Choose words in the supported vocabulary.');
     if(same(start,target))throw Error('Tee and hole words must differ.');
     if(!Number.isFinite(threshold)||threshold<.1||threshold>.9)throw Error('Green threshold must be between 0.1 and 0.9.');
@@ -451,6 +453,7 @@ export class Game {
     if(this.challenge_failed)throw Error(challengeFailure({challenge:this.challenge,challenge_failed:true,history:this.history})+' Start the next attempt.');
     if(this.waypoint&&this.stage===1&&this.doglegFinishActive()&&this.sameWord(word,this.target))throw Error('Play another word to reach the flag.');
     if(this.waypoint&&this.stage===1&&this.sameWord(word,this.waypoint.word)&&this.history.some(h=>h.success&&this.sameWord(h.word,word)))throw Error('That waypoint word has already been played. Try another word.');
+    if(isRemovedWord(word))throw Error('Word not allowed. Try another.');
     if(!this.e.index.has(word))throw Error('That word is outside the supported vocabulary. No shot used.');
     if(this.rules==='fixed-threshold-v1') {
       if(this.sameWord(word,this.start)||this.history.some(e=>e.word===word))throw Error('That word has already been played. No shot used.');
@@ -532,6 +535,7 @@ export function waypointLegAccess(embeddings,settings){
 }
 
 export function restoreGame(embeddings,saved) {
+  if(hasRemovedWord(saved))throw Error('This route contains a removed word. Start a new route.');
   const options={...saved,rules:saved.rules||'fixed-threshold-v1',mode:saved.mode||'fixed'};
   const restored=new Game(embeddings,saved.start,saved.target,saved.final_threshold??saved.threshold,options);
   if(!Array.isArray(saved.history))throw Error('Saved scorecard is invalid.');
@@ -682,17 +686,17 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     await loader?.whenComplete();
     const model=await ensureModel((body.state??body).word_model);
     if(typeof Worker==='undefined'){
-      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=outgoing-v2-dec29-v1')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
-      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=outgoing-v2-dec29-v1')).assessWaypointHole(model,body);
-      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=outgoing-v2-dec29-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=outgoing-v2-dec29-v1')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=outgoing-v2-dec29-v1')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=outgoing-v2-dec29-v1')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
-      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=outgoing-v2-dec29-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=outgoing-v2-dec29-v1')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=outgoing-v2-dec29-v1')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
-      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=outgoing-v2-dec29-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=outgoing-v2-dec29-v1')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
-      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=outgoing-v2-dec29-v1')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
-      if(operation==='skill')return new (await import('./skill.mjs?v=outgoing-v2-dec29-v1')).SkillAnalyser(model).analyse(body.state);
-      return (await import('./assessment.mjs?v=outgoing-v2-dec29-v1')).assessHole(model,body);
+      if(operation==='hybrid-eligibility'||operation==='hybrid-legacy-eligibility')return (await import('./hybrid-arrival-evaluator.mjs?v=off-removed-dec29-v1')).evaluateHybridArrival(model,body,{legacy:operation==='hybrid-legacy-eligibility'});
+      if(operation==='assess-waypoint')return (await import('./waypoint-assessment.mjs?v=off-removed-dec29-v1')).assessWaypointHole(model,body);
+      if(operation==='cleverness-v4'||operation==='cleverness-v5'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=off-removed-dec29-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=off-removed-dec29-v1')).ClevernessAnalyser(embeddings,semanticFallback);v4Fallback??=new (await import('./cleverness-v4.mjs?v=off-removed-dec29-v1')).ClevernessV4Analyser(embeddings,semanticFallback,clevernessFallback,{modelSha:config.vector_sha256});if(operation==='cleverness-v5'){v5Fallback??=new (await import('./cleverness-v5.mjs?v=off-removed-dec29-v1')).ClevernessV5Analyser(embeddings,semanticFallback,clevernessFallback,{v4:v4Fallback});return v5Fallback.analyse(body.state);}return v4Fallback.analyse(body.state);}
+      if(operation==='association-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=off-removed-dec29-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=off-removed-dec29-v1')).ClevernessAnalyser(embeddings,semanticFallback);associationFallback??=new (await import('./association.mjs?v=off-removed-dec29-v1')).AssociationAnalyser(embeddings,semanticFallback,clevernessFallback);return associationFallback.analyse(body.state);}
+      if(operation==='cleverness-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=off-removed-dec29-v1')).SemanticAnalyser(embeddings);clevernessFallback??=new (await import('./cleverness.mjs?v=off-removed-dec29-v1')).ClevernessAnalyser(embeddings,semanticFallback);return clevernessFallback.analyse(body.state);}
+      if(operation==='semantic-analysis'){semanticFallback??=new (await import('./semantic-analysis.mjs?v=off-removed-dec29-v1')).SemanticAnalyser(embeddings);return semanticFallback.analyse(body.state);}
+      if(operation==='skill')return new (await import('./skill.mjs?v=off-removed-dec29-v1')).SkillAnalyser(model).analyse(body.state);
+      return (await import('./assessment.mjs?v=off-removed-dec29-v1')).assessHole(model,body);
     }
     if(!worker){
-      worker=new Worker(new URL('./assessment-worker.mjs?v=outgoing-v2-dec29-v1',import.meta.url),{type:'module'});
+      worker=new Worker(new URL('./assessment-worker.mjs?v=off-removed-dec29-v1',import.meta.url),{type:'module'});
       worker.onmessage=({data})=>{const p=pending.get(data.id);if(!p)return;pending.delete(data.id);data.error?p.reject(Error(data.error)):p.resolve(data.result);};
       worker.onerror=()=>{for(const p of pending.values())p.reject(Error('Hole assessment could not load. You can still choose a hole.'));pending.clear();worker.terminate();worker=null;workerModels.clear();};
 
@@ -752,7 +756,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
     if(path==='display'){const saved=body.state;game=null;return {state:structuredClone(saved)};}
     if(path==='breadth')return endpointHubs(embeddings,body);
     await ensureModel((body.state??body).word_model);
-    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=outgoing-v2-dec29-v1')).reviewRoute(embeddings,body.state);}
+    if(path==='route-review'){await loader?.whenComplete();return (await import('./route-review.mjs?v=off-removed-dec29-v1')).reviewRoute(embeddings,body.state);}
     if(path==='hybrid-eligibility'||path==='hybrid-legacy-eligibility')return assess(body,path);
     if(path==='assess'||path==='assess-waypoint'||path==='skill'||path==='semantic-analysis'||path==='cleverness-analysis'||path==='association-analysis'||path==='cleverness-v4'||path==='cleverness-v5'||path==='cleverness-vector'||path==='cleverness-warm')return assess(body,path);
     if(!['assess','skill'].includes(path))await prepare(path==='submit'?{...game?.state(),word:body.word}:body);

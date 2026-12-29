@@ -1,3 +1,4 @@
+import {isRemovedPair} from './off-removal.mjs?v=off-removed-dec29-v1';
 /** Approved active exclusions; raw grades/norms and old runtime data stay frozen. */
 import {spellingIdentity} from './spelling-equivalence.mjs?v=compound-v3-dec28-v1';
 export const PAIR_EXCLUSION_VERSION='approved-206-exclusions-v2';
@@ -7,4 +8,4 @@ export const PAIR_EXCLUSION_KEYS=Object.freeze(["accept|agree","admit|confess","
 const excluded=new Set(PAIR_EXCLUSION_KEYS),previousExcluded=new Set(PREVIOUS_PAIR_EXCLUSION_KEYS);
 export const exclusionKey=(a,b)=>[a,b].map(w=>spellingIdentity(w.trim().toLowerCase())).sort().join('|');
 export const exclusionVersionActive=version=>Number(/^unified-pairs-v(\d+)$/.exec(version)?.[1]??0)>=10;
-export const pairMembershipExcluded=(a,b,version)=>exclusionVersionActive(version)&&(Number(/^unified-pairs-v(\d+)$/.exec(version)?.[1]??0)>=11?excluded:previousExcluded).has(exclusionKey(a,b));
+export const pairMembershipExcluded=(a,b,version)=>isRemovedPair(a,b)||exclusionVersionActive(version)&&(Number(/^unified-pairs-v(\d+)$/.exec(version)?.[1]??0)>=11?excluded:previousExcluded).has(exclusionKey(a,b));

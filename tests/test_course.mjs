@@ -78,7 +78,7 @@ try{
 // Every advertised bridge must succeed in the real engine, with no omissions.
 for(const settings of [{start:'coffee',target:'science',threshold:.28,mode:'distance',launch_min:.10,launch_max:.21},{start:'cat',target:'dog',threshold:.28,mode:'distance',launch_min:.10,launch_max:.21},{start:'moon',target:'kitchen',threshold:.3,mode:'fixed'}]){
  const assessment=assessHole(e,settings),expected=[];
- for(const word of e.words){
+ for(const word of e.words){if(word==='off')continue;
   if(word===settings.start)continue;
   const check=new Game(e,settings.start,settings.target,settings.threshold,settings);
   const shot=check.submit(word);

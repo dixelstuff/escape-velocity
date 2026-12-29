@@ -1,17 +1,18 @@
-import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=outgoing-v2-dec29-v1';
+import {hasRemovedWord} from '../off-removal.mjs?v=off-removed-dec29-v1';
+import {VectorClevernessAnalyser} from '../vector-cleverness/index.mjs?v=off-removed-dec29-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_VOCABULARY} from '../vocabulary-release.mjs?v=wg19-combined-v13';
-import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=outgoing-v2-dec29-v1';
-import {RELEASE} from './release.mjs?v=outgoing-v2-dec29-v1';
+import {activeClevernessKey,usesCombinedCleverness} from '../active-cleverness.mjs?v=off-removed-dec29-v1';
+import {RELEASE} from './release.mjs?v=off-removed-dec29-v1';
 import {MinimalGeometryStore,checkedBytes} from './geometry-store.mjs?v=wg19-combined-v13';
-import {SharedEvidenceStore} from './catalogue.mjs?v=compound-v3-dec28-v1';
-import {scoreCandidate} from './candidate.mjs?v=outgoing-v2-dec29-v1';
-import {linguisticPlans} from './linguistic-plans.mjs?v=outgoing-v2-dec29-v1';
+import {SharedEvidenceStore} from './catalogue.mjs?v=off-removed-dec29-v1';
+import {scoreCandidate} from './candidate.mjs?v=off-removed-dec29-v1';
+import {linguisticPlans} from './linguistic-plans.mjs?v=off-removed-dec29-v1';
 import {spellingIdentity} from '../spelling-equivalence.mjs?v=compound-v3-dec28-v1';
 import {routeReuseTreatment} from './route-reuse.mjs?v=compound-v3-dec28-v1';
-import {commonPivotTreatment} from './common-pivot.mjs?v=outgoing-v2-dec29-v1';
-import {applyRemovableCeiling} from './removable-ceiling.mjs?v=outgoing-v2-dec29-v1';
-import {loadRecognitionPredictions} from './recognition/catalogue.mjs?v=outgoing-v2-dec29-v1';
-import {recognitionScoring,routeRecognition} from './recognition/scoring.mjs?v=outgoing-v2-dec29-v1';
+import {commonPivotTreatment} from './common-pivot.mjs?v=off-removed-dec29-v1';
+import {applyRemovableCeiling} from './removable-ceiling.mjs?v=off-removed-dec29-v1';
+import {loadRecognitionPredictions} from './recognition/catalogue.mjs?v=off-removed-dec29-v1';
+import {recognitionScoring,routeRecognition} from './recognition/scoring.mjs?v=off-removed-dec29-v1';
 export {RELEASE};
 const CURRENT_RELEASE=RELEASE;
 /** Production wrapper: authoritative native replay first, fixed learned head second. No silent score fallback. */
@@ -48,6 +49,7 @@ export class CombinedClevernessAnalyser{
   }});
  }
  async analyse(state){
+  if(hasRemovedWord(state))throw Error('This route contains a removed word. Start a new route.');
   if(!usesCombinedCleverness(state))throw Error('Unsupported combined Cleverness rules.');
   const key=reportKey(state,this.modelSha,this.release);if(this.cache.has(key))return this.cache.get(key);
   if(this.pending.has(key))return this.pending.get(key);

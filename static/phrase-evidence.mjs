@@ -1,4 +1,4 @@
-import {wordnetPairEvidence} from './wordnet-evidence.mjs?v=wg19-combined-v13';
+import {wordnetPairEvidence} from './wordnet-evidence.mjs?v=off-removed-dec29-v1';
 import data from './phrase-evidence-data.mjs?v=wg19-combined-v13';
 import {lexicalRelation} from './lexical-relations.mjs?v=wg19-combined-v13';
 const wordIds=new Map(data.words.map((w,i)=>[w,i]));

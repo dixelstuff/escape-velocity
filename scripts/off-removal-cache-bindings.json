@@ -1,0 +1,65 @@
+{
+  "candidate.mjs": {
+    "./scorer/vector-cleverness/index.mjs": "outgoing-v2-dec29-v1",
+    "../cleverness-live-score.mjs": "outgoing-v2-dec29-v1",
+    "../unified-pairs.mjs": "outgoing-v2-dec29-v1"
+  },
+  "catalogue.mjs": {
+    "../pair-membership-exclusions.mjs": "compound-v3-dec28-v1",
+    "./association-store.mjs": "compound-v3-dec28-v1"
+  },
+  "common-pivot.mjs": {
+    "../unified-pairs.mjs": "outgoing-v2-dec29-v1"
+  },
+  "index.mjs": {
+    "../vector-cleverness/index.mjs": "outgoing-v2-dec29-v1",
+    "../active-cleverness.mjs": "outgoing-v2-dec29-v1",
+    "./release.mjs": "outgoing-v2-dec29-v1",
+    "./catalogue.mjs": "compound-v3-dec28-v1",
+    "./candidate.mjs": "outgoing-v2-dec29-v1",
+    "./linguistic-plans.mjs": "outgoing-v2-dec29-v1",
+    "./common-pivot.mjs": "outgoing-v2-dec29-v1",
+    "./removable-ceiling.mjs": "outgoing-v2-dec29-v1",
+    "./recognition/catalogue.mjs": "outgoing-v2-dec29-v1",
+    "./recognition/scoring.mjs": "outgoing-v2-dec29-v1",
+    "../off-removal.mjs": null
+  },
+  "linguistic-plans.mjs": {
+    "../unified-pairs.mjs": "outgoing-v2-dec29-v1"
+  },
+  "recognition/catalogue.mjs": {
+    "../../pair-membership-exclusions.mjs": "compound-v3-dec28-v1",
+    "../../unified-pairs.mjs": "outgoing-v2-dec29-v1",
+    "./binding.mjs": "dec28-top400-nr05-v1"
+  },
+  "recognition/scoring.mjs": {
+    "../../pair-membership-exclusions.mjs": "compound-v3-dec28-v1",
+    "../../unified-pairs.mjs": "outgoing-v2-dec29-v1"
+  },
+  "removable-ceiling.mjs": {
+    "../engine.mjs": "outgoing-v2-dec29-v1"
+  },
+  "scorer/cleverness-live-score.mjs": {
+    "./dogleg-continuation.mjs": "outgoing-v2-dec29-v1",
+    "./dogleg-strategy-bonus.mjs": "outgoing-v2-dec29-v1",
+    "../../finishing-role.mjs": "outgoing-v2-dec29-v1",
+    "./incoming-dogleg-credit.mjs": "outgoing-v2-dec29-v1"
+  },
+  "scorer/dogleg-continuation.mjs": {
+    "../../engine.mjs": "outgoing-v2-dec29-v1"
+  },
+  "scorer/dogleg-strategy-bonus.mjs": {
+    "../../engine.mjs": "outgoing-v2-dec29-v1"
+  },
+  "scorer/incoming-dogleg-credit.mjs": {
+    "./dogleg-strategy-bonus.mjs": "outgoing-v2-dec29-v1"
+  },
+  "scorer/vector-cleverness/index.mjs": {
+    "../dogleg-continuation.mjs": "outgoing-v2-dec29-v1",
+    "../cleverness-live-score.mjs": "outgoing-v2-dec29-v1",
+    "../../../finishing-role.mjs": "outgoing-v2-dec29-v1"
+  },
+  "association-store.mjs": {
+    "../off-removal.mjs": null
+  }
+}

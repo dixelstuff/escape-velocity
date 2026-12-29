@@ -1,0 +1,12 @@
+/** Refresh only importers affected by this release; preserve exact old URLs for code hashing. */
+import fs from 'node:fs';import path from 'node:path';import {execFileSync} from 'node:child_process';
+const root=process.cwd(),tag='off-removed-dec29-v1',files=[];function visit(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=d+'/'+e.name;if(e.isDirectory())visit(p);else if(/\.(mjs|js)$/.test(p))files.push(p);}}visit('static');
+const changed=new Set(execFileSync('git',['diff','--name-only','--','static'],{encoding:'utf8'}).trim().split('\n').filter(p=>/\.(mjs|js)$/.test(p))),sources=new Map(files.map(p=>[p,fs.readFileSync(p,'utf8')]));
+const rx=/(['"])(\.{1,2}\/[\w./-]+\.(?:mjs|js))(?:\?v=([^'"]+))?(?=['"])/g;
+let more=true;while(more){more=false;for(const[p,s]of sources)for(const m of s.matchAll(rx)){const target=path.posix.normalize(path.posix.join(path.posix.dirname(p),m[2]));if(changed.has(target)&&!changed.has(p)){changed.add(p);more=true;}}}
+changed.add('static/off-removal.mjs');
+const existing=fs.existsSync('scripts/off-removal-cache-bindings.json')?JSON.parse(fs.readFileSync('scripts/off-removal-cache-bindings.json')):{},bindings=structuredClone(existing);let count=0;
+for(const[p,s]of sources){const entries={};const after=s.replace(rx,(all,q,ref,v)=>{const target=path.posix.normalize(path.posix.join(path.posix.dirname(p),ref));if(!changed.has(target))return all;const scope=p.startsWith('static/combined-cleverness/')?p.slice('static/combined-cleverness/'.length):null;entries[ref]=v===tag&&scope&&Object.hasOwn(existing[scope]??{},ref)?existing[scope][ref]:v??null;return q+ref+'?v='+tag;});if(after!==s){fs.writeFileSync(p,after);count++;if(p.startsWith('static/combined-cleverness/'))bindings[p.slice('static/combined-cleverness/'.length)]={...(bindings[p.slice('static/combined-cleverness/'.length)]??{}),...entries};}}
+fs.writeFileSync('scripts/off-removal-cache-bindings.json',JSON.stringify(bindings,null,2)+'\n');
+let html=fs.readFileSync('static/index.html','utf8');html=html.replace(/((?:src|href)="\.\/(?:opening-hole\.mjs|app\.js)\?v=)[^"]+/g,'$1'+tag);fs.writeFileSync('static/index.html',html);
+fs.writeFileSync('reports/off-complete-removal-2026-12-29/cache-bindings.json',JSON.stringify({tag,changedModules:[...changed].sort(),importerFilesChanged:count,scorerBindings:bindings},null,2)+'\n');console.log({importerFilesChanged:count,modules:changed.size});

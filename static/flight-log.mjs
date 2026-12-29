@@ -1,6 +1,7 @@
-import {activeClevernessKey,reportVersionFor,scoreVersionFor} from './active-cleverness.mjs?v=outgoing-v2-dec29-v1';
+import {removeOffFlight} from './off-removal.mjs?v=off-removed-dec29-v1';
+import {activeClevernessKey,reportVersionFor,scoreVersionFor} from './active-cleverness.mjs?v=off-removed-dec29-v1';
 import {VOCABULARY_REFERENCE,EXPANDED_MODEL_SHA} from './vocabulary-release.mjs?v=wg19-combined-v13';
-import {mergeFlightRecords} from './play-record-merge.mjs?v=outgoing-v2-dec29-v1';
+import {mergeFlightRecords} from './play-record-merge.mjs?v=off-removed-dec29-v1';
 import {mergeHoleFeedback} from './hole-feedback.mjs?v=wg19-combined-v13';
 import {playtestKey,compactPlaytestReport,PLAYTEST_VERSION} from './cleverness-playtest-data.mjs?v=flag-finish-dec26-v1';
 import {STROKE_PLAY,maximumStrokes,attemptLimit,challengeAttemptLimit} from './stroke-play.mjs?v=wg19-combined-v13';
@@ -31,6 +32,7 @@ export class FlightLog {
       this.unreadableRaw = raw;
       this.warning = 'Saved scorecards could not be read. New shots will be kept for this visit; download them before leaving.';
     }
+    const removedOff=removeOffFlight(this.data);
     for(const j of this.data.journeys){if(j.skill_feedback)j.skill_feedback=Array.isArray(j.skill_feedback)?j.skill_feedback.filter(validSkillFeedback):[];}
     delete this.data.bridge_comparison;
     this.data.bridgeFeedback=Array.isArray(this.data.bridgeFeedback)?this.data.bridgeFeedback.filter(validBridgeFeedback):[];
@@ -41,19 +43,21 @@ export class FlightLog {
       if(backup?.version===1&&Array.isArray(backup.journeys)&&backup.journeys.every(j=>typeof j.id==='string'&&j.state&&Array.isArray(j.entries))){
         backup.bridgeFeedback=Array.isArray(backup.bridgeFeedback)?backup.bridgeFeedback.filter(validBridgeFeedback):[];
         backup.bridgeViews=Array.isArray(backup.bridgeViews)?backup.bridgeViews.filter(v=>v&&typeof v.puzzle_key==='string'&&typeof v.at==='string'):[];
-        this.backup=backup;
+        const dropped=removeOffFlight(backup);if(dropped)storage?.setItem(RESET_BACKUP_KEY,JSON.stringify(backup));this.backup=backup.journeys.length||backup.bridgeFeedback?.length?backup:null;
       }
     }catch{}
+    if(removedOff)this.save();
   }
   async refreshClevernessScores(){
     const pending=this.data.journeys.filter(j=>j.state?.won&&['band-free-harmonic-v2-one-stroke','band-free-harmonic-v3-opportunity08-bonus2','band-free-harmonic-v4-relaxed-legs'].includes(j.cleverness_playtest?.band_free?.version));
     if(!pending.length)return 0;
-    let applyLiveCleverness;try{({applyLiveCleverness}=await import('./cleverness-live-score.mjs?v=outgoing-v2-dec29-v1'));}catch{return 0;}let updated=0;
+    let applyLiveCleverness;try{({applyLiveCleverness}=await import('./cleverness-live-score.mjs?v=off-removed-dec29-v1'));}catch{return 0;}let updated=0;
     for(const j of pending){try{const report=applyLiveCleverness(j.cleverness_playtest);report.version=PLAYTEST_VERSION;report.key=playtestKey(j.state,j.model_sha);j.cleverness_playtest=compactPlaytestReport(report);updated++;}catch{/* Incomplete old evidence is recalculated by the worker when reopened. */}}
     if(updated)this.save();return updated;
   }
   get active() { return this.data.journeys.find(j => j.id === this.data.activeId); }
   save() {
+    removeOffFlight(this.data);
     try {
       if (!this.storage || this.unreadableRaw) throw Error('Storage unavailable');
       const raw=this.storage.getItem(LOG_KEY);if(raw&&raw!==this.savedRaw)this.data=mergeFlightRecords(JSON.parse(raw),this.data);

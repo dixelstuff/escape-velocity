@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "currentOffPairRowsRemoved": 447,
+  "allRemainingPrimaryRowsExact": true,
+  "allRemainingIntrinsicPermissionsExact": true,
+  "surfaces": {
+    "contact_incoming": {
+      "before": 51528,
+      "after": 51081,
+      "removed": 447
+    },
+    "contact_outgoing": {
+      "before": 51528,
+      "after": 51081,
+      "removed": 447
+    },
+    "arrival": {
+      "before": 5787,
+      "after": 5722,
+      "removed": 65
+    },
+    "cleverness": {
+      "before": 52231,
+      "after": 51780,
+      "removed": 451
+    },
+    "generic_word_pair_exemptions": {
+      "before": 2240,
+      "after": 2239,
+      "removed": 1
+    },
+    "recognition_predictions": {
+      "before": 10404,
+      "after": 10305,
+      "removed": 99
+    }
+  },
+  "fixedNamedRecognitionSupportExact": true,
+  "beforeHash": "a73eba973a27b183b873cb4d8c7a9dfdfd720e769638a0518a34dcacf8aec806",
+  "afterHash": "6187a5931943dcdc729297df0091504b26515c9bb38e75e75aa4cab1671171b3"
+}

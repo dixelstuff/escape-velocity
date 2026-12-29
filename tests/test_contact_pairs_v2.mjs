@@ -8,7 +8,7 @@ import {semanticRouteKey} from '../static/semantic-analysis.mjs';
 const {e,config,store}=loadResearchModel();
 const oldWords=legacy.words.split('\n'),oldPairs=Buffer.from(legacy.pairs,'base64'),oldSources=Buffer.from(legacy.sources,'base64'),freq=Buffer.from(legacy.zipf,'base64');
 oldWords.forEach((w,i)=>assert.equal(contactFrequency(w,e),freq.readUInt16LE(i*2)/100,'Frozen v1 frequency '+w));
-for(let i=0;i<oldSources.length;i++){const k=oldPairs.readUInt32LE(i*4);assert.equal(contactPhraseSources(oldWords[Math.floor(k/65536)],oldWords[k%65536],e),oldSources[i],'Lossless v1 membership');}
+for(let i=0;i<oldSources.length;i++){const k=oldPairs.readUInt32LE(i*4);assert.equal(contactPhraseSources(oldWords[Math.floor(k/65536)],oldWords[k%65536],e),[oldWords[Math.floor(k/65536)],oldWords[k%65536]].includes('off')?0:oldSources[i],'v1 membership with explicit OFF removal');}
 assert.ok(contactPairFlags('joy','stick',e)>>3);assert.equal(contactPhraseSources('joy','stick',e),0);
 assert.equal(contactAdjustmentTerms(e,'joy','stick','computer',7,V1).incoming,0);
 assert.equal(contactAdjustmentTerms(e,'joy','stick','computer',7,V2).incoming,.13);

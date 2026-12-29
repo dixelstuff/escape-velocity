@@ -1,0 +1,11 @@
+file:///private/tmp/wg-off-completely-removed-20261229/static/combined-cleverness/association-store.mjs?v=off-removed-dec29-v1:8
+ async bytes(url,hash){const response=await this.fetcher(url);if(!response.ok)throw Error('Cleverness asset fetch '+response.status);const bytes=await response.arrayBuffer();this.metrics.requests++;this.metrics.download_bytes+=bytes.byteLength;if(hash&&await digest(bytes)!==hash)throw Error('Cleverness asset hash mismatch: '+url);return bytes;}
+                                                                                                                                                                                                                                                                                              ^
+
+Error: Cleverness asset hash mismatch: file:///private/tmp/wg-off-completely-removed-20261229/static/combined-cleverness/data/manifest-reviewed737-v3.json?word_policy=off-removed-v1
+    at SharedEvidenceStore.bytes (file:///private/tmp/wg-off-completely-removed-20261229/static/combined-cleverness/association-store.mjs?v=off-removed-dec29-v1:8:287)
+    at async SharedEvidenceStore.init (file:///private/tmp/wg-off-completely-removed-20261229/static/combined-cleverness/association-store.mjs?v=off-removed-dec29-v1:10:53)
+    at async SharedEvidenceStore.init (file:///private/tmp/wg-off-completely-removed-20261229/static/combined-cleverness/catalogue.mjs:41:3)
+    at async file:///private/tmp/wg-off-completely-removed-20261229/tests/test_reviewed_catalogue_737.mjs:10:270
+
+Node.js v26.5.0

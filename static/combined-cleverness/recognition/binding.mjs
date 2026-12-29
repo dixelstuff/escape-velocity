@@ -1,2 +1,2 @@
-/** Versioned approved recognition data; frozen predictor and measured norms preserved. */
-export const RECOGNITION_PREDICTIONS=Object.freeze({"version":"word-golf-recognition-predictions-v1","file":"predictions-v1-794ec3d2cfcc79a8.json","sha256":"794ec3d2cfcc79a8348b03f7f3da7f76bbd88d2dcb7e3b5aac51e0df36016308","bytes":406460,"gzip":"predictions-v1-794ec3d2cfcc79a8.json.gz","gzip_sha256":"bf7d975408aec6d25f743b1928f31b7b88b1a7fde4a8453d0a21df0a4f4e9e9c","gzip_bytes":112736,"rows":10431});
+// Owner-directed OFF-free recognition catalogue.
+export const RECOGNITION_PREDICTIONS=Object.freeze({"version":"word-golf-recognition-predictions-v1","file":"predictions-no-off-7f2832115454f9c2.json","sha256":"7f2832115454f9c2f7d6a0f1fe1986406c11dda5f085cc7db494500a24280b8b","bytes":402828,"gzip":"predictions-no-off-7f2832115454f9c2.json.gz","gzip_sha256":"de4aae9fde751df82d7200935c0fd8fb9d590e1a50a921d66aa76e003ba0fbaf","gzip_bytes":111772,"rows":10332});

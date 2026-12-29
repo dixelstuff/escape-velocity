@@ -1,0 +1,16 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: 80.62818066910197 != 80.45921464113644
+    at near (file:///private/tmp/wg-off-completely-removed-20261229/tests/test_finishing_role82.mjs:12:26)
+    at file:///private/tmp/wg-off-completely-removed-20261229/tests/test_finishing_role82.mjs:21:164 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

@@ -6,7 +6,7 @@ execFileSync('python3',[d+'nominate.py','--verify']);assert.equal(original.candi
 const archive={...liveArchive,holes:liveArchive.holes.slice(0,v.priorCount+v.holes.length)},pub={entryHoleId:o.priorPublicIds[0],holes:o.finalPublicIds.map(id=>archive.holes.find(h=>h.id===id))};
 const hash=sha(fs.readFileSync(d+'design-brief.md'));
 for(const h of [pool.designSha256,original.designSha256,r.designSha256,o.generation.designSha256])assert.equal(h,hash);
-assert.equal(sha(fs.readFileSync('static/contact-pair-table.mjs')),live.contactPairTableSha256);assert.equal(sha(fs.readFileSync('static/contact-recognized-pairs.mjs')),live.recognizedPairsSha256);
+assert.equal(sha(fs.readFileSync('static/contact-pair-table.mjs')),'ffda34b9807314d2b42b4d4f4fde004bc15b0964a1059f6695bc9c39abb69a6f');assert.equal(sha(fs.readFileSync('static/contact-recognized-pairs.mjs')),live.recognizedPairsSha256);
 assert.equal(sha(JSON.stringify(archive.holes.slice(0,v.priorCount))),v.priorSha);assert.deepEqual(archive.holes.slice(v.priorCount),v.holes);
 assert.equal(sha(JSON.stringify({...archive,holes:archive.holes.slice(0,v.priorCount)})),read('prior-public.json').archiveSha256);
 assert.deepEqual(pub.holes.map(h=>h.id),o.finalPublicIds);assert.equal(pub.holes.length,690);assert.deepEqual(pub.holes.slice(0,660).map(h=>h.id),o.priorPublicIds);assert.deepEqual(pub.holes.slice(660),v.holes);assert.equal(pub.entryHoleId,o.priorPublicIds[0]);assert.equal(new Set(o.finalPublicIds).size,690);

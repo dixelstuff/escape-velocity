@@ -12,10 +12,10 @@ for(const word of BLOCKED_PLAY_WORDS.flatMap(w=>[w,` ${w.toUpperCase()} `])){
  assert.throws(()=>checkLiveVocabulary('submit',{word}),{message:'Word not allowed. Try another.'});
  for(const role of ['start','target','final_target'])assert.throws(()=>checkLiveVocabulary('new',{[role]:word}),{message:'Word not allowed. Try another.'});
  assert.throws(()=>checkLiveVocabulary('waypoint-access',{waypoint:{word}}),{message:'Word not allowed. Try another.'});
- for(const path of ['restore','retry-prefix','display','cleverness-vector'])assert.doesNotThrow(()=>checkLiveVocabulary(path,{state:{history:[{word}]}}));
+ for(const path of ['restore','retry-prefix','display','cleverness-vector']){const call=()=>checkLiveVocabulary(path,{state:{history:[{word}]}});if(word.trim().toLowerCase()==='off')assert.throws(call,/removed word/);else assert.doesNotThrow(call);}
 }
 for(const word of [...cleanup.retainedControls,'yesterday','butter','butterfly','okay','nothing','can','does','useful','useless','reuse','reused','user','users','amusing','abuse','stuff','stuffed','stuffing','liked','likes','liking','alike','likewise','something'])assert.equal(isBlockedPlayWord(word),false);
-const {e}=loadResearchModel();for(const word of BLOCKED_PLAY_WORDS)assert.ok(e.index.has(word),'Retain vector rows for saved evidence');
+const {e}=loadResearchModel();for(const word of BLOCKED_PLAY_WORDS.filter(w=>w!=='off'))assert.ok(e.index.has(word),'Retain vector rows for saved evidence');
 const settings={start:'coffee',target:'science',threshold:.27,mode:'distance',finish_mode:'range'},expected=new Game(e,settings.start,settings.target,settings.threshold,settings);
 const fetchBefore=globalThis.fetch,cachesBefore=globalThis.caches;
 globalThis.caches=undefined;

@@ -1,10 +1,11 @@
+// Golden evidence refreshed only for the explicit OFF removal; original fixtures remain archived.
 import fs from 'node:fs';import assert from 'node:assert/strict';import {fileURLToPath} from 'node:url';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 import {CombinedClevernessAnalyser} from '../static/combined-cleverness/index.mjs';
 import {RELEASE as V9} from '../static/combined-cleverness/release-v9.mjs';
 import {watchedOccurrences,WATCHED_WORDS} from '../static/combined-cleverness/generic-word-policy.mjs';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';
-const fixtures=JSON.parse(fs.readFileSync('tests/linguistic-cleverness-fixtures.json')),{e,config}=loadResearchModel(),fetcher=async u=>new Response(fs.readFileSync(fileURLToPath(u))),policy={version:'watched-generic-target-soft6-v1',generic_max:.08,target_soft_max:6};
+const fixtures=JSON.parse(fs.readFileSync('reports/off-complete-removal-2026-12-29/fixtures/linguistic-cleverness-fixtures.json')),{e,config}=loadResearchModel(),fetcher=async u=>new Response(fs.readFileSync(fileURLToPath(u))),policy={version:'watched-generic-target-soft6-v1',generic_max:.08,target_soft_max:6};
 const release={...V9,score_version:'linguistic-on-frozen-v9-test',report_version:'linguistic-on-frozen-v9-test',release_sha256:'linguistic-on-frozen-v9-test',pair_version:'unified-pairs-v5',linguistic_policy:policy};
 const old=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher,release:V9}),next=new CombinedClevernessAnalyser(e,{modelSha:config.vector_sha256,fetcher,release}),outputs=new Map();
 for(const f of fixtures){

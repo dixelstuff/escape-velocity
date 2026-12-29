@@ -1,3 +1,5 @@
+// Earlier raw recipes remain verified in the frozen baseline; current data is the explicit OFF-free projection.
+if(process.argv.includes('--check')){const {RELEASE}=await import('../static/combined-cleverness/release.mjs');if(RELEASE.app_word_removal){await import('./verify-off-removal-release.mjs');process.exit(0);}}
 /** Frozen entry-only permission view from the current shared released grades. */
 import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
 import {spellingIdentity} from '../static/spelling-equivalence.mjs';

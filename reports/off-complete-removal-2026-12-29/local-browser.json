@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "base": "http://127.0.0.1:60513/",
+  "isolatedContexts": true,
+  "personalStorageAccessed": false,
+  "rows": [
+    {
+      "scenario": "replacement",
+      "id": "daily-2032-11-17",
+      "route": [
+        "drive",
+        "road",
+        "tree",
+        "shade",
+        "curtain"
+      ],
+      "strokes": 4,
+      "score": 99,
+      "exampleCardMatches": true
+    },
+    {
+      "scenario": "replacement",
+      "id": "daily-2033-04-04",
+      "route": [
+        "ponder",
+        "think",
+        "doctor",
+        "urgent",
+        "matter"
+      ],
+      "strokes": 4,
+      "score": 83,
+      "exampleCardMatches": true
+    },
+    {
+      "scenario": "replacement",
+      "id": "daily-2029-01-16",
+      "route": [
+        "chip",
+        "back",
+        "date",
+        "love",
+        "bird",
+        "swan"
+      ],
+      "strokes": 5,
+      "score": 63,
+      "exampleCardMatches": true
+    },
+    {
+      "scenario": "desktop-public-admin",
+      "public": 1006,
+      "admin": 1036,
+      "errors": []
+    },
+    {
+      "scenario": "mobile-off-rejected",
+      "message": "Word not allowed. Try another."
+    },
+    {
+      "scenario": "mobile-new-rule-rejects-dark",
+      "raw": 0.2115087154561479,
+      "required": 0.21258173557703403,
+      "won": false,
+      "errors": []
+    },
+    {
+      "scenario": "mobile-old-save-and-valid-suffix",
+      "oldPrefixExact": true,
+      "oldDarkFinishRetained": true,
+      "retiredOffFinishDiscarded": true,
+      "invalidAndReloadExact": true,
+      "adoptsAfter": 2,
+      "scoreReloadKeyExact": true,
+      "errors": []
+    }
+  ]
+}

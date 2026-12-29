@@ -1,4 +1,4 @@
-import {scoreVersionFor} from './active-cleverness.mjs?v=outgoing-v2-dec29-v1';
+import {scoreVersionFor} from './active-cleverness.mjs?v=off-removed-dec29-v1';
 /** Compare against the best retained BEFORE this completion, never its updated copy.
  * An equal-stroke improvement waits for comparable unrounded Cleverness evidence.
  */

@@ -1,3 +1,4 @@
+// Golden evidence refreshed only for the explicit OFF removal; original fixtures remain archived.
 import {stretchScore,stretchScore82} from '../static/score-stretch.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';
 import {Game} from '../static/engine.mjs';import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
@@ -6,7 +7,7 @@ import {doglegContinuationEvidence,applyDoglegContinuation,CONTINUATION_VERSION}
 import {applyLiveCleverness} from '../static/cleverness-live-score.mjs';import {compactPlaytestReport,playtestText} from '../static/cleverness-playtest-data.mjs';
 import {BAND_FREE_VERSION,PREVIOUS_BAND_FREE_VERSION,ONE_STROKE_BONUS} from '../static/cleverness-score-config.mjs';
 const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,`${a} != ${b}`),{e,store,config}=loadResearchModel(),analyser=new VectorClevernessAnalyser(e,{store,modelSha:config.vector_sha256});
-const fixtures=JSON.parse(fs.readFileSync('tests/dogleg-continuation-fixtures.json')),reports=[];
+const fixtures=JSON.parse(fs.readFileSync('reports/off-complete-removal-2026-12-29/fixtures/dogleg-continuation-fixtures.json')),reports=[];
 for(const f of fixtures){
  const snapshot=JSON.stringify(f.state),r=await analyser.analyse(f.state),proof=r.dogleg_continuation,t=r.continuation_treatment;
  assert.equal(JSON.stringify(f.state),snapshot);assert.equal(r.primary_scorer,BAND_FREE_VERSION);assert.equal(Math.round(stretchScore(r.band_free.raw_unrounded_score)),f.expected);assert.equal(r.band_free.score,Math.round(stretchScore82(r.band_free.raw_unrounded_score)));assert.equal(proof.version,CONTINUATION_VERSION);assert.equal(t.applied,true);

@@ -1,0 +1,18 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+84 !== 86
+
+    at file:///private/tmp/wg-off-completely-removed-20261229/tests/test_reviewed_catalogue_737.mjs:31:126 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 84,
+  expected: 86,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

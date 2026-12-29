@@ -1,0 +1,11 @@
+New course passed: counted automatic finish, direct chip-ins, connected backtracking, reset water boundary, failed-word exclusion, persistence, half-precision scoring, expanded words, custom assessments.
+Loader passed: gzip integrity, persistent model reuse, invalid-hole state preservation, and exact legacy model on demand.
+file:///private/tmp/wg-off-completely-removed-20261229/static/engine.mjs:456
+    if(isRemovedWord(word))throw Error('Word not allowed. Try another.');
+                                 ^
+
+Error: Word not allowed. Try another.
+    at Game.submit (file:///private/tmp/wg-off-completely-removed-20261229/static/engine.mjs:456:34)
+    at file:///private/tmp/wg-off-completely-removed-20261229/tests/test_course.mjs:84:20
+
+Node.js v26.5.0

@@ -9,7 +9,7 @@ import {exampleRoutes} from '../static/example-routes.mjs';
 globalThis.fetch=async u=>new Response(fs.readFileSync(new URL(u)));
 globalThis.caches=undefined;
 const client=await createBrowserClient({progressive:false});
-const {e}=loadResearchModel(),cert=JSON.parse(fs.readFileSync('reports/outgoing-off-owner-release-2026-12-29/audits/flag-finish.json'));
+const {e}=loadResearchModel(),cert=JSON.parse(fs.readFileSync('reports/off-complete-removal-2026-12-29/audits/flag-finish.json'));
 const copy=g=>Object.assign(Object.create(Game.prototype),g,{history:[...g.history],route:[...g.route],automatic_shots:[...g.automatic_shots]});
 async function play(h,words){
   let state=(await client.request('new',{...h.settings,challenge:{id:h.id,version:'stroke-play-v1',par:5,attempt:1,unlimited:true}})).state;
@@ -44,6 +44,6 @@ for(const h of adminCollection.holes.filter(h=>!exampleRoutes[h.id])){
   unplayed.push({id:h.id,hasCompletedWitness:!!witness,witness,branches});
 }
 const result={status:unplayed.every(x=>x.hasCompletedWitness)?'passed':'blocked',exampleCount:examples.length,unplayedCount:unplayed.length,examples,unplayed};
-fs.writeFileSync('reports/outgoing-off-owner-release-2026-12-29/route-witnesses.json',JSON.stringify(result,null,2)+'\n');
+fs.writeFileSync('reports/off-complete-removal-2026-12-29/route-witnesses.json',JSON.stringify(result,null,2)+'\n');
 assert.equal(examples.length,1006);assert.equal(unplayed.length,30);assert.equal(result.status,'passed','A new hole needs a retained current-rule completion witness');
 console.log(JSON.stringify({status:result.status,examples:examples.length,unplayedWithWitness:unplayed.filter(x=>x.hasCompletedWitness).length}));
