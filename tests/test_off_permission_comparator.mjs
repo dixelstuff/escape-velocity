@@ -1,0 +1,5 @@
+/** Negative controls for the release comparator: only exact-word OFF may disappear. */
+import assert from'node:assert/strict';import{compareOffProjection}from'../scripts/compare-stronger-outgoing-native.mjs';
+const kept={'office|work':{grade:4,basic:true},'coffee|cup':{grade:5,weight:.3},'offshore|wind':{grade:3}},before={...kept,'off|round':{grade:5},'back|off':{grade:4}};assert.equal(compareOffProjection(before,kept,'control'),2);assert.equal(compareOffProjection(kept,kept,'no-removal'),0);
+for(const bad of[{...kept,'off|round':{grade:5}},{...kept,'coffee|cup':{grade:4,weight:.3}},{...kept,'coffee|cup':{grade:5,weight:.4}},{...kept,'new|pair':{grade:4}},Object.fromEntries(Object.entries(kept).filter(([k])=>k!=='office|work'))])assert.throws(()=>compareOffProjection(before,bad,'negative-control'));
+assert.throws(()=>compareOffProjection(undefined,kept,'missing'));assert.deepEqual(before['off|round'],{grade:5});console.log('Release comparator passed: exact OFF removals, unchanged grades/weights, no extra addition/deletion, no substring removal, immutable inputs.');

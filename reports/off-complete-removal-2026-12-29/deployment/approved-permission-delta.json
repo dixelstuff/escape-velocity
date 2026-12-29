@@ -1,0 +1,29 @@
+{
+  "approvedRuntimeCommit": "92ce971dc53d085fc33f4c85c9b3c33171e3c469",
+  "beforeCoverage": {
+    "nativePrimaryKeys": 51429,
+    "completeUnionKeys": 52374,
+    "enumeratedRichPairs": 1010102,
+    "predictionRows": 10404,
+    "promotionRows": 8828,
+    "effectiveExpressionRows": 10358
+  },
+  "afterCoverage": {
+    "nativePrimaryKeys": 50982,
+    "completeUnionKeys": 51923,
+    "enumeratedRichPairs": 1009403,
+    "predictionRows": 10305,
+    "promotionRows": 8730,
+    "effectiveExpressionRows": 10259
+  },
+  "removedPrimaryRows": 447,
+  "removedEntryRows": 93,
+  "surfaceRemovals": {
+    "contact_incoming": 447,
+    "contact_outgoing": 447,
+    "arrival": 65,
+    "cleverness": 451,
+    "generic_word_pair_exemptions": 1,
+    "recognition_predictions": 99
+  }
+}

@@ -258,11 +258,12 @@ jobs:
           fetch-depth: 7
           path: .published-before-stronger-outgoing
           persist-credentials: false
-      - name: Verify unchanged pair data and the new saved outgoing rule
+      - name: Verify approved OFF-only pair delta and new saved outgoing rule
         run: |
           node scripts/export-nr05-native.mjs .published-before-stronger-outgoing "$RUNNER_TEMP/stronger-before.json"
           node scripts/export-nr05-native.mjs . "$RUNNER_TEMP/stronger-after.json"
           node scripts/compare-stronger-outgoing-native.mjs "$RUNNER_TEMP/stronger-before.json" "$RUNNER_TEMP/stronger-after.json"
+          node tests/test_off_permission_comparator.mjs
           node tests/test_stronger_outgoing_support.mjs
       - name: Certify the current collection under both saved rule sets
         run: |
