@@ -1,3 +1,5 @@
+> **Published and verified:** approved app92ce971dc53d, publicatione004aac, successful Pages run52468115791. All8020 public files and live browser checks passed. See [deployment/REPORT.md](deployment/REPORT.md). The original preparation record follows.
+
 # OFF removal and combined app update — tested, not published
 
 The owner explicitly directed: “Forget the saved games mate. Who cares about saved games. I want off completely gone.” This supersedes the old OFF compatibility decision and candidate f442f809. No production publication has occurred.

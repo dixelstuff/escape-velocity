@@ -1,5 +1,5 @@
 {
-  "state": "prepared-tested-not-published",
+  "state": "published-verified",
   "ownerDirection": "OFF completely removed; no saved-game exception",
   "liveBase": "85e9030cc1bb99d16a504398e9b826672155160e",
   "supersededCandidate": "f442f8090a2a3d27dc6a57551de94ef3dea234c4",
@@ -19,6 +19,15 @@
   "browser": "isolated desktop and mobile emulation passed",
   "physicalIPhoneSafariTested": false,
   "deployedOrRenderedRollbackTested": false,
-  "published": false,
-  "approval": "Direct approval for the exact final build before production push."
+  "published": true,
+  "approval": "Received directly: Publish 92ce971dc53d to the live app. CI-only follow-up e004aac preserves every approved app byte.",
+  "approvedAppCommit": "92ce971dc53d085fc33f4c85c9b3c33171e3c469",
+  "publicationCommit": "e004aac0228f6e7493efe91b4571c4d0f3121b27",
+  "staticTree": "44af8e7d79df15d735e7e771231898a7f6a3a187",
+  "workflowRun": 52468115791,
+  "workflowUrl": "https://github.com/dixelstuff/escape-velocity/actions/runs/52468115791",
+  "publicAssetsMatched": 8020,
+  "publicBytesMatched": 434536533,
+  "liveBrowserScenarios": 7,
+  "liveBrowserPassed": true
 }
