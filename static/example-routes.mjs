@@ -1,4 +1,4 @@
-// Owner-selected recorded play; current native replay and v20 scoring.
+// Eleven verified owner replacements; all remaining example words retained.
 export const scoreVersion="combined-swow-monotone-target-norm-v20";
 export const exampleRoutes={
  "daily-2032-06-12": {
@@ -171,12 +171,13 @@ export const exampleRoutes={
   ]
  },
  "daily-2032-11-17": {
-  "strokes": 3,
-  "score": 87,
+  "strokes": 4,
+  "score": 99,
   "route": [
    "drive",
-   "office",
-   "window",
+   "road",
+   "tree",
+   "shade",
    "curtain"
   ]
  },
@@ -462,7 +463,7 @@ export const exampleRoutes={
    "sweet",
    "delivery",
    "worker",
-   "actor",
+   "operator",
    "screen"
   ]
  },
@@ -1203,12 +1204,12 @@ export const exampleRoutes={
  },
  "daily-2031-09-17": {
   "strokes": 4,
-  "score": 87,
+  "score": 81,
   "route": [
    "muscle",
    "pull",
-   "trap",
-   "tree",
+   "deep",
+   "river",
    "branch"
   ]
  },
@@ -1685,7 +1686,7 @@ export const exampleRoutes={
  },
  "daily-2031-08-29": {
   "strokes": 4,
-  "score": 91,
+  "score": 92,
   "route": [
    "mild",
    "smooth",
@@ -1921,11 +1922,11 @@ export const exampleRoutes={
  },
  "daily-2032-09-30": {
   "strokes": 3,
-  "score": 87,
+  "score": 90,
   "route": [
    "saddle",
    "ride",
-   "off",
+   "back",
    "chip"
   ]
  },
@@ -3445,17 +3446,6 @@ export const exampleRoutes={
    "suit",
    "tie",
    "break"
-  ]
- },
- "daily-2032-04-26": {
-  "strokes": 4,
-  "score": 88,
-  "route": [
-   "shift",
-   "turn",
-   "screw",
-   "off",
-   "stage"
   ]
  },
  "daily-2030-04-03": {
@@ -5191,10 +5181,10 @@ export const exampleRoutes={
  },
  "daily-2029-01-16": {
   "strokes": 5,
-  "score": 67,
+  "score": 63,
   "route": [
    "chip",
-   "off",
+   "back",
    "date",
    "love",
    "bird",
@@ -6303,11 +6293,11 @@ export const exampleRoutes={
  },
  "daily-2033-01-19": {
   "strokes": 3,
-  "score": 93,
+  "score": 87,
   "route": [
    "beach",
    "home",
-   "cabin",
+   "wood",
    "log"
   ]
  },
@@ -6988,12 +6978,12 @@ export const exampleRoutes={
  },
  "daily-2030-12-31": {
   "strokes": 4,
-  "score": 93,
+  "score": 85,
   "route": [
    "brain",
-   "work",
-   "chair",
-   "hall",
+   "train",
+   "time",
+   "ceremony",
    "village"
   ]
  },
@@ -8327,10 +8317,10 @@ export const exampleRoutes={
  },
  "daily-2031-04-10": {
   "strokes": 4,
-  "score": 77,
+  "score": 78,
   "route": [
    "round",
-   "off",
+   "back",
    "float",
    "cloud",
    "beam"
@@ -8349,7 +8339,7 @@ export const exampleRoutes={
  },
  "daily-2030-01-11": {
   "strokes": 4,
-  "score": 82,
+  "score": 83,
   "route": [
    "conference",
    "tough",
@@ -8767,12 +8757,12 @@ export const exampleRoutes={
  },
  "daily-2032-03-27": {
   "strokes": 4,
-  "score": 84,
+  "score": 82,
   "route": [
    "obey",
-   "warning",
-   "label",
-   "off",
+   "rules",
+   "fashion",
+   "stage",
    "curtain"
   ]
  },
@@ -9205,7 +9195,7 @@ export const exampleRoutes={
  },
  "daily-2029-09-06": {
   "strokes": 4,
-  "score": 74,
+  "score": 75,
   "route": [
    "tilt",
    "curve",
@@ -9965,11 +9955,12 @@ export const exampleRoutes={
   ]
  },
  "daily-2031-10-19": {
-  "strokes": 3,
-  "score": 88,
+  "strokes": 4,
+  "score": 86,
   "route": [
    "exchange",
-   "back",
+   "sell",
+   "wood",
    "burn",
    "wick"
   ]
@@ -10596,7 +10587,7 @@ export const exampleRoutes={
    "ponder",
    "think",
    "doctor",
-   "dark",
+   "urgent",
    "matter"
   ]
  },

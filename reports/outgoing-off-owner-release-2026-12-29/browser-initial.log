@@ -1,0 +1,24 @@
+Playing daily-2032-11-17 [ 'road', 'tree', 'shade' ]
+Played replacement daily-2032-11-17 [ 'drive', 'road', 'tree', 'shade', 'curtain' ]
+Playing daily-2033-04-04 [ 'think', 'doctor', 'urgent' ]
+Played replacement daily-2033-04-04 [ 'ponder', 'think', 'doctor', 'urgent', 'matter' ]
+Playing daily-2029-01-16 [ 'back', 'date', 'love', 'bird' ]
+Played replacement daily-2029-01-16 [ 'chip', 'back', 'date', 'love', 'bird', 'swan' ]
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(offRejected.includes('Word not allowed'))
+
+    at file:///private/tmp/wg-outgoing-off-owner-20261229/scripts/test-stronger-outgoing-browser.mjs:21:421 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

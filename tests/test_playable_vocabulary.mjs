@@ -4,7 +4,7 @@ import {BLOCKED_PLAY_WORDS,FROZEN_PROOF_BLOCKED_WORDS,isBlockedProofWord,checkLi
 import {createBrowserClient,Game,restoreGame} from '../static/engine.mjs';
 import {loadResearchModel} from '../scripts/cleverness-research-utils.mjs';
 const cleanup=JSON.parse(fs.readFileSync(new URL('./vocabulary-cleanup-20261225.json',import.meta.url)));
-assert.deepEqual(BLOCKED_PLAY_WORDS,cleanup.totalBlockedWords);
+assert.deepEqual(BLOCKED_PLAY_WORDS,[...cleanup.totalBlockedWords,'off']);
 assert.deepEqual(FROZEN_PROOF_BLOCKED_WORDS,cleanup.legacyBlockedWords);
 for(const word of cleanup.newBlockedWords)assert.equal(isBlockedProofWord(word),false);
 for(const word of BLOCKED_PLAY_WORDS.flatMap(w=>[w,` ${w.toUpperCase()} `])){

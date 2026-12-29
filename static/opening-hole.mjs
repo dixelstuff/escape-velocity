@@ -1,4 +1,4 @@
-import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=dec28-top400-nr05-v1';
+import {publicCollection,adminCollection,openPublicPlayArchive} from './public-course.mjs?v=outgoing-v2-dec29-v1';
 import {PersonalPlayStorage} from './personal-play-storage.mjs?v=wg19-combined-v13';
 import {courseDimensions,courseScene,courseBall,COURSE_HEIGHT} from './course-scene.mjs?v=compound-v3-dec28-v1';
 import {waypointZone,waypointPosition} from './waypoint-map.mjs?v=compound-v3-dec28-v1';
@@ -139,4 +139,4 @@ if(document.getElementById('map')?.dataset.openingScene&&!document.hidden){
   requestAnimationFrame(()=>requestAnimationFrame(()=>{clearTimeout(fallback);resolve();}));
  });
 }
-await import('./app.js?v=dec28-top400-nr05-v1');
+await import('./app.js?v=outgoing-v2-dec29-v1');

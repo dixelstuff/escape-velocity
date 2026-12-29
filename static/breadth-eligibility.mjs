@@ -1,9 +1,9 @@
 import {pairMembershipExcluded} from './pair-membership-exclusions.mjs?v=compound-v3-dec28-v1';
-import {ARRIVAL_ALLOWANCE} from './arrival-pairs.mjs?v=dec28-top400-nr05-v1';
-import {bindContactModel,activeContactVersion,contactPairVersion} from './contact-adjustments.mjs?v=dec28-top400-nr05-v1';
-import {doglegEntryEligible} from './dogleg-entry.mjs?v=dec28-top400-nr05-v1';
+import {ARRIVAL_ALLOWANCE} from './arrival-pairs.mjs?v=outgoing-v2-dec29-v1';
+import {bindContactModel,activeContactVersion,contactPairVersion} from './contact-adjustments.mjs?v=outgoing-v2-dec29-v1';
+import {doglegEntryEligible} from './dogleg-entry.mjs?v=outgoing-v2-dec29-v1';
 import {spellingIdentity} from './spelling-equivalence.mjs?v=compound-v3-dec28-v1';
-import {unifiedPair} from './unified-pairs.mjs?v=dec28-top400-nr05-v1';
+import {unifiedPair} from './unified-pairs.mjs?v=outgoing-v2-dec29-v1';
 import {PROFILE_ID, REACH_PROFILES} from './breadth-profiles-v1.mjs?v=wg19-combined-v13';
 
 export const BREADTH_ELIGIBILITY_VERSION = 'authored-breadth-v1';

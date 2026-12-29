@@ -1,5 +1,5 @@
 /** Browser-only, route-local mechanical evidence. No vocabulary search or word-specific rules. */
-import {Game} from '../../engine.mjs?v=dec28-top400-nr05-v1';
+import {Game} from '../../engine.mjs?v=outgoing-v2-dec29-v1';
 import {bandFreeScore} from './vector-cleverness/band-free.mjs?v=compound-v3-dec28-v1';
 export const DOGLEG_STRATEGY_VERSION='dogleg-access-bonus-v1';
 export const ACCESS_EVIDENCE_VERSION='dogleg-access-evidence-v2';

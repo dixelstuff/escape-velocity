@@ -4,6 +4,7 @@ import {RELEASE as V15} from '../static/combined-cleverness/release-v15.mjs';
 import {clevernessSourceHash,authoringSourceBytes} from './cleverness-source-hash.mjs';
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import assert from 'node:assert/strict';
 const base='static/combined-cleverness/',file=base+'release.mjs',text=fs.readFileSync(file,'utf8'),release=JSON.parse(text.slice(text.indexOf('Object.freeze(')+14,text.lastIndexOf(');'))),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+if(release.outgoing_support_policy?.version==='smooth-distance-played-hub-v2'){await import('./bind-stronger-outgoing-release.mjs');process.exit(0);}
 if(release.score_version==='combined-swow-monotone-target-norm-v20'){await import('./build-nr05-scoring.mjs');process.exit(0);}
 const pairText=fs.readFileSync('static/unified-pair-data.mjs','utf8'),pairs=JSON.parse(pairText.slice(pairText.indexOf('export default ')+15).trim().replace(/;$/,''));
 assert.equal(pairs.id,release.pair_catalogue_id,'Pair data and release must be combined before binding scorer');

@@ -1,0 +1,21 @@
+{
+  "status": "audited-no-pair-data-removal",
+  "currentRecognisedOffIdentities": 447,
+  "gradedOffIdentities": 98,
+  "highTierOffIdentities": 65,
+  "intrinsicPermissionSurfaceCounts": {
+    "contact_incoming": 447,
+    "contact_outgoing": 447,
+    "arrival": 65,
+    "cleverness": 451,
+    "generic_word_pair_exemptions": 1,
+    "recognition_predictions": 99
+  },
+  "indexedExports": 85,
+  "distinctHistoricalAttemptsWithOff": 72,
+  "completedHistoricalAttemptsWithOff": 15,
+  "historicalHoleIdentities": 37,
+  "distinctRecordedOffContactEdges": 59,
+  "edgesRepresentedInCurrentRecognitionRows": 16,
+  "decision": "Retain pair rows for saved-route mechanical and fixed-Cleverness compatibility. OFF is rejected for fresh input. No membership exclusion, grade/data mutation or extra current-only catalogue is inferred. Current v12 data is shared by saved contact21 and proposed22; current-only pruning would need a separate version while retaining the old payload."
+}

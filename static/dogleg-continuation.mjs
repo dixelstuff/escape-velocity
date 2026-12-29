@@ -1,5 +1,5 @@
 /** Route-local finishing evidence and bounded component adjustment; no word search. */
-import {Game} from './engine.mjs?v=dec28-top400-nr05-v1';
+import {Game} from './engine.mjs?v=outgoing-v2-dec29-v1';
 import {DEFAULT_CONFIG} from './vector-cleverness/cleverness-v6.mjs?v=wg19-combined-v13';
 export const CONTINUATION_VERSION='dogleg-continuation-v1';
 const clip=x=>Math.max(0,Math.min(1,x));

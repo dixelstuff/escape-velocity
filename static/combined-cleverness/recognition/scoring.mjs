@@ -1,6 +1,6 @@
 import {pairMembershipExcluded} from '../../pair-membership-exclusions.mjs?v=compound-v3-dec28-v1';
 import {spellingIdentity} from '../../spelling-equivalence.mjs?v=compound-v3-dec28-v1';
-import {unifiedPair} from '../../unified-pairs.mjs?v=dec28-top400-nr05-v1';
+import {unifiedPair} from '../../unified-pairs.mjs?v=outgoing-v2-dec29-v1';
 
 const gradeFactor=[0,0,.125,.25,.5,1];
 const keyFor=(a,b)=>[spellingIdentity(a),spellingIdentity(b)].sort().join('|');

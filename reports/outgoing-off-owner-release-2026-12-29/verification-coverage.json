@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "currentRegressionCommands": 231,
+  "initialRunCommands": 229,
+  "initialFailuresPreserved": [
+    {
+      "index": 51,
+      "command": "node tests/test_nr05_frozen_assets.mjs",
+      "exit": 1,
+      "seconds": 0.39
+    },
+    {
+      "index": 77,
+      "command": "node tests/test_selection_cleanup.mjs",
+      "exit": 1,
+      "seconds": 0.58
+    }
+  ],
+  "correctiveAndAdditionalPasses": {
+    "node tests/test_nr05_frozen_assets.mjs": "portable-frozen-assets.log",
+    "node tests/test_selection_cleanup.mjs": "selection-cleanup.log",
+    "node scripts/verify-outgoing-off-compatibility.mjs": "off-and-withdrawal-compatibility.json",
+    "node scripts/verify-stronger-outgoing-route-witnesses.mjs": "route-witnesses.json"
+  },
+  "uncovered": [],
+  "workflowSha256": "97f0e257ce3fb28bd594ce4450bf2aa34a942328a95d181c7fc21945c0ee772e",
+  "requiredJobs": [
+    "frozen-evidence",
+    "current-certification",
+    "regressions"
+  ]
+}

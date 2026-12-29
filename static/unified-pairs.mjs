@@ -1,7 +1,7 @@
 import previousV11 from './unified-pair-data-v11.mjs';
 import previousV10 from './unified-pair-data-v10.mjs?v=compound-v3-dec28-v1';
 import previousV9 from './unified-pair-data-v9.mjs?v=combined-dec23-v1';
-import {RELEASE} from './combined-cleverness/release.mjs?v=dec28-top400-nr05-v1';
+import {RELEASE} from './combined-cleverness/release.mjs?v=outgoing-v2-dec29-v1';
 /** Generated views of a single frozen source. No linguistic evidence is loaded here. */
 import data from './unified-pair-data.mjs?v=dec28-top400-nr05-v1';
 import previous from './unified-pair-data-v1.mjs?v=wg19-combined-v13';
