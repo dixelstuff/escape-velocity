@@ -1007,6 +1007,30 @@ daily-2033-04-12|button|discipline|day
 daily-2033-04-07|straw|wound|sentence
 daily-2033-03-24|guitar|weather|admission
 daily-2033-04-09|silk|perch|discharge
-daily-2033-04-17|organ|stare|beach`.split('\n'));
+daily-2033-04-17|organ|stare|beach
+daily-2033-05-09|muscle|deliver|draw
+daily-2033-04-27|mass|toss|answer
+daily-2033-05-19|bore|sight|rally
+daily-2033-04-22|shot|plate|complaint
+daily-2033-05-07|dial|body|quarry
+daily-2033-04-28|serve|gear|space
+daily-2033-05-21|tap|hearing|toll
+daily-2033-05-12|bolt|knock|tin
+daily-2033-05-03|resort|glory|shadow
+daily-2033-05-20|drape|charge|seam
+daily-2033-05-14|leaf|article|pair
+daily-2033-04-24|jar|worry|dash
+daily-2033-05-05|undo|strike|thread
+daily-2033-05-13|declare|free|bubble
+daily-2033-05-11|port|gap|serve
+daily-2033-05-18|map|net|memory
+daily-2033-04-25|dream|plane|lean
+daily-2033-05-04|shove|flank|catch
+daily-2033-05-06|account|fountain|dive
+daily-2033-05-02|draft|groove|hike
+daily-2033-04-30|invite|pen|cost
+daily-2033-05-16|crawl|grounds|roll
+daily-2033-05-08|speak|pulse|main
+daily-2033-05-15|poem|mint|club`.split('\n'));
 export const approvedEntryHoleId='daily-2032-06-12';
 export const isApprovedHole=({id,settings:s})=>approved.has([id,s.start,s.waypoint.word,s.final_target??s.target].join('|'));

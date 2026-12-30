@@ -8,7 +8,7 @@ import {CombinedClevernessAnalyser,RELEASE} from '../static/combined-cleverness/
 import {RELEASE as OLD} from '../static/combined-cleverness/release-v5.mjs';
 import {activeClevernessKey,matchesClevernessReport} from '../static/active-cleverness.mjs';
 import {scoreCandidate} from '../static/combined-cleverness/candidate.mjs';
-if(RELEASE.app_word_removal){await import('../scripts/verify-off-removal-release.mjs');process.exit(0);}
+if(RELEASE.app_word_removal){await import('../scripts/verify-off-permission-data.mjs');process.exit(0);}
 if(RELEASE.outgoing_support_policy){await import('../scripts/verify-stronger-outgoing-release.mjs');process.exit(0);}
 if(RELEASE.pair_version==='unified-pairs-v12'){await import('../scripts/verify-nr05-release.mjs');process.exit(0);}
 if(RELEASE.pair_version==='unified-pairs-v11'){await import('./test_compound_v3_native.mjs');process.exit(0);}

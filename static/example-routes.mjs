@@ -1,4 +1,4 @@
-// Eleven verified owner replacements; all remaining example words retained.
+// Owner-selected recorded play; current native replay and v21 scoring.
 export const scoreVersion="combined-swow-monotone-target-norm-v21";
 export const exampleRoutes={
  "daily-2032-06-12": {
@@ -10751,6 +10751,262 @@ export const exampleRoutes={
    "pedal",
    "leg",
    "chair"
+  ]
+ },
+ "daily-2033-04-22": {
+  "strokes": 3,
+  "score": 91,
+  "route": [
+   "shot",
+   "hit",
+   "assault",
+   "complaint"
+  ]
+ },
+ "daily-2033-04-24": {
+  "strokes": 4,
+  "score": 83,
+  "route": [
+   "jar",
+   "finger",
+   "point",
+   "race",
+   "dash"
+  ]
+ },
+ "daily-2033-04-25": {
+  "strokes": 4,
+  "score": 76,
+  "route": [
+   "dream",
+   "cloud",
+   "plane",
+   "light",
+   "lean"
+  ]
+ },
+ "daily-2033-04-27": {
+  "strokes": 4,
+  "score": 88,
+  "route": [
+   "mass",
+   "organic",
+   "salad",
+   "menu",
+   "answer"
+  ]
+ },
+ "daily-2033-04-28": {
+  "strokes": 4,
+  "score": 87,
+  "route": [
+   "serve",
+   "tennis",
+   "shirt",
+   "dark",
+   "space"
+  ]
+ },
+ "daily-2033-04-30": {
+  "strokes": 3,
+  "score": 86,
+  "route": [
+   "invite",
+   "write",
+   "check",
+   "cost"
+  ]
+ },
+ "daily-2033-05-02": {
+  "strokes": 4,
+  "score": 97,
+  "route": [
+   "draft",
+   "practice",
+   "dance",
+   "exercise",
+   "hike"
+  ]
+ },
+ "daily-2033-05-03": {
+  "strokes": 4,
+  "score": 89,
+  "route": [
+   "resort",
+   "last",
+   "win",
+   "boxing",
+   "shadow"
+  ]
+ },
+ "daily-2033-05-04": {
+  "strokes": 4,
+  "score": 86,
+  "route": [
+   "shove",
+   "away",
+   "side",
+   "out",
+   "catch"
+  ]
+ },
+ "daily-2033-05-05": {
+  "strokes": 4,
+  "score": 80,
+  "route": [
+   "undo",
+   "mistake",
+   "strike",
+   "message",
+   "thread"
+  ]
+ },
+ "daily-2033-05-06": {
+  "strokes": 4,
+  "score": 97,
+  "route": [
+   "account",
+   "bill",
+   "water",
+   "ocean",
+   "dive"
+  ]
+ },
+ "daily-2033-05-07": {
+  "strokes": 4,
+  "score": 91,
+  "route": [
+   "dial",
+   "clock",
+   "face",
+   "wall",
+   "quarry"
+  ]
+ },
+ "daily-2033-05-08": {
+  "strokes": 3,
+  "score": 88,
+  "route": [
+   "speak",
+   "heart",
+   "attack",
+   "main"
+  ]
+ },
+ "daily-2033-05-09": {
+  "strokes": 3,
+  "score": 92,
+  "route": [
+   "muscle",
+   "oxygen",
+   "breath",
+   "draw"
+  ]
+ },
+ "daily-2033-05-11": {
+  "strokes": 4,
+  "score": 82,
+  "route": [
+   "port",
+   "closure",
+   "close",
+   "open",
+   "serve"
+  ]
+ },
+ "daily-2033-05-12": {
+  "strokes": 3,
+  "score": 98,
+  "route": [
+   "bolt",
+   "door",
+   "shed",
+   "tin"
+  ]
+ },
+ "daily-2033-05-13": {
+  "strokes": 3,
+  "score": 84,
+  "route": [
+   "declare",
+   "offer",
+   "market",
+   "bubble"
+  ]
+ },
+ "daily-2033-05-14": {
+  "strokes": 3,
+  "score": 99,
+  "route": [
+   "leaf",
+   "book",
+   "set",
+   "pair"
+  ]
+ },
+ "daily-2033-05-15": {
+  "strokes": 4,
+  "score": 85,
+  "route": [
+   "poem",
+   "style",
+   "flavor",
+   "restaurant",
+   "club"
+  ]
+ },
+ "daily-2033-05-16": {
+  "strokes": 4,
+  "score": 88,
+  "route": [
+   "crawl",
+   "dirt",
+   "park",
+   "car",
+   "roll"
+  ]
+ },
+ "daily-2033-05-18": {
+  "strokes": 3,
+  "score": 90,
+  "route": [
+   "map",
+   "line",
+   "thought",
+   "memory"
+  ]
+ },
+ "daily-2033-05-19": {
+  "strokes": 4,
+  "score": 82,
+  "route": [
+   "bore",
+   "deep",
+   "vision",
+   "hope",
+   "rally"
+  ]
+ },
+ "daily-2033-05-20": {
+  "strokes": 4,
+  "score": 90,
+  "route": [
+   "drape",
+   "fabric",
+   "material",
+   "iron",
+   "seam"
+  ]
+ },
+ "daily-2033-05-21": {
+  "strokes": 4,
+  "score": 72,
+  "route": [
+   "tap",
+   "source",
+   "investigate",
+   "death",
+   "toll"
   ]
  }
 };

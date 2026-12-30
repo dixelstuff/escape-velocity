@@ -1,0 +1,21 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+1030 !== 1006
+
+    at file:///private/tmp/wg-dec30-top400-thirty/scripts/verify-off-removal-release.mjs:4:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async file:///private/tmp/wg-dec30-top400-thirty/tests/test_unified_pair_release.mjs:11:30 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 1030,
+  expected: 1006,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.5.0

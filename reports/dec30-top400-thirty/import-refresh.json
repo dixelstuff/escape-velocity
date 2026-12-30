@@ -1,0 +1,92 @@
+{
+  "token": "dec30-top400-thirty-v1",
+  "queryOnly": true,
+  "files": [
+    {
+      "file": "static/app.js",
+      "imports": [
+        "daily-game.mjs",
+        "daily-manifest.mjs",
+        "engine.mjs",
+        "example-route-card.mjs",
+        "hole-selection-policy.mjs",
+        "hybrid-arrival-collection.mjs",
+        "public-course.mjs"
+      ]
+    },
+    {
+      "file": "static/opening-hole.mjs",
+      "imports": [
+        "app.js",
+        "public-course.mjs"
+      ]
+    },
+    {
+      "file": "static/public-course.mjs",
+      "imports": [
+        "hole-review-queue.mjs",
+        "hole-selection-policy.mjs",
+        "hybrid-arrival-collection.mjs",
+        "public-manifest.mjs"
+      ]
+    },
+    {
+      "file": "static/hybrid-arrival-collection.mjs",
+      "imports": [
+        "hybrid-arrival-catalogue.mjs"
+      ]
+    },
+    {
+      "file": "static/dogleg-placement-catalogue.mjs",
+      "imports": [
+        "dogleg-placement-data.mjs"
+      ]
+    },
+    {
+      "file": "static/flag-finish-catalogue.mjs",
+      "imports": [
+        "flag-finish-data.mjs"
+      ]
+    },
+    {
+      "file": "static/engine.mjs",
+      "imports": [
+        "assessment-worker.mjs",
+        "dogleg-placement-catalogue.mjs",
+        "flag-finish-catalogue.mjs"
+      ]
+    },
+    {
+      "file": "static/assessment-worker.mjs",
+      "imports": [
+        "engine.mjs"
+      ]
+    },
+    {
+      "file": "static/example-route-card.mjs",
+      "imports": [
+        "example-routes.mjs"
+      ]
+    },
+    {
+      "file": "static/daily-game.mjs",
+      "imports": [
+        "hole-selection-policy.mjs"
+      ]
+    },
+    {
+      "file": "static/admin-hole-order.mjs",
+      "imports": [
+        "hole-selection-policy.mjs",
+        "hybrid-arrival-collection.mjs"
+      ]
+    },
+    {
+      "file": "static/index.html",
+      "imports": [
+        "app.js",
+        "opening-hole.mjs"
+      ]
+    }
+  ]
+}

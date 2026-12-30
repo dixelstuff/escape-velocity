@@ -1,6 +1,6 @@
 {
   "version": "shared-authoring-pool-v2",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "editorialBrief": "LEVEL_DESIGN.md",
   "source": {
     "path": "reports/visible-reading-thirty-2026-12-16/fixed-word-associations.json",
@@ -181,6 +181,7 @@
     "collar",
     "colour",
     "comfort",
+    "command",
     "commission",
     "company",
     "compass",
@@ -419,6 +420,7 @@
     "handle",
     "harbour",
     "hard",
+    "harness",
     "hatch",
     "haunt",
     "heal",
@@ -451,9 +453,9 @@
     "index",
     "ink",
     "instrument",
+    "intercept",
     "invite",
     "issue",
-    "jam",
     "jar",
     "joke",
     "journey",
@@ -603,6 +605,7 @@
     "perch",
     "persuade",
     "pet",
+    "petition",
     "phase",
     "phone",
     "pick",
@@ -1170,6 +1173,7 @@
     "hunger",
     "itch",
     "ivy",
+    "jam",
     "jetty",
     "jingle",
     "jog",
@@ -3976,7 +3980,16 @@
         "attack"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "playtestReview": {
+        "source": "reports/dec30-play-assessment/owner-follow-up.json",
+        "holeId": "daily-2033-05-20",
+        "reviewNumber": 1035,
+        "enjoyment": 4,
+        "ownerComment": "Dispatch, charge and rally I thought were quite good words.",
+        "basis": "Explicit positive feedback on this word and an accepted use in the latest batch. Keep active with its familiar multiple readings.",
+        "weighting": "Use existing archive-use and enjoyment factors; no additional manual multiplier."
+      }
     },
     "charm": {
       "ideas": [
@@ -6569,7 +6582,16 @@
       ],
       "status": "active",
       "origin": "top450-pool-refresh-2026-12-18",
-      "review": "Transport, messages and prompt action."
+      "review": "Transport, messages and prompt action.",
+      "playtestReview": {
+        "source": "reports/dec30-play-assessment/owner-follow-up.json",
+        "holeId": "daily-2033-05-01",
+        "reviewNumber": 1016,
+        "enjoyment": 1,
+        "ownerComment": "Dispatch, charge and rally I thought were quite good words.",
+        "basis": "Explicit positive feedback on this word. Keep active with its familiar multiple readings; distinguish the word from the outcome of one combination. DISPATCH remains liked despite the rejected hole.",
+        "weighting": "Use existing archive-use and enjoyment factors; no additional manual multiplier."
+      }
     },
     "display": {
       "ideas": [
@@ -10794,8 +10816,15 @@
         "preserve",
         "blockage"
       ],
-      "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "status": "reserve",
+      "origin": "visible-reading-bank-2026-12-16",
+      "review": {
+        "group": "freshness-rest",
+        "basis": "Owner finds JAM→TRAFFIC automatic and repetitive in the latest played hole. Rest new nominations through the next batch; revisit at a later owner-authorised pool refresh. This does not reject every ordinary JAM meaning.",
+        "source": "reports/dec30-play-assessment/assessment.json",
+        "holeId": "daily-2033-04-23",
+        "reviewNumber": 1008
+      }
     },
     "jar": {
       "ideas": [
@@ -12410,7 +12439,13 @@
         "weight"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "nominationMultiplier": 0.5,
+      "nominationReview": {
+        "basis": "Owner explicitly requests reduced use on30 December2026. Half ordinary nomination weight before archive-use and enjoyment factors; retain existing meanings and accepted uses.",
+        "source": "reports/dec30-play-assessment/owner-follow-up.json",
+        "scope": "Shared endpoint nomination only; all three positions. Remain active."
+      }
     },
     "mast": {
       "ideas": [
@@ -15678,7 +15713,16 @@
         "public gatherings",
         "a tennis exchange",
         "market or personal recovery"
-      ]
+      ],
+      "playtestReview": {
+        "source": "reports/dec30-play-assessment/owner-follow-up.json",
+        "holeId": "daily-2033-05-19",
+        "reviewNumber": 1034,
+        "enjoyment": 4,
+        "ownerComment": "Dispatch, charge and rally I thought were quite good words.",
+        "basis": "Explicit positive feedback on this word and an accepted use in the latest batch. Keep active with its familiar multiple readings.",
+        "weighting": "Use existing archive-use and enjoyment factors; no additional manual multiplier."
+      }
     },
     "ramble": {
       "ideas": [
@@ -16599,7 +16643,13 @@
         "source"
       ],
       "status": "active",
-      "origin": "visible-reading-bank-2026-12-16"
+      "origin": "visible-reading-bank-2026-12-16",
+      "nominationMultiplier": 0.5,
+      "nominationReview": {
+        "basis": "Owner explicitly requests reduced use on30 December2026. Half ordinary nomination weight before archive-use and enjoyment factors; retain existing meanings and accepted uses.",
+        "source": "reports/dec30-play-assessment/owner-follow-up.json",
+        "scope": "Shared endpoint nomination only; all three positions. Remain active."
+      }
     },
     "rope": {
       "ideas": [
@@ -25455,6 +25505,113 @@
           "source": "reports/word-pool-refresh-proposal-2026-12-26/word-only-results-3.json",
           "sha256": "fb05425fc14532d041687cc6bcf97d47792111aa4f50dfd69d3a7ed4e6e21d7e"
         }
+      }
+    },
+    "command": {
+      "ideas": [
+        "order",
+        "army",
+        "control",
+        "computer",
+        "obey",
+        "lead"
+      ],
+      "synonyms": [
+        "order",
+        "direct"
+      ],
+      "status": "active",
+      "origin": "owner-authorised-refresh-2026-12-30",
+      "ordinaryContexts": [
+        "an instruction or authority",
+        "military command",
+        "a computer command"
+      ],
+      "contextCaution": "ORDER,ARMY,CONTROL have useful native destinations; COMPUTER,OBEY,LEAD do not. Do not rely on the computing reading without contextual evidence.",
+      "review": {
+        "source": "reports/pool-refresh-2026-12-30/decisions.json",
+        "evidence": "reports/pool-refresh-2026-12-30/word-only-results.json",
+        "basis": "Fresh word trial after fixed six-idea native geometry and generic/colour review. Target-only destinations do not approve any full hole; preserve the ordinary fixed misses."
+      }
+    },
+    "harness": {
+      "ideas": [
+        "horse",
+        "strap",
+        "energy",
+        "control",
+        "safety",
+        "equipment"
+      ],
+      "synonyms": [
+        "equipment",
+        "use"
+      ],
+      "status": "active",
+      "origin": "owner-authorised-refresh-2026-12-30",
+      "ordinaryContexts": [
+        "horse or safety equipment",
+        "using or controlling power"
+      ],
+      "contextCaution": "HORSE,STRAP,SAFETY have useful native destinations; ENERGY,CONTROL,EQUIPMENT do not. The verb/power reading is not established by this word-only review.",
+      "review": {
+        "source": "reports/pool-refresh-2026-12-30/decisions.json",
+        "evidence": "reports/pool-refresh-2026-12-30/word-only-results-2.json",
+        "basis": "Fresh word trial after fixed six-idea native geometry and generic/colour review. Target-only destinations do not approve any full hole; preserve the ordinary fixed misses."
+      }
+    },
+    "intercept": {
+      "ideas": [
+        "catch",
+        "pass",
+        "message",
+        "missile",
+        "flight",
+        "signal"
+      ],
+      "synonyms": [
+        "catch",
+        "stop"
+      ],
+      "status": "active",
+      "origin": "owner-authorised-refresh-2026-12-30",
+      "ordinaryContexts": [
+        "intercepting a sporting pass",
+        "receiving a message or signal",
+        "stopping a moving object"
+      ],
+      "contextCaution": "CATCH,PASS,MISSILE,SIGNAL have useful native destinations; MESSAGE and FLIGHT do not. Preserve the fixed failures.",
+      "review": {
+        "source": "reports/pool-refresh-2026-12-30/decisions.json",
+        "evidence": "reports/pool-refresh-2026-12-30/word-only-results-2.json",
+        "basis": "Fresh word trial after fixed six-idea native geometry and generic/colour review. Target-only destinations do not approve any full hole; preserve the ordinary fixed misses."
+      }
+    },
+    "petition": {
+      "ideas": [
+        "request",
+        "signature",
+        "court",
+        "appeal",
+        "campaign",
+        "paper"
+      ],
+      "synonyms": [
+        "request",
+        "appeal"
+      ],
+      "status": "active",
+      "origin": "owner-authorised-refresh-2026-12-30",
+      "ordinaryContexts": [
+        "a signed public request",
+        "a legal application",
+        "petitioning someone"
+      ],
+      "contextCaution": "REQUEST,COURT,APPEAL,CAMPAIGN have useful native destinations; SIGNATURE and PAPER do not. Preserve the fixed failures.",
+      "review": {
+        "source": "reports/pool-refresh-2026-12-30/decisions.json",
+        "evidence": "reports/pool-refresh-2026-12-30/word-only-results-2.json",
+        "basis": "Fresh word trial after fixed six-idea native geometry and generic/colour review. Target-only destinations do not approve any full hole; preserve the ordinary fixed misses."
       }
     }
   },

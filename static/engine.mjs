@@ -1,8 +1,8 @@
 import {isRemovedWord,hasRemovedWord} from './off-removal.mjs?v=off-removed-dec29-v1';
 import {flagHoldSettings,flagListed,flagMarker,flagFinishDenied,recoverFlagFollowup,applyFlagHold} from './flag-finish-hold.mjs?v=compound-v3-dec28-v1';
-import {currentFlagRule} from './flag-finish-catalogue.mjs?v=off-removed-dec29-v1';
+import {currentFlagRule} from './flag-finish-catalogue.mjs?v=dec30-top400-thirty-v1';
 import {followupSettings,recoverDoglegFollowup} from './dogleg-followup.mjs?v=compound-v3-dec28-v1';
-import {currentDoglegRules} from './dogleg-placement-catalogue.mjs?v=off-removed-dec29-v1';
+import {currentDoglegRules} from './dogleg-placement-catalogue.mjs?v=dec30-top400-thirty-v1';
 import {placementSettings,placementListed,placementDestination,applyDoglegPlacement,projectDoglegMiss} from './dogleg-placement.mjs?v=compound-v3-dec28-v1';
 import {outgoingSupportForShot,OUTGOING_SUPPORT_CURVE_VERSION,STRONGER_OUTGOING_SUPPORT_CURVE_VERSION} from './outgoing-support-curve.mjs?v=outgoing-v2-dec29-v1';
 import {applyBreadthEligibility,breadthEligibilityEligible,breadthEligibilitySettings,clearsBreadthDogleg,newBreadthEligibility} from './breadth-eligibility.mjs?v=off-removed-dec29-v1';
@@ -696,7 +696,7 @@ export async function createBrowserClient({progressive=true,onProgress}={}) {
       return (await import('./assessment.mjs?v=off-removed-dec29-v1')).assessHole(model,body);
     }
     if(!worker){
-      worker=new Worker(new URL('./assessment-worker.mjs?v=off-removed-dec29-v1',import.meta.url),{type:'module'});
+      worker=new Worker(new URL('./assessment-worker.mjs?v=dec30-top400-thirty-v1',import.meta.url),{type:'module'});
       worker.onmessage=({data})=>{const p=pending.get(data.id);if(!p)return;pending.delete(data.id);data.error?p.reject(Error(data.error)):p.resolve(data.result);};
       worker.onerror=()=>{for(const p of pending.values())p.reject(Error('Hole assessment could not load. You can still choose a hole.'));pending.clear();worker.terminate();worker=null;workerModels.clear();};
 

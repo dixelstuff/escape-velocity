@@ -9,13 +9,14 @@ import {isBlockedPlayWord} from '../static/playable-vocabulary.mjs';import {flag
 import {waypointLayout,waypointPosition,waypointAnchors} from '../static/waypoint-map.mjs';import {mapLayout} from '../static/map.mjs';
 import {certificationBindings,verifyCertificationBindings} from './release-certification-bindings.mjs';
 const i=process.argv.indexOf('--out'),out=i<0?'reports/flag-finish-release-2026-12-26/audits/flag-finish.json':process.argv[i+1];
-const bindings=certificationBindings(['scripts/certify-flag-finish.mjs','scripts/flag-finish-witnesses.mjs']),{e}=loadResearchModel();globalThis.caches=undefined;globalThis.fetch=async u=>new Response(fs.readFileSync(new URL(u)));const client=await createBrowserClient({progressive:false});
+const receiptFile=h=>{assert(/^[a-z0-9-]+$/.test(h.settings.course_set),'Expected the immutable authoring batch slug');return 'reports/'+h.settings.course_set+'/publication-receipts/'+h.id+'.json';};
+const bindings=certificationBindings(['scripts/certify-flag-finish.mjs','scripts/flag-finish-witnesses.mjs',...adminCollection.holes.filter(h=>!exampleRoutes[h.id]).map(receiptFile)]),{e}=loadResearchModel();globalThis.caches=undefined;globalThis.fetch=async u=>new Response(fs.readFileSync(new URL(u)));const client=await createBrowserClient({progressive:false});
 const counts={holes:0,words:0,exactShots:0,held:0,heldReachable:0,normalEvents:0,missAims:0,geometryChecks:0,recoveryWitnesses:0,nativeFollowups:0,weakRecoveryControls:0,entryFinished:0},rows=[];
 const copy=g=>Object.assign(Object.create(Game.prototype),g,{history:[...g.history],route:[...g.route],automatic_shots:[...g.automatic_shots]});
 for(const h of adminCollection.holes){
  const {state:s}=await client.request('new',{...h.settings,challenge:{id:h.id,version:'stroke-play-v1',par:5,attempt:1,unlimited:true}});
  const make=()=>new Game(e,s.start,s.final_target,s.final_threshold,s),ex=exampleRoutes[h.id];let g=null;
- const prefixes=flagWitnessPrefixes(ex,ex?null:JSON.parse(fs.readFileSync('reports/dec28-top400-thirty/publication-receipts/'+h.id+'.json')));
+ const prefixes=flagWitnessPrefixes(ex,ex?null:JSON.parse(fs.readFileSync(receiptFile(h))));
  for(const prefix of prefixes){const trial=make();try{for(const w of prefix){if(trial.stage===1||trial.won)break;const event=trial.submit(w);assert(event.success);}if(trial.stage===1){g=trial;break;}}catch{}}
  assert(g,h.id+' requires a legal dogleg witness');
  if(g.won){assert(!g.history.at(-1).flag_finish_held);counts.entryFinished++;counts.holes++;rows.push({id:h.id,entry:g.route,alreadyFinishedOnEntry:true});continue;}

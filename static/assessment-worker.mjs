@@ -1,6 +1,6 @@
 import {usesCombinedCleverness} from './active-cleverness.mjs?v=off-removed-dec29-v1';
 import {assessWaypointHole} from './waypoint-assessment.mjs?v=off-removed-dec29-v1';
-import { Embeddings } from './engine.mjs?v=off-removed-dec29-v1';
+import { Embeddings } from './engine.mjs?v=dec30-top400-thirty-v1';
 import { assessHole } from './assessment.mjs?v=off-removed-dec29-v1';
 import { SkillAnalyser } from './skill.mjs?v=off-removed-dec29-v1';
 import {SemanticAnalyser,semanticRouteKey} from './semantic-analysis.mjs?v=off-removed-dec29-v1';

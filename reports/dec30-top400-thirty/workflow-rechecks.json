@@ -1,0 +1,44 @@
+[
+  {
+    "command": "node scripts/build-arrival-pairs.mjs --check",
+    "exitCode": 0,
+    "seconds": 0.33,
+    "log": "workflow/recheck-01.log"
+  },
+  {
+    "command": "node scripts/build-dogleg-entry-data.mjs --check",
+    "exitCode": 0,
+    "seconds": 0.38,
+    "log": "workflow/recheck-02.log"
+  },
+  {
+    "command": "node tests/test_unified_pair_release.mjs",
+    "exitCode": 0,
+    "seconds": 0.59,
+    "log": "workflow/recheck-03.log"
+  },
+  {
+    "command": "node tests/test_unified_removals.mjs",
+    "exitCode": 0,
+    "seconds": 1.06,
+    "log": "workflow/recheck-04.log"
+  },
+  {
+    "command": "node scripts/build-linguistic-cleverness-release.mjs --check",
+    "exitCode": 0,
+    "seconds": 0.35,
+    "log": "workflow/recheck-05.log"
+  },
+  {
+    "command": "node tests/test_selection_cleanup.mjs",
+    "exitCode": 0,
+    "seconds": 0.83,
+    "log": "workflow/recheck-06.log"
+  },
+  {
+    "command": "node tests/test_dec30_authoring_import_bindings.mjs",
+    "exitCode": 0,
+    "seconds": 0.67,
+    "log": "workflow/recheck-07.log"
+  }
+]

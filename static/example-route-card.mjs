@@ -22,7 +22,7 @@ export function exampleRouteOutcome(player,example){
  return player.score>example.score?beatExample:exampleDidBetter;
 }
 
-export function mountExampleRouteCard(node,{scoreVersion,load=()=>import('./example-routes.mjs?v=off-removed-dec29-v1')}){
+export function mountExampleRouteCard(node,{scoreVersion,load=()=>import('./example-routes.mjs?v=dec30-top400-thirty-v1')}){
  const status=node.querySelector('[data-example-outcome]');
  const score=node.querySelector('[data-example-score]');
  const route=node.querySelector('[data-example-words]');

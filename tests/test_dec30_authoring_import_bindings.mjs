@@ -1,0 +1,7 @@
+/** Cache URLs may refresh without changing the frozen executable source identity. */
+import fs from'node:fs';import assert from'node:assert/strict';import{execFileSync}from'node:child_process';import{createHash}from'node:crypto';import{authoringSourceBytes}from'../scripts/cleverness-source-hash.mjs';
+const base='455365dcff992bc3fa499beb36ab66083fe50c63',sha=b=>createHash('sha256').update(b).digest('hex'),rows=JSON.parse(fs.readFileSync('reports/dec30-top400-thirty/import-refresh.json')).files;
+for(const {file}of rows){const key=file==='static/engine.mjs'?'@engine':file,old=execFileSync('git',['show',base+':'+file],{maxBuffer:16*1024*1024}),current=fs.readFileSync(file);assert.deepEqual(authoringSourceBytes(current,key),authoringSourceBytes(old,key),file);}
+const engine=fs.readFileSync('static/engine.mjs','utf8'),original=sha(authoringSourceBytes(Buffer.from(engine),'@engine'));
+for(const altered of[engine.replace('export class Embeddings','export class AlteredEmbeddings'),engine.replace('./flag-finish-catalogue.mjs?','./different-flag-catalogue.mjs?'),engine.replace('?v=dec30-top400-thirty-v1','?v=unlisted-query')])assert.notEqual(sha(authoringSourceBytes(Buffer.from(altered),'@engine')),original,'Executable, dependency or unknown-query corruption must remain visible');
+console.log('Twelve exact cache-only import restorations pass; executable, dependency and unknown-query changes remain bound.');

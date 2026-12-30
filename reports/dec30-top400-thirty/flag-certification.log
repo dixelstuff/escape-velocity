@@ -1,0 +1,25 @@
+{"holes":100,"words":3774672,"exactShots":383019,"held":280,"heldReachable":280,"normalEvents":382739,"missAims":101,"geometryChecks":1120,"recoveryWitnesses":99,"nativeFollowups":181,"weakRecoveryControls":0,"entryFinished":1}
+{"holes":200,"words":7549344,"exactShots":663321,"held":465,"heldReachable":465,"normalEvents":662856,"missAims":245,"geometryChecks":1860,"recoveryWitnesses":184,"nativeFollowups":281,"weakRecoveryControls":0,"entryFinished":2}
+{"holes":300,"words":11285888,"exactShots":953434,"held":601,"heldReachable":601,"normalEvents":952833,"missAims":450,"geometryChecks":2404,"recoveryWitnesses":302,"nativeFollowups":299,"weakRecoveryControls":0,"entryFinished":4}
+{"holes":400,"words":15060560,"exactShots":1240089,"held":741,"heldReachable":741,"normalEvents":1239348,"missAims":681,"geometryChecks":2964,"recoveryWitnesses":385,"nativeFollowups":356,"weakRecoveryControls":0,"entryFinished":5}
+{"holes":500,"words":18873360,"exactShots":1504157,"held":820,"heldReachable":820,"normalEvents":1503337,"missAims":754,"geometryChecks":3280,"recoveryWitnesses":462,"nativeFollowups":358,"weakRecoveryControls":0,"entryFinished":5}
+{"holes":600,"words":22686160,"exactShots":1789107,"held":933,"heldReachable":933,"normalEvents":1788174,"missAims":906,"geometryChecks":3732,"recoveryWitnesses":511,"nativeFollowups":422,"weakRecoveryControls":0,"entryFinished":5}
+{"holes":700,"words":26460832,"exactShots":2070546,"held":1266,"heldReachable":1266,"normalEvents":2069280,"missAims":1089,"geometryChecks":5064,"recoveryWitnesses":744,"nativeFollowups":522,"weakRecoveryControls":0,"entryFinished":6}
+{"holes":800,"words":30273632,"exactShots":2360347,"held":1380,"heldReachable":1380,"normalEvents":2358967,"missAims":1348,"geometryChecks":5520,"recoveryWitnesses":838,"nativeFollowups":542,"weakRecoveryControls":0,"entryFinished":6}
+{"holes":900,"words":33972048,"exactShots":2652098,"held":1514,"heldReachable":1514,"normalEvents":2650584,"missAims":1578,"geometryChecks":6056,"recoveryWitnesses":933,"nativeFollowups":581,"weakRecoveryControls":0,"entryFinished":9}
+{"holes":1000,"words":37784848,"exactShots":2930614,"held":1589,"heldReachable":1589,"normalEvents":2929025,"missAims":1679,"geometryChecks":6356,"recoveryWitnesses":991,"nativeFollowups":598,"weakRecoveryControls":0,"entryFinished":9}
+node:fs:697
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open 'reports/dec28-top400-thirty/publication-receipts/daily-2033-05-22.json'
+    at Object.openSync (node:fs:697:18)
+    at Object.readFileSync (node:fs:543:35)
+    at file:///private/tmp/wg-dec30-top400-thirty/scripts/certify-flag-finish.mjs:18:62 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'reports/dec28-top400-thirty/publication-receipts/daily-2033-05-22.json'
+}
+
+Node.js v26.5.0

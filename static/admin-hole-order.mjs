@@ -1,7 +1,7 @@
 import {excludedFromHoleSelection} from './hole-selection-exclusions.mjs?v=compound-v3-dec28-v1';
-import {hasActiveHoleSelection,activeHoleSelection} from './hole-selection-policy.mjs?v=outgoing-v2-dec29-v1';
+import {hasActiveHoleSelection,activeHoleSelection} from './hole-selection-policy.mjs?v=dec30-top400-thirty-v1';
 /** Keep the current public playtest first without changing permanent archive identity. */
-import {certifiedDefinition} from './hybrid-arrival-collection.mjs?v=dec28-top400-nr05-v1';
+import {certifiedDefinition} from './hybrid-arrival-collection.mjs?v=dec30-top400-thirty-v1';
 export function adminHoleOrder(archive,publicCollection,{includeWithdrawn=false}={}){
  // The archive remains a reference library, never an extra active-selection cohort.
  if(hasActiveHoleSelection(publicCollection))return activeHoleSelection(publicCollection);
