@@ -1,0 +1,859 @@
+﻿2026-12-30T01:05:19.9292300Z Current runner version: '2.338.2'
+2026-12-30T01:05:19.9313782Z ##[group]Runner Image Provisioner
+2026-12-30T01:05:19.9314503Z Hosted Compute Agent
+2026-12-30T01:05:19.9314994Z Version: 20261207.648
+2026-12-30T01:05:19.9315577Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-30T01:05:19.9316206Z Build Date: 2026-12-07T12:11:09Z
+2026-12-30T01:05:19.9316766Z Worker ID: {b5f6f804-dffc-4bcf-9f24-dbc7afe5cfaa}
+2026-12-30T01:05:19.9317412Z Region: westus2
+2026-12-30T01:05:19.9317872Z Cloud: Azure
+2026-12-30T01:05:19.9318342Z ##[endgroup]
+2026-12-30T01:05:19.9319617Z ##[group]Operating System
+2026-12-30T01:05:19.9320186Z Ubuntu
+2026-12-30T01:05:19.9320690Z 26.04.1
+2026-12-30T01:05:19.9321115Z LTS
+2026-12-30T01:05:19.9321566Z ##[endgroup]
+2026-12-30T01:05:19.9322065Z ##[group]Runner Image
+2026-12-30T01:05:19.9322565Z Image: ubuntu-26.04
+2026-12-30T01:05:19.9323076Z Version: 20261214.36.1
+2026-12-30T01:05:19.9324097Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-30T01:05:19.9325726Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-30T01:05:19.9326516Z ##[endgroup]
+2026-12-30T01:05:19.9327629Z ##[group]GITHUB_TOKEN Permissions
+2026-12-30T01:05:19.9329717Z Actions: read
+2026-12-30T01:05:19.9330325Z Contents: read
+2026-12-30T01:05:19.9330791Z Metadata: read
+2026-12-30T01:05:19.9331266Z Pages: write
+2026-12-30T01:05:19.9331723Z ##[endgroup]
+2026-12-30T01:05:19.9333483Z Secret source: Actions
+2026-12-30T01:05:19.9334358Z Cache mode: write
+2026-12-30T01:05:19.9335112Z Prepare workflow directory
+2026-12-30T01:05:19.9641345Z Prepare all required actions
+2026-12-30T01:05:19.9698605Z Getting action download info
+2026-12-30T01:05:20.3532733Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-30T01:05:20.7114785Z Complete job name: regressions
+2026-12-30T01:05:20.7948117Z ##[group]Run actions/checkout@v4
+2026-12-30T01:05:20.7949272Z with:
+2026-12-30T01:05:20.7949711Z   fetch-depth: 8
+2026-12-30T01:05:20.7950143Z   repository: dixelstuff/escape-velocity
+2026-12-30T01:05:20.7953780Z   token: ***
+2026-12-30T01:05:20.7954182Z   ssh-strict: true
+2026-12-30T01:05:20.7954576Z   ssh-user: git
+2026-12-30T01:05:20.7954970Z   persist-credentials: true
+2026-12-30T01:05:20.7955400Z   clean: true
+2026-12-30T01:05:20.7955795Z   sparse-checkout-cone-mode: true
+2026-12-30T01:05:20.7956294Z   fetch-tags: false
+2026-12-30T01:05:20.7956709Z   show-progress: true
+2026-12-30T01:05:20.7957123Z   lfs: false
+2026-12-30T01:05:20.7957510Z   submodules: false
+2026-12-30T01:05:20.7957920Z   set-safe-directory: true
+2026-12-30T01:05:20.7958379Z   allow-unsafe-pr-checkout: false
+2026-12-30T01:05:20.7959303Z ##[endgroup]
+2026-12-30T01:05:20.8839731Z Syncing repository: dixelstuff/escape-velocity
+2026-12-30T01:05:20.8842427Z ##[group]Getting Git version info
+2026-12-30T01:05:20.8843695Z Working directory is '/home/runner/work/escape-velocity/escape-velocity'
+2026-12-30T01:05:20.8845461Z [command]/usr/bin/git version
+2026-12-30T01:05:20.8859754Z git version 2.56.1
+2026-12-30T01:05:20.8872513Z ##[endgroup]
+2026-12-30T01:05:20.8879716Z Temporarily overriding HOME='/home/runner/work/_temp/036ac3fd-24ed-4cb9-a97f-7dac1ded9723' before making global git config changes
+2026-12-30T01:05:20.8881937Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T01:05:20.8883975Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/escape-velocity/escape-velocity
+2026-12-30T01:05:20.9337019Z Deleting the contents of '/home/runner/work/escape-velocity/escape-velocity'
+2026-12-30T01:05:20.9342449Z ##[group]Initializing the repository
+2026-12-30T01:05:20.9345947Z [command]/usr/bin/git init /home/runner/work/escape-velocity/escape-velocity
+2026-12-30T01:05:20.9533085Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-30T01:05:20.9534947Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-30T01:05:20.9537126Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-30T01:05:20.9538733Z hint: call:
+2026-12-30T01:05:20.9539610Z hint:
+2026-12-30T01:05:20.9540641Z hint: 	git config --global init.defaultBranch <name>
+2026-12-30T01:05:20.9541893Z hint:
+2026-12-30T01:05:20.9543093Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-30T01:05:20.9544944Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-30T01:05:20.9546440Z hint:
+2026-12-30T01:05:20.9547417Z hint: 	git branch -m <name>
+2026-12-30T01:05:20.9548687Z hint:
+2026-12-30T01:05:20.9550000Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-30T01:05:20.9552198Z Initialized empty Git repository in /home/runner/work/escape-velocity/escape-velocity/.git/
+2026-12-30T01:05:20.9557973Z [command]/usr/bin/git remote add origin https://github.com/dixelstuff/escape-velocity
+2026-12-30T01:05:20.9905177Z ##[endgroup]
+2026-12-30T01:05:20.9906539Z ##[group]Disabling automatic garbage collection
+2026-12-30T01:05:20.9907612Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-30T01:05:21.0080948Z ##[endgroup]
+2026-12-30T01:05:21.0082068Z ##[group]Setting up auth
+2026-12-30T01:05:21.0087936Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T01:05:21.0123599Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T01:05:21.0522712Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T01:05:21.0555190Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T01:05:21.0796387Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T01:05:21.0826703Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T01:05:21.1065604Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-30T01:05:21.1102272Z ##[endgroup]
+2026-12-30T01:05:21.1103493Z ##[group]Fetching the repository
+2026-12-30T01:05:21.1111354Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=8 origin +2ac1a34b896acdcd51989f1a0b72d294649f0399:refs/remotes/origin/main
+2026-12-30T01:05:54.4410310Z From https://github.com/dixelstuff/escape-velocity
+2026-12-30T01:05:54.4411109Z  * [new ref]           2ac1a34b896acdcd51989f1a0b72d294649f0399 -> origin/main
+2026-12-30T01:05:54.4413839Z ##[endgroup]
+2026-12-30T01:05:54.4414585Z ##[group]Determining the checkout info
+2026-12-30T01:05:54.4416235Z ##[endgroup]
+2026-12-30T01:05:54.4421388Z [command]/usr/bin/git sparse-checkout disable
+2026-12-30T01:05:54.4472761Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-30T01:05:54.4507336Z ##[group]Checking out the ref
+2026-12-30T01:05:54.4510596Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-30T01:05:55.5571081Z Updating files:  21% (4596/21758)
+2026-12-30T01:05:55.5997510Z Updating files:  22% (4787/21758)
+2026-12-30T01:05:55.6274126Z Updating files:  23% (5005/21758)
+2026-12-30T01:05:55.6840390Z Updating files:  24% (5222/21758)
+2026-12-30T01:05:55.7454018Z Updating files:  25% (5440/21758)
+2026-12-30T01:05:55.7559454Z Updating files:  26% (5658/21758)
+2026-12-30T01:05:55.7848421Z Updating files:  27% (5875/21758)
+2026-12-30T01:05:55.7935235Z Updating files:  28% (6093/21758)
+2026-12-30T01:05:55.8039556Z Updating files:  29% (6310/21758)
+2026-12-30T01:05:55.9306158Z Updating files:  30% (6528/21758)
+2026-12-30T01:05:55.9560125Z Updating files:  31% (6745/21758)
+2026-12-30T01:05:55.9717545Z Updating files:  32% (6963/21758)
+2026-12-30T01:05:56.0144767Z Updating files:  33% (7181/21758)
+2026-12-30T01:05:56.0298932Z Updating files:  34% (7398/21758)
+2026-12-30T01:05:56.0603989Z Updating files:  35% (7616/21758)
+2026-12-30T01:05:56.1011246Z Updating files:  36% (7833/21758)
+2026-12-30T01:05:56.1243476Z Updating files:  37% (8051/21758)
+2026-12-30T01:05:56.1828222Z Updating files:  38% (8269/21758)
+2026-12-30T01:05:56.3114768Z Updating files:  39% (8486/21758)
+2026-12-30T01:05:56.3253757Z Updating files:  40% (8704/21758)
+2026-12-30T01:05:56.4129791Z Updating files:  41% (8921/21758)
+2026-12-30T01:05:56.4272827Z Updating files:  42% (9139/21758)
+2026-12-30T01:05:56.4666238Z Updating files:  43% (9356/21758)
+2026-12-30T01:05:56.4737878Z Updating files:  43% (9500/21758)
+2026-12-30T01:05:56.4953207Z Updating files:  44% (9574/21758)
+2026-12-30T01:05:56.5170462Z Updating files:  45% (9792/21758)
+2026-12-30T01:05:56.5371432Z Updating files:  46% (10009/21758)
+2026-12-30T01:05:56.5604167Z Updating files:  47% (10227/21758)
+2026-12-30T01:05:56.5856546Z Updating files:  48% (10444/21758)
+2026-12-30T01:05:56.6659837Z Updating files:  49% (10662/21758)
+2026-12-30T01:05:56.6812544Z Updating files:  50% (10879/21758)
+2026-12-30T01:05:56.8153546Z Updating files:  51% (11097/21758)
+2026-12-30T01:05:56.8257802Z Updating files:  52% (11315/21758)
+2026-12-30T01:05:56.8423479Z Updating files:  53% (11532/21758)
+2026-12-30T01:05:56.8689857Z Updating files:  54% (11750/21758)
+2026-12-30T01:05:57.1427101Z Updating files:  55% (11967/21758)
+2026-12-30T01:05:57.2786227Z Updating files:  56% (12185/21758)
+2026-12-30T01:05:57.2916438Z Updating files:  57% (12403/21758)
+2026-12-30T01:05:57.2989048Z Updating files:  58% (12620/21758)
+2026-12-30T01:05:57.3230333Z Updating files:  59% (12838/21758)
+2026-12-30T01:05:57.3578737Z Updating files:  60% (13055/21758)
+2026-12-30T01:05:57.3677479Z Updating files:  61% (13273/21758)
+2026-12-30T01:05:57.3874954Z Updating files:  62% (13490/21758)
+2026-12-30T01:05:57.4085097Z Updating files:  63% (13708/21758)
+2026-12-30T01:05:57.4289339Z Updating files:  64% (13926/21758)
+2026-12-30T01:05:57.4505528Z Updating files:  65% (14143/21758)
+2026-12-30T01:05:57.4663956Z Updating files:  66% (14361/21758)
+2026-12-30T01:05:57.4702426Z Updating files:  66% (14533/21758)
+2026-12-30T01:05:57.4927014Z Updating files:  67% (14578/21758)
+2026-12-30T01:05:57.5139432Z Updating files:  68% (14796/21758)
+2026-12-30T01:05:57.5336699Z Updating files:  69% (15014/21758)
+2026-12-30T01:05:57.5540246Z Updating files:  70% (15231/21758)
+2026-12-30T01:05:57.5748584Z Updating files:  71% (15449/21758)
+2026-12-30T01:05:57.5950922Z Updating files:  72% (15666/21758)
+2026-12-30T01:05:57.6161044Z Updating files:  73% (15884/21758)
+2026-12-30T01:05:57.6356216Z Updating files:  74% (16101/21758)
+2026-12-30T01:05:57.6548942Z Updating files:  75% (16319/21758)
+2026-12-30T01:05:57.6735054Z Updating files:  76% (16537/21758)
+2026-12-30T01:05:57.6923317Z Updating files:  77% (16754/21758)
+2026-12-30T01:05:57.7121085Z Updating files:  78% (16972/21758)
+2026-12-30T01:05:57.7309534Z Updating files:  79% (17189/21758)
+2026-12-30T01:05:57.7498137Z Updating files:  80% (17407/21758)
+2026-12-30T01:05:57.7684368Z Updating files:  81% (17624/21758)
+2026-12-30T01:05:57.7869386Z Updating files:  82% (17842/21758)
+2026-12-30T01:05:57.8052584Z Updating files:  83% (18060/21758)
+2026-12-30T01:05:57.8240529Z Updating files:  84% (18277/21758)
+2026-12-30T01:05:57.8417244Z Updating files:  85% (18495/21758)
+2026-12-30T01:05:57.8605156Z Updating files:  86% (18712/21758)
+2026-12-30T01:05:57.8792556Z Updating files:  87% (18930/21758)
+2026-12-30T01:05:57.8973388Z Updating files:  88% (19148/21758)
+2026-12-30T01:05:57.9151462Z Updating files:  89% (19365/21758)
+2026-12-30T01:05:57.9242088Z Updating files:  90% (19583/21758)
+2026-12-30T01:05:57.9331185Z Updating files:  91% (19800/21758)
+2026-12-30T01:05:57.9421570Z Updating files:  92% (20018/21758)
+2026-12-30T01:05:57.9509045Z Updating files:  93% (20235/21758)
+2026-12-30T01:05:57.9630603Z Updating files:  94% (20453/21758)
+2026-12-30T01:05:58.4766254Z Updating files:  95% (20671/21758)
+2026-12-30T01:05:58.6055040Z Updating files:  95% (20797/21758)
+2026-12-30T01:05:58.6405513Z Updating files:  96% (20888/21758)
+2026-12-30T01:05:58.6729594Z Updating files:  97% (21106/21758)
+2026-12-30T01:05:58.7254721Z Updating files:  98% (21323/21758)
+2026-12-30T01:05:58.7356247Z Updating files:  99% (21541/21758)
+2026-12-30T01:05:58.7357124Z Updating files: 100% (21758/21758)
+2026-12-30T01:05:58.7357489Z Updating files: 100% (21758/21758), done.
+2026-12-30T01:05:58.8209513Z Switched to a new branch 'main'
+2026-12-30T01:05:58.8216174Z branch 'main' set up to track 'origin/main'.
+2026-12-30T01:05:58.8405569Z ##[endgroup]
+2026-12-30T01:05:58.8453974Z [command]/usr/bin/git log -1 --format=%H
+2026-12-30T01:05:58.8479397Z 2ac1a34b896acdcd51989f1a0b72d294649f0399
+2026-12-30T01:05:58.8788326Z ##[group]Run git fetch --no-tags --depth=1 origin 9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 ebc07d779d8ea15d90fde9312b679e7993dd774a 2819338bbde61211f2cb0c93ba1936a7652dd537 f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77 d6eb74ece385770126bd6eecaabcc4cf5b957654 f442f8090a2a3d27dc6a57551de94ef3dea234c4 455365dcff992bc3fa499beb36ab66083fe50c63
+2026-12-30T01:05:58.8790906Z [36;1mgit fetch --no-tags --depth=1 origin 9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 ebc07d779d8ea15d90fde9312b679e7993dd774a 2819338bbde61211f2cb0c93ba1936a7652dd537 f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77 d6eb74ece385770126bd6eecaabcc4cf5b957654 f442f8090a2a3d27dc6a57551de94ef3dea234c4 455365dcff992bc3fa499beb36ab66083fe50c63[0m
+2026-12-30T01:05:58.8830933Z shell: /usr/bin/bash -e {0}
+2026-12-30T01:05:58.8831172Z ##[endgroup]
+2026-12-30T01:06:02.0552064Z From https://github.com/dixelstuff/escape-velocity
+2026-12-30T01:06:02.0552667Z  * branch              9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 -> FETCH_HEAD
+2026-12-30T01:06:02.0553216Z  * branch              ebc07d779d8ea15d90fde9312b679e7993dd774a -> FETCH_HEAD
+2026-12-30T01:06:02.0553732Z  * branch              2819338bbde61211f2cb0c93ba1936a7652dd537 -> FETCH_HEAD
+2026-12-30T01:06:02.0554248Z  * branch              f78168c768d946ce6a063d872c543a8452398626 -> FETCH_HEAD
+2026-12-30T01:06:02.0554774Z  * branch              0b9f1d795655274d0565778875fecca17458565b -> FETCH_HEAD
+2026-12-30T01:06:02.0555290Z  * branch              94e255e341ee2252cb661593da063c6a36305b77 -> FETCH_HEAD
+2026-12-30T01:06:02.0555811Z  * branch              d6eb74ece385770126bd6eecaabcc4cf5b957654 -> FETCH_HEAD
+2026-12-30T01:06:02.0556355Z  * branch              f442f8090a2a3d27dc6a57551de94ef3dea234c4 -> FETCH_HEAD
+2026-12-30T01:06:02.0556894Z  * branch              455365dcff992bc3fa499beb36ab66083fe50c63 -> FETCH_HEAD
+2026-12-30T01:06:02.0597574Z ##[group]Run node scripts/verify-dec30-top400-thirty.mjs
+2026-12-30T01:06:02.0598381Z [36;1mnode scripts/verify-dec30-top400-thirty.mjs[0m
+2026-12-30T01:06:02.0598934Z [36;1mnode scripts/verify-dec30-top400-placement.mjs[0m
+2026-12-30T01:06:02.0599233Z [36;1mnode scripts/verify-dec30-top400-flag.mjs[0m
+2026-12-30T01:06:02.0599538Z [36;1mnode reports/dec30-top400-thirty/release.mjs --verify[0m
+2026-12-30T01:06:02.0599848Z [36;1mnode tests/test_placement_spelling_replay.mjs[0m
+2026-12-30T01:06:02.0600126Z [36;1mnode tests/test_stronger_outgoing_support.mjs[0m
+2026-12-30T01:06:02.0600397Z [36;1mnode tests/test_off_complete_removal.mjs[0m
+2026-12-30T01:06:02.0600659Z [36;1mnode tests/test_fresh_top300_thirty.mjs[0m
+2026-12-30T01:06:02.0600929Z [36;1mnode tests/test_forward_opening_thirty.mjs[0m
+2026-12-30T01:06:02.0601210Z [36;1mnode tests/test_familiar_forward_thirty.mjs[0m
+2026-12-30T01:06:02.0601467Z [36;1mnode tests/test_superlative_thirty.mjs[0m
+2026-12-30T01:06:02.0601760Z [36;1mnode tests/test_pair_selection_scope.mjs[0m
+2026-12-30T01:06:02.0602017Z [36;1mnode tests/test_authoring_synonyms.mjs[0m
+2026-12-30T01:06:02.0602432Z [36;1mnode tests/test_synonym_opening_refresh.mjs[0m
+2026-12-30T01:06:02.0602695Z [36;1mnode tests/test_authoring_directions.mjs[0m
+2026-12-30T01:06:02.0602946Z [36;1mnode tests/test_authoring_colours.mjs[0m
+2026-12-30T01:06:02.0603208Z [36;1mnode tests/test_authoring_direct_legs.mjs[0m
+2026-12-30T01:06:02.0603467Z [36;1mnode tests/test_authoring_checks.mjs[0m
+2026-12-30T01:06:02.0603736Z [36;1mnode tests/test_authoring_editorial_review.mjs[0m
+2026-12-30T01:06:02.0604031Z [36;1mnode scripts/build-arrival-pairs.mjs --check[0m
+2026-12-30T01:06:02.0604326Z [36;1mnode scripts/build-dogleg-entry-data.mjs --check[0m
+2026-12-30T01:06:02.0604615Z [36;1mnode tests/test_setup_earned_entry.mjs[0m
+2026-12-30T01:06:02.0604880Z [36;1mnode tests/test_breadth_eligibility.mjs[0m
+2026-12-30T01:06:02.0605159Z [36;1mnode tests/test_pair_refresh_compatibility.mjs[0m
+2026-12-30T01:06:02.0605423Z [36;1mnode tests/test_arrival_pairs.mjs[0m
+2026-12-30T01:06:02.0605670Z [36;1mnode tests/test_arrival_cleverness.mjs[0m
+2026-12-30T01:06:02.0605930Z [36;1mnode tests/test_hybrid_arrival.mjs[0m
+2026-12-30T01:06:02.0606181Z [36;1mnode tests/test_hybrid_migration.mjs[0m
+2026-12-30T01:06:02.0673612Z [36;1mnode tests/test_hybrid_collection.mjs[0m
+2026-12-30T01:06:02.0673943Z [36;1mnode tests/test_contact_adjustments.mjs[0m
+2026-12-30T01:06:02.0674229Z [36;1mnode tests/test_outgoing_contact.mjs[0m
+2026-12-30T01:06:02.0674514Z [36;1mnode tests/test_smooth_outgoing_support.mjs[0m
+2026-12-30T01:06:02.0674816Z [36;1mnode tests/test_flag_finish_witnesses.mjs[0m
+2026-12-30T01:06:02.0675116Z [36;1mnode tests/test_flag_finish_hold.mjs[0m
+2026-12-30T01:06:02.0675418Z [36;1mnode tests/test_dogleg_placement.mjs[0m
+2026-12-30T01:06:02.0675679Z [36;1mnode tests/test_authoring_water.mjs[0m
+2026-12-30T01:06:02.0675990Z [36;1mnode reports/dec25-top600-thirty/test-tee-comparison.mjs[0m
+2026-12-30T01:06:02.0676346Z [36;1mnode reports/dec25-top600-thirty/test-tee-return.mjs[0m
+2026-12-30T01:06:02.0676657Z [36;1mnode tests/test_flag_scorer_compatibility.mjs[0m
+2026-12-30T01:06:02.0676945Z [36;1mnode tests/test_authoring_pool_feedback.mjs[0m
+2026-12-30T01:06:02.0677205Z [36;1mnode tests/test_contact_pairs_v2.mjs[0m
+2026-12-30T01:06:02.0677457Z [36;1mnode tests/test_contact_pairs_v3.mjs[0m
+2026-12-30T01:06:02.0677717Z [36;1mnode tests/test_vocabulary_expansion.mjs[0m
+2026-12-30T01:06:02.0677973Z [36;1mnode tests/test_finishing_role82.mjs[0m
+2026-12-30T01:06:02.0678224Z [36;1mnode tests/test_cleverness_revisit.mjs[0m
+2026-12-30T01:06:02.0678633Z [36;1mnode tests/test_unified_pair_release.mjs[0m
+2026-12-30T01:06:02.0678894Z [36;1mnode tests/test_unified_removals.mjs[0m
+2026-12-30T01:06:02.0679144Z [36;1mnode tests/test_combined_cleverness.mjs[0m
+2026-12-30T01:06:02.0679412Z [36;1mnode tests/test_predicted_recognition.mjs[0m
+2026-12-30T01:06:02.0679980Z [36;1mnode tests/test_removable_ceiling.mjs[0m
+2026-12-30T01:06:02.0680257Z [36;1mnode tests/test_linguistic_cleverness.mjs[0m
+2026-12-30T01:06:02.0680535Z [36;1mnode tests/test_watched28_nr02.mjs[0m
+2026-12-30T01:06:02.0680785Z [36;1mnode tests/test_nr05_frozen_assets.mjs[0m
+2026-12-30T01:06:02.0681122Z [36;1mnode scripts/build-linguistic-cleverness-release.mjs --check[0m
+2026-12-30T01:06:02.0681505Z [36;1mnode tests/test_dec30_authoring_import_bindings.mjs[0m
+2026-12-30T01:06:02.0681847Z [36;1mnode tests/test_reviewed_catalogue_497.mjs[0m
+2026-12-30T01:06:02.0682119Z [36;1mnode tests/test_reviewed_catalogue_737.mjs[0m
+2026-12-30T01:06:02.0682375Z [36;1mnode tests/test_reviewed_catalogue_846.mjs[0m
+2026-12-30T01:06:02.0682639Z [36;1mnode tests/test_cleverness_storage_upgrade.mjs[0m
+2026-12-30T01:06:02.0682942Z [36;1mnode scripts/check-cleverness-release-assets.mjs[0m
+2026-12-30T01:06:02.0683229Z [36;1mnode tests/test_live_opportunity08.mjs[0m
+2026-12-30T01:06:02.0683486Z [36;1mnode tests/test_one_stroke_bonus.mjs[0m
+2026-12-30T01:06:02.0683741Z [36;1mnode tests/test_best_route_selection.mjs[0m
+2026-12-30T01:06:02.0684001Z [36;1mnode tests/test_interface_repairs.mjs[0m
+2026-12-30T01:06:02.0684402Z [36;1mnode tests/test_personal_play_storage.mjs[0m
+2026-12-30T01:06:02.0684667Z [36;1mnode tests/test_play_archive.mjs[0m
+2026-12-30T01:06:02.0684916Z [36;1mnode tests/test_shared_play_storage.mjs[0m
+2026-12-30T01:06:02.0685174Z [36;1mnode tests/test_semantic_bunker.mjs[0m
+2026-12-30T01:06:02.0685418Z [36;1mnode tests/test_bunker_examples.mjs[0m
+2026-12-30T01:06:02.0685669Z [36;1mnode tests/test_bunker_hit_only.mjs[0m
+2026-12-30T01:06:02.0685912Z [36;1mnode tests/test_personal_completed_ui.mjs[0m
+2026-12-30T01:06:02.0686164Z [36;1mnode tests/test_example_routes.mjs[0m
+2026-12-30T01:06:02.0686443Z [36;1mnode tests/test_external_pair_gameplay_release.mjs[0m
+2026-12-30T01:06:02.0686733Z [36;1mnode tests/test_pair_cleanup_146.mjs[0m
+2026-12-30T01:06:02.0687010Z [36;1mnode tests/test_pair_cleanup_entry_provenance.mjs[0m
+2026-12-30T01:06:02.0687287Z [36;1mnode tests/test_admin_ui_work.mjs[0m
+2026-12-30T01:06:02.0687526Z [36;1mnode tests/test_semantic_warm.mjs[0m
+2026-12-30T01:06:02.0687758Z [36;1mnode tests/test_personal_reset.mjs[0m
+2026-12-30T01:06:02.0687990Z [36;1mnode tests/test_personal_daily.mjs[0m
+2026-12-30T01:06:02.0688250Z [36;1mnode tests/test_selection_cleanup.mjs[0m
+2026-12-30T01:06:02.0688639Z [36;1mnode tests/test_hole_retirement.mjs[0m
+2026-12-30T01:06:02.0688878Z [36;1mnode tests/test_word_first_review.mjs[0m
+2026-12-30T01:06:02.0689126Z [36;1mnode tests/test_word_first_20.mjs[0m
+2026-12-30T01:06:02.0689356Z [36;1mnode tests/test_word_landscape_30.mjs[0m
+2026-12-30T01:06:02.0689593Z [36;1mnode tests/test_dogleg_choice_30.mjs[0m
+2026-12-30T01:06:02.0689836Z [36;1mnode tests/test_simulation_pilot.mjs[0m
+2026-12-30T01:06:02.0690088Z [36;1mnode tests/test_open_landscapes_30.mjs[0m
+2026-12-30T01:06:02.0690362Z [36;1mnode tests/test_open_landscapes_30_v2.mjs[0m
+2026-12-30T01:06:02.0690617Z [36;1mnode tests/test_public_fifty.mjs[0m
+2026-12-30T01:06:02.0690849Z [36;1mnode tests/test_public_selection.mjs[0m
+2026-12-30T01:06:02.0691107Z [36;1mnode tests/test_fresh_public_fifty.mjs[0m
+2026-12-30T01:06:02.0691358Z [36;1mnode tests/test_discovery_public_twenty.mjs[0m
+2026-12-30T01:06:02.0691619Z [36;1mnode tests/test_novel_public_twenty.mjs[0m
+2026-12-30T01:06:02.0691860Z [36;1mnode tests/test_clear_public_twenty.mjs[0m
+2026-12-30T01:06:02.0692133Z [36;1mnode tests/test_rich_associations_thirty.mjs[0m
+2026-12-30T01:06:02.0692413Z [36;1mnode tests/test_everyday_contexts_thirty.mjs[0m
+2026-12-30T01:06:02.0692685Z [36;1mnode tests/test_grounded_exploration_thirty.mjs[0m
+2026-12-30T01:06:02.0692957Z [36;1mnode tests/test_light_exploration_ten.mjs[0m
+2026-12-30T01:06:02.0693212Z [36;1mnode tests/test_specific_words_twenty.mjs[0m
+2026-12-30T01:06:02.0693482Z [36;1mnode tests/test_concept_transitions_twenty.mjs[0m
+2026-12-30T01:06:02.0693915Z [36;1mnode tests/test_discovery_replacement_twenty.mjs[0m
+2026-12-30T01:06:02.0694198Z [36;1mnode tests/test_inviting_discovery_ten.mjs[0m
+2026-12-30T01:06:02.0694464Z [36;1mnode tests/test_fresh_concepts_twenty.mjs[0m
+2026-12-30T01:06:02.0694711Z [36;1mnode tests/test_vivid_discovery_ten.mjs[0m
+2026-12-30T01:06:02.0694956Z [36;1mnode tests/test_four_styles_twenty.mjs[0m
+2026-12-30T01:06:02.0695221Z [36;1mnode tests/test_everyday_transitions_twenty.mjs[0m
+2026-12-30T01:06:02.0695498Z [36;1mnode tests/test_landing_opportunities_twenty.mjs[0m
+2026-12-30T01:06:02.0695793Z [36;1mnode tests/test_meaningful_discovery_twenty.mjs[0m
+2026-12-30T01:06:02.0696069Z [36;1mnode tests/test_grounded_discoveries_thirty.mjs[0m
+2026-12-30T01:06:02.0696342Z [36;1mnode tests/test_landing_choice_ten.mjs[0m
+2026-12-30T01:06:02.0696599Z [36;1mnode tests/test_varied_contexts_twenty.mjs[0m
+2026-12-30T01:06:02.0696868Z [36;1mnode tests/test_public_forty_and_new_twenty.mjs[0m
+2026-12-30T01:06:02.0697153Z [36;1mnode tests/test_random_replacement_twenty.mjs[0m
+2026-12-30T01:06:02.0697440Z [36;1mnode tests/test_familiar_replacement_nineteen.mjs[0m
+2026-12-30T01:06:02.0697856Z [36;1mnode tests/test_reviewed_ten_and_new_twenty.mjs[0m
+2026-12-30T01:06:02.0698140Z [36;1mnode tests/test_feedback_promotions_twenty.mjs[0m
+2026-12-30T01:06:02.0698402Z [36;1mnode tests/test_append_twenty_379.mjs[0m
+2026-12-30T01:06:02.0698869Z [36;1mnode tests/test_played_regression_twenty.mjs[0m
+2026-12-30T01:06:02.0699127Z [36;1mnode tests/test_append_ten_414.mjs[0m
+2026-12-30T01:06:02.0699375Z [36;1mnode tests/test_promotions_and_thirty.mjs[0m
+2026-12-30T01:06:02.0699628Z [36;1mnode tests/test_top_seventy_thirty.mjs[0m
+2026-12-30T01:06:02.0699878Z [36;1mnode tests/test_top_hundred_thirty.mjs[0m
+2026-12-30T01:06:02.0700130Z [36;1mnode tests/test_top_one_twenty_thirty.mjs[0m
+2026-12-30T01:06:02.0700397Z [36;1mnode tests/test_inviting_access_thirty.mjs[0m
+2026-12-30T01:06:02.0700669Z [36;1mnode tests/test_familiar_discovery_thirty.mjs[0m
+2026-12-30T01:06:02.0700923Z [36;1mnode tests/test_top140_thirty.mjs[0m
+2026-12-30T01:06:02.0701153Z [36;1mnode tests/test_top160_thirty.mjs[0m
+2026-12-30T01:06:02.0701399Z [36;1mnode tests/test_broad_access_thirty.mjs[0m
+2026-12-30T01:06:02.0701657Z [36;1mnode tests/test_partial_broad_review.mjs[0m
+2026-12-30T01:06:02.0701917Z [36;1mnode tests/test_everyday_pool_thirty.mjs[0m
+2026-12-30T01:06:02.0702172Z [36;1mnode tests/test_watched_bridges_thirty.mjs[0m
+2026-12-30T01:06:02.0702434Z [36;1mnode tests/test_onward_discovery_thirty.mjs[0m
+2026-12-30T01:06:02.0702698Z [36;1mnode tests/test_broad_watch_thirty.mjs[0m
+2026-12-30T01:06:02.0702952Z [36;1mnode tests/test_hybrid_discovery_thirty.mjs[0m
+2026-12-30T01:06:02.0703215Z [36;1mnode tests/test_family_discovery_thirty.mjs[0m
+2026-12-30T01:06:02.0703467Z [36;1mnode tests/test_december_five_thirty.mjs[0m
+2026-12-30T01:06:02.0703720Z [36;1mnode tests/test_december_seven_thirty.mjs[0m
+2026-12-30T01:06:02.0703977Z [36;1mnode tests/test_december_eight_thirty.mjs[0m
+2026-12-30T01:06:02.0704251Z [36;1mnode tests/test_december_eight_second_thirty.mjs[0m
+2026-12-30T01:06:02.0704527Z [36;1mnode tests/test_december_six_thirty.mjs[0m
+2026-12-30T01:06:02.0704808Z [36;1mnode tests/test_completed_december_six_curation.mjs[0m
+2026-12-30T01:06:02.0705078Z [36;1mnode tests/test_hole_feedback.mjs[0m
+2026-12-30T01:06:02.0705317Z [36;1mnode tests/test_hole_one_replacement.mjs[0m
+2026-12-30T01:06:02.0705564Z [36;1mnode tests/test_new_best_finish.mjs[0m
+2026-12-30T01:06:02.0705803Z [36;1mnode tests/test_tap_dogleg.mjs[0m
+2026-12-30T01:06:02.0706044Z [36;1mnode tests/test_dogleg_strategy_bonus.mjs[0m
+2026-12-30T01:06:02.0706296Z [36;1mnode tests/test_dogleg_continuation.mjs[0m
+2026-12-30T01:06:02.0706547Z [36;1mnode tests/test_incoming_dogleg_credit.mjs[0m
+2026-12-30T01:06:02.0706810Z [36;1mnode tests/test_playable_vocabulary.mjs[0m
+2026-12-30T01:06:02.0707179Z [36;1mnode tests/test_spelling_equivalence.mjs[0m
+2026-12-30T01:06:02.0707434Z [36;1mnode tests/test_spelling_cleverness.mjs[0m
+2026-12-30T01:06:02.0707684Z [36;1mnode tests/test_future_daily_proposals.mjs[0m
+2026-12-30T01:06:02.0707934Z [36;1mnode tests/test_fresh_daily_30.mjs[0m
+2026-12-30T01:06:02.0708163Z [36;1mnode tests/test_fresh_daily_50.mjs[0m
+2026-12-30T01:06:02.0708398Z [36;1mnode tests/test_discovery_daily_50.mjs[0m
+2026-12-30T01:06:02.0708839Z [36;1mnode tests/test_personal_daily_panel.mjs[0m
+2026-12-30T01:06:02.0709083Z [36;1mnode tests/test_band_free.mjs[0m
+2026-12-30T01:06:02.0709326Z [36;1mnode tests/test_relaxed_leg_factors.mjs[0m
+2026-12-30T01:06:02.0709574Z [36;1mnode tests/test_vector_cleverness.mjs[0m
+2026-12-30T01:06:02.0709816Z [36;1mnode tests/test_progressive.mjs[0m
+2026-12-30T01:06:02.0710058Z [36;1mnode tests/test_progressive_recovery.mjs[0m
+2026-12-30T01:06:02.0710299Z [36;1mnode tests/test_browser.mjs[0m
+2026-12-30T01:06:02.0710521Z [36;1mnode tests/test_round_summary.mjs[0m
+2026-12-30T01:06:02.0710752Z [36;1mnode tests/test_log.mjs[0m
+2026-12-30T01:06:02.0710961Z [36;1mnode tests/test_map.mjs[0m
+2026-12-30T01:06:02.0711185Z [36;1mnode tests/test_course_appearance.mjs[0m
+2026-12-30T01:06:02.0711555Z [36;1mnode tests/test_shot_motion.mjs[0m
+2026-12-30T01:06:02.0711788Z [36;1mnode tests/test_typing_layout.mjs[0m
+2026-12-30T01:06:02.0712018Z [36;1mnode tests/test_label_motion.mjs[0m
+2026-12-30T01:06:02.0712252Z [36;1mnode tests/test_word_taps.mjs[0m
+2026-12-30T01:06:02.0712475Z [36;1mnode tests/test_chip_range.mjs[0m
+2026-12-30T01:06:02.0712699Z [36;1mnode tests/test_startup.mjs[0m
+2026-12-30T01:06:02.0712928Z [36;1mnode tests/test_new_discoveries.mjs[0m
+2026-12-30T01:06:02.0713232Z [36;1mnode tests/test_course.mjs[0m
+2026-12-30T01:06:02.0713453Z [36;1mnode tests/test_auto_finish.mjs[0m
+2026-12-30T01:06:02.0713711Z [36;1mnode tests/test_short_second_leg_finish.mjs[0m
+2026-12-30T01:06:02.0713971Z [36;1mnode tests/test_short_leg_recovery.mjs[0m
+2026-12-30T01:06:02.0714228Z [36;1mnode tests/test_flag_contact_curve.mjs[0m
+2026-12-30T01:06:02.0714466Z [36;1mnode tests/test_plural_rescue.mjs[0m
+2026-12-30T01:06:02.0714700Z [36;1mnode tests/test_word_families.mjs[0m
+2026-12-30T01:06:02.0714927Z [36;1mnode tests/test_waypoint.mjs[0m
+2026-12-30T01:06:02.0715175Z [36;1mnode tests/test_waypoint_contact_geometry.mjs[0m
+2026-12-30T01:06:02.0715458Z [36;1mnode tests/test_strong_dogleg_finish.mjs[0m
+2026-12-30T01:06:02.0715722Z [36;1mnode tests/test_waypoint_assessment.mjs[0m
+2026-12-30T01:06:02.0715961Z [36;1mnode tests/test_headwind.mjs[0m
+2026-12-30T01:06:02.0716184Z [36;1mnode tests/test_word_model.mjs[0m
+2026-12-30T01:06:02.0716413Z [36;1mnode tests/test_local_scaling.mjs[0m
+2026-12-30T01:06:02.0716679Z [36;1mnode tests/test_daily_discoveries.mjs[0m
+2026-12-30T01:06:02.0717039Z [36;1mnode tests/test_course_dialog.mjs[0m
+2026-12-30T01:06:02.0717385Z [36;1mnode tests/test_tour_course.mjs[0m
+2026-12-30T01:06:02.0717640Z [36;1mnode tests/test_competitive_course.mjs[0m
+2026-12-30T01:06:02.0717905Z [36;1mnode tests/test_semantic_analysis.mjs[0m
+2026-12-30T01:06:02.0718155Z [36;1mnode tests/test_semantic_journey.mjs[0m
+2026-12-30T01:06:02.0718397Z [36;1mnode tests/test_cleverness.mjs[0m
+2026-12-30T01:06:02.0718830Z [36;1mnode tests/test_cleverness_panel.mjs[0m
+2026-12-30T01:06:02.0719073Z [36;1mnode tests/test_cleverness_worker.mjs[0m
+2026-12-30T01:06:02.0719313Z [36;1mnode tests/test_association.mjs[0m
+2026-12-30T01:06:02.0719543Z [36;1mnode tests/test_association_panel.mjs[0m
+2026-12-30T01:06:02.0719783Z [36;1mnode tests/test_association_worker.mjs[0m
+2026-12-30T01:06:02.0720029Z [36;1mnode tests/test_cleverness_v4.mjs[0m
+2026-12-30T01:06:02.0720269Z [36;1mnode tests/test_cleverness_v4_panel.mjs[0m
+2026-12-30T01:06:02.0720527Z [36;1mnode tests/test_cleverness_v4_worker.mjs[0m
+2026-12-30T01:06:02.0720772Z [36;1mnode tests/test_cleverness_v5.mjs[0m
+2026-12-30T01:06:02.0721008Z [36;1mnode tests/test_cleverness_v5_panel.mjs[0m
+2026-12-30T01:06:02.0721404Z [36;1mnode tests/test_cleverness_v5_worker.mjs[0m
+2026-12-30T01:06:02.0721679Z [36;1mnode tests/test_hole_solution_landscape.mjs[0m
+2026-12-30T01:06:02.0721947Z [36;1mnode tests/test_semantic_panel.mjs[0m
+2026-12-30T01:06:02.0722190Z [36;1mnode tests/test_rolling_course.mjs[0m
+2026-12-30T01:06:02.0722421Z [36;1mnode tests/test_result_actions.mjs[0m
+2026-12-30T01:06:02.0722659Z [36;1mnode tests/test_result_map_retry.mjs[0m
+2026-12-30T01:06:02.0722898Z [36;1mnode tests/test_result_review.mjs[0m
+2026-12-30T01:06:02.0723129Z [36;1mnode tests/test_cubic_stretch.mjs[0m
+2026-12-30T01:06:02.0723365Z [36;1mnode tests/test_durable_results.mjs[0m
+2026-12-30T01:06:02.0723623Z [36;1mnode tests/test_completed_map_frame.mjs[0m
+2026-12-30T01:06:02.0723870Z [36;1mnode tests/test_result_map_camera.mjs[0m
+2026-12-30T01:06:02.0724104Z [36;1mnode tests/test_how_to_play.mjs[0m
+2026-12-30T01:06:02.0724342Z [36;1mnode tests/test_overlay_presentation.mjs[0m
+2026-12-30T01:06:02.0724587Z [36;1mnode tests/test_bag_play.mjs[0m
+2026-12-30T01:06:02.0724807Z [36;1mnode tests/test_stroke_play.mjs[0m
+2026-12-30T01:06:02.0725030Z [36;1mnode tests/test_success_mode.mjs[0m
+2026-12-30T01:06:02.0725372Z [36;1mnode tests/test_course_round.mjs[0m
+2026-12-30T01:06:02.0725613Z [36;1mnode tests/test_practice_scorecard.mjs[0m
+2026-12-30T01:06:02.0725865Z [36;1mnode tests/test_attempt_ghosts.mjs[0m
+2026-12-30T01:06:02.0726101Z [36;1mnode tests/test_play_feedback.mjs[0m
+2026-12-30T01:06:02.0726327Z [36;1mnode tests/test_hubs.mjs[0m
+2026-12-30T01:06:02.0726546Z [36;1mnode tests/test_hub_warning.mjs[0m
+2026-12-30T01:06:02.0726761Z [36;1mnode tests/test_skill.mjs[0m
+2026-12-30T01:06:02.0726992Z [36;1mnode tests/test_skill_connections.mjs[0m
+2026-12-30T01:06:02.0727229Z [36;1mnode tests/test_specificity.mjs[0m
+2026-12-30T01:06:02.0727449Z [36;1mnode tests/test_route_review.mjs[0m
+2026-12-30T01:06:02.0727674Z [36;1mnode tests/test_bridge_feedback.mjs[0m
+2026-12-30T01:06:02.0727920Z [36;1mnode tests/test_skill_feedback.mjs[0m
+2026-12-30T01:06:02.0761131Z shell: /usr/bin/bash -e {0}
+2026-12-30T01:06:02.0761369Z ##[endgroup]
+2026-12-30T01:07:00.3487371Z Verified6 withdrawals,24 top400 owner examples,1030 fixed-route finishes,30 bounded authoring proofs and1060-hole selection; all1064 prior placement rows preserved.
+2026-12-30T01:07:01.1933765Z {"authoringScope":"passed","unchangedStaticFiles":8000,"queryOnlyFiles":12,"oldPermanentDefinitionsPreserved":2406,"mechanicsPairScorerModelVocabularyExact":true}
+2026-12-30T01:07:01.7902958Z {"passed":true,"active":1060,"priorListsPreserved":1064,"newLists":30,"newCanonicalEntries":291}
+2026-12-30T01:07:02.2233189Z {"passed":true,"active":1060,"oldExactBindingsPreserved":1060,"newExactBindings":30,"totalHistoricalBindings":1090,"newAssessedPairs":125,"newSemanticFlagReviews":0}
+2026-12-30T01:07:02.9284533Z Checking frozen candidate 10 for daily-2033-05-22
+2026-12-30T01:07:04.2133750Z Checking frozen candidate 36 for daily-2033-05-23
+2026-12-30T01:07:05.3399291Z Checking frozen candidate 96 for daily-2033-05-24
+2026-12-30T01:07:06.3437686Z Checking frozen candidate 98 for daily-2033-05-25
+2026-12-30T01:07:07.3326807Z Checking frozen candidate 113 for daily-2033-05-26
+2026-12-30T01:07:08.4013716Z Checking frozen candidate 129 for daily-2033-05-27
+2026-12-30T01:07:09.4477584Z Checking frozen candidate 161 for daily-2033-05-28
+2026-12-30T01:07:10.4862945Z Checking frozen candidate 175 for daily-2033-05-29
+2026-12-30T01:07:11.5259405Z Checking frozen candidate 187 for daily-2033-05-30
+2026-12-30T01:07:12.5509323Z Checking frozen candidate 192 for daily-2033-05-31
+2026-12-30T01:07:13.5748317Z Checking frozen candidate 195 for daily-2033-06-01
+2026-12-30T01:07:14.6647906Z Checking frozen candidate 202 for daily-2033-06-02
+2026-12-30T01:07:15.7284832Z Checking frozen candidate 203 for daily-2033-06-03
+2026-12-30T01:07:16.7764628Z Checking frozen candidate 234 for daily-2033-06-04
+2026-12-30T01:07:17.7993115Z Checking frozen candidate 284 for daily-2033-06-05
+2026-12-30T01:07:18.7560995Z Checking frozen candidate 293 for daily-2033-06-06
+2026-12-30T01:07:19.7887658Z Checking frozen candidate 300 for daily-2033-06-07
+2026-12-30T01:07:20.8250011Z Checking frozen candidate 352 for daily-2033-06-08
+2026-12-30T01:07:21.8695962Z Checking frozen candidate 357 for daily-2033-06-09
+2026-12-30T01:07:22.8992944Z Checking frozen candidate 404 for daily-2033-06-10
+2026-12-30T01:07:23.8784694Z Checking frozen candidate 470 for daily-2033-06-11
+2026-12-30T01:07:24.9167781Z Checking frozen candidate 547 for daily-2033-06-12
+2026-12-30T01:07:25.9281331Z Checking frozen candidate 562 for daily-2033-06-13
+2026-12-30T01:07:26.9633899Z Checking frozen candidate 881 for daily-2033-06-14
+2026-12-30T01:07:28.0065351Z Checking frozen candidate 925 for daily-2033-06-15
+2026-12-30T01:07:28.9668646Z Checking frozen candidate 1361 for daily-2033-06-16
+2026-12-30T01:07:30.0006980Z Checking frozen candidate 1368 for daily-2033-06-17
+2026-12-30T01:07:30.9712951Z Checking frozen candidate 1373 for daily-2033-06-18
+2026-12-30T01:07:32.0120095Z Checking frozen candidate 1385 for daily-2033-06-19
+2026-12-30T01:07:33.0207817Z Checking frozen candidate 1501 for daily-2033-06-20
+2026-12-30T01:07:33.9690039Z Exact editorial and mechanical approvals: 30 rejections: []
+2026-12-30T01:07:36.2562183Z {
+2026-12-30T01:07:36.2562517Z   originalSaveExact: true,
+2026-12-30T01:07:36.2562857Z   canonicalUKUSReplay: true,
+2026-12-30T01:07:36.2563202Z   wrongIdentityAndThresholdRejected: true,
+2026-12-30T01:07:36.2563555Z   score: 90.00282687279784
+2026-12-30T01:07:36.2563842Z }
+2026-12-30T01:07:37.5199889Z {"passed":true,"old21Hit":0.20699901165288961,"new22Miss":0.21258173557703403,"raw":0.2115087154561479,"geometryExact":true,"savedPrefixExact":true,"commitOnlyAdoption":true,"oldCurveExact":true,"shortAndRecoveryPreserved":true}
+2026-12-30T01:07:39.2998708Z {
+2026-12-30T01:07:39.2999018Z   status: 'passed',
+2026-12-30T01:07:39.2999342Z   allTwelvePairGenerationsRejectOff: true,
+2026-12-30T01:07:39.2999800Z   dictionarySupplementAndArrivalRejectOff: true,
+2026-12-30T01:07:39.3000219Z   recognitionAndScoringRejectOff: true,
+2026-12-30T01:07:39.3000575Z   oldOffRoutesDiscarded: true,
+2026-12-30T01:07:39.3000885Z   noSavedException: true,
+2026-12-30T01:07:39.3001188Z   staleMergesCannotRestoreOff: true,
+2026-12-30T01:07:39.3001548Z   owner17RoutePasses: true,
+2026-12-30T01:07:39.3001903Z   remainingWordIdentitiesNotSubstringFiltered: true
+2026-12-30T01:07:39.3002260Z }
+2026-12-30T01:07:54.7369209Z Fresh top300 passed:23 exact promotions, six1–3 removals, unrated retained, new#578–607 appended,1727 original definitions/certificates preserved,607 public/admin, current MD/frozen nominations/usage counts, memory-only progress and30 independent complete-vocabulary certificates.
+2026-12-30T01:08:10.2706840Z Forward opening replacements passed:30 withdrawals, TRUST4 at150, new30 at578–607,1757 old definitions/certificates preserved,607 public/admin, bound current receipts, frozen seed and30 independent full-vocabulary replays; memory-only progress preserved.
+2026-12-30T01:08:26.0335826Z Familiar-forward thirty passed:23 exact promotions/top300 with observed-result mixing, seven1–3 withdrawals,600 retained plus30 appended601–630,1787 old definitions/certificates exact, current MD/seed/receipts,30 independent full-vocabulary replays, memory-only progress/custom preservation.
+2026-12-30T01:08:41.7787195Z Current design thirty passed:24 promotions in top300, six withdrawals,624 retained plus30 appended625–654,1817 old definitions/certificates exact, current MD/seed/receipts,30 independent full-vocabulary Game replays, memory-only progress/custom preservation.
+2026-12-30T01:08:41.8371757Z Pair selection scope: exact frozen files and bound cache/selection overlays pass; engine/data edits, stale hashes, altered baselines, missing overlay and removed workflow checks all fail.
+2026-12-30T01:08:43.1372896Z Synonym opening passed: independent DIFFERENT oracle, interesting-onward non-exemption, contextual SLEEPER control, fixed bounded probes, exact reuse, missing-list rejection and cache binding.
+2026-12-30T01:08:45.3687577Z Synonym refresh passed: exactly3 of17 unattempted holes replaced, 13 attempted unchanged, 580 retained slots exact, all1724 original definitions/certificates preserved,583 public/admin entries, memory-only progress/custom preservation, three current receipts and independent38128-word replays.
+2026-12-30T01:08:46.0451853Z Direction checks passed: independent TIME and RIGHT/LEFT arrivals and literal-dogleg automatic finishes, meaningful-onward passing controls, probe reuse, no extra continuation search, actual CURRENT–TOE–SCALE and separate historical/cache coverage.
+2026-12-30T01:08:46.3329674Z New-only colour checks passed: actual two-colour engine completion, automatic stroke, single-colour control, generic-access evidence, probe reuse and GOLDEN exclusion.
+2026-12-30T01:08:46.8794187Z Independent direct-leg screens passed: SIGHT–TRUST–STAKE, both-leg rejection, MONEY contact regression, and passing controls; flag-entry prohibition remains separate.
+2026-12-30T01:08:49.7679803Z Authoring checks passed: independent full Game oracles, both diagnosed defects, positive controls, exact saved replay, bounded probe reuse and stale-cache rejection.
+2026-12-30T01:08:50.4617918Z Historical editorial regression 785 giveaway
+2026-12-30T01:08:50.5665938Z Historical editorial regression 792 interchangeableColours
+2026-12-30T01:08:50.6507950Z Historical editorial regression 793 passing control
+2026-12-30T01:08:50.7309286Z Historical editorial regression 794 restrictedOnward
+2026-12-30T01:08:50.8204808Z Historical editorial regression 795 giveaway
+2026-12-30T01:08:50.8235151Z Historical editorial regression 796 giveaway
+2026-12-30T01:08:51.4304902Z {"passed":true,"permissionData":"exact published OFF-free projection","version":21,"immutableBase":"455365dcff992bc3fa499beb36ab66083fe50c63","permissionFiles":28,"collectionScope":"Checked separately by verify-dec30-top400-thirty.mjs; original full-publication scope retained on immutable455365d."}
+2026-12-30T01:08:52.0608056Z {"passed":true,"permissionData":"exact published OFF-free projection","version":21,"immutableBase":"455365dcff992bc3fa499beb36ab66083fe50c63","permissionFiles":28,"collectionScope":"Checked separately by verify-dec30-top400-thirty.mjs; original full-publication scope retained on immutable455365d."}
+2026-12-30T01:08:54.0140800Z Setup entry passed: seven actual finishes, direct/padding/representation exclusion, 66-word penalty, exact pair rescue boundaries, unchanged mid-leg, restore/adoption/retry/cache and automatic strokes.
+2026-12-30T01:08:55.3845043Z Breadth eligibility and stable miss markers passed.
+2026-12-30T01:08:56.7783446Z Pair refresh compatibility passed: complete old permissions, exact new grades/exclusions/entry rescues, old saved replay and commit-only adoption.
+2026-12-30T01:08:57.8764208Z Pair arrival passed: 217 audited memberships, boundaries, contact/safety, fixed destination, actual anchoring, span finish, direct guard, replay/adoption/retries, cache keys, display and certification.
+2026-12-30T01:09:00.0124517Z Arrival Cleverness passed: ten actual historical fixtures, grade exclusions, exact original contact/safety/destination, saved-rule full combined scoring and automatic stroke/role evidence.
+2026-12-30T01:09:01.4921603Z Hybrid arrival passed: exhaustive real-word certification, exact cutoff/margin, deferred arrival, legacy replay, ordinary second-leg finish and scoring-cache separation.
+2026-12-30T01:09:02.4580687Z Hybrid migration passed with isolated stores: selective pruning/promotion, valid score retention, visit-time lower-score replacement, stale tabs, idempotence and failed-transaction rollback.
+2026-12-30T01:09:02.7142633Z Hybrid collection passed: complete public/admin eligibility, fixed thresholds, preserved IDs/archive, wrong-rule fallback and mandatory design brief.
+2026-12-30T01:09:05.5656843Z Contact adjustments passed: compact sources, exact spelling, new/adopted/mixed/retry histories, no finishing leak, geometry and scoring replay.
+2026-12-30T01:09:08.0416752Z Outgoing contact passed: exact gate changes, distance, graded and directional protection, save boundaries, retry and Cleverness replay.
+2026-12-30T01:09:09.4344775Z Smooth outgoing support: continuous curve, existing history, native examples, commit-only adoption and mixed-rule replay passed.
+2026-12-30T01:09:09.9312670Z Flag witness regression passed: frozen direct comparison included, unsuccessful planned prefixes retained, published examples unchanged and no new route search.
+2026-12-30T01:09:11.3827373Z Flag hold passed: four real routes, exact native destinations/contact, extra manual hit, scoped recovery, 3-width geometry, ghost/restore, prefixes/retries, cache separation and immediate-entry control.
+2026-12-30T01:09:12.5680853Z {"passed":true,"normalBelowBand":0,"geometryVariants":4,"aliasHoles":2}
+2026-12-30T01:09:13.1958673Z WATER watch passed: independent native arrival/finish rejection and passing control, deduplicated tee shot, preserved legacy scope, current PORT–TAP–RING coverage and prior-receipt invalidation.
+2026-12-30T01:09:13.9820010Z Verified required setup, redundant setup and still-running tee check after a skipped second shot.
+2026-12-30T01:09:14.2676187Z Original tee follow-up: immediate-finish rejection and passing native controls; one check per distinct actual frozen landing.
+2026-12-30T01:09:17.4569772Z {"passed":true,"version":"combined-swow-monotone-target-norm-v21","heldRoute":["face","front","there","war","flight"],"heldScore":65,"oldScorePreserved":83}
+2026-12-30T01:09:17.6615172Z Authoring feedback passed: rejected/kept/unrated outcomes, owner corrections, sparing use, permanent IDs, source binding and historical-bank compatibility.
+2026-12-30T01:09:19.6370892Z V2 contact pairs passed: all frozen source/frequency values, 101 reviewed gains, role fallback, mixed replay/adoption/retry and scoring.
+2026-12-30T01:09:20.7166752Z V3 contact floor passed: 605 exact memberships, 604 incoming roles, 1208 directional geometry/safety/assessment checks, raw evidence, no carry/finishing leak, exclusions and nested v1/v2/v3 replay/adoption/retries.
+2026-12-30T01:09:26.3029413Z Vocabulary expansion passed: exact 1,822 rows; frozen vectors/hubs/aliases/trial data/packs/profiles; new-word browser play, profile fingerprints, scoring and historical score parity.
+2026-12-30T01:09:35.4984036Z Finishing role / 82 passed: 20 independently frozen full-role raw scores and I/S/E, neutral arrival controls, strict curve/slope/ceiling checks, compact idempotence, stale evidence rejection, occurrence guards and immutable routes.
+2026-12-30T01:09:35.6567003Z Revisit migration passed: initial zero counts/lists/averages, routes and strokes retained, exact current reports add holes individually, partial retained analysis, reload and both stale-tab merge orders, and independent result/highest averages.
+2026-12-30T01:09:36.4226033Z {"passed":true,"permissionData":"exact published OFF-free projection","version":21,"immutableBase":"455365dcff992bc3fa499beb36ab66083fe50c63","permissionFiles":28,"collectionScope":"Checked separately by verify-dec30-top400-thirty.mjs; original full-publication scope retained on immutable455365d."}
+2026-12-30T01:09:37.0722462Z User removals passed: both chooser entries absent, archive/save/achievements retained, SEAT–PITCH removed in both roles/orders, COMMAND–PITCH–SEAT retained and passes direct-leg screen.
+2026-12-30T01:09:44.1345453Z Combined Cleverness passed: exact production scores, saved mechanical rules, native/combined isolation, lazy failure/retry, monotone expression evidence, lower-score revisit migration, durable results and stale-tab merge protection.
+2026-12-30T01:09:47.5530647Z Prediction evidence: measured precedence, verified variants, editorial and grade gates, approved offline scope, lazy assets, and unchanged saved mechanics passed.
+2026-12-30T01:09:54.0126551Z Absolute 90 and the shorter-route margin verified, including exact saved rules, existing lower scores and the zero floor.
+2026-12-30T01:10:05.7854929Z Linguistic Cleverness passed: frozen-v9 parity, reviewed whole-route orders, recognition protection, native strategy/rules, target cap, occurrence boundaries and concurrent isolation.
+2026-12-30T01:10:07.2352791Z Watched28/NR02 passed: approved/excluded word scope, no forced-endpoint exception, grade2 pair protection, exact singular/plural evidence, and saved-v10 commit-boundary adoption.
+2026-12-30T01:10:07.6277490Z OFF-free packed assets: raw/gzip hashes exact; alternate compressor stream and corrupt stream reject binding; full native asset gate passed.
+2026-12-30T01:10:07.7516781Z {"score":21,"reviewed":8730,"positive":6558,"release":"bbd2f04ef1c50c3b73d6be5f38c1f86cc8c83726cac4bd4d1b80b96022ebf7f8"}
+2026-12-30T01:10:07.8314233Z Twelve exact cache-only import restorations pass; executable, dependency and unknown-query changes remain bound.
+2026-12-30T01:10:16.3605823Z 497-pair catalogue passed: exact grades/weights and user corrections, unknown/flag holds, 263 norm-backed/inherited positives, unchanged fixed model/geometry, and 14 monotone observed-route replays.
+2026-12-30T01:10:24.9182548Z 737-pair release passed: exact grades/weights, all seven locks, 496 unchanged live weights, accepted STONE–THROW demotion, 86 new norm-backed positives, frozen nonpromotion streams, and 13 observed-route comparisons.
+2026-12-30T01:10:45.8725313Z 846-pair release verified: exact source/user grades, flags, norms/weights, all removed promotions absent, frozen nonpromotion streams, 25 replay comparisons and separate addition/removal monotonicity.
+2026-12-30T01:10:45.9728095Z Cleverness storage upgrade passed: all current/history/backup bytes preserved, original batch date unchanged, older cached tabs and queued writes isolated, idempotent reload and full transaction rollback.
+2026-12-30T01:10:46.2795184Z Combined Cleverness asset gate passed: 1096 losslessly packed assets; 12664510 gzip bytes across both geometry models and the full lazy evidence pack; 8757 raw reviewed / 6559 raw promoted pairs; 8730 effective reviewed / 6558 effective promoted; all vocabulary, model and hash bindings exact.
+2026-12-30T01:10:52.2639109Z ┌─────────┬───────────┬───────────────────────────────────────────────────────────────────────────────┬────┬────┐
+2026-12-30T01:10:52.2640263Z │ (index) │ 0         │ 1                                                                             │ 2  │ 3  │
+2026-12-30T01:10:52.2641429Z ├─────────┼───────────┼───────────────────────────────────────────────────────────────────────────────┼────┼────┤
+2026-12-30T01:10:52.2642403Z │ 0       │ 'PLAY-A'  │ 'feather → quill → pen → fountain → ocean'                                    │ 80 │ 87 │
+2026-12-30T01:10:52.2643411Z │ 1       │ 'PLAY-B'  │ 'feather → quill → pen → ink → squid → ocean'                                 │ 72 │ 81 │
+2026-12-30T01:10:52.2644402Z │ 2       │ 'PLAY-C'  │ 'kangaroo → pouch → pants → suit → court'                                     │ 92 │ 94 │
+2026-12-30T01:10:52.2645399Z │ 3       │ 'PLAY-D'  │ 'kangaroo → fur → seal → court'                                               │ 91 │ 95 │
+2026-12-30T01:10:52.2646579Z │ 4       │ 'CROC-1'  │ 'crocodile → bag → runway → space'                                            │ 88 │ 92 │
+2026-12-30T01:10:52.2647478Z │ 5       │ 'CROC-2'  │ 'crocodile → handbag → closet → space'                                        │ 87 │ 92 │
+2026-12-30T01:10:52.2648387Z │ 6       │ 'CROC-3'  │ 'crocodile → leather → suit → space'                                          │ 81 │ 87 │
+2026-12-30T01:10:52.2649390Z │ 7       │ 'CROC-4'  │ 'crocodile → boots → suit → space'                                            │ 77 │ 83 │
+2026-12-30T01:10:52.2650209Z │ 8       │ 'CROC-5'  │ 'crocodile → hat → fashion → runway → space'                                  │ 75 │ 78 │
+2026-12-30T01:10:52.2651114Z │ 9       │ 'CROC-6'  │ 'crocodile → necklace → jewelry → box → space'                                │ 75 │ 80 │
+2026-12-30T01:10:52.2651825Z │ 10      │ 'USER-20' │ 'cigar → imported → ship → bow → necklace'                                    │ 82 │ 88 │
+2026-12-30T01:10:52.2653232Z │ 11      │ 'USER-23' │ 'cigar → box → container → bag → necklace'                                    │ 79 │ 85 │
+2026-12-30T01:10:52.2654317Z │ 12      │ 'CAL-D'   │ 'hamster → wheel → power → electricity'                                       │ 96 │ 98 │
+2026-12-30T01:10:52.2655379Z │ 13      │ 'CAL-A'   │ 'squid → ink → document → espionage'                                          │ 84 │ 90 │
+2026-12-30T01:10:52.2656413Z │ 14      │ 'PLAY-H'  │ 'snowflake → beautiful → diamond → quality → precision → technique → surgery' │ 44 │ 46 │
+2026-12-30T01:10:52.2657522Z └─────────┴───────────┴───────────────────────────────────────────────────────────────────────────────┴────┴────┘
+2026-12-30T01:10:56.1035378Z Live 0.08/bonus2 passed: 15 authoritative routes preserve frozen upstream evidence and preserve the exact old/new leg-factor ratio before the isolated dogleg top-up; v7 S/E calibration, current leg product, bonus once, ceiling, route immutability, version/cache invalidation, idempotent saved-report migration and historical native-report isolation verified.
+2026-12-30T01:10:56.1038916Z One-stroke bonus passed: all leg orders including 1+1 and single actual leg, one award, ceilings, unchanged leg penalties/elegance and exact 0.08 ingenuity, scoped incoming strategy correction, final-only rounding, all eight full route analyses, saved/displayed/copy scores agree; fixed-input coefficient-2 bounds and all eight new live scores.
+2026-12-30T01:10:56.1042007Z ┌─────────┬─────┬────┬────┬────────────────────┐
+2026-12-30T01:10:56.1042463Z │ (index) │ 0   │ 1  │ 2  │ 3                  │
+2026-12-30T01:10:56.1042878Z ├─────────┼─────┼────┼────┼────────────────────┤
+2026-12-30T01:10:56.1043249Z │ 0       │ 'A' │ 78 │ 91 │ 0                  │
+2026-12-30T01:10:56.1043612Z │ 1       │ 'B' │ 65 │ 84 │ 0                  │
+2026-12-30T01:10:56.1043980Z │ 2       │ 'C' │ 90 │ 95 │ 0                  │
+2026-12-30T01:10:56.1044322Z │ 3       │ 'D' │ 91 │ 96 │ 1.6934229873962767 │
+2026-12-30T01:10:56.1044693Z │ 4       │ 'E' │ 75 │ 84 │ 0                  │
+2026-12-30T01:10:56.1045044Z │ 5       │ 'F' │ 60 │ 68 │ 0                  │
+2026-12-30T01:10:56.1045402Z │ 6       │ 'G' │ 63 │ 81 │ 0                  │
+2026-12-30T01:10:56.1045821Z │ 7       │ 'H' │ 32 │ 48 │ 0                  │
+2026-12-30T01:10:56.1046210Z └─────────┴─────┴────┴────┴────────────────────┘
+2026-12-30T01:10:56.2434560Z Best routes passed: strokes first, unrounded Cleverness tie-break, late analysis and migration, no duplicates, optional genuinely higher-scoring longer route.
+2026-12-30T01:10:56.4492937Z Interface repair passed: compact keyboard budget, centred borderless first-paint header, smaller counter, no entry-area results link, 36 deterministic varied terrains, path and greenside clearances.
+2026-12-30T01:10:56.5786181Z Reset batch isolation passed: legacy migration, stale current/old-release tabs, current-only export source, refresh and failed-commit rollback.
+2026-12-30T01:10:56.5799166Z Personal export excludes unrelated saved custom definitions without deleting them.
+2026-12-30T01:10:56.5802992Z Quota regression passed: reset avoids doubling the source, normal writes release only recovery/retired data, and current play survives quota/non-quota errors.
+2026-12-30T01:10:56.6875247Z Archive passed: migration, records beyond local quota, atomic reset/rollback, retained player stats, fresh-only exports, stale tabs, reload and failed-save retry. No real browser data was reset.
+2026-12-30T01:10:56.6879354Z Full-storage recovery passed: export remains memory-backed and reset can replace a failing pending save without persisting another history copy.
+2026-12-30T01:10:56.7990619Z Durable results passed: one-tab local quota, public/admin stale views, atomic merge, independent bests, old fallback migration, summary recovery and reset isolation.
+2026-12-30T01:10:57.0137101Z Semantic bunker passed: exact/local threshold, unchanged ordinary rules, both-leg failure and legacy compatibility, replay/retry, spelling, dogleg hint, experiment isolation, persistent configurations and existing bunker geometry.
+2026-12-30T01:10:57.6047510Z 1: spare / dream / tension; sleep bunker at .40; 5 sampled openings retained, 2 caught.
+2026-12-30T01:10:57.6130908Z 2: promise / shadow / luck; doubt bunker at .40; 5 sampled openings retained, 4 caught.
+2026-12-30T01:10:57.6203488Z 3: charm / split / duty; love bunker at .40; 8 sampled openings retained, 2 caught.
+2026-12-30T01:10:57.6250516Z 4: dress / freedom / spark; free bunker at .40; 4 sampled openings retained, 0 caught.
+2026-12-30T01:10:57.6313026Z 5: circle / rescue / warm; fire bunker at .40; 5 sampled openings retained, 0 caught.
+2026-12-30T01:10:57.6374154Z Five bunker examples passed: real vocabulary/engine, .40 active similarity, multiple familiar openings, exact catches, deterministic replay, isolated saved IDs, labels in rough and untouched original/public definitions.
+2026-12-30T01:10:58.6226842Z Bunker hit-only passed: real weak/exact misses stay ordinary, valid trapped shots still catch, old saves replay exactly, current saved lies adopt on next valid input, and retry activation is prefix-safe without changing hole identities.
+2026-12-30T01:10:58.7535121Z Recent finishes always shows the newest nine completed holes, with navigation and no alternate view.
+2026-12-30T01:10:58.7571660Z Result categories are read-only summaries, and retain average Cleverness by result.
+2026-12-30T01:10:58.7574770Z Overall averages count each scored hole once, use independent bests, and include every completed hole while the recent list stays capped at nine.
+2026-12-30T01:10:58.7576465Z Player cards stay hidden for fresh/unfinished play and appear with the first completed hole.
+2026-12-30T01:10:58.9547454Z Review queue, example route fields, strokes first and same-stroke Cleverness passed.
+2026-12-30T01:10:59.9508809Z Approved pair delta, held gameplay pair, excluded pairs and frozen v8 mechanics verified.
+2026-12-30T01:11:01.4283980Z {"identities":146,"orders":292,"effective_contact_mask_context_probes":8176,"raw_semantic_and_rarity_frequency_terms":"unchanged","predictionsBefore":9699,"predictionsAfter":9676,"promotionsBefore":8757,"promotionsAfter":8734,"positiveBefore":6559,"positiveAfter":6558}
+2026-12-30T01:11:02.1625689Z Hole #140: PUSH–THRUST removal changes direct-access proof; unchanged setup-earned .34 policy yields BROKER→DEAL→PUSH→MEAN in three strokes.
+2026-12-30T01:11:02.3802582Z Admin UI work passed: bounded archive scans, stable picker nodes, navigation and refreshed/custom/reordered definitions.
+2026-12-30T01:11:03.9480026Z Semantic warm passed: partial-route caches, no partial score or state changes, shard reuse, identical warm/cold live score.
+2026-12-30T01:11:04.0939061Z Personal reset clears exported play and bests, preserves custom holes/selection, restarts at tee, persists and rolls back on storage failure.
+2026-12-30T01:11:04.0943883Z Recovery restores prior personal bests/history and retains play since reset.
+2026-12-30T01:11:04.3267297Z Personal daily tests passed: fixed UTC archive, all waypoint Par 5, future-preview access, unlimited strokes/retries, independent raw-score bests, delayed report isolation, persistence, nine distinct rows, uncapped scores and once-per-hole stats.
+2026-12-30T01:11:04.3272737Z Personal export records actual strokes beyond seven; failed/unfinished attempts receive no default score.
+2026-12-30T01:11:04.3346160Z Full future-schedule access and saved custom-hole bests survive refresh.
+2026-12-30T01:11:04.9016243Z Selection cleanup passed: 1060 exact admin holes, preserved top ten and top-400 keeper mix, unknown/duplicate customs hidden, old bookmarks fenced, stale merges/restores cannot reintroduce entries, byte-preserved records and chooser/results verified using isolated memory only.
+2026-12-30T01:11:05.0933991Z Retirement passed: 29 shared holes and matching custom holes hidden, 2407 remaining IDs/settings intact, renumbering safe, retired selections recover, histories retained, stats and recent finishes exclude retired holes across reload.
+2026-12-30T01:11:05.3577134Z Word-first review passed: all 265 definitions accounted for, exactly seven authorised removals, all recommendations still playable, 243 playable in the reviewed snapshot and unchanged archived IDs/settings.
+2026-12-30T01:11:05.8807852Z Word-first 20 passed: fixed word-only proposals, multiple natural opening probes, legal completion diagnostics, no prescribed/golden route, original 265 definitions preserved, historical batch preserved with the authorised FAME and SPOIL retirements.
+2026-12-30T01:11:06.4873004Z Word landscape 30 passed: every prior definition unchanged, authorised retirements, 30 legal word-first proposals, real dogleg handoffs and final associations replayed independently, historical batch preserved.
+2026-12-30T01:11:09.4201933Z Dogleg-choice 30 passed: 90 unique words (81 new), all 315 previous definitions preserved, 7 requested holes retired including already-retired FAME, 4 approved holes retained, 84777 shared-pool shot probes replayed, 30 legal completions and 316 playable holes.
+2026-12-30T01:11:13.7672699Z Simulation pilot passed: 5 legal holes, 345 original definitions preserved, 30,000 seeded journeys and 1,800 scored draws internally consistent, every scored route replayed, exact live-score fixtures, policy reproducibility, conditional-sample guard and scorer/model/rules mismatch protection.
+2026-12-30T01:11:18.5465871Z Open landscapes passed: 30 completions, 149330 landing-choice probes replayed, all 350 previous definitions and saved progress preserved; #322–#351 available.
+2026-12-30T01:11:26.4628967Z Open landscapes passed: 30 completions, 261980 landing-choice probes replayed, all 380 previous definitions and saved progress preserved; #352–#381 available.
+2026-12-30T01:11:42.5534255Z Public fifty archive passed: 50 completions, 571291 landing-choice probes replayed, all 410 previous definitions and saved progress preserved; #382–#431 available.
+2026-12-30T01:11:42.5597031Z Public/admin passed: exactly 50 shared stable definitions, public-only stats/recent finishes, full archive/custom recovery and view-specific numbering.
+2026-12-30T01:11:43.1957837Z Rebalanced public course passed: 20 played + 30 newer, 50 engine completions, unchanged archive/rules, stable progress through reorder and public withdrawal, scoped stats and safe fallback.
+2026-12-30T01:11:44.3868288Z Fresh fifty passed: 50 complete engine replays, 2116 independently restored dogleg lies, 15842 sampled onward-shot replays, no old public holes, unchanged archive/rules and retained progress.
+2026-12-30T01:11:45.0689347Z Discovery public twenty passed: 20 completions, 323 independent onward probes, short-route replays, 7/13 editorial mix, exact live input policy, former public fifty retained, unchanged prior 510 definitions, scoped stats and stable saved progress.
+2026-12-30T01:11:45.7015395Z Novel public twenty passed: 20 completions, 330 independent onward probes, short-route replays, 7/13 editorial mix, recorded-era replay and current rejection policy, former public twenty retained, unchanged prior 530 definitions, scoped stats and stable saved progress.
+2026-12-30T01:11:46.2287490Z PASS fresh public twenty; shared stable IDs, admin-first ordering, valid vocabulary/direct legs, public export visible
+2026-12-30T01:11:46.7966012Z Rich associations passed: 30 new triples, 180 legal forward openings from 300 ordinary probes, direct-leg checks, stable archive, new batch first and earlier twenty/progress retained. No complete-route search.
+2026-12-30T01:11:47.3612768Z Everyday contexts passed: 30 triples, 90 distinct words fresh to current fifty, 179 forward opening probes, current arrival rule, stable archive/progress and consistent public/admin ordering. No route search.
+2026-12-30T01:11:47.9315460Z Grounded exploration passed: 30 triples, 90 distinct words fresh to current eighty, 199 forward opening probes, current arrival rule, stable archive/progress and consistent public/admin ordering. No route search.
+2026-12-30T01:11:48.4897315Z Light exploration ten passed: 40/60 forward probes, public/admin #1–10, stable archive and saved progress.
+2026-12-30T01:11:49.0492167Z Specific words twenty passed: 77/120 forward probes, public/admin #1–20, stable archive and saved progress.
+2026-12-30T01:11:49.6064232Z Concept transitions twenty passed: 76/120 forward probes, public/admin #1–20, stable archive and saved progress.
+2026-12-30T01:11:50.1874319Z Discovery replacement twenty passed: 90/120 forward probes, public/admin #1–20, stable archive and saved progress.
+2026-12-30T01:11:50.7283035Z Inviting discovery ten passed: 38/60 forward probes, public/admin #1–10, stable archive and saved progress.
+2026-12-30T01:11:51.2850227Z Fresh concepts twenty passed: 88/120 forward probes, public/admin #1–20, stable archive and saved progress.
+2026-12-30T01:11:51.8521390Z Vivid discovery ten passed: 40/60 forward probes, public/admin #1–10, stable archive and saved progress.
+2026-12-30T01:11:52.4394625Z Four styles twenty passed: 88/120 forward probes, public/admin #1–20, stable archive and saved progress.
+2026-12-30T01:11:53.0230261Z Everyday transitions twenty passed: 80/120 forward probes, public/admin #1–20, stable archive and saved progress.
+2026-12-30T01:11:53.6216054Z Landing opportunities twenty passed: 82/120 forward probes, public/admin #1–20, stable archive and saved progress.
+2026-12-30T01:11:54.2040166Z Meaningful discovery twenty passed: 79/120 forward probes, public/admin #1–20, stable archive and saved progress.
+2026-12-30T01:11:54.8385021Z Grounded discoveries thirty passed: 111/180 forward probes, public/admin #1–30, stable archive and saved progress.
+2026-12-30T01:11:55.4126846Z Landing choice ten passed: 34/60 forward probes, public/admin #1–10, stable archive and saved progress.
+2026-12-30T01:11:56.0167094Z Varied contexts twenty passed: 73/120 forward probes, public/admin #1–20, stable archive and saved progress.
+2026-12-30T01:11:56.5964158Z Public forty and new twenty passed: rated curation, 17 public-only withdrawals, 20 new at #324–343 (71/120 forward probes), stable IDs and retained progress.
+2026-12-30T01:11:57.2090091Z Random replacement passed: reproducible seed/pool/order, 20 unchanged survivors of 65 candidates, welcoming #1–40, new #324–343 (84/120 forward probes), archive and progress retained.
+2026-12-30T01:11:57.8387443Z Familiar replacements passed: PEN retained, nineteen replacements #325–343 (77/114 forward probes), reproducible random nomination, mixed featured opening, stable archive and progress.
+2026-12-30T01:11:58.4714013Z Promotions and new twenty passed: #1–40 unchanged, ten 4/5 promotions #41–50, new #344–363 (83/120 forward probes), reproducible nomination, actual-arrival rejection, stable IDs and saved progress.
+2026-12-30T01:11:59.0677603Z Feedback curation passed: seven promotions, five public withdrawals, HOTEL holes #1/#37, new #359–378, 82/120 forward probes, stable archive and saved progress.
+2026-12-30T01:11:59.6732463Z Append twenty passed: #1–378 unchanged, new #379–398, 81/120 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.
+2026-12-30T01:12:00.2741610Z Curation and twenty passed: retained order unchanged, five withdrawals, new #394–413, 101/120 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.
+2026-12-30T01:12:00.8450028Z Append ten passed: #1–413 unchanged, new #414–423, 40/60 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.
+2026-12-30T01:12:01.5385504Z Promotions and thirty passed: 15 promotions, three withdrawals, new #421–450, 142/180 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.
+2026-12-30T01:12:02.2314407Z Top seventy and thirty passed: 14 promotions, three withdrawals, new #448–477, 129/180 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.
+2026-12-30T01:12:02.9003456Z Top hundred and thirty passed: 25 promotions, one withdrawal, new #477–506, 132/180 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.
+2026-12-30T01:12:03.5523346Z Top 120 and thirty passed: 22 promotions, two withdrawals, new #505–534, 136/180 forward probes, reproducible nominations, fresh endpoints, stable archive and saved progress.
+2026-12-30T01:12:04.2187035Z Inviting access batch passed: 21 promotions, three withdrawals, new #532–561, 137/180 forward probes; stable archive and saved progress.
+2026-12-30T01:12:04.8431319Z Familiar discovery batch passed: 14 promotions, five withdrawals, new #557–586, 118/180 forward probes; stable archive and saved progress.
+2026-12-30T01:12:05.5111199Z Top 140 batch passed: 22 promotions, five withdrawals, new #582–611, 126/180 forward probes; stable archive and saved progress.
+2026-12-30T01:12:06.2036931Z Top 160 batch passed: 24 promotions, two withdrawals, new #610–639, 142/180 forward probes; stable archive and saved progress.
+2026-12-30T01:12:06.9148015Z Broad access batch passed: 18 promotions, four withdrawals, new #636–665, 141/180 forward probes; stable archive and saved progress.
+2026-12-30T01:12:07.1173385Z Partial broad review passed: 14 promotions, five withdrawals, eight unplayed retained, unchanged archive and saved progress.
+2026-12-30T01:12:07.8375709Z Everyday pool batch passed: seeded nominations, v3 opening replay, fresh identities, unchanged first 660 and archive prefix; new #661–690.
+2026-12-30T01:12:08.5873849Z Watched bridges batch passed: current brief/seed/probe replay, 25 top-180 promotions, seven public withdrawals, new #684–713, immutable archive prefix and memory-only saved-progress retention.
+2026-12-30T01:12:09.3275756Z Onward discovery batch passed: current brief/seed/probe replay, 22 top-180 promotions, four public withdrawals, new #710–739, immutable archive prefix and memory-only saved-progress retention.
+2026-12-30T01:12:10.1309855Z Broad watch batch passed: current brief/seed/probe replay, eight top-180 promotions, four public withdrawals, new #736–765, immutable archive prefix and memory-only saved-progress retention.
+2026-12-30T01:12:10.9568337Z Hybrid discovery batch passed: frozen brief/seed/probes, 33 top-200 promotions, seven withdrawals, new #740–769, exact certificates, immutable archive and memory-only persistence.
+2026-12-30T01:12:11.8395432Z Family discovery batch passed: frozen brief/seed/probes, 22 top-210 promotions, two withdrawals, new #768–797, exact certificates, immutable archive and memory-only persistence.
+2026-12-30T01:12:12.6335256Z December fifth batch passed: frozen brief/seed/probes, 25 top-230 promotions, three withdrawals, new #795–824, exact certificates, immutable archive and memory-only persistence.
+2026-12-30T01:12:26.1010852Z New thirty passed: independent complete-vocabulary replay, exact M and thresholds, current bound receipts, original order/archive/certificates and isolated progress retention.
+2026-12-30T01:12:39.6152630Z December eight: 24 promotions/top250, three public-only withdrawals, new #872–901 appended; exact archive/certificates and isolated progress preserved; thirty current colour receipts and independent complete-vocabulary replay pass.
+2026-12-30T01:12:54.0978908Z December eight second batch: 26 promotions/top250, three public-only withdrawals, new #899–928 appended; exact archive/certificates and isolated progress preserved; thirty current colour receipts and independent complete-vocabulary replay pass.
+2026-12-30T01:12:54.9125415Z December sixth batch passed: frozen brief/seed/probes, 24 top-240 promotions, two withdrawals, new #823–852, exact certificates, immutable archive and memory-only persistence.
+2026-12-30T01:12:55.1504246Z Completed December batch curation passed: 18 top-240 promotions, 8 public withdrawals, 4 retained later, exact definitions/thresholds/archive, historical proof and isolated progress preservation.
+2026-12-30T01:12:55.2677029Z Hole feedback passed: optional validated ratings, edit/unrate, exact hole/route/style identity, reload/export, stale merges, explicit restoration, reset isolation and retained bests.
+2026-12-30T01:12:55.2689272Z Feedback form passed: unrated defaults, stable local edits, escaped notes and hidden active-play controls.
+2026-12-30T01:12:55.8261697Z Hole 1 replacement passed: TONGUE/CREDIT/SPILL, 4 ordinary forward openings, other 79 unchanged, old definitions and results preserved, public/admin agree.
+2026-12-30T01:12:55.8721521Z New-best celebration passed: lexicographic strokes/Cleverness, unrounded comparison, async report, route/version guards and quiet return views.
+2026-12-30T01:12:56.4117887Z Tap dogleg passed: 177 real prefixes match authoritative submissions (44 available, 133 unavailable); probes are read-only, stage/finish/failure guards and one-shot target transition verified.
+2026-12-30T01:12:56.4379035Z Current fixed-waypoint hint agrees with authoritative play on all twenty current public safety routes.
+2026-12-30T01:12:56.9077541Z Dogleg strategy passed: bounded/graded quality-scaled bonus, conservative outgoing-credit deduction, ceilings/legs/one-stroke bonus preserved, idempotence, exact real incoming/outgoing controls, literal neutrality and durable-best rescoring without synthetic play.
+2026-12-30T01:12:59.0325636Z Dogleg continuation passed: 62/65/78, exact shortcut vs lost finish, full recorded auto stroke, scoped strategy/elegance, saturation, literal/missing evidence, compact idempotence and historical v6 fallback.
+2026-12-30T01:13:14.0431382Z Padding controls passed: 32 deterministic strict insertions preserve the original route and do not gain an unearned advantage.
+2026-12-30T01:13:55.3213016Z Incoming dogleg credit passed: 107 frozen routes, 19 changed scores, 17 one-shot exemptions, 32 unchanged insertion controls, graded access, bonus overlap, ceilings, exact examples, full/compact idempotence and v7 evidence fallback.
+2026-12-30T01:13:56.4382325Z Playable vocabulary passed: expanded exact-word block, normalized inputs and endpoints, no shot/state changes, real browser client, unchanged vectors, frozen direct-access proof and historical replay for every new exclusion.
+2026-12-30T01:13:56.9190150Z Spelling equivalence passed: 726 curated forms, 678 supported aliases; exact outcomes and hubs, entered spelling retained, all endpoints, no extra finishing stroke, no same-leg alias reuse, cross-leg reuse retained, old saves intact, plural/family distinctions untouched.
+2026-12-30T01:13:58.3458683Z Spelling Cleverness passed: exact COLOR/COLOUR equality at 88 including unrounded score, I/S/E and canonical evidence; original 86/89 archived baselines retained before the isolated strategic bonus, cache identities separated and entered spelling retained in reports.
+2026-12-30T01:14:12.8523843Z All 23 existing calibration scores are unchanged under shared spelling semantics.
+2026-12-30T01:14:13.4319697Z Future proposals passed: original 106 definitions unchanged; 29 unique all-Par-5 holes appended with valid vocabulary and nontrivial legs; unsupported JELLYBEAN excluded.
+2026-12-30T01:14:13.9431289Z Fresh schedule passed: 30 all-Par-5 holes, 90 unused distinct endpoints, original 135 unchanged, consecutive dates, direct-leg rejection and complete engine-verified routes.
+2026-12-30T01:14:14.4601622Z Fresh schedule passed: 50 all-Par-5 holes, 150 unused distinct endpoints, original 165 unchanged, consecutive dates, direct-leg rejection and complete engine-verified routes.
+2026-12-30T01:14:14.9750088Z Discovery batch passed: 50 all-Par-5 holes, 45 verified setup approaches, 50 complete current-rule routes, inaccessible direct legs, original 215 unchanged, historical batch preserved, 43 still playable in batch, later batches may append without changing this audit.
+2026-12-30T01:14:15.0299012Z Personal cleverness panel passed: current scorer only, persisted/session reuse, stale response isolation, separate report persistence, safe text and no comparison-score UI.
+2026-12-30T01:14:15.0714902Z Band-free passed: zero-to100 mapping, exact per-leg schedule/product, efficiency and component monotonicity, no golf-band input, sensible single-leg handling, 23 preserved upstream calibrations, both real FEATHER routes, UI/copy/persistence breakdown.
+2026-12-30T01:14:15.2630995Z Relaxed legs passed: exact schedule/tail, unchanged 1–2-stroke legs, monotonicity across 4,860 fixed-quality splits, bonus/ceiling/product preserved, 38 comparisons, HAMMOCK skippability, and idempotent current-v3 saved-score migration.
+2026-12-30T01:14:25.7747390Z Standalone vector scoring passed: 23 vector-only calibration routes, real Par3, exact unchanged harmonic operator, deterministic bounds, no state mutation, no dictionary/server scoring dependencies; 10056 ms.
+2026-12-30T01:14:27.9441286Z Progressive loading passed: small startup, exact reconstruction, concurrent foreground rows, slow-background independence, range fallback, corruption rejection, persistent cache, and waypoint scoring parity.
+2026-12-30T01:14:30.7737802Z Progressive recovery passed: cached HTTP failures, fresh reload, exact raw fallback, offline reuse, bounded total failure, HTTP/file diagnostics, retry after partial loading, corrupted cache eviction and unchanged vector identity.
+2026-12-30T01:14:31.3156822Z Browser scoring passed: 179 real-vector Python parity journeys, independent rule cases, and cosine checks.
+2026-12-30T01:14:31.4966365Z Round summary passed: five counted shots, successful route, miss/water breakdown, copied result, tee/lie/finished/busy label actions.
+2026-12-30T01:14:31.6957155Z Flight log passed: all submissions, score parity, reload/resume, archived journeys, sharing, storage failure and corrupt-data recovery.
+2026-12-30T01:14:31.6997530Z Reset passed: new-only exports, persistent recovery, preservation of new rounds, failure rollback, and unreadable-original recovery.
+2026-12-30T01:14:31.7436137Z Map scale passed: semantic order, departure boundary and arrival zone centred on the cup and actual green boundary at phone and desktop widths.
+2026-12-30T01:14:31.7698156Z Crowded label placement passed at phone and desktop widths: no missing words, overlapping labels, or covered balls.
+2026-12-30T01:14:31.7772358Z Curved map passed: radial distance invariance, fixed anchors, bounded close lies, concentric indicator geometry and short fade with no interior fill.
+2026-12-30T01:14:31.7773845Z Miss labels passed: upper/lower clustered misses spread outwards regardless of attempt order.
+2026-12-30T01:14:31.7891608Z MARS regression passed: nearby CAMERA / INSPIRE labels stay local at high and low pin/tee positions, during play and after completion.
+2026-12-30T01:14:31.7897087Z Stable labels passed: mobile/desktop redraws, active-ball changes, retries/ghosts, isolated collision avoidance and changed word anchors.
+2026-12-30T01:14:31.8734328Z Appearance passed: stable varied pins within requested ranges, organic green membership, rotated distance geometry, bounded words and immutable layouts.
+2026-12-30T01:14:31.9506194Z Terrain passed: stable tee/bunker/shore variation, one or two bunkers, lake beyond bottom edge and safe word lies.
+2026-12-30T01:14:32.0406294Z Shot motion passed: ground-only putting, diminishing chip bounces, straight ground travel, exact endpoints, cup sink, attached shadow and immutable inputs.
+2026-12-30T01:14:32.0677491Z Typing layout passed: no focus enlargement, uniform aspect ratio and bounded keyboard-space sizing across phone widths and crowded map heights.
+2026-12-30T01:14:32.0717013Z Mobile anchor rollback passed: header navigation only, no page-top coordinator, no new keyboard transition state machine and unchanged desktop navigation.
+2026-12-30T01:14:32.0717831Z Chrome keyboard baseline passed: layout/visual height mismatch, no premature entry, Done with retained focus and browser toolbar changes.
+2026-12-30T01:14:32.0726221Z Course-card navigation passed: one smooth scroll with input locked until completion.
+2026-12-30T01:14:32.0740825Z Course-card transition passed: fade out, replace hole, fade in, then enable input.
+2026-12-30T01:14:32.0745693Z Tiny keyboard shortfalls preserve exact map width by tolerating at most 6px of bottom-padding shortfall; small screens retain uniform scaling and repeated fits do not oscillate.
+2026-12-30T01:14:32.0755724Z Integrated mobile fit passed: exact resting width, input gap remains fixed through a two-pixel shortage, repeated visual-viewport callbacks stay stable, and the existing keyboard guard remains active.
+2026-12-30T01:14:32.1018080Z Label motion passed: synchronous first pose, backwards/forwards fill, clean completion/cancellation, unsupported fallback, and no animation for unchanged boxes.
+2026-12-30T01:14:32.1274484Z Word taps passed: generous label/dot targets, nearest-core overlap selection and scale-independent finger sizing.
+2026-12-30T01:14:32.6059019Z Chip range passed: actual shot boundaries across levels/breadths, stable guide, fixed/historical rules, immutable scoring and real POPCORN chip-in.
+2026-12-30T01:14:32.6071057Z Real second-shot feedback passed: short landing revealed, automatic finish and backward miss excluded.
+2026-12-30T01:14:32.6482151Z Startup passed: older rules start a fresh easier journey while logs remain archived; current rules resume unchanged.
+2026-12-30T01:14:33.0898619Z 20 new discoveries passed: unique endpoints, legal legs, verified human-selected routes, seed loading, and no-op empty input.
+2026-12-30T01:14:33.9076335Z New course passed: counted automatic finish, direct chip-ins, connected backtracking, reset water boundary, failed-word exclusion, persistence, half-precision scoring, expanded words, custom assessments.
+2026-12-30T01:14:36.3763814Z Loader passed: gzip integrity, persistent model reuse, invalid-hole state preservation, and exact legacy model on demand.
+2026-12-30T01:14:37.3516686Z Opening bridges passed: exhaustive real-engine comparison, exact listed strengths, custom settings, fixed mode, and direct hole-in-one rows.
+2026-12-30T01:14:39.4884059Z Range finish passed: real hub-adjusted legality, counted automatic chips/putts, misses and water excluded, saved-mode replay, log/skill/shortcut support and MARS camera finish.
+2026-12-30T01:14:39.9555529Z Short second-leg finish passed: FIRE/PARK, unchanged CREAM/LETTUCE, ordinary contact, entry checks, long legs, guide, current/legacy restores, saved metadata and standalone scoring replay.
+2026-12-30T01:14:40.4722213Z Browser retries passed: old lies adopt the relaxation on the next played shot, assumed prefixes remain intact, backtracking selections and tee retries preserve versioned restores.
+2026-12-30T01:14:41.7778417Z Short-leg recovery C passed: ramp/contact/finish boundaries, initial-lie scope, 33/45 observed rejections, exact historical/active restores, suffix adoption, free retry selection, unchanged evidence and distinct cache keys.
+2026-12-30T01:14:42.7587750Z Combined Cleverness rebuilt the newly legal route with its saved recovery boundary and unchanged scorer identity.
+2026-12-30T01:14:44.7050625Z Gentle flag contact passed: curve, scope, unchanged arrival/rescue/automatic finishing, historical replay, suffix adoption, retry/invalid-input safety, cache identities and combined scoring.
+2026-12-30T01:14:45.9634402Z Plural rescue passed: S/ES, reverse suffix, hit/finish boundaries, unchanged successes, water, real DRUM, and saved replay.
+2026-12-30T01:14:46.6327141Z Word families and rare vocabulary passed: bounded rescue, safe substitutions, saved-rule compatibility, unchanged old model data, lazy loading and real ABSEIL/BACTERIA.
+2026-12-30T01:14:47.1225609Z Waypoint trial: mandatory zone, target/baseline switch, no free shot, saved replay, full resets, 12 attempts, advisory par, stable mobile/desktop anchors, and three real routes passed.
+2026-12-30T01:14:47.3653550Z Waypoint browser client: final-leg chip boundary and finish check use restored leg state.
+2026-12-30T01:14:47.3929685Z Waypoint refinement: counted prefix retries, invalid retries, both dogleg directions, smaller green, front-only chip guide, and player routes passed.
+2026-12-30T01:14:47.3947436Z Waypoint retries: browser API and first-/third-shot prefixes preserve targets, count and replay.
+2026-12-30T01:14:47.3983238Z Greenside bunker recess passed in both orientations and viewports.
+2026-12-30T01:14:47.4047669Z All twelve remaining waypoint tests have a successful route through the mandatory zone and reproducible saves.
+2026-12-30T01:14:47.4229865Z Distinct dogleg geometry, two-segment centre trace, and masked rough paths passed.
+2026-12-30T01:14:47.4238326Z FREESTYLE regression passed: high opening cosine reaches and displays inside the waypoint.
+2026-12-30T01:14:47.4514362Z Cart path clearance passed for both doglegs, viewport widths and terrain phases.
+2026-12-30T01:14:47.4934500Z Unified green/sand collar and non-touching surfaces passed at both widths and directions.
+2026-12-30T01:14:47.5001563Z LAPS / HEALTH / SPIN: forward chip landing, matching flight preview, reused words and unused waypoint word passed.
+2026-12-30T01:14:47.5016279Z Waypoint auto-finish: correct final similarity, chip/putt choice, counted stroke, two-stroke albatross and historical replay passed.
+2026-12-30T01:14:47.5410016Z Repeated cross-leg words keep distinct anchors, label identities and retry prefixes on both viewports.
+2026-12-30T01:14:47.5463744Z Sponge regression passed: fixed destination membership, honest weak-hit ghosts, stable named dogleg, and no obstacle teleport on hidden backward shots.
+2026-12-30T01:14:47.5472713Z Stable lies passed: identical weak/successful intended waypoint positions, legacy event inference, hidden measurements, retry-scene motion guard and unified ghost cache version.
+2026-12-30T01:14:47.5480513Z First-leg flag passed: ordinary legal setup, mandatory dogleg, distinct first/second-leg lies, fixed flag landmark, reuse and saved replay.
+2026-12-30T01:14:49.3160958Z Waypoint contact geometry passed: exact TALENT miss/arrival coordinates, fixed first-leg destination for plural/family rescue, full-distance contact and hub checks, no backward rescue, old-save replay, prefix-safe live adoption/retry, cache separation and unchanged second-leg PHOTO finish.
+2026-12-30T01:14:50.8343296Z Strong dogleg finish passed: 0.32 boundary, SAME stops, explicit flag blocked without stroke, SIMILAR backwards finishing exception, ordinary/weak/backward safeguards, stable one-third-or-farther landing, separate auto stroke, legacy/prefix/retry/cache compatibility and live vector scoring.
+2026-12-30T01:14:53.4507713Z Waypoint assessment passed: direct-leg rejection, atomic creation, bounded exact routes, par 4/5, and worker fallback (2143 ms).
+2026-12-30T01:14:55.6219039Z Headwind passed: fixed normalised projection, source isolation, symmetric geometry, separate variants, exact replay, exhaustive bridge legality, skill, shortcuts and scorecard persistence.
+2026-12-30T01:15:00.4883348Z Word models passed: lazy loading, current integrity, 59 ABTT bridges, excluded vague words, scoring, chip range, skill, shortcuts, headwind composition and scorecard replay.
+2026-12-30T01:15:06.8680377Z LS15: frozen formula/counts on ten holes, exhaustive engine parity, shared vectors, lazy data, replay, skill, shortcuts and logs passed.
+2026-12-30T01:15:07.3421806Z 18 daily discoveries passed: six of each par, current-model routes, direct-leg rejection and source/bank/schedule agreement.
+2026-12-30T01:15:07.3831064Z Course dialogs passed: neutral heading focus, no automatic button focus, shared background lock, stacked modal handover and exact scroll restoration.
+2026-12-30T01:15:07.8410924Z Daily Tours passed: five fresh daily holes, unlimited engine/retry attempts, exact 24/25 and 49/50 boundaries, no-cost previews, course totals, immutable snapshots, defaults, UTC rollover, stale tabs, practice exclusion, ranking and real-model eagle scoring.
+2026-12-30T01:15:07.8447497Z Tour schedule passed: non-repeating practice-safe layouts and immutable daily assignments on future append.
+2026-12-30T01:15:07.9019055Z Competitive/Social passed: 25/26 boundary, no-cost previews, sticky day category, unlimited Social improvements, final-score snapshots, independent mode storage, UTC rollover, submission lock, official-only leaderboard and hypothetical tie ranking.
+2026-12-30T01:15:09.9631544Z Semantic analysis passed: strict local ranks, continuous symmetric split, ties/empty/weak signals, endpoint roles, repeated word positions, cached deterministic 100-NN, exact dogleg alternatives, escaped UI and immutable game state.
+2026-12-30T01:15:11.0179177Z Semantic journey passed: exact signed setup gain, short/long return loops, synonym controls, objective-aware dogleg protection, zero-progress suppression, ROBOT/CHAOTIC/SPIRAL, deterministic real-route diagnostics and unchanged game state.
+2026-12-30T01:15:14.0724037Z Cleverness v2 passed: all 13 supplied routes, first-word pivots, necessary setups, exact margins, multiple-removal proof, bounded multiword compression, recalculated dogleg baselines, lexical evidence/false-positive controls, complete vs tiny candidate pools, immutable/cached state and no stroke-count creativity factor.
+2026-12-30T01:15:14.2800336Z Cleverness panel passed: cache identity, lexical version identity, escaped findings, stale/hidden reports, specific error details, immutable in-flight snapshots, retryable errors and no game/viewport mutations.
+2026-12-30T01:15:15.2007308Z Cleverness worker passed: real worker protocol, shared v1 neighbourhoods, async module loading, daily allowance identity, deterministic independent evaluation and unchanged game state.
+2026-12-30T01:15:20.9133493Z Association V3: 13 exact routes, full-vocabulary midranks, threshold sensitivity, verified sources, lexical discounts, bounded real-engine substitutions, changed dogleg baselines, deterministic caching and immutable gameplay.
+2026-12-30T01:15:21.1551846Z Association panel: lazy request, escaped output, stale responses, source snapshots, hidden/cached reports and retryable errors.
+2026-12-30T01:15:22.1212049Z Association worker: real lazy module protocol, structured-clone-safe proofs, V2 reuse, exact route identity and unchanged saved state.
+2026-12-30T01:15:29.5397768Z V4 passed: every profile/geometry/label checksum, 13 routes, real setup and dogleg proofs, endpoint exclusion, full-vocabulary-only WordNet, no targeted import path, model/profile guards, bounded lazy loads, retry and verified raw fallback.
+2026-12-30T01:15:29.7957018Z V4 panel passed: lazy request, source-neutral explanations, caches, stale/hidden reports, safe text and retryable errors.
+2026-12-30T01:15:30.9289933Z V4 worker passed: lazy async profile loading, metadata identity, structured-clone-safe report, V2 reuse and no game mutation.
+2026-12-30T01:15:40.0491789Z V5: 19 exact routes, V4 reuse, deterministic evidence, no mutation, source isolation, nested alternative controls and weak/one-sided/same-context failures passed.
+2026-12-30T01:15:40.3520031Z V5 panel passed: lazy request, source-neutral explanations, caches, stale/hidden reports, safe text and retryable errors.
+2026-12-30T01:15:41.5382412Z V5 worker passed: lazy async profile loading, metadata identity, structured-clone-safe report, V2 reuse and no game mutation.
+2026-12-30T01:15:49.3697384Z Landscape: exhaustive small oracle, all 4,952 real accepted routes replayed independently, automatic-finish stopping, deterministic cells, bounds and out-of-scope player controls passed.
+2026-12-30T01:15:49.5549639Z Semantic panel passed: stale completion suppression, hidden-card safety, report caching, retryable offline failures and route/model identity checks.
+2026-12-30T01:15:49.7306425Z Rolling nine passed: stable rotation, UTC bonuses, refresh/clock protection, daily snapshots, defaults, practice eligibility, storage isolation and engine allowance preservation.
+2026-12-30T01:15:49.7312845Z Rolling locks passed: stale-tab submission protection and final live-attempt continuation.
+2026-12-30T01:15:49.7337952Z Rolling UI guards passed: competitive exhaustion pauses instead of entering practice; retired practice stays available.
+2026-12-30T01:15:49.7423617Z Balanced schedule passed: all 131 dates stay par 35–36, no adjacent par 3, exact daily rotation, immutable IDs/pars, append-only curation and preserved historical submissions.
+2026-12-30T01:15:49.7454879Z Locked review passed: recorded route restoration, unplayed default review, practice CTA and immutable submitted scores.
+2026-12-30T01:15:49.7492918Z Three daily arrivals passed: six-day new release, exact three-in/three-out, daily par 35–36, old queue order, saved submissions/routes and once-daily bonuses.
+2026-12-30T01:15:49.9322832Z Result actions passed: exhausted-course retry from an old best, tee restart without keyboard, immutable score, correct footer and isolated page-top navigation.
+2026-12-30T01:15:49.9344605Z Completion scrolling passed: mobile win goes to page top; ordinary shots and desktop submissions do not.
+2026-12-30T01:15:49.9711020Z Results map retry passed: tap uses Try Again; scroll, cancelled touch and busy state do not restart; normal word selection stays intact.
+2026-12-30T01:15:50.0003242Z Trophy results review passed: saved best on map, current lie/input/retry preview/notices/attempt count preserved, no modal and ordinary results still retry.
+2026-12-30T01:15:50.0011565Z Lie return feedback passed: explicit navigation restores the lie but dismisses the previous dogleg announcement.
+2026-12-30T01:15:50.0020727Z Navigation results passed: completed holes show saved results, untouched tee replays show results, and active reattempts resume their existing lie.
+2026-12-30T01:15:50.0027178Z Saved route reference passed: empty export log and tee replay show tappable best lies without replacing a new route or selected retry.
+2026-12-30T01:15:50.1700778Z ┌─────────┬─────┬───────────┐
+2026-12-30T01:15:50.1701218Z │ (index) │ raw │ stretched │
+2026-12-30T01:15:50.1701584Z ├─────────┼─────┼───────────┤
+2026-12-30T01:15:50.1701906Z │ 0       │ 40  │ 30.204    │
+2026-12-30T01:15:50.1702214Z │ 1       │ 50  │ 39.796    │
+2026-12-30T01:15:50.1702521Z │ 2       │ 60  │ 52.653    │
+2026-12-30T01:15:50.1702838Z │ 3       │ 70  │ 70        │
+2026-12-30T01:15:50.1703148Z │ 4       │ 80  │ 84.444    │
+2026-12-30T01:15:50.1703466Z │ 5       │ 90  │ 92.222    │
+2026-12-30T01:15:50.1703775Z │ 6       │ 95  │ 95.694    │
+2026-12-30T01:15:50.1704102Z └─────────┴─────┴───────────┘
+2026-12-30T01:15:50.1704852Z Cubic stretch passed: fixed endpoints/pivot, central slope 2, strict ranking, transformed ceiling, unchanged raw factors/bonus, 38 v4 controls, final-only rounding and idempotence.
+2026-12-30T01:15:50.2771905Z Durable results passed: export reset/reload preserves best route state, new batch stays clean, legacy reconstruction checks exact route/strokes, and stored score/average migration is idempotent.
+2026-12-30T01:15:50.2827708Z Results presentation passed: fresh-attempt score stays distinct from best route, return review omits fresh details, and retained routes stay out of cleared exports.
+2026-12-30T01:15:50.3204606Z Completed map passed: fixed 200/320px frames, balanced padding, route fit and undistorted viewBox across 32 layouts; trophy visibility, touch sequencing, safe route text and one heading per card.
+2026-12-30T01:15:50.3498989Z Quick results camera passed: matched 260ms composited transforms, aligned SVG/scenery throughout, no per-frame SVG writes, single transition, cleanup, cancellation and reduced-motion/fallback support.
+2026-12-30T01:15:50.3500255Z Zoomed-out scenery coverage passed: padded horizontal and vertical bounds, unchanged scale/alignment and normal-view restoration.
+2026-12-30T01:15:50.7820704Z How to play passed: production-engine hit/miss examples, target connection controlled, labelled diagrams, current rules and removed retry bubble.
+2026-12-30T01:15:50.7851180Z Three production-engine PEN examples and four-step help content passed; no decorative ball or interactive retry controls.
+2026-12-30T01:15:50.8305218Z Overlay presentation passed: bounded scene lift, readable top clearance, backdrop/input isolation, card/frame isolation, and preserved page-top navigation.
+2026-12-30T01:15:50.8316930Z Backdrop dismissal passed: no pointer or click bubbles through to a previous lie.
+2026-12-30T01:15:50.8325187Z Guidance help passed: consumed pointer focus, one open per tap, keyboard access and no in-flight interruption.
+2026-12-30T01:15:50.8326388Z Result context and card sizing passed: latest-result moment, compact return review, no unnecessary expansion and bounded tall cards.
+2026-12-30T01:15:50.8340395Z Result review title passed: centred hole/par title on return, fresh latest-stroke heading preserved.
+2026-12-30T01:15:50.9989232Z Entry reminders passed: mobile phases, independent desktop context, preserved feedback, one-time practice introduction and reload persistence.
+2026-12-30T01:15:51.0012813Z Bag cards passed: recorded best-route selection, practice isolation, and no-op Return to tee at the tee.
+2026-12-30T01:15:51.0024336Z Session retry hint passed: first selection only, with reload persistence.
+2026-12-30T01:15:51.8836779Z Stroke play passed: per-par limits, final-shot feedback, immediate misses, curated eagles (31 route fixtures), exact replay, reversible prefix retries, unchanged green width and smooth flight-to-roll motion.
+2026-12-30T01:15:52.0935070Z Success mode: par/birdie, automatic stroke budget, early failure, replay, attempts, complete scorecard history and legacy rounds passed.
+2026-12-30T01:15:52.0941884Z Immediate-retry rules: first miss, water penalty, unknown/current-word exceptions and deterministic versioned replay passed.
+2026-12-30T01:15:52.1361272Z Course scoring passed: mixed pars, 10/15/20 limits, eagles, capped failed attempts, saved best, earlier-attempt tie break, early next hole, reload, ranking metadata and preserved historical scores.
+2026-12-30T01:15:52.1742334Z Practice scorecard passed: best per hole, unique retries, capped misses, final targets, recent-five limit and course separation.
+2026-12-30T01:15:52.2195851Z Previous labels passed: latest attempt only, visible words retained, hidden misses excluded, no path/marker data, shared projection and optional packing.
+2026-12-30T01:15:52.2203268Z Dogleg retry passed: first-leg selections restore the zone with or without keyboard focus; an actual played target returns its original lie, with separate leg identities.
+2026-12-30T01:15:52.2498416Z Feedback passed: forward/near/backward classification, raw relative threshold, exact copy and uncharged input errors.
+2026-12-30T01:15:52.2500164Z Short-shot reveal criteria and approved per-hole blocklist copy passed.
+2026-12-30T01:15:53.6184787Z Hub rules passed: quantized model integrity, historical replay, weak hub bridges filtered, four opening greens retained, bridge/skill parity, modest distance scaling, and chip-in independence from move/miss counts.
+2026-12-30T01:15:53.6623033Z Endpoint warnings passed: independent fields, normalization, broad/very broad labels, unknown/blank clearing, and advisory copy.
+2026-12-30T01:15:54.8920973Z Real vectors: EVOLVE route 804; EVOLVED green 1000.
+2026-12-30T01:15:55.4677210Z Skill passed: near-miss severity, useful/harmful backtracks, loop resistance, automatic-finish exclusion, immutability, persistence/export, real-vector route comparison, exhaustive onward-option parity and legal alternatives.
+2026-12-30T01:15:57.1516831Z Skill v2 calibration passed: 5-shot SCOLD route 396; controlled 20-shot retry 84; 30-shot retry 55; no floor and no gameplay changes.
+2026-12-30T01:15:57.1539038Z Path skill isolation passed: earlier misses/penalties and retry number do not affect the final successful path.
+2026-12-30T01:15:57.3507729Z Skill connection tests passed: strong 1000, balanced 857, unbalanced 769, marginal 615; useful weak-contact small setup 1000 equals strong-contact setup 1000.
+2026-12-30T01:15:57.5354371Z Specificity passed: same two-shot count, vague green 909, precise approach/chip 1000; free setups, directional breadth, missed/hole-word exemptions, immutable gameplay and retained feedback.
+2026-12-30T01:15:57.9858408Z Route review passed: independent omissions, whole-route replay, water/revisit history, duplicate occurrences, misses preserved, automatic finishes, hub rules, stale results and real vectors.
+2026-12-30T01:15:58.7983175Z Bridge feedback passed: exact settings/model and margins, duplicate flags, notes, undo, preview persistence, played-green comparison, spoiler chronology, reset/recovery merge, cutoff separation, and storage failure.
+2026-12-30T01:15:58.8533692Z Skill feedback passed: saved ratings/notes, changing and clearing, assessment snapshots, model/version isolation, JSON/copy exports, reset/recovery, and storage failure.
+2026-12-30T01:15:58.8673234Z Post job cleanup.
+2026-12-30T01:15:58.9386601Z [command]/usr/bin/git version
+2026-12-30T01:15:58.9425571Z git version 2.56.1
+2026-12-30T01:15:58.9459082Z Temporarily overriding HOME='/home/runner/work/_temp/5e120352-c2d0-4a23-8998-094972365649' before making global git config changes
+2026-12-30T01:15:58.9460642Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T01:15:58.9463635Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/escape-velocity/escape-velocity
+2026-12-30T01:15:58.9501293Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T01:15:58.9534843Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T01:15:58.9839868Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T01:15:58.9867729Z http.https://github.com/.extraheader
+2026-12-30T01:15:58.9877629Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-30T01:15:58.9912268Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T01:15:59.0219973Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T01:15:59.0269142Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T01:15:59.0708209Z Cleaning up orphan processes
+2026-12-30T01:15:59.1021498Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+

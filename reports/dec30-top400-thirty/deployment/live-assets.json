@@ -1,0 +1,383 @@
+{
+  "passed": true,
+  "commit": "2ac1a34b896acdcd51989f1a0b72d294649f0399",
+  "staticGitTree": "79860cfa4ed8fd09cbee917b960ccb01802d30af",
+  "base": "https://dixelstuff.github.io/escape-velocity/",
+  "checkedAt": "2026-12-30T01:30:38.284Z",
+  "checkedFiles": 46,
+  "changedPublicFiles": 20,
+  "allChangedAssetsVerified": true,
+  "fixedModelAndVocabularyVerified": true,
+  "scorer": "combined-swow-monotone-target-norm-v21",
+  "failed": [],
+  "rows": [
+    {
+      "file": "root document ?admin=1",
+      "status": 200,
+      "bytes": 23241,
+      "expected": "c434ed2624a5f7bae0b5f7a04e4c3257db64092e591e46cd84f88a45ba380605",
+      "actual": "c434ed2624a5f7bae0b5f7a04e4c3257db64092e591e46cd84f88a45ba380605",
+      "passed": true
+    },
+    {
+      "file": "root document without cache query",
+      "status": 200,
+      "bytes": 23241,
+      "expected": "c434ed2624a5f7bae0b5f7a04e4c3257db64092e591e46cd84f88a45ba380605",
+      "actual": "c434ed2624a5f7bae0b5f7a04e4c3257db64092e591e46cd84f88a45ba380605",
+      "passed": true
+    },
+    {
+      "file": "static/active-cleverness.mjs",
+      "status": 200,
+      "bytes": 1486,
+      "expected": "42c7f94d64645bf749c236a58a09c48a7028f123a17d7e75ee91f156f650d563",
+      "actual": "42c7f94d64645bf749c236a58a09c48a7028f123a17d7e75ee91f156f650d563",
+      "passed": true
+    },
+    {
+      "file": "static/admin-hole-order.mjs",
+      "status": 200,
+      "bytes": 1444,
+      "expected": "c559cd2b0b1365b67c7b6b886f01a93f788d213f24a3c603caab94eee8c1bc73",
+      "actual": "c559cd2b0b1365b67c7b6b886f01a93f788d213f24a3c603caab94eee8c1bc73",
+      "passed": true
+    },
+    {
+      "file": "static/app.js",
+      "status": 200,
+      "bytes": 151248,
+      "expected": "ba9317e13e170f663c86ca1dc3a1c759bc47d16981d684d04e4a888918043fa0",
+      "actual": "ba9317e13e170f663c86ca1dc3a1c759bc47d16981d684d04e4a888918043fa0",
+      "passed": true
+    },
+    {
+      "file": "static/arrival-pair-data.mjs",
+      "status": 200,
+      "bytes": 2666,
+      "expected": "66befa8c5e29d43692d47d62ddeb53a4c7c55f9857be0bd9961318859fbfdbe2",
+      "actual": "66befa8c5e29d43692d47d62ddeb53a4c7c55f9857be0bd9961318859fbfdbe2",
+      "passed": true
+    },
+    {
+      "file": "static/arrival-pairs.mjs",
+      "status": 200,
+      "bytes": 5430,
+      "expected": "e60c8d8082bb0aa753c895d2869a4371dc1d26a05844371822ae29908a32f078",
+      "actual": "e60c8d8082bb0aa753c895d2869a4371dc1d26a05844371822ae29908a32f078",
+      "passed": true
+    },
+    {
+      "file": "static/assessment-worker.mjs",
+      "status": 200,
+      "bytes": 5345,
+      "expected": "2e469e043414e3c48bef46a87b4e2ab2829866dba119ef5c6a4977bf99380b8e",
+      "actual": "2e469e043414e3c48bef46a87b4e2ab2829866dba119ef5c6a4977bf99380b8e",
+      "passed": true
+    },
+    {
+      "file": "static/combined-cleverness/data/manifest-unified-v12.json",
+      "status": 200,
+      "bytes": 159474,
+      "expected": "3db07f2d878e5201f2d1594f77359dd425e0ca2e2ba322c0062f848c79fd847d",
+      "actual": "3db07f2d878e5201f2d1594f77359dd425e0ca2e2ba322c0062f848c79fd847d",
+      "passed": true
+    },
+    {
+      "file": "static/combined-cleverness/geometry/expanded-manifest.json",
+      "status": 200,
+      "bytes": 57102,
+      "expected": "b0e151e97c190840ca78cdef79213ac93882ab0c1e6af7b8f1538ae711109ecc",
+      "actual": "b0e151e97c190840ca78cdef79213ac93882ab0c1e6af7b8f1538ae711109ecc",
+      "passed": true
+    },
+    {
+      "file": "static/combined-cleverness/geometry/original-manifest.json",
+      "status": 200,
+      "bytes": 54458,
+      "expected": "3c6933be4a65ebe472713336fdbcfcbeb1d6d755698e210c3ad4c1fccd5a9e39",
+      "actual": "3c6933be4a65ebe472713336fdbcfcbeb1d6d755698e210c3ad4c1fccd5a9e39",
+      "passed": true
+    },
+    {
+      "file": "static/combined-cleverness/model.json",
+      "status": 200,
+      "bytes": 13801,
+      "expected": "147cf9de1c4fdbf27ef2a84d21f07d221d085a241a344f6fb3687f7e0086830e",
+      "actual": "147cf9de1c4fdbf27ef2a84d21f07d221d085a241a344f6fb3687f7e0086830e",
+      "passed": true
+    },
+    {
+      "file": "static/combined-cleverness/recognition/predictions-no-off-7f2832115454f9c2.json",
+      "status": 200,
+      "bytes": 402828,
+      "expected": "7f2832115454f9c2f7d6a0f1fe1986406c11dda5f085cc7db494500a24280b8b",
+      "actual": "7f2832115454f9c2f7d6a0f1fe1986406c11dda5f085cc7db494500a24280b8b",
+      "passed": true
+    },
+    {
+      "file": "static/combined-cleverness/recognition/predictions-no-off-7f2832115454f9c2.json.gz",
+      "status": 200,
+      "bytes": 111772,
+      "expected": "de4aae9fde751df82d7200935c0fd8fb9d590e1a50a921d66aa76e003ba0fbaf",
+      "actual": "de4aae9fde751df82d7200935c0fd8fb9d590e1a50a921d66aa76e003ba0fbaf",
+      "passed": true
+    },
+    {
+      "file": "static/combined-cleverness/release.mjs",
+      "status": 200,
+      "bytes": 31216,
+      "expected": "0e84612060e171e3eb2ee3616c11ea9b8ad860036c5fd8e7d5e032981a5c524f",
+      "actual": "0e84612060e171e3eb2ee3616c11ea9b8ad860036c5fd8e7d5e032981a5c524f",
+      "passed": true
+    },
+    {
+      "file": "static/contact-adjustments.mjs",
+      "status": 200,
+      "bytes": 15462,
+      "expected": "e8d13eff7ed445cba4b9b8181197c11c8d1d6d1018860085f24781a9a05a6d9a",
+      "actual": "e8d13eff7ed445cba4b9b8181197c11c8d1d6d1018860085f24781a9a05a6d9a",
+      "passed": true
+    },
+    {
+      "file": "static/daily-game.mjs",
+      "status": 200,
+      "bytes": 14490,
+      "expected": "9fef574d7abb4cc00855e4c7a184bd2b43c8c6cb46dad7a7298fe920d76991f9",
+      "actual": "9fef574d7abb4cc00855e4c7a184bd2b43c8c6cb46dad7a7298fe920d76991f9",
+      "passed": true
+    },
+    {
+      "file": "static/daily-manifest.mjs",
+      "status": 200,
+      "bytes": 2531810,
+      "expected": "aa6f078c92e4144d5f706fd574481692d23c6ae48408dfc418cc81bf7c9e286f",
+      "actual": "aa6f078c92e4144d5f706fd574481692d23c6ae48408dfc418cc81bf7c9e286f",
+      "passed": true
+    },
+    {
+      "file": "static/dogleg-entry-data.mjs",
+      "status": 200,
+      "bytes": 168651,
+      "expected": "b26f3e533878b35f7652c8f37d1fd93282bc0d2eeba72c68d50b3674d3d4c8bf",
+      "actual": "b26f3e533878b35f7652c8f37d1fd93282bc0d2eeba72c68d50b3674d3d4c8bf",
+      "passed": true
+    },
+    {
+      "file": "static/dogleg-entry.mjs",
+      "status": 200,
+      "bytes": 7104,
+      "expected": "5e7eb9dc83d1dda66dacb0e95d745dfca9332b0c6608ca578faa94ad57784774",
+      "actual": "5e7eb9dc83d1dda66dacb0e95d745dfca9332b0c6608ca578faa94ad57784774",
+      "passed": true
+    },
+    {
+      "file": "static/dogleg-placement-catalogue.mjs",
+      "status": 200,
+      "bytes": 1708,
+      "expected": "60eb3184504934d58aa2e1c5e66504e1d24c3f1ad0a7ce21afe341f4e7a8de27",
+      "actual": "60eb3184504934d58aa2e1c5e66504e1d24c3f1ad0a7ce21afe341f4e7a8de27",
+      "passed": true
+    },
+    {
+      "file": "static/dogleg-placement-data.mjs",
+      "status": 200,
+      "bytes": 164634,
+      "expected": "e20d977d8b268b6d5f195862fc0b8efc83e55524a49044adb92d8d44fab3ffe9",
+      "actual": "e20d977d8b268b6d5f195862fc0b8efc83e55524a49044adb92d8d44fab3ffe9",
+      "passed": true
+    },
+    {
+      "file": "static/engine.mjs",
+      "status": 200,
+      "bytes": 76676,
+      "expected": "a7281a8dd7197bffd6337f56c43a65a3d1694e2b85ad2f08bfc7eeae013a65a0",
+      "actual": "a7281a8dd7197bffd6337f56c43a65a3d1694e2b85ad2f08bfc7eeae013a65a0",
+      "passed": true
+    },
+    {
+      "file": "static/example-route-card.mjs",
+      "status": 200,
+      "bytes": 2412,
+      "expected": "9277a38512767a83b69e82c0786728feabbe28031a13f7c9070e369b0ade85bb",
+      "actual": "9277a38512767a83b69e82c0786728feabbe28031a13f7c9070e369b0ade85bb",
+      "passed": true
+    },
+    {
+      "file": "static/example-routes.mjs",
+      "status": 200,
+      "bytes": 135528,
+      "expected": "aaa472f949a70a1e27c634fe1ccf37d5675d2baffb2f5554c4c3ed323cccbaee",
+      "actual": "aaa472f949a70a1e27c634fe1ccf37d5675d2baffb2f5554c4c3ed323cccbaee",
+      "passed": true
+    },
+    {
+      "file": "static/flag-finish-catalogue.mjs",
+      "status": 200,
+      "bytes": 1269,
+      "expected": "60e9d4d45dc11cfac9814e7c9b26b694a2a768c2cc35d37c71063244c736b5f9",
+      "actual": "60e9d4d45dc11cfac9814e7c9b26b694a2a768c2cc35d37c71063244c736b5f9",
+      "passed": true
+    },
+    {
+      "file": "static/flag-finish-data.mjs",
+      "status": 200,
+      "bytes": 82341,
+      "expected": "ff5cda0874aa6875fd8fc31866a2bf72d4c3e5e405dad5cf10549d9f426a1f40",
+      "actual": "ff5cda0874aa6875fd8fc31866a2bf72d4c3e5e405dad5cf10549d9f426a1f40",
+      "passed": true
+    },
+    {
+      "file": "static/hole-review-queue.mjs",
+      "status": 200,
+      "bytes": 37363,
+      "expected": "db96ba99fbe559a098cd7da2ac15a578e6cb390d9f14e60b330428c2e5edbd5f",
+      "actual": "db96ba99fbe559a098cd7da2ac15a578e6cb390d9f14e60b330428c2e5edbd5f",
+      "passed": true
+    },
+    {
+      "file": "static/hole-selection-policy.mjs",
+      "status": 200,
+      "bytes": 49724,
+      "expected": "f4000ec60335a620b6fef05f67b8a81bb3e2298f14402801ca48c9961e5c3bb1",
+      "actual": "f4000ec60335a620b6fef05f67b8a81bb3e2298f14402801ca48c9961e5c3bb1",
+      "passed": true
+    },
+    {
+      "file": "static/hybrid-arrival-catalogue.mjs",
+      "status": 200,
+      "bytes": 1286773,
+      "expected": "8ee3cd916ef0e189db1bc846a2f7d60abf3262fec0fb51d78c4ba92ca93a9443",
+      "actual": "8ee3cd916ef0e189db1bc846a2f7d60abf3262fec0fb51d78c4ba92ca93a9443",
+      "passed": true
+    },
+    {
+      "file": "static/hybrid-arrival-collection.mjs",
+      "status": 200,
+      "bytes": 1565,
+      "expected": "c99d5d10b40be75297ce272a5eb862e9d574c9346abe63330a1f6a2bb7dccd53",
+      "actual": "c99d5d10b40be75297ce272a5eb862e9d574c9346abe63330a1f6a2bb7dccd53",
+      "passed": true
+    },
+    {
+      "file": "static/index.html",
+      "status": 200,
+      "bytes": 23241,
+      "expected": "c434ed2624a5f7bae0b5f7a04e4c3257db64092e591e46cd84f88a45ba380605",
+      "actual": "c434ed2624a5f7bae0b5f7a04e4c3257db64092e591e46cd84f88a45ba380605",
+      "passed": true
+    },
+    {
+      "file": "static/model/config.json",
+      "status": 200,
+      "bytes": 93425,
+      "expected": "ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628",
+      "actual": "ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628",
+      "passed": true
+    },
+    {
+      "file": "static/model/hubs-339ef73280e6ed7d.u8",
+      "status": 200,
+      "bytes": 38128,
+      "expected": "339ef73280e6ed7db283db06114ee9072c6cddd7593a91186624ebaa63cc5658",
+      "actual": "339ef73280e6ed7db283db06114ee9072c6cddd7593a91186624ebaa63cc5658",
+      "passed": true
+    },
+    {
+      "file": "static/model/vectors-27e03f67822a60c1.f16",
+      "status": 200,
+      "bytes": 22876800,
+      "expected": "27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1",
+      "actual": "27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1",
+      "passed": true
+    },
+    {
+      "file": "static/model/words-1190ab2354a10ee4.json",
+      "status": 200,
+      "bytes": 416863,
+      "expected": "1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c",
+      "actual": "1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c",
+      "passed": true
+    },
+    {
+      "file": "static/model/words.json",
+      "status": 200,
+      "bytes": 416863,
+      "expected": "1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c",
+      "actual": "1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c",
+      "passed": true
+    },
+    {
+      "file": "static/off-removal.mjs",
+      "status": 200,
+      "bytes": 1687,
+      "expected": "32017dbe419bbb766e1084fca27727b235b219ef5565f87c08447113a0ad0dc6",
+      "actual": "32017dbe419bbb766e1084fca27727b235b219ef5565f87c08447113a0ad0dc6",
+      "passed": true
+    },
+    {
+      "file": "static/opening-hole.mjs",
+      "status": 200,
+      "bytes": 9048,
+      "expected": "c6291bf02317e9e2def6c49c1499303d0e83556e49adbad09cd989c61c334917",
+      "actual": "c6291bf02317e9e2def6c49c1499303d0e83556e49adbad09cd989c61c334917",
+      "passed": true
+    },
+    {
+      "file": "static/outgoing-support-curve.mjs",
+      "status": 200,
+      "bytes": 1426,
+      "expected": "34131fccc9ab14109b0eca9f498e8de4e56a734437e81ba9e6cb83619b664be6",
+      "actual": "34131fccc9ab14109b0eca9f498e8de4e56a734437e81ba9e6cb83619b664be6",
+      "passed": true
+    },
+    {
+      "file": "static/playable-vocabulary.mjs",
+      "status": 200,
+      "bytes": 2413,
+      "expected": "b8b06f2c682fe2995202c3388b1e161f9da0c329008d28673645434e622a52ec",
+      "actual": "b8b06f2c682fe2995202c3388b1e161f9da0c329008d28673645434e622a52ec",
+      "passed": true
+    },
+    {
+      "file": "static/public-course.mjs",
+      "status": 200,
+      "bytes": 1004,
+      "expected": "3e9f65614415935702888e3dcf363225574c3d74753728cdec02dfa7a88d2264",
+      "actual": "3e9f65614415935702888e3dcf363225574c3d74753728cdec02dfa7a88d2264",
+      "passed": true
+    },
+    {
+      "file": "static/public-manifest.mjs",
+      "status": 200,
+      "bytes": 1395508,
+      "expected": "9f3d0ed2d851683a5c98a78f2cf69e0ca61b36f51ce06309abc6c158a2e23028",
+      "actual": "9f3d0ed2d851683a5c98a78f2cf69e0ca61b36f51ce06309abc6c158a2e23028",
+      "passed": true
+    },
+    {
+      "file": "static/style.css",
+      "status": 200,
+      "bytes": 132701,
+      "expected": "94b221965bc04936e4ee7c19b9bc96e9965782a4429567b730228e3b004b038e",
+      "actual": "94b221965bc04936e4ee7c19b9bc96e9965782a4429567b730228e3b004b038e",
+      "passed": true
+    },
+    {
+      "file": "static/unified-pair-data.mjs",
+      "status": 200,
+      "bytes": 361583,
+      "expected": "61fd67ea6ca4197d8588d0b047a4a037ef48fe306d157b39b259a31de4c00889",
+      "actual": "61fd67ea6ca4197d8588d0b047a4a037ef48fe306d157b39b259a31de4c00889",
+      "passed": true
+    },
+    {
+      "file": "static/unified-pairs.mjs",
+      "status": 200,
+      "bytes": 4350,
+      "expected": "71058d97d3e38d834e6a1b43b75c4487eab2a53e3d4d311834994880f3d7abdb",
+      "actual": "71058d97d3e38d834e6a1b43b75c4487eab2a53e3d4d311834994880f3d7abdb",
+      "passed": true
+    }
+  ]
+}

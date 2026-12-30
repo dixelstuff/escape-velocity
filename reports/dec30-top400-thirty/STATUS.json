@@ -1,6 +1,6 @@
 {
-  "state": "ready-for-gated-publication",
-  "published": false,
+  "state": "published-live-verified",
+  "published": true,
   "base": "455365dcff992bc3fa499beb36ab66083fe50c63",
   "source": "/private/tmp/wg-dec30-top400-thirty",
   "keepers": 24,
@@ -64,5 +64,16 @@
   },
   "localBrowserScenarios": 4,
   "correctedBrowserFreshStates": 60,
-  "correctedBrowserViewports": 2
+  "correctedBrowserViewports": 2,
+  "appCommit": "2ac1a34b896acdcd51989f1a0b72d294649f0399",
+  "payloadCommit": "2ac1a34b896acdcd51989f1a0b72d294649f0399",
+  "staticGitTree": "79860cfa4ed8fd09cbee917b960ccb01802d30af",
+  "pagesRun": 52651441332,
+  "pagesConclusion": "success",
+  "liveAssetChecks": 46,
+  "requiredCIJobsPassed": 4,
+  "publicationCommit": "2ac1a34b896acdcd51989f1a0b72d294649f0399",
+  "liveBrowserScenarios": 4,
+  "liveAllThirtyBindingsVerified": true,
+  "publicationCheckedAt": "2026-12-30T01:56:06.257272+00:00"
 }

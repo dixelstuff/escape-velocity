@@ -1,0 +1,878 @@
+﻿2026-12-30T01:05:20.0084679Z Current runner version: '2.338.2'
+2026-12-30T01:05:20.0110998Z ##[group]Runner Image Provisioner
+2026-12-30T01:05:20.0111865Z Hosted Compute Agent
+2026-12-30T01:05:20.0112486Z Version: 20261207.648
+2026-12-30T01:05:20.0113205Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-30T01:05:20.0113940Z Build Date: 2026-12-07T12:11:09Z
+2026-12-30T01:05:20.0114690Z Worker ID: {58ecb221-4854-415a-96e6-b1342a4609bd}
+2026-12-30T01:05:20.0115594Z Region: eastus
+2026-12-30T01:05:20.0116156Z Cloud: Azure
+2026-12-30T01:05:20.0116760Z ##[endgroup]
+2026-12-30T01:05:20.0118276Z ##[group]Operating System
+2026-12-30T01:05:20.0118976Z Ubuntu
+2026-12-30T01:05:20.0119585Z 26.04.1
+2026-12-30T01:05:20.0120122Z LTS
+2026-12-30T01:05:20.0121088Z ##[endgroup]
+2026-12-30T01:05:20.0121635Z ##[group]Runner Image
+2026-12-30T01:05:20.0122328Z Image: ubuntu-26.04
+2026-12-30T01:05:20.0122980Z Version: 20261214.36.1
+2026-12-30T01:05:20.0124277Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-30T01:05:20.0126007Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-30T01:05:20.0127061Z ##[endgroup]
+2026-12-30T01:05:20.0128319Z ##[group]GITHUB_TOKEN Permissions
+2026-12-30T01:05:20.0130712Z Actions: read
+2026-12-30T01:05:20.0131312Z Contents: read
+2026-12-30T01:05:20.0131961Z Metadata: read
+2026-12-30T01:05:20.0132510Z Pages: write
+2026-12-30T01:05:20.0133074Z ##[endgroup]
+2026-12-30T01:05:20.0135495Z Secret source: Actions
+2026-12-30T01:05:20.0136517Z Cache mode: write
+2026-12-30T01:05:20.0137474Z Prepare workflow directory
+2026-12-30T01:05:20.0473649Z Prepare all required actions
+2026-12-30T01:05:20.0544398Z Getting action download info
+2026-12-30T01:05:20.3116030Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-30T01:05:20.5497721Z Complete job name: current-certification
+2026-12-30T01:05:20.6455194Z ##[group]Run actions/checkout@v4
+2026-12-30T01:05:20.6456126Z with:
+2026-12-30T01:05:20.6456574Z   fetch-depth: 8
+2026-12-30T01:05:20.6457058Z   repository: dixelstuff/escape-velocity
+2026-12-30T01:05:20.6460997Z   token: ***
+2026-12-30T01:05:20.6461433Z   ssh-strict: true
+2026-12-30T01:05:20.6461877Z   ssh-user: git
+2026-12-30T01:05:20.6462327Z   persist-credentials: true
+2026-12-30T01:05:20.6462823Z   clean: true
+2026-12-30T01:05:20.6463284Z   sparse-checkout-cone-mode: true
+2026-12-30T01:05:20.6463804Z   fetch-tags: false
+2026-12-30T01:05:20.6464247Z   show-progress: true
+2026-12-30T01:05:20.6464690Z   lfs: false
+2026-12-30T01:05:20.6465249Z   submodules: false
+2026-12-30T01:05:20.6465697Z   set-safe-directory: true
+2026-12-30T01:05:20.6466202Z   allow-unsafe-pr-checkout: false
+2026-12-30T01:05:20.6466974Z ##[endgroup]
+2026-12-30T01:05:20.7558042Z Syncing repository: dixelstuff/escape-velocity
+2026-12-30T01:05:20.7560795Z ##[group]Getting Git version info
+2026-12-30T01:05:20.7562595Z Working directory is '/home/runner/work/escape-velocity/escape-velocity'
+2026-12-30T01:05:20.7564462Z [command]/usr/bin/git version
+2026-12-30T01:05:20.7591841Z git version 2.56.1
+2026-12-30T01:05:20.7614248Z ##[endgroup]
+2026-12-30T01:05:20.7630612Z Temporarily overriding HOME='/home/runner/work/_temp/81aa705e-455e-4d95-b419-7e0ed85cfb02' before making global git config changes
+2026-12-30T01:05:20.7632922Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T01:05:20.7637890Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/escape-velocity/escape-velocity
+2026-12-30T01:05:20.7717633Z Deleting the contents of '/home/runner/work/escape-velocity/escape-velocity'
+2026-12-30T01:05:20.7722492Z ##[group]Initializing the repository
+2026-12-30T01:05:20.7728102Z [command]/usr/bin/git init /home/runner/work/escape-velocity/escape-velocity
+2026-12-30T01:05:20.7929974Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-30T01:05:20.7931915Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-30T01:05:20.7933322Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-30T01:05:20.7934084Z hint: call:
+2026-12-30T01:05:20.7934499Z hint:
+2026-12-30T01:05:20.7935614Z hint: 	git config --global init.defaultBranch <name>
+2026-12-30T01:05:20.7936534Z hint:
+2026-12-30T01:05:20.7937137Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-30T01:05:20.7938095Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-30T01:05:20.7939094Z hint:
+2026-12-30T01:05:20.7939544Z hint: 	git branch -m <name>
+2026-12-30T01:05:20.7940034Z hint:
+2026-12-30T01:05:20.7940671Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-30T01:05:20.7946639Z Initialized empty Git repository in /home/runner/work/escape-velocity/escape-velocity/.git/
+2026-12-30T01:05:20.7966765Z [command]/usr/bin/git remote add origin https://github.com/dixelstuff/escape-velocity
+2026-12-30T01:05:20.8044398Z ##[endgroup]
+2026-12-30T01:05:20.8045645Z ##[group]Disabling automatic garbage collection
+2026-12-30T01:05:20.8050067Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-30T01:05:20.8092328Z ##[endgroup]
+2026-12-30T01:05:20.8093723Z ##[group]Setting up auth
+2026-12-30T01:05:20.8100945Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T01:05:20.8141971Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T01:05:20.8705764Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T01:05:20.8742998Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T01:05:20.9040137Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T01:05:20.9078149Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T01:05:20.9362815Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-30T01:05:20.9404533Z ##[endgroup]
+2026-12-30T01:05:20.9406004Z ##[group]Fetching the repository
+2026-12-30T01:05:20.9414683Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=8 origin +2ac1a34b896acdcd51989f1a0b72d294649f0399:refs/remotes/origin/main
+2026-12-30T01:05:45.6639493Z From https://github.com/dixelstuff/escape-velocity
+2026-12-30T01:05:45.6640525Z  * [new ref]           2ac1a34b896acdcd51989f1a0b72d294649f0399 -> origin/main
+2026-12-30T01:05:45.6655904Z ##[endgroup]
+2026-12-30T01:05:45.6656549Z ##[group]Determining the checkout info
+2026-12-30T01:05:45.6657071Z ##[endgroup]
+2026-12-30T01:05:45.6659237Z [command]/usr/bin/git sparse-checkout disable
+2026-12-30T01:05:45.6725383Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-30T01:05:45.6756310Z ##[group]Checking out the ref
+2026-12-30T01:05:45.6760208Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-30T01:05:46.7018544Z Updating files:  19% (4205/21758)
+2026-12-30T01:05:46.8068180Z Updating files:  20% (4352/21758)
+2026-12-30T01:05:46.9428123Z Updating files:  21% (4570/21758)
+2026-12-30T01:05:46.9926139Z Updating files:  22% (4787/21758)
+2026-12-30T01:05:47.0266181Z Updating files:  23% (5005/21758)
+2026-12-30T01:05:47.0944404Z Updating files:  24% (5222/21758)
+2026-12-30T01:05:47.1677757Z Updating files:  25% (5440/21758)
+2026-12-30T01:05:47.1806822Z Updating files:  26% (5658/21758)
+2026-12-30T01:05:47.2152046Z Updating files:  27% (5875/21758)
+2026-12-30T01:05:47.2261192Z Updating files:  28% (6093/21758)
+2026-12-30T01:05:47.2392874Z Updating files:  29% (6310/21758)
+2026-12-30T01:05:47.3856625Z Updating files:  30% (6528/21758)
+2026-12-30T01:05:47.4114647Z Updating files:  31% (6745/21758)
+2026-12-30T01:05:47.4308880Z Updating files:  32% (6963/21758)
+2026-12-30T01:05:47.4815627Z Updating files:  33% (7181/21758)
+2026-12-30T01:05:47.5006422Z Updating files:  34% (7398/21758)
+2026-12-30T01:05:47.5368345Z Updating files:  35% (7616/21758)
+2026-12-30T01:05:47.5828443Z Updating files:  36% (7833/21758)
+2026-12-30T01:05:47.6102036Z Updating files:  37% (8051/21758)
+2026-12-30T01:05:47.6806606Z Updating files:  38% (8269/21758)
+2026-12-30T01:05:47.7201744Z Updating files:  39% (8486/21758)
+2026-12-30T01:05:47.8354712Z Updating files:  39% (8504/21758)
+2026-12-30T01:05:47.8530036Z Updating files:  40% (8704/21758)
+2026-12-30T01:05:47.9563397Z Updating files:  41% (8921/21758)
+2026-12-30T01:05:47.9741544Z Updating files:  42% (9139/21758)
+2026-12-30T01:05:48.0268536Z Updating files:  43% (9356/21758)
+2026-12-30T01:05:48.0530881Z Updating files:  44% (9574/21758)
+2026-12-30T01:05:48.0788233Z Updating files:  45% (9792/21758)
+2026-12-30T01:05:48.1036464Z Updating files:  46% (10009/21758)
+2026-12-30T01:05:48.1275826Z Updating files:  47% (10227/21758)
+2026-12-30T01:05:48.1585738Z Updating files:  48% (10444/21758)
+2026-12-30T01:05:48.2536966Z Updating files:  49% (10662/21758)
+2026-12-30T01:05:48.2722955Z Updating files:  50% (10879/21758)
+2026-12-30T01:05:48.4274550Z Updating files:  51% (11097/21758)
+2026-12-30T01:05:48.4405700Z Updating files:  52% (11315/21758)
+2026-12-30T01:05:48.4606625Z Updating files:  53% (11532/21758)
+2026-12-30T01:05:48.4938564Z Updating files:  54% (11750/21758)
+2026-12-30T01:05:48.7298554Z Updating files:  55% (11967/21758)
+2026-12-30T01:05:48.8183960Z Updating files:  55% (12181/21758)
+2026-12-30T01:05:48.9886363Z Updating files:  56% (12185/21758)
+2026-12-30T01:05:49.0048302Z Updating files:  57% (12403/21758)
+2026-12-30T01:05:49.0142686Z Updating files:  58% (12620/21758)
+2026-12-30T01:05:49.0429568Z Updating files:  59% (12838/21758)
+2026-12-30T01:05:49.0855604Z Updating files:  60% (13055/21758)
+2026-12-30T01:05:49.0980955Z Updating files:  61% (13273/21758)
+2026-12-30T01:05:49.1223721Z Updating files:  62% (13490/21758)
+2026-12-30T01:05:49.1482113Z Updating files:  63% (13708/21758)
+2026-12-30T01:05:49.1732233Z Updating files:  64% (13926/21758)
+2026-12-30T01:05:49.1976985Z Updating files:  65% (14143/21758)
+2026-12-30T01:05:49.2222906Z Updating files:  66% (14361/21758)
+2026-12-30T01:05:49.2486979Z Updating files:  67% (14578/21758)
+2026-12-30T01:05:49.2736812Z Updating files:  68% (14796/21758)
+2026-12-30T01:05:49.2984124Z Updating files:  69% (15014/21758)
+2026-12-30T01:05:49.3236854Z Updating files:  70% (15231/21758)
+2026-12-30T01:05:49.3492834Z Updating files:  71% (15449/21758)
+2026-12-30T01:05:49.3741387Z Updating files:  72% (15666/21758)
+2026-12-30T01:05:49.3999188Z Updating files:  73% (15884/21758)
+2026-12-30T01:05:49.4239910Z Updating files:  74% (16101/21758)
+2026-12-30T01:05:49.4478510Z Updating files:  75% (16319/21758)
+2026-12-30T01:05:49.4709645Z Updating files:  76% (16537/21758)
+2026-12-30T01:05:49.4942643Z Updating files:  77% (16754/21758)
+2026-12-30T01:05:49.5187250Z Updating files:  78% (16972/21758)
+2026-12-30T01:05:49.5422047Z Updating files:  79% (17189/21758)
+2026-12-30T01:05:49.5655775Z Updating files:  80% (17407/21758)
+2026-12-30T01:05:49.5887766Z Updating files:  81% (17624/21758)
+2026-12-30T01:05:49.6113304Z Updating files:  82% (17842/21758)
+2026-12-30T01:05:49.6340281Z Updating files:  83% (18060/21758)
+2026-12-30T01:05:49.6571385Z Updating files:  84% (18277/21758)
+2026-12-30T01:05:49.6789703Z Updating files:  85% (18495/21758)
+2026-12-30T01:05:49.6950504Z Updating files:  86% (18712/21758)
+2026-12-30T01:05:49.7024062Z Updating files:  86% (18864/21758)
+2026-12-30T01:05:49.7256201Z Updating files:  87% (18930/21758)
+2026-12-30T01:05:49.7480182Z Updating files:  88% (19148/21758)
+2026-12-30T01:05:49.7702112Z Updating files:  89% (19365/21758)
+2026-12-30T01:05:49.7818348Z Updating files:  90% (19583/21758)
+2026-12-30T01:05:49.7933778Z Updating files:  91% (19800/21758)
+2026-12-30T01:05:49.8050012Z Updating files:  92% (20018/21758)
+2026-12-30T01:05:49.8165717Z Updating files:  93% (20235/21758)
+2026-12-30T01:05:49.8315533Z Updating files:  94% (20453/21758)
+2026-12-30T01:05:50.5722183Z Updating files:  95% (20671/21758)
+2026-12-30T01:05:50.6107018Z Updating files:  96% (20888/21758)
+2026-12-30T01:05:50.6483975Z Updating files:  97% (21106/21758)
+2026-12-30T01:05:50.7039090Z Updating files:  98% (21323/21758)
+2026-12-30T01:05:50.7099422Z Updating files:  98% (21492/21758)
+2026-12-30T01:05:50.7228825Z Updating files:  99% (21541/21758)
+2026-12-30T01:05:50.7229303Z Updating files: 100% (21758/21758)
+2026-12-30T01:05:50.7229694Z Updating files: 100% (21758/21758), done.
+2026-12-30T01:05:50.7434187Z Switched to a new branch 'main'
+2026-12-30T01:05:50.7440660Z branch 'main' set up to track 'origin/main'.
+2026-12-30T01:05:50.7666421Z ##[endgroup]
+2026-12-30T01:05:50.7720997Z [command]/usr/bin/git log -1 --format=%H
+2026-12-30T01:05:50.7749881Z 2ac1a34b896acdcd51989f1a0b72d294649f0399
+2026-12-30T01:05:50.8045162Z ##[group]Run git fetch --no-tags --depth=1 origin 9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 ebc07d779d8ea15d90fde9312b679e7993dd774a 2819338bbde61211f2cb0c93ba1936a7652dd537 f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77 d6eb74ece385770126bd6eecaabcc4cf5b957654 f442f8090a2a3d27dc6a57551de94ef3dea234c4 455365dcff992bc3fa499beb36ab66083fe50c63
+2026-12-30T01:05:50.8048213Z [36;1mgit fetch --no-tags --depth=1 origin 9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 ebc07d779d8ea15d90fde9312b679e7993dd774a 2819338bbde61211f2cb0c93ba1936a7652dd537 f78168c768d946ce6a063d872c543a8452398626 0b9f1d795655274d0565778875fecca17458565b 94e255e341ee2252cb661593da063c6a36305b77 d6eb74ece385770126bd6eecaabcc4cf5b957654 f442f8090a2a3d27dc6a57551de94ef3dea234c4 455365dcff992bc3fa499beb36ab66083fe50c63[0m
+2026-12-30T01:05:50.8090025Z shell: /usr/bin/bash -e {0}
+2026-12-30T01:05:50.8090293Z ##[endgroup]
+2026-12-30T01:05:53.5848829Z From https://github.com/dixelstuff/escape-velocity
+2026-12-30T01:05:53.5849496Z  * branch              9b4e49e3ff2fed1e9b54924298e93b58615dd6e5 -> FETCH_HEAD
+2026-12-30T01:05:53.5850002Z  * branch              ebc07d779d8ea15d90fde9312b679e7993dd774a -> FETCH_HEAD
+2026-12-30T01:05:53.5850458Z  * branch              2819338bbde61211f2cb0c93ba1936a7652dd537 -> FETCH_HEAD
+2026-12-30T01:05:53.5850880Z  * branch              f78168c768d946ce6a063d872c543a8452398626 -> FETCH_HEAD
+2026-12-30T01:05:53.5851312Z  * branch              0b9f1d795655274d0565778875fecca17458565b -> FETCH_HEAD
+2026-12-30T01:05:53.5851735Z  * branch              94e255e341ee2252cb661593da063c6a36305b77 -> FETCH_HEAD
+2026-12-30T01:05:53.5852333Z  * branch              d6eb74ece385770126bd6eecaabcc4cf5b957654 -> FETCH_HEAD
+2026-12-30T01:05:53.5852843Z  * branch              f442f8090a2a3d27dc6a57551de94ef3dea234c4 -> FETCH_HEAD
+2026-12-30T01:05:53.5853346Z  * branch              455365dcff992bc3fa499beb36ab66083fe50c63 -> FETCH_HEAD
+2026-12-30T01:05:53.5963852Z ##[group]Run actions/checkout@v4
+2026-12-30T01:05:53.5964122Z with:
+2026-12-30T01:05:53.5964351Z   ref: d6eb74ece385770126bd6eecaabcc4cf5b957654
+2026-12-30T01:05:53.5964648Z   fetch-depth: 2
+2026-12-30T01:05:53.5965136Z   path: .published-authoring-dec28
+2026-12-30T01:05:53.5965446Z   persist-credentials: false
+2026-12-30T01:05:53.5965703Z   repository: dixelstuff/escape-velocity
+2026-12-30T01:05:53.5968358Z   token: ***
+2026-12-30T01:05:53.5968558Z   ssh-strict: true
+2026-12-30T01:05:53.5968757Z   ssh-user: git
+2026-12-30T01:05:53.5968944Z   clean: true
+2026-12-30T01:05:53.5969153Z   sparse-checkout-cone-mode: true
+2026-12-30T01:05:53.5969402Z   fetch-tags: false
+2026-12-30T01:05:53.5969605Z   show-progress: true
+2026-12-30T01:05:53.5969811Z   lfs: false
+2026-12-30T01:05:53.5969997Z   submodules: false
+2026-12-30T01:05:53.5970204Z   set-safe-directory: true
+2026-12-30T01:05:53.5970457Z   allow-unsafe-pr-checkout: false
+2026-12-30T01:05:53.5970705Z ##[endgroup]
+2026-12-30T01:05:53.6867716Z Syncing repository: dixelstuff/escape-velocity
+2026-12-30T01:05:53.6868717Z ##[group]Getting Git version info
+2026-12-30T01:05:53.6869546Z Working directory is '/home/runner/work/escape-velocity/escape-velocity/.published-authoring-dec28'
+2026-12-30T01:05:53.6884189Z [command]/usr/bin/git version
+2026-12-30T01:05:53.6930683Z git version 2.56.1
+2026-12-30T01:05:53.6958904Z ##[endgroup]
+2026-12-30T01:05:53.6965739Z Temporarily overriding HOME='/home/runner/work/_temp/23ee2ca9-4f89-4c28-b218-be5f1a437edf' before making global git config changes
+2026-12-30T01:05:53.6967106Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T01:05:53.6971343Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/escape-velocity/escape-velocity/.published-authoring-dec28
+2026-12-30T01:05:53.7016163Z ##[group]Initializing the repository
+2026-12-30T01:05:53.7023540Z [command]/usr/bin/git init /home/runner/work/escape-velocity/escape-velocity/.published-authoring-dec28
+2026-12-30T01:05:53.7065990Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-30T01:05:53.7067203Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-30T01:05:53.7068238Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-30T01:05:53.7069068Z hint: call:
+2026-12-30T01:05:53.7069550Z hint:
+2026-12-30T01:05:53.7070131Z hint: 	git config --global init.defaultBranch <name>
+2026-12-30T01:05:53.7070828Z hint:
+2026-12-30T01:05:53.7071482Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-30T01:05:53.7072487Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-30T01:05:53.7073300Z hint:
+2026-12-30T01:05:53.7073795Z hint: 	git branch -m <name>
+2026-12-30T01:05:53.7074344Z hint:
+2026-12-30T01:05:53.7075222Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-30T01:05:53.7076719Z Initialized empty Git repository in /home/runner/work/escape-velocity/escape-velocity/.published-authoring-dec28/.git/
+2026-12-30T01:05:53.7079995Z [command]/usr/bin/git remote add origin https://github.com/dixelstuff/escape-velocity
+2026-12-30T01:05:53.7114818Z ##[endgroup]
+2026-12-30T01:05:53.7115783Z ##[group]Disabling automatic garbage collection
+2026-12-30T01:05:53.7121826Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-30T01:05:53.7155759Z ##[endgroup]
+2026-12-30T01:05:53.7156440Z ##[group]Setting up auth
+2026-12-30T01:05:53.7163282Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T01:05:53.7200745Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T01:05:53.7547563Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T01:05:53.7604647Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T01:05:53.7956951Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T01:05:53.7986886Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T01:05:53.8269022Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-30T01:05:53.8340868Z ##[endgroup]
+2026-12-30T01:05:53.8341568Z ##[group]Fetching the repository
+2026-12-30T01:05:53.8352068Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=2 origin d6eb74ece385770126bd6eecaabcc4cf5b957654
+2026-12-30T01:06:11.0575674Z From https://github.com/dixelstuff/escape-velocity
+2026-12-30T01:06:11.0576515Z  * branch            d6eb74ece385770126bd6eecaabcc4cf5b957654 -> FETCH_HEAD
+2026-12-30T01:06:11.0582025Z ##[endgroup]
+2026-12-30T01:06:11.0582658Z ##[group]Determining the checkout info
+2026-12-30T01:06:11.0584442Z ##[endgroup]
+2026-12-30T01:06:11.0591008Z [command]/usr/bin/git sparse-checkout disable
+2026-12-30T01:06:11.0643931Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-30T01:06:11.0683505Z ##[group]Checking out the ref
+2026-12-30T01:06:11.0688803Z [command]/usr/bin/git checkout --progress --force d6eb74ece385770126bd6eecaabcc4cf5b957654
+2026-12-30T01:06:12.0967327Z Updating files:  17% (3584/20201)
+2026-12-30T01:06:12.2277982Z Updating files:  18% (3637/20201)
+2026-12-30T01:06:12.2375689Z Updating files:  19% (3839/20201)
+2026-12-30T01:06:12.2949538Z Updating files:  20% (4041/20201)
+2026-12-30T01:06:12.3267921Z Updating files:  21% (4243/20201)
+2026-12-30T01:06:12.3880687Z Updating files:  22% (4445/20201)
+2026-12-30T01:06:12.4001090Z Updating files:  23% (4647/20201)
+2026-12-30T01:06:12.4319051Z Updating files:  24% (4849/20201)
+2026-12-30T01:06:12.4401711Z Updating files:  25% (5051/20201)
+2026-12-30T01:06:12.4499936Z Updating files:  26% (5253/20201)
+2026-12-30T01:06:12.5654294Z Updating files:  27% (5455/20201)
+2026-12-30T01:06:12.6007259Z Updating files:  28% (5657/20201)
+2026-12-30T01:06:12.6269124Z Updating files:  29% (5859/20201)
+2026-12-30T01:06:12.6477831Z Updating files:  30% (6061/20201)
+2026-12-30T01:06:12.6907037Z Updating files:  31% (6263/20201)
+2026-12-30T01:06:12.7040168Z Updating files:  32% (6465/20201)
+2026-12-30T01:06:12.7414136Z Updating files:  33% (6667/20201)
+2026-12-30T01:06:12.7958826Z Updating files:  34% (6869/20201)
+2026-12-30T01:06:12.8196190Z Updating files:  35% (7071/20201)
+2026-12-30T01:06:12.8944048Z Updating files:  36% (7273/20201)
+2026-12-30T01:06:12.9545673Z Updating files:  37% (7475/20201)
+2026-12-30T01:06:12.9691135Z Updating files:  38% (7677/20201)
+2026-12-30T01:06:13.0209075Z Updating files:  39% (7879/20201)
+2026-12-30T01:06:13.0463517Z Updating files:  40% (8081/20201)
+2026-12-30T01:06:13.0707849Z Updating files:  41% (8283/20201)
+2026-12-30T01:06:13.0828566Z Updating files:  42% (8485/20201)
+2026-12-30T01:06:13.0941767Z Updating files:  42% (8586/20201)
+2026-12-30T01:06:13.1164010Z Updating files:  43% (8687/20201)
+2026-12-30T01:06:13.1431214Z Updating files:  44% (8889/20201)
+2026-12-30T01:06:13.2205863Z Updating files:  45% (9091/20201)
+2026-12-30T01:06:13.2541682Z Updating files:  46% (9293/20201)
+2026-12-30T01:06:13.4025793Z Updating files:  47% (9495/20201)
+2026-12-30T01:06:13.4320862Z Updating files:  48% (9697/20201)
+2026-12-30T01:06:13.4538336Z Updating files:  49% (9899/20201)
+2026-12-30T01:06:13.4634496Z Updating files:  50% (10101/20201)
+2026-12-30T01:06:13.5018068Z Updating files:  51% (10303/20201)
+2026-12-30T01:06:13.8412862Z Updating files:  52% (10505/20201)
+2026-12-30T01:06:13.9581479Z Updating files:  53% (10707/20201)
+2026-12-30T01:06:13.9730943Z Updating files:  54% (10909/20201)
+2026-12-30T01:06:13.9811154Z Updating files:  55% (11111/20201)
+2026-12-30T01:06:14.0082088Z Updating files:  56% (11313/20201)
+2026-12-30T01:06:14.0487011Z Updating files:  57% (11515/20201)
+2026-12-30T01:06:14.0601054Z Updating files:  58% (11717/20201)
+2026-12-30T01:06:14.0816786Z Updating files:  59% (11919/20201)
+2026-12-30T01:06:14.0828872Z Updating files:  60% (12121/20201)
+2026-12-30T01:06:14.1067306Z Updating files:  60% (12131/20201)
+2026-12-30T01:06:14.1308410Z Updating files:  61% (12323/20201)
+2026-12-30T01:06:14.1552940Z Updating files:  62% (12525/20201)
+2026-12-30T01:06:14.1813679Z Updating files:  63% (12727/20201)
+2026-12-30T01:06:14.2052440Z Updating files:  64% (12929/20201)
+2026-12-30T01:06:14.2329098Z Updating files:  65% (13131/20201)
+2026-12-30T01:06:14.2583811Z Updating files:  66% (13333/20201)
+2026-12-30T01:06:14.2823669Z Updating files:  67% (13535/20201)
+2026-12-30T01:06:14.3070573Z Updating files:  68% (13737/20201)
+2026-12-30T01:06:14.3327235Z Updating files:  69% (13939/20201)
+2026-12-30T01:06:14.3569759Z Updating files:  70% (14141/20201)
+2026-12-30T01:06:14.3816995Z Updating files:  71% (14343/20201)
+2026-12-30T01:06:14.4082076Z Updating files:  72% (14545/20201)
+2026-12-30T01:06:14.4301047Z Updating files:  73% (14747/20201)
+2026-12-30T01:06:14.4547735Z Updating files:  74% (14949/20201)
+2026-12-30T01:06:14.4781449Z Updating files:  75% (15151/20201)
+2026-12-30T01:06:14.5015838Z Updating files:  76% (15353/20201)
+2026-12-30T01:06:14.5245475Z Updating files:  77% (15555/20201)
+2026-12-30T01:06:14.5485600Z Updating files:  78% (15757/20201)
+2026-12-30T01:06:14.5707200Z Updating files:  79% (15959/20201)
+2026-12-30T01:06:14.5931048Z Updating files:  80% (16161/20201)
+2026-12-30T01:06:14.6142989Z Updating files:  81% (16363/20201)
+2026-12-30T01:06:14.6366103Z Updating files:  82% (16565/20201)
+2026-12-30T01:06:14.6594019Z Updating files:  83% (16767/20201)
+2026-12-30T01:06:14.6802722Z Updating files:  84% (16969/20201)
+2026-12-30T01:06:14.7027866Z Updating files:  85% (17171/20201)
+2026-12-30T01:06:14.7252363Z Updating files:  86% (17373/20201)
+2026-12-30T01:06:14.7475103Z Updating files:  87% (17575/20201)
+2026-12-30T01:06:14.7700076Z Updating files:  88% (17777/20201)
+2026-12-30T01:06:14.7808523Z Updating files:  89% (17979/20201)
+2026-12-30T01:06:14.7922943Z Updating files:  90% (18181/20201)
+2026-12-30T01:06:14.8035636Z Updating files:  91% (18383/20201)
+2026-12-30T01:06:14.8139531Z Updating files:  92% (18585/20201)
+2026-12-30T01:06:14.8247443Z Updating files:  93% (18787/20201)
+2026-12-30T01:06:14.8522380Z Updating files:  94% (18989/20201)
+2026-12-30T01:06:15.0944379Z Updating files:  95% (19191/20201)
+2026-12-30T01:06:15.5605232Z Updating files:  95% (19195/20201)
+2026-12-30T01:06:15.5960213Z Updating files:  96% (19393/20201)
+2026-12-30T01:06:15.6380177Z Updating files:  97% (19595/20201)
+2026-12-30T01:06:15.6992893Z Updating files:  98% (19797/20201)
+2026-12-30T01:06:15.7113136Z Updating files:  99% (19999/20201)
+2026-12-30T01:06:15.7113698Z Updating files: 100% (20201/20201)
+2026-12-30T01:06:15.7114158Z Updating files: 100% (20201/20201), done.
+2026-12-30T01:06:15.7318210Z Note: switching to 'd6eb74ece385770126bd6eecaabcc4cf5b957654'.
+2026-12-30T01:06:15.7319188Z 
+2026-12-30T01:06:15.7319794Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-30T01:06:15.7320777Z changes and commit them, and you can discard any commits you make in this
+2026-12-30T01:06:15.7321807Z state without impacting any branches by switching back to a branch.
+2026-12-30T01:06:15.7322520Z 
+2026-12-30T01:06:15.7323057Z If you want to create a new branch to retain commits you create, you may
+2026-12-30T01:06:15.7324089Z do so (now or later) by using -c with the switch command. Example:
+2026-12-30T01:06:15.7324849Z 
+2026-12-30T01:06:15.7325556Z   git switch -c <new-branch-name>
+2026-12-30T01:06:15.7326156Z 
+2026-12-30T01:06:15.7326529Z Or undo this operation with:
+2026-12-30T01:06:15.7326948Z 
+2026-12-30T01:06:15.7327228Z   git switch -
+2026-12-30T01:06:15.7327569Z 
+2026-12-30T01:06:15.7328493Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-30T01:06:15.7329216Z 
+2026-12-30T01:06:15.7329735Z HEAD is now at d6eb74e Curate27 keepers and publish thirty new Word Golf playtests
+2026-12-30T01:06:15.7552877Z ##[endgroup]
+2026-12-30T01:06:15.7599905Z [command]/usr/bin/git log -1 --format=%H
+2026-12-30T01:06:15.7632328Z d6eb74ece385770126bd6eecaabcc4cf5b957654
+2026-12-30T01:06:15.7643029Z ##[group]Removing auth
+2026-12-30T01:06:15.7647709Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T01:06:15.7688703Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T01:06:15.8016870Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T01:06:15.8042940Z http.https://github.com/.extraheader
+2026-12-30T01:06:15.8051386Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-30T01:06:15.8443081Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T01:06:15.8758984Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T01:06:15.8800084Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T01:06:15.9130606Z ##[endgroup]
+2026-12-30T01:06:15.9410592Z ##[group]Run actions/checkout@v4
+2026-12-30T01:06:15.9410880Z with:
+2026-12-30T01:06:15.9411115Z   ref: 85e9030cc1bb99d16a504398e9b826672155160e
+2026-12-30T01:06:15.9411402Z   fetch-depth: 7
+2026-12-30T01:06:15.9411638Z   path: .published-before-stronger-outgoing
+2026-12-30T01:06:15.9411938Z   persist-credentials: false
+2026-12-30T01:06:15.9412198Z   repository: dixelstuff/escape-velocity
+2026-12-30T01:06:15.9415164Z   token: ***
+2026-12-30T01:06:15.9415442Z   ssh-strict: true
+2026-12-30T01:06:15.9415654Z   ssh-user: git
+2026-12-30T01:06:15.9415845Z   clean: true
+2026-12-30T01:06:15.9416054Z   sparse-checkout-cone-mode: true
+2026-12-30T01:06:15.9416311Z   fetch-tags: false
+2026-12-30T01:06:15.9416516Z   show-progress: true
+2026-12-30T01:06:15.9416724Z   lfs: false
+2026-12-30T01:06:15.9416910Z   submodules: false
+2026-12-30T01:06:15.9417118Z   set-safe-directory: true
+2026-12-30T01:06:15.9417359Z   allow-unsafe-pr-checkout: false
+2026-12-30T01:06:15.9417617Z ##[endgroup]
+2026-12-30T01:06:16.0331008Z Syncing repository: dixelstuff/escape-velocity
+2026-12-30T01:06:16.0332682Z ##[group]Getting Git version info
+2026-12-30T01:06:16.0339434Z Working directory is '/home/runner/work/escape-velocity/escape-velocity/.published-before-stronger-outgoing'
+2026-12-30T01:06:16.0391272Z [command]/usr/bin/git version
+2026-12-30T01:06:16.0442113Z git version 2.56.1
+2026-12-30T01:06:16.0467217Z ##[endgroup]
+2026-12-30T01:06:16.0483675Z Temporarily overriding HOME='/home/runner/work/_temp/8932d314-f473-45dd-ba4f-bbe9856f1e61' before making global git config changes
+2026-12-30T01:06:16.0484700Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T01:06:16.0489747Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/escape-velocity/escape-velocity/.published-before-stronger-outgoing
+2026-12-30T01:06:16.0807828Z ##[group]Initializing the repository
+2026-12-30T01:06:16.0814754Z [command]/usr/bin/git init /home/runner/work/escape-velocity/escape-velocity/.published-before-stronger-outgoing
+2026-12-30T01:06:16.0893653Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-30T01:06:16.0894784Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-30T01:06:16.0899291Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-30T01:06:16.0900224Z hint: call:
+2026-12-30T01:06:16.0900748Z hint:
+2026-12-30T01:06:16.0901346Z hint: 	git config --global init.defaultBranch <name>
+2026-12-30T01:06:16.0902012Z hint:
+2026-12-30T01:06:16.0902728Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-30T01:06:16.0903768Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-30T01:06:16.0904745Z hint:
+2026-12-30T01:06:16.0905423Z hint: 	git branch -m <name>
+2026-12-30T01:06:16.0906057Z hint:
+2026-12-30T01:06:16.0932246Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-30T01:06:16.0933643Z Initialized empty Git repository in /home/runner/work/escape-velocity/escape-velocity/.published-before-stronger-outgoing/.git/
+2026-12-30T01:06:16.1434782Z [command]/usr/bin/git remote add origin https://github.com/dixelstuff/escape-velocity
+2026-12-30T01:06:16.1436344Z ##[endgroup]
+2026-12-30T01:06:16.1436884Z ##[group]Disabling automatic garbage collection
+2026-12-30T01:06:16.1441592Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-30T01:06:16.1875527Z ##[endgroup]
+2026-12-30T01:06:16.1876201Z ##[group]Setting up auth
+2026-12-30T01:06:16.1885435Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T01:06:16.1929094Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T01:06:16.2225423Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T01:06:16.2262512Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T01:06:16.2601047Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T01:06:16.2643839Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T01:06:16.2962289Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-30T01:06:16.3955740Z ##[endgroup]
+2026-12-30T01:06:16.3956559Z ##[group]Fetching the repository
+2026-12-30T01:06:16.3957769Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=7 origin 85e9030cc1bb99d16a504398e9b826672155160e
+2026-12-30T01:06:33.6569571Z From https://github.com/dixelstuff/escape-velocity
+2026-12-30T01:06:33.6570282Z  * branch            85e9030cc1bb99d16a504398e9b826672155160e -> FETCH_HEAD
+2026-12-30T01:06:33.6576034Z ##[endgroup]
+2026-12-30T01:06:33.6576421Z ##[group]Determining the checkout info
+2026-12-30T01:06:33.6578657Z ##[endgroup]
+2026-12-30T01:06:33.6585267Z [command]/usr/bin/git sparse-checkout disable
+2026-12-30T01:06:33.6634646Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-30T01:06:33.6671926Z ##[group]Checking out the ref
+2026-12-30T01:06:33.6672387Z [command]/usr/bin/git checkout --progress --force 85e9030cc1bb99d16a504398e9b826672155160e
+2026-12-30T01:06:34.8164319Z Updating files:  19% (3987/20745)
+2026-12-30T01:06:34.8869729Z Updating files:  20% (4149/20745)
+2026-12-30T01:06:34.8988669Z Updating files:  21% (4357/20745)
+2026-12-30T01:06:34.9641935Z Updating files:  22% (4564/20745)
+2026-12-30T01:06:34.9892233Z Updating files:  23% (4772/20745)
+2026-12-30T01:06:35.0502754Z Updating files:  24% (4979/20745)
+2026-12-30T01:06:35.0621133Z Updating files:  25% (5187/20745)
+2026-12-30T01:06:35.0913684Z Updating files:  26% (5394/20745)
+2026-12-30T01:06:35.1015922Z Updating files:  27% (5602/20745)
+2026-12-30T01:06:35.1206205Z Updating files:  28% (5809/20745)
+2026-12-30T01:06:35.2446762Z Updating files:  29% (6017/20745)
+2026-12-30T01:06:35.2692621Z Updating files:  30% (6224/20745)
+2026-12-30T01:06:35.2881044Z Updating files:  31% (6431/20745)
+2026-12-30T01:06:35.3383276Z Updating files:  32% (6639/20745)
+2026-12-30T01:06:35.3581711Z Updating files:  33% (6846/20745)
+2026-12-30T01:06:35.3952356Z Updating files:  34% (7054/20745)
+2026-12-30T01:06:35.4249802Z Updating files:  35% (7261/20745)
+2026-12-30T01:06:35.4735913Z Updating files:  36% (7469/20745)
+2026-12-30T01:06:35.5164127Z Updating files:  37% (7676/20745)
+2026-12-30T01:06:35.6904343Z Updating files:  38% (7884/20745)
+2026-12-30T01:06:35.7213668Z Updating files:  38% (8016/20745)
+2026-12-30T01:06:35.7344621Z Updating files:  39% (8091/20745)
+2026-12-30T01:06:35.7810838Z Updating files:  40% (8298/20745)
+2026-12-30T01:06:35.8055928Z Updating files:  41% (8506/20745)
+2026-12-30T01:06:35.8310976Z Updating files:  42% (8713/20745)
+2026-12-30T01:06:35.8553766Z Updating files:  43% (8921/20745)
+2026-12-30T01:06:35.8783901Z Updating files:  44% (9128/20745)
+2026-12-30T01:06:35.9019821Z Updating files:  45% (9336/20745)
+2026-12-30T01:06:35.9395259Z Updating files:  46% (9543/20745)
+2026-12-30T01:06:36.0222748Z Updating files:  47% (9751/20745)
+2026-12-30T01:06:36.0583698Z Updating files:  48% (9958/20745)
+2026-12-30T01:06:36.1985694Z Updating files:  49% (10166/20745)
+2026-12-30T01:06:36.2153764Z Updating files:  50% (10373/20745)
+2026-12-30T01:06:36.2297222Z Updating files:  51% (10580/20745)
+2026-12-30T01:06:36.2633446Z Updating files:  52% (10788/20745)
+2026-12-30T01:06:36.3747447Z Updating files:  53% (10995/20745)
+2026-12-30T01:06:36.7092814Z Updating files:  54% (11203/20745)
+2026-12-30T01:06:36.7366227Z Updating files:  54% (11259/20745)
+2026-12-30T01:06:36.7502237Z Updating files:  55% (11410/20745)
+2026-12-30T01:06:36.7601986Z Updating files:  56% (11618/20745)
+2026-12-30T01:06:36.7873670Z Updating files:  57% (11825/20745)
+2026-12-30T01:06:36.8282241Z Updating files:  58% (12033/20745)
+2026-12-30T01:06:36.8400220Z Updating files:  59% (12240/20745)
+2026-12-30T01:06:36.8614643Z Updating files:  60% (12447/20745)
+2026-12-30T01:06:36.8868907Z Updating files:  61% (12655/20745)
+2026-12-30T01:06:36.9114062Z Updating files:  62% (12862/20745)
+2026-12-30T01:06:36.9370988Z Updating files:  63% (13070/20745)
+2026-12-30T01:06:36.9635805Z Updating files:  64% (13277/20745)
+2026-12-30T01:06:36.9883646Z Updating files:  65% (13485/20745)
+2026-12-30T01:06:37.0145768Z Updating files:  66% (13692/20745)
+2026-12-30T01:06:37.0398756Z Updating files:  67% (13900/20745)
+2026-12-30T01:06:37.0649795Z Updating files:  68% (14107/20745)
+2026-12-30T01:06:37.0897407Z Updating files:  69% (14315/20745)
+2026-12-30T01:06:37.1160741Z Updating files:  70% (14522/20745)
+2026-12-30T01:06:37.1409474Z Updating files:  71% (14729/20745)
+2026-12-30T01:06:37.1661840Z Updating files:  72% (14937/20745)
+2026-12-30T01:06:37.1897226Z Updating files:  73% (15144/20745)
+2026-12-30T01:06:37.2140446Z Updating files:  74% (15352/20745)
+2026-12-30T01:06:37.2378659Z Updating files:  75% (15559/20745)
+2026-12-30T01:06:37.2613994Z Updating files:  76% (15767/20745)
+2026-12-30T01:06:37.2858433Z Updating files:  77% (15974/20745)
+2026-12-30T01:06:37.3092129Z Updating files:  78% (16182/20745)
+2026-12-30T01:06:37.3331871Z Updating files:  79% (16389/20745)
+2026-12-30T01:06:37.3561332Z Updating files:  80% (16596/20745)
+2026-12-30T01:06:37.3782116Z Updating files:  81% (16804/20745)
+2026-12-30T01:06:37.3997653Z Updating files:  82% (17011/20745)
+2026-12-30T01:06:37.4229790Z Updating files:  83% (17219/20745)
+2026-12-30T01:06:37.4444047Z Updating files:  84% (17426/20745)
+2026-12-30T01:06:37.4672339Z Updating files:  85% (17634/20745)
+2026-12-30T01:06:37.4896360Z Updating files:  86% (17841/20745)
+2026-12-30T01:06:37.5127253Z Updating files:  87% (18049/20745)
+2026-12-30T01:06:37.5391620Z Updating files:  88% (18256/20745)
+2026-12-30T01:06:37.5497223Z Updating files:  89% (18464/20745)
+2026-12-30T01:06:37.5610114Z Updating files:  90% (18671/20745)
+2026-12-30T01:06:37.5726055Z Updating files:  91% (18878/20745)
+2026-12-30T01:06:37.5833248Z Updating files:  92% (19086/20745)
+2026-12-30T01:06:37.5943129Z Updating files:  93% (19293/20745)
+2026-12-30T01:06:37.6188639Z Updating files:  94% (19501/20745)
+2026-12-30T01:06:37.7311373Z Updating files:  95% (19708/20745)
+2026-12-30T01:06:38.3449826Z Updating files:  95% (19735/20745)
+2026-12-30T01:06:38.3810576Z Updating files:  96% (19916/20745)
+2026-12-30T01:06:38.4174483Z Updating files:  97% (20123/20745)
+2026-12-30T01:06:38.4793110Z Updating files:  98% (20331/20745)
+2026-12-30T01:06:38.4921825Z Updating files:  99% (20538/20745)
+2026-12-30T01:06:38.4922228Z Updating files: 100% (20745/20745)
+2026-12-30T01:06:38.4922564Z Updating files: 100% (20745/20745), done.
+2026-12-30T01:06:38.5098912Z Note: switching to '85e9030cc1bb99d16a504398e9b826672155160e'.
+2026-12-30T01:06:38.5100040Z 
+2026-12-30T01:06:38.5100750Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-30T01:06:38.5101860Z changes and commit them, and you can discard any commits you make in this
+2026-12-30T01:06:38.5102792Z state without impacting any branches by switching back to a branch.
+2026-12-30T01:06:38.5103303Z 
+2026-12-30T01:06:38.5103634Z If you want to create a new branch to retain commits you create, you may
+2026-12-30T01:06:38.5104708Z do so (now or later) by using -c with the switch command. Example:
+2026-12-30T01:06:38.5105386Z 
+2026-12-30T01:06:38.5105560Z   git switch -c <new-branch-name>
+2026-12-30T01:06:38.5105841Z 
+2026-12-30T01:06:38.5106005Z Or undo this operation with:
+2026-12-30T01:06:38.5106268Z 
+2026-12-30T01:06:38.5106406Z   git switch -
+2026-12-30T01:06:38.5106605Z 
+2026-12-30T01:06:38.5106965Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-30T01:06:38.5107490Z 
+2026-12-30T01:06:38.5108056Z HEAD is now at 85e9030 Record verified top400 and NR05 publication [skip ci]
+2026-12-30T01:06:38.5347521Z ##[endgroup]
+2026-12-30T01:06:38.5394394Z [command]/usr/bin/git log -1 --format=%H
+2026-12-30T01:06:38.5425967Z 85e9030cc1bb99d16a504398e9b826672155160e
+2026-12-30T01:06:38.5436759Z ##[group]Removing auth
+2026-12-30T01:06:38.5440653Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T01:06:38.5473051Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T01:06:38.5805200Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T01:06:38.5832553Z http.https://github.com/.extraheader
+2026-12-30T01:06:38.5841175Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-30T01:06:38.5876868Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T01:06:38.6193308Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T01:06:38.6232153Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T01:06:38.6540356Z ##[endgroup]
+2026-12-30T01:06:38.6666772Z ##[group]Run node scripts/export-nr05-native.mjs .published-before-stronger-outgoing "$RUNNER_TEMP/stronger-before.json"
+2026-12-30T01:06:38.6668067Z [36;1mnode scripts/export-nr05-native.mjs .published-before-stronger-outgoing "$RUNNER_TEMP/stronger-before.json"[0m
+2026-12-30T01:06:38.6668790Z [36;1mnode scripts/export-nr05-native.mjs . "$RUNNER_TEMP/stronger-after.json"[0m
+2026-12-30T01:06:38.6669530Z [36;1mnode scripts/compare-stronger-outgoing-native.mjs "$RUNNER_TEMP/stronger-before.json" "$RUNNER_TEMP/stronger-after.json"[0m
+2026-12-30T01:06:38.6670186Z [36;1mnode tests/test_off_permission_comparator.mjs[0m
+2026-12-30T01:06:38.6670541Z [36;1mnode tests/test_stronger_outgoing_support.mjs[0m
+2026-12-30T01:06:38.6708821Z shell: /usr/bin/bash -e {0}
+2026-12-30T01:06:38.6709082Z ##[endgroup]
+2026-12-30T01:06:41.0963531Z Exported 20000 native pair keys
+2026-12-30T01:06:41.7038268Z Exported 40000 native pair keys
+2026-12-30T01:06:42.2590164Z {"runtimeRoot":"/home/runner/work/escape-velocity/escape-velocity/.published-before-stronger-outgoing","pairVersion":"unified-pairs-v12","contact":"frequency-phrases-v21","arrival":"graded-recognised-arrival-v13","entry":"setup-earned-entry-v11","scoreVersion":"combined-swow-monotone-target-norm-v20","nativePrimaryKeys":51429,"completeUnionKeys":52374,"enumeratedRichPairs":1010102,"predictionRows":10404,"promotionRows":8828,"effectiveExpressionRows":10358,"contactSourceMasks":[1,2,3,4,5,6,7],"historicalRules":"Retained readers are checked separately. Active maps include legacy dictionary fallback under the current rule, never historical permissions as fresh grants."}
+2026-12-30T01:06:44.4765165Z Exported 20000 native pair keys
+2026-12-30T01:06:45.1439866Z Exported 40000 native pair keys
+2026-12-30T01:06:45.7176770Z {"runtimeRoot":"/home/runner/work/escape-velocity/escape-velocity","pairVersion":"unified-pairs-v12","contact":"frequency-phrases-v22","arrival":"graded-recognised-arrival-v13","entry":"setup-earned-entry-v11","scoreVersion":"combined-swow-monotone-target-norm-v21","nativePrimaryKeys":50982,"completeUnionKeys":51923,"enumeratedRichPairs":1009403,"predictionRows":10305,"promotionRows":8730,"effectiveExpressionRows":10259,"contactSourceMasks":[1,2,3,4,5,6,7],"historicalRules":"Retained readers are checked separately. Active maps include legacy dictionary fallback under the current rule, never historical permissions as fresh grants."}
+2026-12-30T01:06:47.0980693Z {"passed":true,"removedPrimaryRows":447,"removedEntryRows":93,"surfaceRemovals":{"contact_incoming":447,"contact_outgoing":447,"arrival":65,"cleverness":451,"generic_word_pair_exemptions":1,"recognition_predictions":99},"allRemainingIntrinsicPairPermissionsExact":true,"beforeContact":"frequency-phrases-v21","afterContact":"frequency-phrases-v22","mechanicalCurveChangeTestedSeparately":true}
+2026-12-30T01:06:47.1546380Z Release comparator passed: exact OFF removals, unchanged grades/weights, no extra addition/deletion, no substring removal, immutable inputs.
+2026-12-30T01:06:48.8401556Z {"passed":true,"old21Hit":0.20699901165288961,"new22Miss":0.21258173557703403,"raw":0.2115087154561479,"geometryExact":true,"savedPrefixExact":true,"commitOnlyAdoption":true,"oldCurveExact":true,"shortAndRecoveryPreserved":true}
+2026-12-30T01:06:48.8862333Z ##[group]Run node scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"
+2026-12-30T01:06:48.8863548Z [36;1mnode scripts/certify-cc09-11-release.mjs --out "$RUNNER_TEMP/selection-certification"[0m
+2026-12-30T01:06:48.8864776Z [36;1mnode scripts/certify-cc09-11-release.mjs --archive-only --out "$RUNNER_TEMP/selection-certification"[0m
+2026-12-30T01:06:48.8866429Z [36;1mnode scripts/verify-setup-entry-release.mjs --out "$RUNNER_TEMP/selection-certification"[0m
+2026-12-30T01:06:48.8867251Z [36;1mset -o pipefail[0m
+2026-12-30T01:06:48.8868074Z [36;1mnode scripts/certify-authored-breadth.mjs | tee "$RUNNER_TEMP/selection-certification/live-breadth.log"[0m
+2026-12-30T01:06:48.8869844Z [36;1mnode scripts/certify-authored-breadth.mjs --outgoing-contact --contact-version frequency-phrases-v15 | tee "$RUNNER_TEMP/selection-certification/previous-outgoing.log"[0m
+2026-12-30T01:06:48.8871752Z [36;1mnode scripts/certify-authored-breadth.mjs --outgoing-contact | tee "$RUNNER_TEMP/selection-certification/live-outgoing.log"[0m
+2026-12-30T01:06:48.8873240Z [36;1mnode scripts/certify-dogleg-placement.mjs --out "$RUNNER_TEMP/selection-certification/dogleg-placement.json"[0m
+2026-12-30T01:06:48.8874547Z [36;1mnode scripts/certify-flag-finish.mjs --out "$RUNNER_TEMP/selection-certification/flag-finish.json"[0m
+2026-12-30T01:06:48.8875876Z [36;1mnode scripts/verify-breadth-selection.mjs "$RUNNER_TEMP/selection-certification"[0m
+2026-12-30T01:06:48.8924680Z shell: /usr/bin/bash -e {0}
+2026-12-30T01:06:48.8925291Z ##[endgroup]
+2026-12-30T01:06:52.1845480Z { completed: 10, total: 1060, conflicts: 0, seconds: 3 }
+2026-12-30T01:06:53.0107087Z { completed: 20, total: 1060, conflicts: 0, seconds: 3 }
+2026-12-30T01:06:53.8555608Z { completed: 30, total: 1060, conflicts: 0, seconds: 4 }
+2026-12-30T01:06:54.6574382Z { completed: 40, total: 1060, conflicts: 0, seconds: 5 }
+2026-12-30T01:06:55.4619339Z { completed: 50, total: 1060, conflicts: 0, seconds: 6 }
+2026-12-30T01:06:56.2993412Z { completed: 60, total: 1060, conflicts: 0, seconds: 7 }
+2026-12-30T01:06:57.1051528Z { completed: 70, total: 1060, conflicts: 0, seconds: 7 }
+2026-12-30T01:06:57.9576597Z { completed: 80, total: 1060, conflicts: 0, seconds: 8 }
+2026-12-30T01:06:58.8129207Z { completed: 90, total: 1060, conflicts: 0, seconds: 9 }
+2026-12-30T01:06:59.6425598Z { completed: 100, total: 1060, conflicts: 0, seconds: 10 }
+2026-12-30T01:07:00.4625602Z { completed: 110, total: 1060, conflicts: 0, seconds: 11 }
+2026-12-30T01:07:01.2991656Z { completed: 120, total: 1060, conflicts: 0, seconds: 12 }
+2026-12-30T01:07:02.1386517Z { completed: 130, total: 1060, conflicts: 0, seconds: 12 }
+2026-12-30T01:07:02.9496878Z { completed: 140, total: 1060, conflicts: 0, seconds: 13 }
+2026-12-30T01:07:03.7801764Z { completed: 150, total: 1060, conflicts: 0, seconds: 14 }
+2026-12-30T01:07:04.5854494Z { completed: 160, total: 1060, conflicts: 0, seconds: 15 }
+2026-12-30T01:07:05.4339116Z { completed: 170, total: 1060, conflicts: 0, seconds: 16 }
+2026-12-30T01:07:06.2266769Z { completed: 180, total: 1060, conflicts: 0, seconds: 17 }
+2026-12-30T01:07:07.0606382Z { completed: 190, total: 1060, conflicts: 0, seconds: 17 }
+2026-12-30T01:07:07.8612572Z { completed: 200, total: 1060, conflicts: 0, seconds: 18 }
+2026-12-30T01:07:08.6934693Z { completed: 210, total: 1060, conflicts: 0, seconds: 19 }
+2026-12-30T01:07:09.5110034Z { completed: 220, total: 1060, conflicts: 0, seconds: 20 }
+2026-12-30T01:07:10.3354244Z { completed: 230, total: 1060, conflicts: 0, seconds: 21 }
+2026-12-30T01:07:11.3952790Z { completed: 240, total: 1060, conflicts: 0, seconds: 22 }
+2026-12-30T01:07:12.2186202Z { completed: 250, total: 1060, conflicts: 0, seconds: 23 }
+2026-12-30T01:07:13.0544371Z { completed: 260, total: 1060, conflicts: 0, seconds: 23 }
+2026-12-30T01:07:13.8797841Z { completed: 270, total: 1060, conflicts: 0, seconds: 24 }
+2026-12-30T01:07:14.6739291Z { completed: 280, total: 1060, conflicts: 0, seconds: 25 }
+2026-12-30T01:07:15.4868349Z { completed: 290, total: 1060, conflicts: 0, seconds: 26 }
+2026-12-30T01:07:16.2931969Z { completed: 300, total: 1060, conflicts: 0, seconds: 27 }
+2026-12-30T01:07:17.0857276Z { completed: 310, total: 1060, conflicts: 0, seconds: 27 }
+2026-12-30T01:07:17.9146664Z { completed: 320, total: 1060, conflicts: 0, seconds: 28 }
+2026-12-30T01:07:18.7379114Z { completed: 330, total: 1060, conflicts: 0, seconds: 29 }
+2026-12-30T01:07:19.5437453Z { completed: 340, total: 1060, conflicts: 0, seconds: 30 }
+2026-12-30T01:07:20.3905818Z { completed: 350, total: 1060, conflicts: 0, seconds: 31 }
+2026-12-30T01:07:21.2260207Z { completed: 360, total: 1060, conflicts: 0, seconds: 32 }
+2026-12-30T01:07:22.0126535Z { completed: 370, total: 1060, conflicts: 0, seconds: 32 }
+2026-12-30T01:07:22.8252280Z { completed: 380, total: 1060, conflicts: 0, seconds: 33 }
+2026-12-30T01:07:23.6707290Z { completed: 390, total: 1060, conflicts: 0, seconds: 34 }
+2026-12-30T01:07:24.4707682Z { completed: 400, total: 1060, conflicts: 0, seconds: 35 }
+2026-12-30T01:07:25.2748499Z { completed: 410, total: 1060, conflicts: 0, seconds: 36 }
+2026-12-30T01:07:26.0788600Z { completed: 420, total: 1060, conflicts: 0, seconds: 36 }
+2026-12-30T01:07:26.8921154Z { completed: 430, total: 1060, conflicts: 0, seconds: 37 }
+2026-12-30T01:07:27.7287059Z { completed: 440, total: 1060, conflicts: 0, seconds: 38 }
+2026-12-30T01:07:28.5273613Z { completed: 450, total: 1060, conflicts: 0, seconds: 39 }
+2026-12-30T01:07:29.3466991Z { completed: 460, total: 1060, conflicts: 0, seconds: 40 }
+2026-12-30T01:07:30.1538027Z { completed: 470, total: 1060, conflicts: 0, seconds: 41 }
+2026-12-30T01:07:30.9634431Z { completed: 480, total: 1060, conflicts: 0, seconds: 41 }
+2026-12-30T01:07:31.7746210Z { completed: 490, total: 1060, conflicts: 0, seconds: 42 }
+2026-12-30T01:07:32.6276121Z { completed: 500, total: 1060, conflicts: 0, seconds: 43 }
+2026-12-30T01:07:33.4500030Z { completed: 510, total: 1060, conflicts: 0, seconds: 44 }
+2026-12-30T01:07:34.2539449Z { completed: 520, total: 1060, conflicts: 0, seconds: 45 }
+2026-12-30T01:07:35.0630676Z { completed: 530, total: 1060, conflicts: 0, seconds: 45 }
+2026-12-30T01:07:35.8766578Z { completed: 540, total: 1060, conflicts: 0, seconds: 46 }
+2026-12-30T01:07:36.7528492Z { completed: 550, total: 1060, conflicts: 0, seconds: 47 }
+2026-12-30T01:07:37.5802906Z { completed: 560, total: 1060, conflicts: 0, seconds: 48 }
+2026-12-30T01:07:38.4471722Z { completed: 570, total: 1060, conflicts: 0, seconds: 49 }
+2026-12-30T01:07:39.2483830Z { completed: 580, total: 1060, conflicts: 0, seconds: 50 }
+2026-12-30T01:07:40.0803710Z { completed: 590, total: 1060, conflicts: 0, seconds: 50 }
+2026-12-30T01:07:40.9440811Z { completed: 600, total: 1060, conflicts: 0, seconds: 51 }
+2026-12-30T01:07:41.7630191Z { completed: 610, total: 1060, conflicts: 0, seconds: 52 }
+2026-12-30T01:07:42.5805992Z { completed: 620, total: 1060, conflicts: 0, seconds: 53 }
+2026-12-30T01:07:43.4023839Z { completed: 630, total: 1060, conflicts: 0, seconds: 54 }
+2026-12-30T01:07:44.2058175Z { completed: 640, total: 1060, conflicts: 0, seconds: 55 }
+2026-12-30T01:07:44.9888079Z { completed: 650, total: 1060, conflicts: 0, seconds: 55 }
+2026-12-30T01:07:45.7872625Z { completed: 660, total: 1060, conflicts: 0, seconds: 56 }
+2026-12-30T01:07:46.6134396Z { completed: 670, total: 1060, conflicts: 0, seconds: 57 }
+2026-12-30T01:07:47.4231061Z { completed: 680, total: 1060, conflicts: 0, seconds: 58 }
+2026-12-30T01:07:48.2277971Z { completed: 690, total: 1060, conflicts: 0, seconds: 59 }
+2026-12-30T01:07:49.0634811Z { completed: 700, total: 1060, conflicts: 0, seconds: 59 }
+2026-12-30T01:07:49.8841162Z { completed: 710, total: 1060, conflicts: 0, seconds: 60 }
+2026-12-30T01:07:50.6915630Z { completed: 720, total: 1060, conflicts: 0, seconds: 61 }
+2026-12-30T01:07:51.5158727Z { completed: 730, total: 1060, conflicts: 0, seconds: 62 }
+2026-12-30T01:07:52.2987249Z { completed: 740, total: 1060, conflicts: 0, seconds: 63 }
+2026-12-30T01:07:53.1178387Z { completed: 750, total: 1060, conflicts: 0, seconds: 63 }
+2026-12-30T01:07:53.9295718Z { completed: 760, total: 1060, conflicts: 0, seconds: 64 }
+2026-12-30T01:07:54.7425280Z { completed: 770, total: 1060, conflicts: 0, seconds: 65 }
+2026-12-30T01:07:55.5705240Z { completed: 780, total: 1060, conflicts: 0, seconds: 66 }
+2026-12-30T01:07:56.3770752Z { completed: 790, total: 1060, conflicts: 0, seconds: 67 }
+2026-12-30T01:07:57.1796134Z { completed: 800, total: 1060, conflicts: 0, seconds: 68 }
+2026-12-30T01:07:57.9811500Z { completed: 810, total: 1060, conflicts: 0, seconds: 68 }
+2026-12-30T01:07:58.8147341Z { completed: 820, total: 1060, conflicts: 0, seconds: 69 }
+2026-12-30T01:07:59.5956805Z { completed: 830, total: 1060, conflicts: 0, seconds: 70 }
+2026-12-30T01:08:00.4027941Z { completed: 840, total: 1060, conflicts: 0, seconds: 71 }
+2026-12-30T01:08:01.2359797Z { completed: 850, total: 1060, conflicts: 0, seconds: 72 }
+2026-12-30T01:08:02.0532816Z { completed: 860, total: 1060, conflicts: 0, seconds: 72 }
+2026-12-30T01:08:02.8583790Z { completed: 870, total: 1060, conflicts: 0, seconds: 73 }
+2026-12-30T01:08:03.6672159Z { completed: 880, total: 1060, conflicts: 0, seconds: 74 }
+2026-12-30T01:08:04.4552432Z { completed: 890, total: 1060, conflicts: 0, seconds: 75 }
+2026-12-30T01:08:05.3107763Z { completed: 900, total: 1060, conflicts: 0, seconds: 76 }
+2026-12-30T01:08:06.1200405Z { completed: 910, total: 1060, conflicts: 0, seconds: 76 }
+2026-12-30T01:08:06.9181136Z { completed: 920, total: 1060, conflicts: 0, seconds: 77 }
+2026-12-30T01:08:07.7163505Z { completed: 930, total: 1060, conflicts: 0, seconds: 78 }
+2026-12-30T01:08:08.5680314Z { completed: 940, total: 1060, conflicts: 0, seconds: 79 }
+2026-12-30T01:08:09.3679729Z { completed: 950, total: 1060, conflicts: 0, seconds: 80 }
+2026-12-30T01:08:10.1773816Z { completed: 960, total: 1060, conflicts: 0, seconds: 81 }
+2026-12-30T01:08:11.0014867Z { completed: 970, total: 1060, conflicts: 0, seconds: 81 }
+2026-12-30T01:08:11.8018116Z { completed: 980, total: 1060, conflicts: 0, seconds: 82 }
+2026-12-30T01:08:12.6216068Z { completed: 990, total: 1060, conflicts: 0, seconds: 83 }
+2026-12-30T01:08:13.4455611Z { completed: 1000, total: 1060, conflicts: 0, seconds: 84 }
+2026-12-30T01:08:14.2492989Z { completed: 1010, total: 1060, conflicts: 0, seconds: 85 }
+2026-12-30T01:08:15.0345199Z { completed: 1020, total: 1060, conflicts: 0, seconds: 85 }
+2026-12-30T01:08:15.8528726Z { completed: 1030, total: 1060, conflicts: 0, seconds: 86 }
+2026-12-30T01:08:16.6460887Z { completed: 1040, total: 1060, conflicts: 0, seconds: 87 }
+2026-12-30T01:08:17.5085786Z { completed: 1050, total: 1060, conflicts: 0, seconds: 88 }
+2026-12-30T01:08:18.2940716Z { completed: 1060, total: 1060, conflicts: 0, seconds: 89 }
+2026-12-30T01:08:18.3323633Z {
+2026-12-30T01:08:18.3324318Z   status: 'passed',
+2026-12-30T01:08:18.3324602Z   holes: 1060,
+2026-12-30T01:08:18.3324848Z   conflicts: 0,
+2026-12-30T01:08:18.3325433Z   total_enumerated: 40415680,
+2026-12-30T01:08:18.3325730Z   seconds: 89
+2026-12-30T01:08:18.3325951Z }
+2026-12-30T01:08:19.2448808Z {
+2026-12-30T01:08:19.2449101Z   status: 'passed',
+2026-12-30T01:08:19.2449352Z   holes: 0,
+2026-12-30T01:08:19.2449543Z   conflicts: 0,
+2026-12-30T01:08:19.2449743Z   total_enumerated: 0,
+2026-12-30T01:08:19.2449960Z   seconds: 0
+2026-12-30T01:08:19.2450143Z }
+2026-12-30T01:08:22.2339267Z holes 25 / 1060 seconds 2
+2026-12-30T01:08:24.2496371Z holes 50 / 1060 seconds 4
+2026-12-30T01:08:26.2908324Z holes 75 / 1060 seconds 6
+2026-12-30T01:08:28.4231041Z holes 100 / 1060 seconds 8
+2026-12-30T01:08:30.5764732Z holes 125 / 1060 seconds 11
+2026-12-30T01:08:32.6237322Z holes 150 / 1060 seconds 13
+2026-12-30T01:08:34.7215526Z holes 175 / 1060 seconds 15
+2026-12-30T01:08:36.8266506Z holes 200 / 1060 seconds 17
+2026-12-30T01:08:38.9385976Z holes 225 / 1060 seconds 19
+2026-12-30T01:08:41.0391513Z holes 250 / 1060 seconds 21
+2026-12-30T01:08:43.1413692Z holes 275 / 1060 seconds 23
+2026-12-30T01:08:45.1951508Z holes 300 / 1060 seconds 25
+2026-12-30T01:08:47.2590796Z holes 325 / 1060 seconds 27
+2026-12-30T01:08:49.3018305Z holes 350 / 1060 seconds 29
+2026-12-30T01:08:51.3741343Z holes 375 / 1060 seconds 31
+2026-12-30T01:08:53.4585631Z holes 400 / 1060 seconds 33
+2026-12-30T01:08:55.4694066Z holes 425 / 1060 seconds 36
+2026-12-30T01:08:57.5411087Z holes 450 / 1060 seconds 38
+2026-12-30T01:08:59.5823745Z holes 475 / 1060 seconds 40
+2026-12-30T01:09:01.7096256Z holes 500 / 1060 seconds 42
+2026-12-30T01:09:03.7132932Z holes 525 / 1060 seconds 44
+2026-12-30T01:09:05.7677764Z holes 550 / 1060 seconds 46
+2026-12-30T01:09:07.8191439Z holes 575 / 1060 seconds 48
+2026-12-30T01:09:09.8941077Z holes 600 / 1060 seconds 50
+2026-12-30T01:09:11.9682962Z holes 625 / 1060 seconds 52
+2026-12-30T01:09:14.0045469Z holes 650 / 1060 seconds 54
+2026-12-30T01:09:16.0475700Z holes 675 / 1060 seconds 56
+2026-12-30T01:09:18.1274364Z holes 700 / 1060 seconds 58
+2026-12-30T01:09:20.2443771Z holes 725 / 1060 seconds 60
+2026-12-30T01:09:22.2604250Z holes 750 / 1060 seconds 62
+2026-12-30T01:09:24.3613292Z holes 775 / 1060 seconds 64
+2026-12-30T01:09:26.4096028Z holes 800 / 1060 seconds 66
+2026-12-30T01:09:28.4665911Z holes 825 / 1060 seconds 68
+2026-12-30T01:09:30.5213872Z holes 850 / 1060 seconds 71
+2026-12-30T01:09:32.5632131Z holes 875 / 1060 seconds 73
+2026-12-30T01:09:34.6482334Z holes 900 / 1060 seconds 75
+2026-12-30T01:09:36.6835884Z holes 925 / 1060 seconds 77
+2026-12-30T01:09:38.7801528Z holes 950 / 1060 seconds 79
+2026-12-30T01:09:40.8966726Z holes 975 / 1060 seconds 81
+2026-12-30T01:09:42.9836240Z holes 1000 / 1060 seconds 83
+2026-12-30T01:09:45.0512276Z holes 1025 / 1060 seconds 85
+2026-12-30T01:09:47.1592567Z holes 1050 / 1060 seconds 87
+2026-12-30T01:09:48.0088711Z {
+2026-12-30T01:09:48.0089171Z   status: 'passed',
+2026-12-30T01:09:48.0092135Z   holes: 1060,
+2026-12-30T01:09:48.0092580Z   directChecks: 638311,
+2026-12-30T01:09:48.0093029Z   historicalValidated: 0,
+2026-12-30T01:09:48.0093489Z   seconds: 88
+2026-12-30T01:09:48.0093864Z }
+2026-12-30T01:10:01.0587092Z Certified 100 / 1060
+2026-12-30T01:10:10.0196767Z Certified 200 / 1060
+2026-12-30T01:10:19.0885376Z Certified 300 / 1060
+2026-12-30T01:10:28.2561881Z Certified 400 / 1060
+2026-12-30T01:10:37.3689354Z Certified 500 / 1060
+2026-12-30T01:10:46.3834570Z Certified 600 / 1060
+2026-12-30T01:10:55.4673754Z Certified 700 / 1060
+2026-12-30T01:11:04.5310680Z Certified 800 / 1060
+2026-12-30T01:11:13.5799413Z Certified 900 / 1060
+2026-12-30T01:11:22.8464244Z Certified 1000 / 1060
+2026-12-30T01:11:28.3145820Z {"holes":1060,"words":40415680,"exact":750287,"directChecks":31052,"lostHits":152,"lostArrivals":1867,"contactRescuesChanged":0,"contactVersion":null,"bindings":{"scripts/certify-authored-breadth.mjs":"16f0842d6078f7b53ced97804053726883e27233cfd0b15cc872dfc6445e3a17","scripts/release-certification-bindings.mjs":"9c2deb7024d2acf209a76daa040939401964124b77104adfbfdee5c2c51c5efc","static/active-cleverness.mjs":"42c7f94d64645bf749c236a58a09c48a7028f123a17d7e75ee91f156f650d563","static/admin-hole-order.mjs":"c559cd2b0b1365b67c7b6b886f01a93f788d213f24a3c603caab94eee8c1bc73","static/arrival-pair-data.mjs":"66befa8c5e29d43692d47d62ddeb53a4c7c55f9857be0bd9961318859fbfdbe2","static/arrival-pairs.mjs":"e60c8d8082bb0aa753c895d2869a4371dc1d26a05844371822ae29908a32f078","static/assessment-worker.mjs":"2e469e043414e3c48bef46a87b4e2ab2829866dba119ef5c6a4977bf99380b8e","static/assessment.mjs":"0328335cd2124c099e657104f559a25466fbb0041cd0b0e9c7004f173946e9ba","static/association-core.mjs":"b5161d48183dcab0a464ce41ee9c94fee2b88f386ed3b1aa4878d716f3871e8c","static/association-key.mjs":"6db95ee76e17259d5a764cd9df627fefa76c6e28b160b2bc55d22c6cc33e3c62","static/association-panel.mjs":"670b15b1874f0c62b50cb008fff68aead0a57602ed2b0439d9c993b981ac82ae","static/association.mjs":"911f20bb72e73a7313385a8a1093d3f358a92b39afbf27b155af2eea114b5aa9","static/attempt-ghosts.mjs":"f36a0262cab6471668f52ec1c69d1bc4e525d420ac5e6bea7b2d814bf0d77f83","static/best-route-card.mjs":"9e38d32ecea516b173b539e31b70467294ed7b61a10b0d8a247c4634c0a332b0","static/best-route-selection.mjs":"61a7d2cbd4bb68da6b09eea6f60eb27373dfaeefa271baa90431ab3f4cb70b2b","static/breadth-eligibility.mjs":"72853f3e2e989c7a2c0a3c11888b0c7bc4664b4271433788e3fc483e929b9fda","static/breadth-profiles-v1.mjs":"59a9d93719ec9b3c0d7106b6ebb20c27f9f3c76e87997434bdcfc3af89c21632","static/bridge-feedback.mjs":"6b8ad4e82abfdf8fd71120c90fe852aaeffecc6d6e865589b31828faec35f51e","static/bunker-examples.mjs":"0c97230fb4ac2032d8a19b673d3578c0c086ca5d88e8fe26795d97a71c4d713e","static/bunker-prototype.mjs":"9a9a756dbbac660b3c4365fe0e73231f88596cee4b194af47db10487d7ad5034","static/chip-range.mjs":"722f4f47c56095856fd5e8c2044d9947f4ddfecb025b168bbb4f53d55cb1686e","static/cleverness-key.mjs":"64d3137c5059038cefd650112f104c625dbe1580286e279fe81c3692338ec82d","static/cleverness-live-score.mjs":"ddfd08417349beb0f95fa82faab6b9f2416c8065002e506f4901408c8edc730b","static/cleverness-panel.mjs":"4f92a8257cd7f05a077d1cb61578c987b11cc95eeff96d8d7a65eca92c608768","static/cleverness-playtest-data.mjs":"50d38c48d325c5bd94cee44c455d9bcfe0738de523925417251f59bd9a9a3e25","static/cleverness-playtest-panel.mjs":"edaa925d3e1ca0527927c0a06da6221f61da07d25a0a1594577c2e4baf8c5683","static/cleverness-score-config.mjs":"e9102d683ab3dfe72fb17d83618d8a5ba19c08377c246fce2eb466c1b779298a","static/cleverness-storage-upgrade.mjs":"e4d0017b79cd8ad342b193a7b74aa47e234fbdc8b01387a704f5cf2413bdb990","static/cleverness-v4-key.mjs":"4bd7790deeac6a9ebcd0ae2920c1048746413252e63977268fcb8b479a1e4911","static/cleverness-v4-panel.mjs":"08726928a15b70de4185d488130e48b2fbab227541d4d50bedefa560c22c47e4","static/cleverness-v4.mjs":"3755394667ea4a9a0516ed8ec2dc5511ebeece910ae15a2ab1d1da46e5410e3a","static/cleverness-v5-key.mjs":"fe94215b10cf3f4158a700a34c98a70f85759c0e5ff9e575b65ee8650f775e21","static/cleverness-v5-panel.mjs":"f497e9cce3457d5d426b131eba66b611715d4532331399df315b87d622042374","static/cleverness-v5.mjs":"3976cf647b95f58a94f2cb231bf3173b51607115b659ffcdda84de61bf9a3446","static/cleverness.mjs":"6879eedc78268a2267016f318723731dd60da2e35aee6db3d648412ee89f571b","static/combined-cleverness/association-store.mjs":"1abab3b91aae35df5113f1b8b768ca6b396ea857507a354da5dc352200b8a27d","static/combined-cleverness/bounded-head.mjs":"ed52a9c110e325b2759c7d09b0b0e6dbc030f9f12a28b85d2405e1fb4275f97a","static/combined-cleverness/candidate.mjs":"d4b644ef3393bfab6fe96b14a4c3af47688d8988bef86f10756da54b490f11ac","static/combined-cleverness/catalogue.mjs":"4df48b475648a03adbf892d4746f99ed8c767be2722110e1d4dc2deb719011ef","static/combined-cleverness/common-pivot.mjs":"6fcf77ba4d0290ddd14694ea3f8d9e52fb1617e1d1e616ca29afc1a41371b553","static/combined-cleverness/generic-word-policy.mjs":"d4b97ad1f050745e275d6a34a5e1785042208cf0475ebc39873393ee698e1e10","static/combined-cleverness/geometry-store.mjs":"db886fd7c612b4260758fa2336d49325e36c7db085e1bfbe7e29ded8bbfd5a6a","static/combined-cleverness/hooks.mjs":"a75a8089933be3b590df4dd3e016672718f974187e2c81bb313effce9f29c45e","static/combined-cleverness/index.mjs":"63d0b100c93418ba36b825fa50cc6a03f8e6e9c166d7c796d9161105683556f3","static/combined-cleverness/inference.mjs":"4edcbb43a7c96ff9024e0f403882034a1f21d1c405d8e8b7ce63c38c346d3c2d","static/combined-cleverness/linguistic-plans.mjs":"06a9dcf9e661af0c1872b84269b755ed01f78dfa7f2f5236fcd3ef9ece8153ad","static/combined-cleverness/recognition/binding.mjs":"9ab153a29707a05cb76c7f39106848478bf76f7311de93a889a3777d2f86cfd0","static/combined-cleverness/recognition/catalogue.mjs":"56226c24c57a12abb93d563dfcdd0973d7a2f6c1bd7a9085badb0754b0051636","static/combined-cleverness/recognition/scoring.mjs":"7f43f9510d260c6721b0bb767649e607299f4b999f4c7220a6d396711cc460c7","static/combined-cleverness/release-off-base.mjs":"0eb2ed585bfb53c9504058b3902305e90d35641d5b3e556f4ad534f09aee37d8","static/combined-cleverness/release-v10.mjs":"8a12357f1f2114711addec16011a2564891bc6e2386a08099f39239a40c7a888","static/combined-cleverness/release-v11.mjs":"abfe1b3c8f088b53d09265c18413fd0bf98a015e0848347b33c077f98c16dd7a","static/combined-cleverness/release-v12.mjs":"2107d272e501d664f19c249cb1cc9b694a79a54195b699e6d4a46f8b5e482485","static/combined-cleverness/release-v13.mjs":"0deaa19a7fff6ddc54f6d7f0afcd5192a14792af075efbc7f43993e4afc9f417","static/combined-cleverness/release-v15.mjs":"1de9a4d0aafce8fa9c9f8ddc7d786608cadc8fbd3c4f7496dac1b654bac6d46a","static/combined-cleverness/release-v16.mjs":"3c77d0ca8a20b707235c63efc9d16f6bf6793cffb934220f474834b7b6a0914c","static/combined-cleverness/release-v17.mjs":"0c06ea5411659b5174a7ca0052057e7b61c802d19a69fa99328db901fc62e847","static/combined-cleverness/release-v18.mjs":"9296aba088129cabb52e9afcc25c89524f5e5478a2e74220ad843886fa27c929","static/combined-cleverness/release-v19.mjs":"8e5f9b47608b465d78096d1c70f1a40e7039989927958a083c5aeb7e1c686375","static/combined-cleverness/release-v20.mjs":"0f879747f744dd7677bf7347b769b7fa51c86132fe18d2b341e382be149bf2a4","static/combined-cleverness/release-v4.mjs":"f4651880216f83b28a4562cc45de3c4b6ab059a27f28a342232ea8b49f63a228","static/combined-cleverness/release-v5.mjs":"34e873b8986d45a57a6f0a94cd6edde086c746599317d25e7b43da13b5036d8d","static/combined-cleverness/release-v6.mjs":"af17791d1bf7bc261988f7161a3f80b68124b5ea61a565cd1b05b354bb2517fd","static/combined-cleverness/release-v7.mjs":"f9160df73d299c93efe60ba316917d0e203e0299022d36394e9b59ac9a6b30f4","static/combined-cleverness/release-v8.mjs":"c27e850ccf6fe1ad1888b27fdc830a74978a0b90ff273ea693fc2fe60668efb0","static/combined-cleverness/release-v9.mjs":"59c12741a71a433e4f384a65b3eb2df970f276eb9a1d9e8e9bca09453fc0d468","static/combined-cleverness/release.mjs":"0e84612060e171e3eb2ee3616c11ea9b8ad860036c5fd8e7d5e032981a5c524f","static/combined-cleverness/removable-ceiling.mjs":"57faf34065b1991829f9dff4dd9407dae0464682aa55b134f2f031d50739fd22","static/combined-cleverness/route-reuse.mjs":"ab9c41acebc40deb602230574956dfb682037ddeb7cd5fe8d5cc8d7c6b755877","static/combined-cleverness/scorer/cleverness-live-score.mjs":"0e9b0a3320a1296d35d4c51f17c32b3f83a71b48eae023ea80e8415c407fc519","static/combined-cleverness/scorer/dogleg-continuation.mjs":"8f2ce2d24824863eb0c5b9cf270b300f7569ff2f2b39e14911ef9205628d932e","static/combined-cleverness/scorer/dogleg-strategy-bonus.mjs":"bcaa63f6a27255060912a80e3a143fac288c5053eebf7e177179f42f4a4e779b","static/combined-cleverness/scorer/incoming-dogleg-credit.mjs":"a57f30af26a3dac90f8bc7a6475af09b1108926ae1b606872416d99761016c0b","static/combined-cleverness/scorer/vector-cleverness/band-free.mjs":"ab8c1cc2da366b78d58a191b9c3f0e8e512dda75614851e92a40eb96a80ce5e7","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.4.mjs":"bec9a6f868ca310a9c8de61241a0e891330da1081d4da0b38310716f8e4b3577","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.5.mjs":"2dc75c8b12b93b4faf9b97d81e0cd023d9f1c2488aea5447d80eff1e244dd4d0","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.6.mjs":"8d1b654a590f348a2aeec106b0d91f33ef906417b9414cedc98a59388b6bf3da","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.7.mjs":"0574e5057bf2110045bf7e2fe757d5361811466f8b5db6a50c31900bd320b32c","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.mjs":"ccc5c3e12769b1bacc0dd83cc962648d6d83740840bff76fe50548e78f6865ed","static/combined-cleverness/scorer/vector-cleverness/index.mjs":"93c79f06f8b7c5f0fa6a485419efb31472b8c91cc75e8fa096374d3df4e3e394","static/combined-cleverness/target-moment.mjs":"321a4e137a601f5b72578afb447cd476ce7aee34f11c48a895b40c9a32972ffa","static/competitive-course.mjs":"fbc2a4c08e42875b25d6e601c6fdb568003af153f7fad21d7dca968c9c12875b","static/contact-adjustments.mjs":"e8d13eff7ed445cba4b9b8181197c11c8d1d6d1018860085f24781a9a05a6d9a","static/contact-data.mjs":"a2ad5f81f6f30332212cc985bb762353b4701bcd459d6f52a3d2d3968a05b723","static/contact-pair-table.mjs":"ffda34b9807314d2b42b4d4f4fde004bc15b0964a1059f6695bc9c39abb69a6f","static/contact-recognized-pairs.mjs":"4f10118fd129b2fd2393b898a62e0b4dbe81cb4ab4584ae6e289bf2b38242c3e","static/control-trees.mjs":"d91429f1393c98c6344e080176439bd9ea8cac7446aa844547edc166b1229f78","static/course-appearance.mjs":"991014e1fc2951a4763804656b3d6015d0c61cfe066d0f3dae2b8f69a2c78d09","static/course-art.mjs":"b54080873d0c22bdca74e3b85c4043e5cf6078978b5714aa4e13615332753b26","static/course-dialog.mjs":"737456120c1e495f8744c0fe12781d6d703c65d60c04600b05af7f4575ae6799","static/course-labels.mjs":"3f9767ec013d9ce10d6e561f98edaac3adae65ee250ad0d7002a63ddf8e69642","static/course-round.mjs":"11c286fddf0ca5c54bc807d069aa6a82d0c666d35678c958f25f0eb1c29c7102","static/course-scene.mjs":"fe8420211462d004722f9f9e717b910056e714d453c94204b303d8512f988648","static/current-cleverness.mjs":"17bc50487c326aedc93e9ee72abcf745f8ed19afc75f95704998c242e03cccf7","static/daily-cleverness-panel.mjs":"3ed9e66aa09df75976b72041a0864e8ae408e5f14476db20577b1f8c6f35c987","static/daily-game.mjs":"9fef574d7abb4cc00855e4c7a184bd2b43c8c6cb46dad7a7298fe920d76991f9","static/daily-manifest.mjs":"aa6f078c92e4144d5f706fd574481692d23c6ae48408dfc418cc81bf7c9e286f","static/daily-results.mjs":"a8aa7f2abe14d93d008ba2752af41d40518cac3d541d5ec775d7076df88adce9","static/daily-ui.mjs":"2223dd3102e174cad581fc94e6dcbe679f2b294f1e219edf13bbccbb430022ee","static/dogleg-continuation.mjs":"9b2b2a63e2e0d2b5b331a3c2bb7c9d3bf1fef4153f145eda0cf6f1064009169a","static/dogleg-entry-data-v1.mjs":"116116ee809563de7981f81ab2c1ff3105d91f3885b37629c96cc42264e9e450","static/dogleg-entry-data-v10.mjs":"214dbcc8ebee96da735cbebfb1b18f295c458a0df7dbf5e5673a4d6f80077935","static/dogleg-entry-data-v2.mjs":"bda6dd998899da52cf06ed0a5aab2383158ce4d3e20302978ca7e2232e48ad39","static/dogleg-entry-data-v3.mjs":"31afc7eef13871806403d973901410de3a76571769e08d0004a08097cf59094d","static/dogleg-entry-data-v4.mjs":"95fe26ffc74a4df459e0a7b1e34a9446f9f6bcaa845320a87bc458f4d03931b0","static/dogleg-entry-data-v5.mjs":"ce895dee6efc146cb73c3fda7f049fc6cdb1c1c3e75fd89215aa80360c45dbd3","static/dogleg-entry-data-v6.mjs":"b051fc29625037c76c388449407d45b8ee6cff0aae6f2b3e11f23664852a4d18","static/dogleg-entry-data-v7.mjs":"488a87b4c5847c1d9f4c3f5fad0a3da6ac6499c66857f962d056d9caeebb08a0","static/dogleg-entry-data-v8.mjs":"6ae6a8a459014470d494aa63117a9a4d4692398375cb0e79b69408fdc74a3c06","static/dogleg-entry-data-v9.mjs":"e4d0e108dc1134727caec3e23388b3294a092d414ee870fe5786b4a860958f23","static/dogleg-entry-data.mjs":"b26f3e533878b35f7652c8f37d1fd93282bc0d2eeba72c68d50b3674d3d4c8bf","static/dogleg-entry.mjs":"5e7eb9dc83d1dda66dacb0e95d745dfca9332b0c6608ca578faa94ad57784774","static/dogleg-followup.mjs":"01bbd9ecd569b4f461bd9ac3a3f722455fb603478ed418404eae736420effc05","static/dogleg-placement-catalogue.mjs":"60eb3184504934d58aa2e1c5e66504e1d24c3f1ad0a7ce21afe341f4e7a8de27","static/dogleg-placement-data.mjs":"e20d977d8b268b6d5f195862fc0b8efc83e55524a49044adb92d8d44fab3ffe9","static/dogleg-placement.mjs":"91ef23a41b2326c4363a308364a64faf2f7ceb85bc8abfd7fa78e684c33b3d5c","static/dogleg-strategy-bonus.mjs":"1d7b66902e0b974afc2293c3fcdddd4056ff9468934b2ce25dde6e4d721845ac","static/engine.mjs":"a7281a8dd7197bffd6337f56c43a65a3d1694e2b85ad2f08bfc7eeae013a65a0","static/example-route-card.mjs":"9277a38512767a83b69e82c0786728feabbe28031a13f7c9070e369b0ade85bb","static/finishing-role.mjs":"a2238ba91c9d4fdc4cd99f5e3a8961eae4f57970829558631b76ecd18ed0877c","static/flag-contact-curve.mjs":"7496ddb155882599660a30067d6c32662e65027acbc056616ca9f92850401f36","static/flag-finish-catalogue.mjs":"60e9d4d45dc11cfac9814e7c9b26b694a2a768c2cc35d37c71063244c736b5f9","static/flag-finish-data.mjs":"ff5cda0874aa6875fd8fc31866a2bf72d4c3e5e405dad5cf10549d9f426a1f40","static/flag-finish-hold.mjs":"a0a20d9bb030b1600ecf9b1b38751e27eaeb54a65e7caf89812b4ee60553819d","static/flight-log.mjs":"ced4ab7b68df82413b0f9cee10fde2e528f3fc9a44c6a0dffe2a9939178a15ad","static/headwind.mjs":"151663a7c5677a8bbeeefa43dacab9b5b778902c430dada9ab571244782d717a","static/hole-attempt-log.mjs":"6a1f104711d9f8504755d08132c787328b3ed839d3cd5b4553cdf9eeaa737d7d","static/hole-feedback-ui.mjs":"6a0ebf480afbaebd529e4ba97d906e60cbdc24ce8e5cd2b320cb1569d4af4794","static/hole-feedback.mjs":"9aec72dc52b731e1cf753eb6cef914ccf43227af5ef2c258049b45f2a47af57d","static/hole-retirement.mjs":"d00639fd2a0fe9ff306fbc6a18f67e120db01be907cd6b1824e81625749ba7b0","static/hole-review-queue.mjs":"db96ba99fbe559a098cd7da2ac15a578e6cb390d9f14e60b330428c2e5edbd5f","static/hole-selection-exclusions.mjs":"12b538d70f5d38fac2bee5301f9ffa1abed2c8a5f40a9ec5c8d0a39bda31e1c6","static/hole-selection-policy.mjs":"f4000ec60335a620b6fef05f67b8a81bb3e2298f14402801ca48c9961e5c3bb1","static/how-to-play.mjs":"b84ba19a31265b1828985e611adbda7ba2e5e2868c4f4564c5d14fc27a0ccb81","static/hub-warning.mjs":"f76bf613b2d46ffc7ea4b27f2f6b5e4d88ba5406dddd244db7847e4016e18311","static/hybrid-arrival-catalogue.mjs":"8ee3cd916ef0e189db1bc846a2f7d60abf3262fec0fb51d78c4ba92ca93a9443","static/hybrid-arrival-certificate.mjs":"de92d5ea221c26e55c685dfc346d5dac5b4094c028c1c52f4dfd28c53871dc7d","static/hybrid-arrival-collection.mjs":"c99d5d10b40be75297ce272a5eb862e9d574c9346abe63330a1f6a2bb7dccd53","static/hybrid-arrival-evaluator.mjs":"ad3063b8f857d98d8daec5d355fd85458a9335d7a645610d84fc865d5656829a","static/hybrid-arrival-migration.mjs":"1f7a1919c64e0781ed00e2b265258f6efb6c8ddf58381855cd8949528a977368","static/hybrid-arrival-policy.mjs":"d4c658ab376bc230088939901cd04d048ef8775159f0bc375b95e3700e038e8a","static/incoming-dogleg-credit.mjs":"6e611d711b560a208f19e41b26ca9c38ca168978d17bbccbba5a2265bbea22ba","static/label-motion.mjs":"5401bad3b59065934a4bbb42849e918def05833af966b0819efbf062db39b732","static/lexical-relations.mjs":"5a250ff7f768587be0942f88bf791b145e580fa9d6fd9698ceae94201632eff3","static/local-scaling.mjs":"497522fc178578b70ea17b12a4b9f93933455811a327e22354b57c12d66bf7b8","static/map.mjs":"801535ba21e177d70650be25175f6d36e6fbfcffa969373c194b8d6516e660b8","static/model/config.json":"ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628","static/model/hubs-339ef73280e6ed7d.u8":"339ef73280e6ed7db283db06114ee9072c6cddd7593a91186624ebaa63cc5658","static/model/vectors-27e03f67822a60c1.f16":"27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1","static/model/words-1190ab2354a10ee4.json":"1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c","static/new-best-finish.mjs":"f3ca043ed4f0a2c5b9c14d2660bbf701955105c415df9221b8af5ad4b05ec1a0","static/off-removal.mjs":"32017dbe419bbb766e1084fca27727b235b219ef5565f87c08447113a0ad0dc6","static/opening-hole.mjs":"c6291bf02317e9e2def6c49c1499303d0e83556e49adbad09cd989c61c334917","static/outgoing-support-curve.mjs":"34131fccc9ab14109b0eca9f498e8de4e56a734437e81ba9e6cb83619b664be6","static/pair-membership-exclusions.mjs":"4387f04e6acb56bac7509113e1c6c77ef0553b0309e200ba4b70116926a88047","static/personal-play-storage.mjs":"9363d8894eb174cce527e81fcc97862b6432ebee8cb4d4ef78cf6a2eb573b9a1","static/phrase-evidence-data.mjs":"3b82dc29c234dbabbfc06598b31cb6130fd152e5724baabdd8c18de0a1a84a72","static/phrase-evidence.mjs":"fc7a62396cb34b44eb55361266e830679ae245e2c8f45d69d10cc7cf66f3d45b","static/play-archive.mjs":"d8d4a22de37717decb4ab3130a2aa0c2ecb19d1ddc0470a091ce2a9a1b17ac00","static/play-feedback.mjs":"52a927c9980afb418f52bb227cf57160c246ee8101f755d36c5a06c4058a7191","static/play-record-merge.mjs":"0608776576a4ea2f659532d51358bee0d679d69150f699568ca904cf359844f8","static/playable-vocabulary.mjs":"b8b06f2c682fe2995202c3388b1e161f9da0c329008d28673645434e622a52ec","static/practice-scorecard.mjs":"6f59bf41ff31270732a7ab65d15fa7c4545d44e04240f80b841d6fc0ed3f2c04","static/progressive-model.mjs":"07399ba46aa3bf7575e8508c2fcc85a613239a153e7ca69f3420cf03bd2b6970","static/public-course.mjs":"3e9f65614415935702888e3dcf363225574c3d74753728cdec02dfa7a88d2264","static/public-manifest.mjs":"9f3d0ed2d851683a5c98a78f2cf69e0ca61b36f51ce06309abc6c158a2e23028","static/reset-personal-play.mjs":"c13ab7c78d318c53097e9dbe6ba199d39a35b4974b92e6a1d625d6b6427c801c","static/result-map-camera.mjs":"beb1f7bf7493d3eafcc4d6a1eb77ad41158ae6824fe6c913ea3bf12ab4c95411","static/result-presentation.mjs":"53c0f394e3a9e00833a0de3cbf54748b28ea119892449216171d9f6f895199f9","static/rolling-course.mjs":"48906246654370a4455f20039e610619a1e368f10e73c6c46716fe3bcb010103","static/rolling-manifest.mjs":"98503f34d2351010b27cc75380067ac89c33495b5f45fdd8fc6b9995e1c25a11","static/rolling-schedule.mjs":"92e0c0aa2f8f1dd6a70c499063ca597277abff046285c037e818c3283a968000","static/rolling-ui.mjs":"3aec2219500685208ed666780dbcd125694ae8a11e018e4d82f67d0cc9ef1b53","static/round-summary.mjs":"b5708405a47aa764cfc449892d8bb1042545a1a6b97da091a8b05987b7d1c790","static/route-review.mjs":"7ee2b40ad42d002490832c0293ff66637caa4e00ea21a84c908327eaf2927b47","static/saved-holes.mjs":"5cbc539b2663131fab76f5bc33778f556d3306c992c05e463dc4a9e47b8a8788","static/score-stretch.mjs":"703cd8e081951145b7797fdb096fb0544783caac6a17f9f984b09699ec2b743f","static/scoring-status.mjs":"0657c960eaf3c8f3d8a7cfa4a8fcd7953427857e16a770cb4ce820078799d62f","static/semantic-analysis.mjs":"abda2e86f71ceee6331aef0c5cb55680cf8a5938df8df4364b84d2049b30c074","static/semantic-bunker-map.mjs":"ce4aefbc81ab24ce8fb5482e383d04434debe8b3339dd6c8577d3068602366bf","static/semantic-bunker.mjs":"04f8275fd0f8a9f48d8d8b210bec0923a6b18b3fdfb4c0c08a853a6be61ef39f","static/semantic-journey.mjs":"f4f175e42b938d3d0b3de39f7bf29b50dadfe912fc50571743fd343a2e0cb09c","static/semantic-panel.mjs":"40f08a2c4e45879c85a94189a7840a6cd7ce2aa25dc97942fbd0494d11f9dad5","static/semantic-profile-store.mjs":"a3d0ce555597b478bdfbb1b21f0df6f95c2897ee482f975dd9d459088e0c1332","static/short-leg-recovery.mjs":"39c9de9b433394d9fd570b9fb37b48e68385410a3d9c665752d6e1fbae31f3f6","static/shot-motion.mjs":"81bc923f777a9a44edc290a8f28854b32cfdf1a72ae78d0b19d13fc1431f17af","static/simulation-comparison.mjs":"c38d09bc8bfe2af740154421eefa101ded15202ca3ec5af88cc3140e17ce36f9","static/simulation-panel.mjs":"a2125f098221fbc414153140638c5f80a1ed5ab12b860e8ce795acc52123a1a7","static/skill-feedback.mjs":"64ca9f1b32e9860b7e76d9a91ddb625cd96c75042848dbca475f3187ede31a10","static/skill.mjs":"f20d37ada654822635ac85b4d618f176dd11705ab2fcf32d71824fe6814b770b","static/spelling-equivalence.mjs":"6a6d77ae800d2f295242228d7d5d385443d3e9e58a71820eca7b89c220e453ce","static/startup.mjs":"0258db77c6becaf0d2417bcf607356febaf059190f6e68adbb62818805882d5b","static/stroke-play.mjs":"7f2aa00eb1e1bc9e00761c6420eb12346ceded22688188e114ea82af28f4c983","static/success-mode.mjs":"12516c4db18933b8fedabe2539f59ffe4b42c5767959693b370f2f950a8494ff","static/tour-course.mjs":"73815d9426f2b65fd55b976492fb2fd586b45f734b066e02ba820fce07aac1bb","static/tour-manifest.mjs":"e9b12f30c846b2ad25ed1bdf89b6d55e14635659375829fabe22abedcb145922","static/tour-schedule.mjs":"03da9bd8ef6fe6ef564e7009360e7c29067097693dd3b87cbb60df166328bdfb","static/tour-ui.mjs":"32915226d3b259871990a3824ae54b47e9d105052f1097312f9b1d80871d912e","static/typing-layout.mjs":"8e1d9427220ae778991a8cae234d92c2fbe98cb680a1cd5b8755751761010a19","static/unified-pair-data-v1.mjs":"229a2109374ebdd780fd537bb690a10d666a2ad207d1e5c5dfa718f9671e241d","static/unified-pair-data-v10.mjs":"693ccca28216e2b3ee43698efc21885daeac8a6f13ce51b3901e901b2e24e478","static/unified-pair-data-v11.mjs":"d0e359a3eef05fcb0a766ff23008b39140f486d241ce1cfcb6d3c85a196cd197","static/unified-pair-data-v2.mjs":"38fd4cd12b18d848a2ccd34ff810eacb578fd0b685f8d309aae91248a1590640","static/unified-pair-data-v3.mjs":"5b129ebe8fee71950b5702dfc5fe07ea0a8a8333bd20b751c6a349ddd2f5da40","static/unified-pair-data-v4.mjs":"804fa7ce6337831dc00e9d9527affb9242a92938b144dee386f56bbd7b651bbb","static/unified-pair-data-v5.mjs":"896f024ace165084a43fb4d483460aef4b0e9f0c9175648c92ef397a822e53cf","static/unified-pair-data-v6.mjs":"a97319573c652640a41c306347f81475a43b65f8edc6b79615c68e861b081721","static/unified-pair-data-v7.mjs":"d3d96605285d69c5999297a74e1a678d6874ffa57236800236a724246af85613","static/unified-pair-data-v8.mjs":"5aa7bdcc8a5e556f91bc8df66e6d32e62a8092c1d5f1a68d938327c3171f88c6","static/unified-pair-data-v9.mjs":"27debedfaea57870995bc1c20282b161ca0f821c62caf918b4856b9c6404105c","static/unified-pair-data.mjs":"61fd67ea6ca4197d8588d0b047a4a037ef48fe306d157b39b259a31de4c00889","static/unified-pairs.mjs":"71058d97d3e38d834e6a1b43b75c4487eab2a53e3d4d311834994880f3d7abdb","static/vector-cleverness/association-core.mjs":"628308689a00767df6f554b6322c0beee08cd252d397f6eabbe8b9cc3a610821","static/vector-cleverness/band-free.mjs":"3b7fc54255676e4b9753078dd1311d6c3d053de2c4d993a55b6fe9afa3b2e8cb","static/vector-cleverness/cleverness-v4.mjs":"ddc84e162c53ae8b09827323c0bb0d6153b40b4cd471b438e5364e90a1062382","static/vector-cleverness/cleverness-v5.mjs":"b400c6a2b0f026f518bf4d0162c04b6da0d116340dc22145bde924dd8a7fe48d","static/vector-cleverness/cleverness-v6.4.mjs":"ad10e3fa7a940538b6ea3260f17486bfd09c16effeb03517783b324fe733c615","static/vector-cleverness/cleverness-v6.5.mjs":"01638bc42a4995bcf7afc9f0cbabe4d146eb15648535fd71c6e0e6d30e8e0b53","static/vector-cleverness/cleverness-v6.6.mjs":"9807dbfafb49122cb1ff506d8076cc9e0414b52bf5e5c62a04f82aaf27c50697","static/vector-cleverness/cleverness-v6.7.mjs":"c847782caa376dfc0e0c515d08c9dd87bbe518548dd35e05a77d6e42328491f6","static/vector-cleverness/cleverness-v6.mjs":"94c8aceb94bee7e0d883b4ddfe183c1fa33ef93eebe0f98af31eb220820ac6d1","static/vector-cleverness/cleverness.mjs":"2cc44490dc75826fbcdafb9fc7fea05136c00073227fd342bfb394a7898b168a","static/vector-cleverness/evidence.mjs":"2538fe2bbfccb73aba2635d9937615254ad4bf1a768d32bcb4c6b0832d49a59d","static/vector-cleverness/index.mjs":"03a05c99db6ad54bf81f9d17d805cf09bab7f0f757a8394dd64248b079734c49","static/viewport-diagnostics.mjs":"0092fc3e9fa1ad41d770cbe8af2731cc9ead8edd8f937eb6fe89a6297a5c0dd4","static/vocabulary-release.mjs":"6bbfc612fd6ec7dbe81769188ce051146ed195f2a9e4aa0f5927f1ada3f07e4e","static/waypoint-assessment.mjs":"9688a65b4d8caa178f04d76905b91303ddba940a7258741fa3eed9e10674e496","static/waypoint-map.mjs":"27a53802ca0a3f4d01224631c493b21286fa44806206bfb228dc099c5263c6ef","static/word-families.mjs":"f31f20065ecd316029cacf02fe7e895836418e1d5736e8f84ec81ab3954ce956","static/word-lies.mjs":"756110097fde6c95c1344c9dfd53b191e5662cb048eeae39f729ffbe0438243d","static/word-model.mjs":"04f82c53d337b5daf8abd0185750e8cd41b88d348bed49ee3c9915b1da133640","static/word-taps.mjs":"063ab63d90c76a18b7429dcc7b42d6f83d1a37ff01cc5db73e60dee4beae3bbf","static/wordnet-evidence-data.mjs":"013f89df485bfc0ef8579b55037b0378e953b34ffb5372b8e0d08b33b637f05b","static/wordnet-evidence.mjs":"5eaa796b2673fb1d28231e68629a72e64b15d12606073b3b608fd1c5d1dc72ca"}}
+2026-12-30T01:11:41.1538753Z Certified 100 / 1060
+2026-12-30T01:11:50.1711333Z Certified 200 / 1060
+2026-12-30T01:11:59.3384847Z Certified 300 / 1060
+2026-12-30T01:12:08.3898324Z Certified 400 / 1060
+2026-12-30T01:12:17.3098615Z Certified 500 / 1060
+2026-12-30T01:12:26.1203542Z Certified 600 / 1060
+2026-12-30T01:12:35.0281779Z Certified 700 / 1060
+2026-12-30T01:12:44.2164636Z Certified 800 / 1060
+2026-12-30T01:12:53.3007577Z Certified 900 / 1060
+2026-12-30T01:13:02.2526646Z Certified 1000 / 1060
+2026-12-30T01:13:07.6073959Z {"holes":1060,"words":40415680,"exact":750243,"directChecks":30862,"lostHits":333,"lostArrivals":2046,"contactRescuesChanged":22,"contactVersion":"frequency-phrases-v15","bindings":{"scripts/certify-authored-breadth.mjs":"16f0842d6078f7b53ced97804053726883e27233cfd0b15cc872dfc6445e3a17","scripts/release-certification-bindings.mjs":"9c2deb7024d2acf209a76daa040939401964124b77104adfbfdee5c2c51c5efc","static/active-cleverness.mjs":"42c7f94d64645bf749c236a58a09c48a7028f123a17d7e75ee91f156f650d563","static/admin-hole-order.mjs":"c559cd2b0b1365b67c7b6b886f01a93f788d213f24a3c603caab94eee8c1bc73","static/arrival-pair-data.mjs":"66befa8c5e29d43692d47d62ddeb53a4c7c55f9857be0bd9961318859fbfdbe2","static/arrival-pairs.mjs":"e60c8d8082bb0aa753c895d2869a4371dc1d26a05844371822ae29908a32f078","static/assessment-worker.mjs":"2e469e043414e3c48bef46a87b4e2ab2829866dba119ef5c6a4977bf99380b8e","static/assessment.mjs":"0328335cd2124c099e657104f559a25466fbb0041cd0b0e9c7004f173946e9ba","static/association-core.mjs":"b5161d48183dcab0a464ce41ee9c94fee2b88f386ed3b1aa4878d716f3871e8c","static/association-key.mjs":"6db95ee76e17259d5a764cd9df627fefa76c6e28b160b2bc55d22c6cc33e3c62","static/association-panel.mjs":"670b15b1874f0c62b50cb008fff68aead0a57602ed2b0439d9c993b981ac82ae","static/association.mjs":"911f20bb72e73a7313385a8a1093d3f358a92b39afbf27b155af2eea114b5aa9","static/attempt-ghosts.mjs":"f36a0262cab6471668f52ec1c69d1bc4e525d420ac5e6bea7b2d814bf0d77f83","static/best-route-card.mjs":"9e38d32ecea516b173b539e31b70467294ed7b61a10b0d8a247c4634c0a332b0","static/best-route-selection.mjs":"61a7d2cbd4bb68da6b09eea6f60eb27373dfaeefa271baa90431ab3f4cb70b2b","static/breadth-eligibility.mjs":"72853f3e2e989c7a2c0a3c11888b0c7bc4664b4271433788e3fc483e929b9fda","static/breadth-profiles-v1.mjs":"59a9d93719ec9b3c0d7106b6ebb20c27f9f3c76e87997434bdcfc3af89c21632","static/bridge-feedback.mjs":"6b8ad4e82abfdf8fd71120c90fe852aaeffecc6d6e865589b31828faec35f51e","static/bunker-examples.mjs":"0c97230fb4ac2032d8a19b673d3578c0c086ca5d88e8fe26795d97a71c4d713e","static/bunker-prototype.mjs":"9a9a756dbbac660b3c4365fe0e73231f88596cee4b194af47db10487d7ad5034","static/chip-range.mjs":"722f4f47c56095856fd5e8c2044d9947f4ddfecb025b168bbb4f53d55cb1686e","static/cleverness-key.mjs":"64d3137c5059038cefd650112f104c625dbe1580286e279fe81c3692338ec82d","static/cleverness-live-score.mjs":"ddfd08417349beb0f95fa82faab6b9f2416c8065002e506f4901408c8edc730b","static/cleverness-panel.mjs":"4f92a8257cd7f05a077d1cb61578c987b11cc95eeff96d8d7a65eca92c608768","static/cleverness-playtest-data.mjs":"50d38c48d325c5bd94cee44c455d9bcfe0738de523925417251f59bd9a9a3e25","static/cleverness-playtest-panel.mjs":"edaa925d3e1ca0527927c0a06da6221f61da07d25a0a1594577c2e4baf8c5683","static/cleverness-score-config.mjs":"e9102d683ab3dfe72fb17d83618d8a5ba19c08377c246fce2eb466c1b779298a","static/cleverness-storage-upgrade.mjs":"e4d0017b79cd8ad342b193a7b74aa47e234fbdc8b01387a704f5cf2413bdb990","static/cleverness-v4-key.mjs":"4bd7790deeac6a9ebcd0ae2920c1048746413252e63977268fcb8b479a1e4911","static/cleverness-v4-panel.mjs":"08726928a15b70de4185d488130e48b2fbab227541d4d50bedefa560c22c47e4","static/cleverness-v4.mjs":"3755394667ea4a9a0516ed8ec2dc5511ebeece910ae15a2ab1d1da46e5410e3a","static/cleverness-v5-key.mjs":"fe94215b10cf3f4158a700a34c98a70f85759c0e5ff9e575b65ee8650f775e21","static/cleverness-v5-panel.mjs":"f497e9cce3457d5d426b131eba66b611715d4532331399df315b87d622042374","static/cleverness-v5.mjs":"3976cf647b95f58a94f2cb231bf3173b51607115b659ffcdda84de61bf9a3446","static/cleverness.mjs":"6879eedc78268a2267016f318723731dd60da2e35aee6db3d648412ee89f571b","static/combined-cleverness/association-store.mjs":"1abab3b91aae35df5113f1b8b768ca6b396ea857507a354da5dc352200b8a27d","static/combined-cleverness/bounded-head.mjs":"ed52a9c110e325b2759c7d09b0b0e6dbc030f9f12a28b85d2405e1fb4275f97a","static/combined-cleverness/candidate.mjs":"d4b644ef3393bfab6fe96b14a4c3af47688d8988bef86f10756da54b490f11ac","static/combined-cleverness/catalogue.mjs":"4df48b475648a03adbf892d4746f99ed8c767be2722110e1d4dc2deb719011ef","static/combined-cleverness/common-pivot.mjs":"6fcf77ba4d0290ddd14694ea3f8d9e52fb1617e1d1e616ca29afc1a41371b553","static/combined-cleverness/generic-word-policy.mjs":"d4b97ad1f050745e275d6a34a5e1785042208cf0475ebc39873393ee698e1e10","static/combined-cleverness/geometry-store.mjs":"db886fd7c612b4260758fa2336d49325e36c7db085e1bfbe7e29ded8bbfd5a6a","static/combined-cleverness/hooks.mjs":"a75a8089933be3b590df4dd3e016672718f974187e2c81bb313effce9f29c45e","static/combined-cleverness/index.mjs":"63d0b100c93418ba36b825fa50cc6a03f8e6e9c166d7c796d9161105683556f3","static/combined-cleverness/inference.mjs":"4edcbb43a7c96ff9024e0f403882034a1f21d1c405d8e8b7ce63c38c346d3c2d","static/combined-cleverness/linguistic-plans.mjs":"06a9dcf9e661af0c1872b84269b755ed01f78dfa7f2f5236fcd3ef9ece8153ad","static/combined-cleverness/recognition/binding.mjs":"9ab153a29707a05cb76c7f39106848478bf76f7311de93a889a3777d2f86cfd0","static/combined-cleverness/recognition/catalogue.mjs":"56226c24c57a12abb93d563dfcdd0973d7a2f6c1bd7a9085badb0754b0051636","static/combined-cleverness/recognition/scoring.mjs":"7f43f9510d260c6721b0bb767649e607299f4b999f4c7220a6d396711cc460c7","static/combined-cleverness/release-off-base.mjs":"0eb2ed585bfb53c9504058b3902305e90d35641d5b3e556f4ad534f09aee37d8","static/combined-cleverness/release-v10.mjs":"8a12357f1f2114711addec16011a2564891bc6e2386a08099f39239a40c7a888","static/combined-cleverness/release-v11.mjs":"abfe1b3c8f088b53d09265c18413fd0bf98a015e0848347b33c077f98c16dd7a","static/combined-cleverness/release-v12.mjs":"2107d272e501d664f19c249cb1cc9b694a79a54195b699e6d4a46f8b5e482485","static/combined-cleverness/release-v13.mjs":"0deaa19a7fff6ddc54f6d7f0afcd5192a14792af075efbc7f43993e4afc9f417","static/combined-cleverness/release-v15.mjs":"1de9a4d0aafce8fa9c9f8ddc7d786608cadc8fbd3c4f7496dac1b654bac6d46a","static/combined-cleverness/release-v16.mjs":"3c77d0ca8a20b707235c63efc9d16f6bf6793cffb934220f474834b7b6a0914c","static/combined-cleverness/release-v17.mjs":"0c06ea5411659b5174a7ca0052057e7b61c802d19a69fa99328db901fc62e847","static/combined-cleverness/release-v18.mjs":"9296aba088129cabb52e9afcc25c89524f5e5478a2e74220ad843886fa27c929","static/combined-cleverness/release-v19.mjs":"8e5f9b47608b465d78096d1c70f1a40e7039989927958a083c5aeb7e1c686375","static/combined-cleverness/release-v20.mjs":"0f879747f744dd7677bf7347b769b7fa51c86132fe18d2b341e382be149bf2a4","static/combined-cleverness/release-v4.mjs":"f4651880216f83b28a4562cc45de3c4b6ab059a27f28a342232ea8b49f63a228","static/combined-cleverness/release-v5.mjs":"34e873b8986d45a57a6f0a94cd6edde086c746599317d25e7b43da13b5036d8d","static/combined-cleverness/release-v6.mjs":"af17791d1bf7bc261988f7161a3f80b68124b5ea61a565cd1b05b354bb2517fd","static/combined-cleverness/release-v7.mjs":"f9160df73d299c93efe60ba316917d0e203e0299022d36394e9b59ac9a6b30f4","static/combined-cleverness/release-v8.mjs":"c27e850ccf6fe1ad1888b27fdc830a74978a0b90ff273ea693fc2fe60668efb0","static/combined-cleverness/release-v9.mjs":"59c12741a71a433e4f384a65b3eb2df970f276eb9a1d9e8e9bca09453fc0d468","static/combined-cleverness/release.mjs":"0e84612060e171e3eb2ee3616c11ea9b8ad860036c5fd8e7d5e032981a5c524f","static/combined-cleverness/removable-ceiling.mjs":"57faf34065b1991829f9dff4dd9407dae0464682aa55b134f2f031d50739fd22","static/combined-cleverness/route-reuse.mjs":"ab9c41acebc40deb602230574956dfb682037ddeb7cd5fe8d5cc8d7c6b755877","static/combined-cleverness/scorer/cleverness-live-score.mjs":"0e9b0a3320a1296d35d4c51f17c32b3f83a71b48eae023ea80e8415c407fc519","static/combined-cleverness/scorer/dogleg-continuation.mjs":"8f2ce2d24824863eb0c5b9cf270b300f7569ff2f2b39e14911ef9205628d932e","static/combined-cleverness/scorer/dogleg-strategy-bonus.mjs":"bcaa63f6a27255060912a80e3a143fac288c5053eebf7e177179f42f4a4e779b","static/combined-cleverness/scorer/incoming-dogleg-credit.mjs":"a57f30af26a3dac90f8bc7a6475af09b1108926ae1b606872416d99761016c0b","static/combined-cleverness/scorer/vector-cleverness/band-free.mjs":"ab8c1cc2da366b78d58a191b9c3f0e8e512dda75614851e92a40eb96a80ce5e7","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.4.mjs":"bec9a6f868ca310a9c8de61241a0e891330da1081d4da0b38310716f8e4b3577","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.5.mjs":"2dc75c8b12b93b4faf9b97d81e0cd023d9f1c2488aea5447d80eff1e244dd4d0","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.6.mjs":"8d1b654a590f348a2aeec106b0d91f33ef906417b9414cedc98a59388b6bf3da","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.7.mjs":"0574e5057bf2110045bf7e2fe757d5361811466f8b5db6a50c31900bd320b32c","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.mjs":"ccc5c3e12769b1bacc0dd83cc962648d6d83740840bff76fe50548e78f6865ed","static/combined-cleverness/scorer/vector-cleverness/index.mjs":"93c79f06f8b7c5f0fa6a485419efb31472b8c91cc75e8fa096374d3df4e3e394","static/combined-cleverness/target-moment.mjs":"321a4e137a601f5b72578afb447cd476ce7aee34f11c48a895b40c9a32972ffa","static/competitive-course.mjs":"fbc2a4c08e42875b25d6e601c6fdb568003af153f7fad21d7dca968c9c12875b","static/contact-adjustments.mjs":"e8d13eff7ed445cba4b9b8181197c11c8d1d6d1018860085f24781a9a05a6d9a","static/contact-data.mjs":"a2ad5f81f6f30332212cc985bb762353b4701bcd459d6f52a3d2d3968a05b723","static/contact-pair-table.mjs":"ffda34b9807314d2b42b4d4f4fde004bc15b0964a1059f6695bc9c39abb69a6f","static/contact-recognized-pairs.mjs":"4f10118fd129b2fd2393b898a62e0b4dbe81cb4ab4584ae6e289bf2b38242c3e","static/control-trees.mjs":"d91429f1393c98c6344e080176439bd9ea8cac7446aa844547edc166b1229f78","static/course-appearance.mjs":"991014e1fc2951a4763804656b3d6015d0c61cfe066d0f3dae2b8f69a2c78d09","static/course-art.mjs":"b54080873d0c22bdca74e3b85c4043e5cf6078978b5714aa4e13615332753b26","static/course-dialog.mjs":"737456120c1e495f8744c0fe12781d6d703c65d60c04600b05af7f4575ae6799","static/course-labels.mjs":"3f9767ec013d9ce10d6e561f98edaac3adae65ee250ad0d7002a63ddf8e69642","static/course-round.mjs":"11c286fddf0ca5c54bc807d069aa6a82d0c666d35678c958f25f0eb1c29c7102","static/course-scene.mjs":"fe8420211462d004722f9f9e717b910056e714d453c94204b303d8512f988648","static/current-cleverness.mjs":"17bc50487c326aedc93e9ee72abcf745f8ed19afc75f95704998c242e03cccf7","static/daily-cleverness-panel.mjs":"3ed9e66aa09df75976b72041a0864e8ae408e5f14476db20577b1f8c6f35c987","static/daily-game.mjs":"9fef574d7abb4cc00855e4c7a184bd2b43c8c6cb46dad7a7298fe920d76991f9","static/daily-manifest.mjs":"aa6f078c92e4144d5f706fd574481692d23c6ae48408dfc418cc81bf7c9e286f","static/daily-results.mjs":"a8aa7f2abe14d93d008ba2752af41d40518cac3d541d5ec775d7076df88adce9","static/daily-ui.mjs":"2223dd3102e174cad581fc94e6dcbe679f2b294f1e219edf13bbccbb430022ee","static/dogleg-continuation.mjs":"9b2b2a63e2e0d2b5b331a3c2bb7c9d3bf1fef4153f145eda0cf6f1064009169a","static/dogleg-entry-data-v1.mjs":"116116ee809563de7981f81ab2c1ff3105d91f3885b37629c96cc42264e9e450","static/dogleg-entry-data-v10.mjs":"214dbcc8ebee96da735cbebfb1b18f295c458a0df7dbf5e5673a4d6f80077935","static/dogleg-entry-data-v2.mjs":"bda6dd998899da52cf06ed0a5aab2383158ce4d3e20302978ca7e2232e48ad39","static/dogleg-entry-data-v3.mjs":"31afc7eef13871806403d973901410de3a76571769e08d0004a08097cf59094d","static/dogleg-entry-data-v4.mjs":"95fe26ffc74a4df459e0a7b1e34a9446f9f6bcaa845320a87bc458f4d03931b0","static/dogleg-entry-data-v5.mjs":"ce895dee6efc146cb73c3fda7f049fc6cdb1c1c3e75fd89215aa80360c45dbd3","static/dogleg-entry-data-v6.mjs":"b051fc29625037c76c388449407d45b8ee6cff0aae6f2b3e11f23664852a4d18","static/dogleg-entry-data-v7.mjs":"488a87b4c5847c1d9f4c3f5fad0a3da6ac6499c66857f962d056d9caeebb08a0","static/dogleg-entry-data-v8.mjs":"6ae6a8a459014470d494aa63117a9a4d4692398375cb0e79b69408fdc74a3c06","static/dogleg-entry-data-v9.mjs":"e4d0e108dc1134727caec3e23388b3294a092d414ee870fe5786b4a860958f23","static/dogleg-entry-data.mjs":"b26f3e533878b35f7652c8f37d1fd93282bc0d2eeba72c68d50b3674d3d4c8bf","static/dogleg-entry.mjs":"5e7eb9dc83d1dda66dacb0e95d745dfca9332b0c6608ca578faa94ad57784774","static/dogleg-followup.mjs":"01bbd9ecd569b4f461bd9ac3a3f722455fb603478ed418404eae736420effc05","static/dogleg-placement-catalogue.mjs":"60eb3184504934d58aa2e1c5e66504e1d24c3f1ad0a7ce21afe341f4e7a8de27","static/dogleg-placement-data.mjs":"e20d977d8b268b6d5f195862fc0b8efc83e55524a49044adb92d8d44fab3ffe9","static/dogleg-placement.mjs":"91ef23a41b2326c4363a308364a64faf2f7ceb85bc8abfd7fa78e684c33b3d5c","static/dogleg-strategy-bonus.mjs":"1d7b66902e0b974afc2293c3fcdddd4056ff9468934b2ce25dde6e4d721845ac","static/engine.mjs":"a7281a8dd7197bffd6337f56c43a65a3d1694e2b85ad2f08bfc7eeae013a65a0","static/example-route-card.mjs":"9277a38512767a83b69e82c0786728feabbe28031a13f7c9070e369b0ade85bb","static/finishing-role.mjs":"a2238ba91c9d4fdc4cd99f5e3a8961eae4f57970829558631b76ecd18ed0877c","static/flag-contact-curve.mjs":"7496ddb155882599660a30067d6c32662e65027acbc056616ca9f92850401f36","static/flag-finish-catalogue.mjs":"60e9d4d45dc11cfac9814e7c9b26b694a2a768c2cc35d37c71063244c736b5f9","static/flag-finish-data.mjs":"ff5cda0874aa6875fd8fc31866a2bf72d4c3e5e405dad5cf10549d9f426a1f40","static/flag-finish-hold.mjs":"a0a20d9bb030b1600ecf9b1b38751e27eaeb54a65e7caf89812b4ee60553819d","static/flight-log.mjs":"ced4ab7b68df82413b0f9cee10fde2e528f3fc9a44c6a0dffe2a9939178a15ad","static/headwind.mjs":"151663a7c5677a8bbeeefa43dacab9b5b778902c430dada9ab571244782d717a","static/hole-attempt-log.mjs":"6a1f104711d9f8504755d08132c787328b3ed839d3cd5b4553cdf9eeaa737d7d","static/hole-feedback-ui.mjs":"6a0ebf480afbaebd529e4ba97d906e60cbdc24ce8e5cd2b320cb1569d4af4794","static/hole-feedback.mjs":"9aec72dc52b731e1cf753eb6cef914ccf43227af5ef2c258049b45f2a47af57d","static/hole-retirement.mjs":"d00639fd2a0fe9ff306fbc6a18f67e120db01be907cd6b1824e81625749ba7b0","static/hole-review-queue.mjs":"db96ba99fbe559a098cd7da2ac15a578e6cb390d9f14e60b330428c2e5edbd5f","static/hole-selection-exclusions.mjs":"12b538d70f5d38fac2bee5301f9ffa1abed2c8a5f40a9ec5c8d0a39bda31e1c6","static/hole-selection-policy.mjs":"f4000ec60335a620b6fef05f67b8a81bb3e2298f14402801ca48c9961e5c3bb1","static/how-to-play.mjs":"b84ba19a31265b1828985e611adbda7ba2e5e2868c4f4564c5d14fc27a0ccb81","static/hub-warning.mjs":"f76bf613b2d46ffc7ea4b27f2f6b5e4d88ba5406dddd244db7847e4016e18311","static/hybrid-arrival-catalogue.mjs":"8ee3cd916ef0e189db1bc846a2f7d60abf3262fec0fb51d78c4ba92ca93a9443","static/hybrid-arrival-certificate.mjs":"de92d5ea221c26e55c685dfc346d5dac5b4094c028c1c52f4dfd28c53871dc7d","static/hybrid-arrival-collection.mjs":"c99d5d10b40be75297ce272a5eb862e9d574c9346abe63330a1f6a2bb7dccd53","static/hybrid-arrival-evaluator.mjs":"ad3063b8f857d98d8daec5d355fd85458a9335d7a645610d84fc865d5656829a","static/hybrid-arrival-migration.mjs":"1f7a1919c64e0781ed00e2b265258f6efb6c8ddf58381855cd8949528a977368","static/hybrid-arrival-policy.mjs":"d4c658ab376bc230088939901cd04d048ef8775159f0bc375b95e3700e038e8a","static/incoming-dogleg-credit.mjs":"6e611d711b560a208f19e41b26ca9c38ca168978d17bbccbba5a2265bbea22ba","static/label-motion.mjs":"5401bad3b59065934a4bbb42849e918def05833af966b0819efbf062db39b732","static/lexical-relations.mjs":"5a250ff7f768587be0942f88bf791b145e580fa9d6fd9698ceae94201632eff3","static/local-scaling.mjs":"497522fc178578b70ea17b12a4b9f93933455811a327e22354b57c12d66bf7b8","static/map.mjs":"801535ba21e177d70650be25175f6d36e6fbfcffa969373c194b8d6516e660b8","static/model/config.json":"ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628","static/model/hubs-339ef73280e6ed7d.u8":"339ef73280e6ed7db283db06114ee9072c6cddd7593a91186624ebaa63cc5658","static/model/vectors-27e03f67822a60c1.f16":"27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1","static/model/words-1190ab2354a10ee4.json":"1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c","static/new-best-finish.mjs":"f3ca043ed4f0a2c5b9c14d2660bbf701955105c415df9221b8af5ad4b05ec1a0","static/off-removal.mjs":"32017dbe419bbb766e1084fca27727b235b219ef5565f87c08447113a0ad0dc6","static/opening-hole.mjs":"c6291bf02317e9e2def6c49c1499303d0e83556e49adbad09cd989c61c334917","static/outgoing-support-curve.mjs":"34131fccc9ab14109b0eca9f498e8de4e56a734437e81ba9e6cb83619b664be6","static/pair-membership-exclusions.mjs":"4387f04e6acb56bac7509113e1c6c77ef0553b0309e200ba4b70116926a88047","static/personal-play-storage.mjs":"9363d8894eb174cce527e81fcc97862b6432ebee8cb4d4ef78cf6a2eb573b9a1","static/phrase-evidence-data.mjs":"3b82dc29c234dbabbfc06598b31cb6130fd152e5724baabdd8c18de0a1a84a72","static/phrase-evidence.mjs":"fc7a62396cb34b44eb55361266e830679ae245e2c8f45d69d10cc7cf66f3d45b","static/play-archive.mjs":"d8d4a22de37717decb4ab3130a2aa0c2ecb19d1ddc0470a091ce2a9a1b17ac00","static/play-feedback.mjs":"52a927c9980afb418f52bb227cf57160c246ee8101f755d36c5a06c4058a7191","static/play-record-merge.mjs":"0608776576a4ea2f659532d51358bee0d679d69150f699568ca904cf359844f8","static/playable-vocabulary.mjs":"b8b06f2c682fe2995202c3388b1e161f9da0c329008d28673645434e622a52ec","static/practice-scorecard.mjs":"6f59bf41ff31270732a7ab65d15fa7c4545d44e04240f80b841d6fc0ed3f2c04","static/progressive-model.mjs":"07399ba46aa3bf7575e8508c2fcc85a613239a153e7ca69f3420cf03bd2b6970","static/public-course.mjs":"3e9f65614415935702888e3dcf363225574c3d74753728cdec02dfa7a88d2264","static/public-manifest.mjs":"9f3d0ed2d851683a5c98a78f2cf69e0ca61b36f51ce06309abc6c158a2e23028","static/reset-personal-play.mjs":"c13ab7c78d318c53097e9dbe6ba199d39a35b4974b92e6a1d625d6b6427c801c","static/result-map-camera.mjs":"beb1f7bf7493d3eafcc4d6a1eb77ad41158ae6824fe6c913ea3bf12ab4c95411","static/result-presentation.mjs":"53c0f394e3a9e00833a0de3cbf54748b28ea119892449216171d9f6f895199f9","static/rolling-course.mjs":"48906246654370a4455f20039e610619a1e368f10e73c6c46716fe3bcb010103","static/rolling-manifest.mjs":"98503f34d2351010b27cc75380067ac89c33495b5f45fdd8fc6b9995e1c25a11","static/rolling-schedule.mjs":"92e0c0aa2f8f1dd6a70c499063ca597277abff046285c037e818c3283a968000","static/rolling-ui.mjs":"3aec2219500685208ed666780dbcd125694ae8a11e018e4d82f67d0cc9ef1b53","static/round-summary.mjs":"b5708405a47aa764cfc449892d8bb1042545a1a6b97da091a8b05987b7d1c790","static/route-review.mjs":"7ee2b40ad42d002490832c0293ff66637caa4e00ea21a84c908327eaf2927b47","static/saved-holes.mjs":"5cbc539b2663131fab76f5bc33778f556d3306c992c05e463dc4a9e47b8a8788","static/score-stretch.mjs":"703cd8e081951145b7797fdb096fb0544783caac6a17f9f984b09699ec2b743f","static/scoring-status.mjs":"0657c960eaf3c8f3d8a7cfa4a8fcd7953427857e16a770cb4ce820078799d62f","static/semantic-analysis.mjs":"abda2e86f71ceee6331aef0c5cb55680cf8a5938df8df4364b84d2049b30c074","static/semantic-bunker-map.mjs":"ce4aefbc81ab24ce8fb5482e383d04434debe8b3339dd6c8577d3068602366bf","static/semantic-bunker.mjs":"04f8275fd0f8a9f48d8d8b210bec0923a6b18b3fdfb4c0c08a853a6be61ef39f","static/semantic-journey.mjs":"f4f175e42b938d3d0b3de39f7bf29b50dadfe912fc50571743fd343a2e0cb09c","static/semantic-panel.mjs":"40f08a2c4e45879c85a94189a7840a6cd7ce2aa25dc97942fbd0494d11f9dad5","static/semantic-profile-store.mjs":"a3d0ce555597b478bdfbb1b21f0df6f95c2897ee482f975dd9d459088e0c1332","static/short-leg-recovery.mjs":"39c9de9b433394d9fd570b9fb37b48e68385410a3d9c665752d6e1fbae31f3f6","static/shot-motion.mjs":"81bc923f777a9a44edc290a8f28854b32cfdf1a72ae78d0b19d13fc1431f17af","static/simulation-comparison.mjs":"c38d09bc8bfe2af740154421eefa101ded15202ca3ec5af88cc3140e17ce36f9","static/simulation-panel.mjs":"a2125f098221fbc414153140638c5f80a1ed5ab12b860e8ce795acc52123a1a7","static/skill-feedback.mjs":"64ca9f1b32e9860b7e76d9a91ddb625cd96c75042848dbca475f3187ede31a10","static/skill.mjs":"f20d37ada654822635ac85b4d618f176dd11705ab2fcf32d71824fe6814b770b","static/spelling-equivalence.mjs":"6a6d77ae800d2f295242228d7d5d385443d3e9e58a71820eca7b89c220e453ce","static/startup.mjs":"0258db77c6becaf0d2417bcf607356febaf059190f6e68adbb62818805882d5b","static/stroke-play.mjs":"7f2aa00eb1e1bc9e00761c6420eb12346ceded22688188e114ea82af28f4c983","static/success-mode.mjs":"12516c4db18933b8fedabe2539f59ffe4b42c5767959693b370f2f950a8494ff","static/tour-course.mjs":"73815d9426f2b65fd55b976492fb2fd586b45f734b066e02ba820fce07aac1bb","static/tour-manifest.mjs":"e9b12f30c846b2ad25ed1bdf89b6d55e14635659375829fabe22abedcb145922","static/tour-schedule.mjs":"03da9bd8ef6fe6ef564e7009360e7c29067097693dd3b87cbb60df166328bdfb","static/tour-ui.mjs":"32915226d3b259871990a3824ae54b47e9d105052f1097312f9b1d80871d912e","static/typing-layout.mjs":"8e1d9427220ae778991a8cae234d92c2fbe98cb680a1cd5b8755751761010a19","static/unified-pair-data-v1.mjs":"229a2109374ebdd780fd537bb690a10d666a2ad207d1e5c5dfa718f9671e241d","static/unified-pair-data-v10.mjs":"693ccca28216e2b3ee43698efc21885daeac8a6f13ce51b3901e901b2e24e478","static/unified-pair-data-v11.mjs":"d0e359a3eef05fcb0a766ff23008b39140f486d241ce1cfcb6d3c85a196cd197","static/unified-pair-data-v2.mjs":"38fd4cd12b18d848a2ccd34ff810eacb578fd0b685f8d309aae91248a1590640","static/unified-pair-data-v3.mjs":"5b129ebe8fee71950b5702dfc5fe07ea0a8a8333bd20b751c6a349ddd2f5da40","static/unified-pair-data-v4.mjs":"804fa7ce6337831dc00e9d9527affb9242a92938b144dee386f56bbd7b651bbb","static/unified-pair-data-v5.mjs":"896f024ace165084a43fb4d483460aef4b0e9f0c9175648c92ef397a822e53cf","static/unified-pair-data-v6.mjs":"a97319573c652640a41c306347f81475a43b65f8edc6b79615c68e861b081721","static/unified-pair-data-v7.mjs":"d3d96605285d69c5999297a74e1a678d6874ffa57236800236a724246af85613","static/unified-pair-data-v8.mjs":"5aa7bdcc8a5e556f91bc8df66e6d32e62a8092c1d5f1a68d938327c3171f88c6","static/unified-pair-data-v9.mjs":"27debedfaea57870995bc1c20282b161ca0f821c62caf918b4856b9c6404105c","static/unified-pair-data.mjs":"61fd67ea6ca4197d8588d0b047a4a037ef48fe306d157b39b259a31de4c00889","static/unified-pairs.mjs":"71058d97d3e38d834e6a1b43b75c4487eab2a53e3d4d311834994880f3d7abdb","static/vector-cleverness/association-core.mjs":"628308689a00767df6f554b6322c0beee08cd252d397f6eabbe8b9cc3a610821","static/vector-cleverness/band-free.mjs":"3b7fc54255676e4b9753078dd1311d6c3d053de2c4d993a55b6fe9afa3b2e8cb","static/vector-cleverness/cleverness-v4.mjs":"ddc84e162c53ae8b09827323c0bb0d6153b40b4cd471b438e5364e90a1062382","static/vector-cleverness/cleverness-v5.mjs":"b400c6a2b0f026f518bf4d0162c04b6da0d116340dc22145bde924dd8a7fe48d","static/vector-cleverness/cleverness-v6.4.mjs":"ad10e3fa7a940538b6ea3260f17486bfd09c16effeb03517783b324fe733c615","static/vector-cleverness/cleverness-v6.5.mjs":"01638bc42a4995bcf7afc9f0cbabe4d146eb15648535fd71c6e0e6d30e8e0b53","static/vector-cleverness/cleverness-v6.6.mjs":"9807dbfafb49122cb1ff506d8076cc9e0414b52bf5e5c62a04f82aaf27c50697","static/vector-cleverness/cleverness-v6.7.mjs":"c847782caa376dfc0e0c515d08c9dd87bbe518548dd35e05a77d6e42328491f6","static/vector-cleverness/cleverness-v6.mjs":"94c8aceb94bee7e0d883b4ddfe183c1fa33ef93eebe0f98af31eb220820ac6d1","static/vector-cleverness/cleverness.mjs":"2cc44490dc75826fbcdafb9fc7fea05136c00073227fd342bfb394a7898b168a","static/vector-cleverness/evidence.mjs":"2538fe2bbfccb73aba2635d9937615254ad4bf1a768d32bcb4c6b0832d49a59d","static/vector-cleverness/index.mjs":"03a05c99db6ad54bf81f9d17d805cf09bab7f0f757a8394dd64248b079734c49","static/viewport-diagnostics.mjs":"0092fc3e9fa1ad41d770cbe8af2731cc9ead8edd8f937eb6fe89a6297a5c0dd4","static/vocabulary-release.mjs":"6bbfc612fd6ec7dbe81769188ce051146ed195f2a9e4aa0f5927f1ada3f07e4e","static/waypoint-assessment.mjs":"9688a65b4d8caa178f04d76905b91303ddba940a7258741fa3eed9e10674e496","static/waypoint-map.mjs":"27a53802ca0a3f4d01224631c493b21286fa44806206bfb228dc099c5263c6ef","static/word-families.mjs":"f31f20065ecd316029cacf02fe7e895836418e1d5736e8f84ec81ab3954ce956","static/word-lies.mjs":"756110097fde6c95c1344c9dfd53b191e5662cb048eeae39f729ffbe0438243d","static/word-model.mjs":"04f82c53d337b5daf8abd0185750e8cd41b88d348bed49ee3c9915b1da133640","static/word-taps.mjs":"063ab63d90c76a18b7429dcc7b42d6f83d1a37ff01cc5db73e60dee4beae3bbf","static/wordnet-evidence-data.mjs":"013f89df485bfc0ef8579b55037b0378e953b34ffb5372b8e0d08b33b637f05b","static/wordnet-evidence.mjs":"5eaa796b2673fb1d28231e68629a72e64b15d12606073b3b608fd1c5d1dc72ca"}}
+2026-12-30T01:13:20.9662619Z Certified 100 / 1060
+2026-12-30T01:13:30.0405195Z Certified 200 / 1060
+2026-12-30T01:13:39.1584559Z Certified 300 / 1060
+2026-12-30T01:13:48.3778330Z Certified 400 / 1060
+2026-12-30T01:13:57.5744283Z Certified 500 / 1060
+2026-12-30T01:14:06.6596404Z Certified 600 / 1060
+2026-12-30T01:14:15.8921543Z Certified 700 / 1060
+2026-12-30T01:14:25.2259828Z Certified 800 / 1060
+2026-12-30T01:14:34.4782738Z Certified 900 / 1060
+2026-12-30T01:14:43.8571765Z Certified 1000 / 1060
+2026-12-30T01:14:49.4120975Z {"holes":1060,"words":40415680,"exact":750287,"directChecks":30796,"lostHits":408,"lostArrivals":2123,"contactRescuesChanged":36,"contactVersion":"frequency-phrases-v22","bindings":{"scripts/certify-authored-breadth.mjs":"16f0842d6078f7b53ced97804053726883e27233cfd0b15cc872dfc6445e3a17","scripts/release-certification-bindings.mjs":"9c2deb7024d2acf209a76daa040939401964124b77104adfbfdee5c2c51c5efc","static/active-cleverness.mjs":"42c7f94d64645bf749c236a58a09c48a7028f123a17d7e75ee91f156f650d563","static/admin-hole-order.mjs":"c559cd2b0b1365b67c7b6b886f01a93f788d213f24a3c603caab94eee8c1bc73","static/arrival-pair-data.mjs":"66befa8c5e29d43692d47d62ddeb53a4c7c55f9857be0bd9961318859fbfdbe2","static/arrival-pairs.mjs":"e60c8d8082bb0aa753c895d2869a4371dc1d26a05844371822ae29908a32f078","static/assessment-worker.mjs":"2e469e043414e3c48bef46a87b4e2ab2829866dba119ef5c6a4977bf99380b8e","static/assessment.mjs":"0328335cd2124c099e657104f559a25466fbb0041cd0b0e9c7004f173946e9ba","static/association-core.mjs":"b5161d48183dcab0a464ce41ee9c94fee2b88f386ed3b1aa4878d716f3871e8c","static/association-key.mjs":"6db95ee76e17259d5a764cd9df627fefa76c6e28b160b2bc55d22c6cc33e3c62","static/association-panel.mjs":"670b15b1874f0c62b50cb008fff68aead0a57602ed2b0439d9c993b981ac82ae","static/association.mjs":"911f20bb72e73a7313385a8a1093d3f358a92b39afbf27b155af2eea114b5aa9","static/attempt-ghosts.mjs":"f36a0262cab6471668f52ec1c69d1bc4e525d420ac5e6bea7b2d814bf0d77f83","static/best-route-card.mjs":"9e38d32ecea516b173b539e31b70467294ed7b61a10b0d8a247c4634c0a332b0","static/best-route-selection.mjs":"61a7d2cbd4bb68da6b09eea6f60eb27373dfaeefa271baa90431ab3f4cb70b2b","static/breadth-eligibility.mjs":"72853f3e2e989c7a2c0a3c11888b0c7bc4664b4271433788e3fc483e929b9fda","static/breadth-profiles-v1.mjs":"59a9d93719ec9b3c0d7106b6ebb20c27f9f3c76e87997434bdcfc3af89c21632","static/bridge-feedback.mjs":"6b8ad4e82abfdf8fd71120c90fe852aaeffecc6d6e865589b31828faec35f51e","static/bunker-examples.mjs":"0c97230fb4ac2032d8a19b673d3578c0c086ca5d88e8fe26795d97a71c4d713e","static/bunker-prototype.mjs":"9a9a756dbbac660b3c4365fe0e73231f88596cee4b194af47db10487d7ad5034","static/chip-range.mjs":"722f4f47c56095856fd5e8c2044d9947f4ddfecb025b168bbb4f53d55cb1686e","static/cleverness-key.mjs":"64d3137c5059038cefd650112f104c625dbe1580286e279fe81c3692338ec82d","static/cleverness-live-score.mjs":"ddfd08417349beb0f95fa82faab6b9f2416c8065002e506f4901408c8edc730b","static/cleverness-panel.mjs":"4f92a8257cd7f05a077d1cb61578c987b11cc95eeff96d8d7a65eca92c608768","static/cleverness-playtest-data.mjs":"50d38c48d325c5bd94cee44c455d9bcfe0738de523925417251f59bd9a9a3e25","static/cleverness-playtest-panel.mjs":"edaa925d3e1ca0527927c0a06da6221f61da07d25a0a1594577c2e4baf8c5683","static/cleverness-score-config.mjs":"e9102d683ab3dfe72fb17d83618d8a5ba19c08377c246fce2eb466c1b779298a","static/cleverness-storage-upgrade.mjs":"e4d0017b79cd8ad342b193a7b74aa47e234fbdc8b01387a704f5cf2413bdb990","static/cleverness-v4-key.mjs":"4bd7790deeac6a9ebcd0ae2920c1048746413252e63977268fcb8b479a1e4911","static/cleverness-v4-panel.mjs":"08726928a15b70de4185d488130e48b2fbab227541d4d50bedefa560c22c47e4","static/cleverness-v4.mjs":"3755394667ea4a9a0516ed8ec2dc5511ebeece910ae15a2ab1d1da46e5410e3a","static/cleverness-v5-key.mjs":"fe94215b10cf3f4158a700a34c98a70f85759c0e5ff9e575b65ee8650f775e21","static/cleverness-v5-panel.mjs":"f497e9cce3457d5d426b131eba66b611715d4532331399df315b87d622042374","static/cleverness-v5.mjs":"3976cf647b95f58a94f2cb231bf3173b51607115b659ffcdda84de61bf9a3446","static/cleverness.mjs":"6879eedc78268a2267016f318723731dd60da2e35aee6db3d648412ee89f571b","static/combined-cleverness/association-store.mjs":"1abab3b91aae35df5113f1b8b768ca6b396ea857507a354da5dc352200b8a27d","static/combined-cleverness/bounded-head.mjs":"ed52a9c110e325b2759c7d09b0b0e6dbc030f9f12a28b85d2405e1fb4275f97a","static/combined-cleverness/candidate.mjs":"d4b644ef3393bfab6fe96b14a4c3af47688d8988bef86f10756da54b490f11ac","static/combined-cleverness/catalogue.mjs":"4df48b475648a03adbf892d4746f99ed8c767be2722110e1d4dc2deb719011ef","static/combined-cleverness/common-pivot.mjs":"6fcf77ba4d0290ddd14694ea3f8d9e52fb1617e1d1e616ca29afc1a41371b553","static/combined-cleverness/generic-word-policy.mjs":"d4b97ad1f050745e275d6a34a5e1785042208cf0475ebc39873393ee698e1e10","static/combined-cleverness/geometry-store.mjs":"db886fd7c612b4260758fa2336d49325e36c7db085e1bfbe7e29ded8bbfd5a6a","static/combined-cleverness/hooks.mjs":"a75a8089933be3b590df4dd3e016672718f974187e2c81bb313effce9f29c45e","static/combined-cleverness/index.mjs":"63d0b100c93418ba36b825fa50cc6a03f8e6e9c166d7c796d9161105683556f3","static/combined-cleverness/inference.mjs":"4edcbb43a7c96ff9024e0f403882034a1f21d1c405d8e8b7ce63c38c346d3c2d","static/combined-cleverness/linguistic-plans.mjs":"06a9dcf9e661af0c1872b84269b755ed01f78dfa7f2f5236fcd3ef9ece8153ad","static/combined-cleverness/recognition/binding.mjs":"9ab153a29707a05cb76c7f39106848478bf76f7311de93a889a3777d2f86cfd0","static/combined-cleverness/recognition/catalogue.mjs":"56226c24c57a12abb93d563dfcdd0973d7a2f6c1bd7a9085badb0754b0051636","static/combined-cleverness/recognition/scoring.mjs":"7f43f9510d260c6721b0bb767649e607299f4b999f4c7220a6d396711cc460c7","static/combined-cleverness/release-off-base.mjs":"0eb2ed585bfb53c9504058b3902305e90d35641d5b3e556f4ad534f09aee37d8","static/combined-cleverness/release-v10.mjs":"8a12357f1f2114711addec16011a2564891bc6e2386a08099f39239a40c7a888","static/combined-cleverness/release-v11.mjs":"abfe1b3c8f088b53d09265c18413fd0bf98a015e0848347b33c077f98c16dd7a","static/combined-cleverness/release-v12.mjs":"2107d272e501d664f19c249cb1cc9b694a79a54195b699e6d4a46f8b5e482485","static/combined-cleverness/release-v13.mjs":"0deaa19a7fff6ddc54f6d7f0afcd5192a14792af075efbc7f43993e4afc9f417","static/combined-cleverness/release-v15.mjs":"1de9a4d0aafce8fa9c9f8ddc7d786608cadc8fbd3c4f7496dac1b654bac6d46a","static/combined-cleverness/release-v16.mjs":"3c77d0ca8a20b707235c63efc9d16f6bf6793cffb934220f474834b7b6a0914c","static/combined-cleverness/release-v17.mjs":"0c06ea5411659b5174a7ca0052057e7b61c802d19a69fa99328db901fc62e847","static/combined-cleverness/release-v18.mjs":"9296aba088129cabb52e9afcc25c89524f5e5478a2e74220ad843886fa27c929","static/combined-cleverness/release-v19.mjs":"8e5f9b47608b465d78096d1c70f1a40e7039989927958a083c5aeb7e1c686375","static/combined-cleverness/release-v20.mjs":"0f879747f744dd7677bf7347b769b7fa51c86132fe18d2b341e382be149bf2a4","static/combined-cleverness/release-v4.mjs":"f4651880216f83b28a4562cc45de3c4b6ab059a27f28a342232ea8b49f63a228","static/combined-cleverness/release-v5.mjs":"34e873b8986d45a57a6f0a94cd6edde086c746599317d25e7b43da13b5036d8d","static/combined-cleverness/release-v6.mjs":"af17791d1bf7bc261988f7161a3f80b68124b5ea61a565cd1b05b354bb2517fd","static/combined-cleverness/release-v7.mjs":"f9160df73d299c93efe60ba316917d0e203e0299022d36394e9b59ac9a6b30f4","static/combined-cleverness/release-v8.mjs":"c27e850ccf6fe1ad1888b27fdc830a74978a0b90ff273ea693fc2fe60668efb0","static/combined-cleverness/release-v9.mjs":"59c12741a71a433e4f384a65b3eb2df970f276eb9a1d9e8e9bca09453fc0d468","static/combined-cleverness/release.mjs":"0e84612060e171e3eb2ee3616c11ea9b8ad860036c5fd8e7d5e032981a5c524f","static/combined-cleverness/removable-ceiling.mjs":"57faf34065b1991829f9dff4dd9407dae0464682aa55b134f2f031d50739fd22","static/combined-cleverness/route-reuse.mjs":"ab9c41acebc40deb602230574956dfb682037ddeb7cd5fe8d5cc8d7c6b755877","static/combined-cleverness/scorer/cleverness-live-score.mjs":"0e9b0a3320a1296d35d4c51f17c32b3f83a71b48eae023ea80e8415c407fc519","static/combined-cleverness/scorer/dogleg-continuation.mjs":"8f2ce2d24824863eb0c5b9cf270b300f7569ff2f2b39e14911ef9205628d932e","static/combined-cleverness/scorer/dogleg-strategy-bonus.mjs":"bcaa63f6a27255060912a80e3a143fac288c5053eebf7e177179f42f4a4e779b","static/combined-cleverness/scorer/incoming-dogleg-credit.mjs":"a57f30af26a3dac90f8bc7a6475af09b1108926ae1b606872416d99761016c0b","static/combined-cleverness/scorer/vector-cleverness/band-free.mjs":"ab8c1cc2da366b78d58a191b9c3f0e8e512dda75614851e92a40eb96a80ce5e7","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.4.mjs":"bec9a6f868ca310a9c8de61241a0e891330da1081d4da0b38310716f8e4b3577","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.5.mjs":"2dc75c8b12b93b4faf9b97d81e0cd023d9f1c2488aea5447d80eff1e244dd4d0","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.6.mjs":"8d1b654a590f348a2aeec106b0d91f33ef906417b9414cedc98a59388b6bf3da","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.7.mjs":"0574e5057bf2110045bf7e2fe757d5361811466f8b5db6a50c31900bd320b32c","static/combined-cleverness/scorer/vector-cleverness/cleverness-v6.mjs":"ccc5c3e12769b1bacc0dd83cc962648d6d83740840bff76fe50548e78f6865ed","static/combined-cleverness/scorer/vector-cleverness/index.mjs":"93c79f06f8b7c5f0fa6a485419efb31472b8c91cc75e8fa096374d3df4e3e394","static/combined-cleverness/target-moment.mjs":"321a4e137a601f5b72578afb447cd476ce7aee34f11c48a895b40c9a32972ffa","static/competitive-course.mjs":"fbc2a4c08e42875b25d6e601c6fdb568003af153f7fad21d7dca968c9c12875b","static/contact-adjustments.mjs":"e8d13eff7ed445cba4b9b8181197c11c8d1d6d1018860085f24781a9a05a6d9a","static/contact-data.mjs":"a2ad5f81f6f30332212cc985bb762353b4701bcd459d6f52a3d2d3968a05b723","static/contact-pair-table.mjs":"ffda34b9807314d2b42b4d4f4fde004bc15b0964a1059f6695bc9c39abb69a6f","static/contact-recognized-pairs.mjs":"4f10118fd129b2fd2393b898a62e0b4dbe81cb4ab4584ae6e289bf2b38242c3e","static/control-trees.mjs":"d91429f1393c98c6344e080176439bd9ea8cac7446aa844547edc166b1229f78","static/course-appearance.mjs":"991014e1fc2951a4763804656b3d6015d0c61cfe066d0f3dae2b8f69a2c78d09","static/course-art.mjs":"b54080873d0c22bdca74e3b85c4043e5cf6078978b5714aa4e13615332753b26","static/course-dialog.mjs":"737456120c1e495f8744c0fe12781d6d703c65d60c04600b05af7f4575ae6799","static/course-labels.mjs":"3f9767ec013d9ce10d6e561f98edaac3adae65ee250ad0d7002a63ddf8e69642","static/course-round.mjs":"11c286fddf0ca5c54bc807d069aa6a82d0c666d35678c958f25f0eb1c29c7102","static/course-scene.mjs":"fe8420211462d004722f9f9e717b910056e714d453c94204b303d8512f988648","static/current-cleverness.mjs":"17bc50487c326aedc93e9ee72abcf745f8ed19afc75f95704998c242e03cccf7","static/daily-cleverness-panel.mjs":"3ed9e66aa09df75976b72041a0864e8ae408e5f14476db20577b1f8c6f35c987","static/daily-game.mjs":"9fef574d7abb4cc00855e4c7a184bd2b43c8c6cb46dad7a7298fe920d76991f9","static/daily-manifest.mjs":"aa6f078c92e4144d5f706fd574481692d23c6ae48408dfc418cc81bf7c9e286f","static/daily-results.mjs":"a8aa7f2abe14d93d008ba2752af41d40518cac3d541d5ec775d7076df88adce9","static/daily-ui.mjs":"2223dd3102e174cad581fc94e6dcbe679f2b294f1e219edf13bbccbb430022ee","static/dogleg-continuation.mjs":"9b2b2a63e2e0d2b5b331a3c2bb7c9d3bf1fef4153f145eda0cf6f1064009169a","static/dogleg-entry-data-v1.mjs":"116116ee809563de7981f81ab2c1ff3105d91f3885b37629c96cc42264e9e450","static/dogleg-entry-data-v10.mjs":"214dbcc8ebee96da735cbebfb1b18f295c458a0df7dbf5e5673a4d6f80077935","static/dogleg-entry-data-v2.mjs":"bda6dd998899da52cf06ed0a5aab2383158ce4d3e20302978ca7e2232e48ad39","static/dogleg-entry-data-v3.mjs":"31afc7eef13871806403d973901410de3a76571769e08d0004a08097cf59094d","static/dogleg-entry-data-v4.mjs":"95fe26ffc74a4df459e0a7b1e34a9446f9f6bcaa845320a87bc458f4d03931b0","static/dogleg-entry-data-v5.mjs":"ce895dee6efc146cb73c3fda7f049fc6cdb1c1c3e75fd89215aa80360c45dbd3","static/dogleg-entry-data-v6.mjs":"b051fc29625037c76c388449407d45b8ee6cff0aae6f2b3e11f23664852a4d18","static/dogleg-entry-data-v7.mjs":"488a87b4c5847c1d9f4c3f5fad0a3da6ac6499c66857f962d056d9caeebb08a0","static/dogleg-entry-data-v8.mjs":"6ae6a8a459014470d494aa63117a9a4d4692398375cb0e79b69408fdc74a3c06","static/dogleg-entry-data-v9.mjs":"e4d0e108dc1134727caec3e23388b3294a092d414ee870fe5786b4a860958f23","static/dogleg-entry-data.mjs":"b26f3e533878b35f7652c8f37d1fd93282bc0d2eeba72c68d50b3674d3d4c8bf","static/dogleg-entry.mjs":"5e7eb9dc83d1dda66dacb0e95d745dfca9332b0c6608ca578faa94ad57784774","static/dogleg-followup.mjs":"01bbd9ecd569b4f461bd9ac3a3f722455fb603478ed418404eae736420effc05","static/dogleg-placement-catalogue.mjs":"60eb3184504934d58aa2e1c5e66504e1d24c3f1ad0a7ce21afe341f4e7a8de27","static/dogleg-placement-data.mjs":"e20d977d8b268b6d5f195862fc0b8efc83e55524a49044adb92d8d44fab3ffe9","static/dogleg-placement.mjs":"91ef23a41b2326c4363a308364a64faf2f7ceb85bc8abfd7fa78e684c33b3d5c","static/dogleg-strategy-bonus.mjs":"1d7b66902e0b974afc2293c3fcdddd4056ff9468934b2ce25dde6e4d721845ac","static/engine.mjs":"a7281a8dd7197bffd6337f56c43a65a3d1694e2b85ad2f08bfc7eeae013a65a0","static/example-route-card.mjs":"9277a38512767a83b69e82c0786728feabbe28031a13f7c9070e369b0ade85bb","static/finishing-role.mjs":"a2238ba91c9d4fdc4cd99f5e3a8961eae4f57970829558631b76ecd18ed0877c","static/flag-contact-curve.mjs":"7496ddb155882599660a30067d6c32662e65027acbc056616ca9f92850401f36","static/flag-finish-catalogue.mjs":"60e9d4d45dc11cfac9814e7c9b26b694a2a768c2cc35d37c71063244c736b5f9","static/flag-finish-data.mjs":"ff5cda0874aa6875fd8fc31866a2bf72d4c3e5e405dad5cf10549d9f426a1f40","static/flag-finish-hold.mjs":"a0a20d9bb030b1600ecf9b1b38751e27eaeb54a65e7caf89812b4ee60553819d","static/flight-log.mjs":"ced4ab7b68df82413b0f9cee10fde2e528f3fc9a44c6a0dffe2a9939178a15ad","static/headwind.mjs":"151663a7c5677a8bbeeefa43dacab9b5b778902c430dada9ab571244782d717a","static/hole-attempt-log.mjs":"6a1f104711d9f8504755d08132c787328b3ed839d3cd5b4553cdf9eeaa737d7d","static/hole-feedback-ui.mjs":"6a0ebf480afbaebd529e4ba97d906e60cbdc24ce8e5cd2b320cb1569d4af4794","static/hole-feedback.mjs":"9aec72dc52b731e1cf753eb6cef914ccf43227af5ef2c258049b45f2a47af57d","static/hole-retirement.mjs":"d00639fd2a0fe9ff306fbc6a18f67e120db01be907cd6b1824e81625749ba7b0","static/hole-review-queue.mjs":"db96ba99fbe559a098cd7da2ac15a578e6cb390d9f14e60b330428c2e5edbd5f","static/hole-selection-exclusions.mjs":"12b538d70f5d38fac2bee5301f9ffa1abed2c8a5f40a9ec5c8d0a39bda31e1c6","static/hole-selection-policy.mjs":"f4000ec60335a620b6fef05f67b8a81bb3e2298f14402801ca48c9961e5c3bb1","static/how-to-play.mjs":"b84ba19a31265b1828985e611adbda7ba2e5e2868c4f4564c5d14fc27a0ccb81","static/hub-warning.mjs":"f76bf613b2d46ffc7ea4b27f2f6b5e4d88ba5406dddd244db7847e4016e18311","static/hybrid-arrival-catalogue.mjs":"8ee3cd916ef0e189db1bc846a2f7d60abf3262fec0fb51d78c4ba92ca93a9443","static/hybrid-arrival-certificate.mjs":"de92d5ea221c26e55c685dfc346d5dac5b4094c028c1c52f4dfd28c53871dc7d","static/hybrid-arrival-collection.mjs":"c99d5d10b40be75297ce272a5eb862e9d574c9346abe63330a1f6a2bb7dccd53","static/hybrid-arrival-evaluator.mjs":"ad3063b8f857d98d8daec5d355fd85458a9335d7a645610d84fc865d5656829a","static/hybrid-arrival-migration.mjs":"1f7a1919c64e0781ed00e2b265258f6efb6c8ddf58381855cd8949528a977368","static/hybrid-arrival-policy.mjs":"d4c658ab376bc230088939901cd04d048ef8775159f0bc375b95e3700e038e8a","static/incoming-dogleg-credit.mjs":"6e611d711b560a208f19e41b26ca9c38ca168978d17bbccbba5a2265bbea22ba","static/label-motion.mjs":"5401bad3b59065934a4bbb42849e918def05833af966b0819efbf062db39b732","static/lexical-relations.mjs":"5a250ff7f768587be0942f88bf791b145e580fa9d6fd9698ceae94201632eff3","static/local-scaling.mjs":"497522fc178578b70ea17b12a4b9f93933455811a327e22354b57c12d66bf7b8","static/map.mjs":"801535ba21e177d70650be25175f6d36e6fbfcffa969373c194b8d6516e660b8","static/model/config.json":"ac299c17bad231363811584b6ab1cf0de243559c70edd3526f4866f639aa0628","static/model/hubs-339ef73280e6ed7d.u8":"339ef73280e6ed7db283db06114ee9072c6cddd7593a91186624ebaa63cc5658","static/model/vectors-27e03f67822a60c1.f16":"27e03f67822a60c167374ada30886b1d9e405c7f14cc5ce5c26fcaa0109a5eb1","static/model/words-1190ab2354a10ee4.json":"1190ab2354a10ee408302f9474af21a5cb3aff81c4298e3187ec9aebe96cd49c","static/new-best-finish.mjs":"f3ca043ed4f0a2c5b9c14d2660bbf701955105c415df9221b8af5ad4b05ec1a0","static/off-removal.mjs":"32017dbe419bbb766e1084fca27727b235b219ef5565f87c08447113a0ad0dc6","static/opening-hole.mjs":"c6291bf02317e9e2def6c49c1499303d0e83556e49adbad09cd989c61c334917","static/outgoing-support-curve.mjs":"34131fccc9ab14109b0eca9f498e8de4e56a734437e81ba9e6cb83619b664be6","static/pair-membership-exclusions.mjs":"4387f04e6acb56bac7509113e1c6c77ef0553b0309e200ba4b70116926a88047","static/personal-play-storage.mjs":"9363d8894eb174cce527e81fcc97862b6432ebee8cb4d4ef78cf6a2eb573b9a1","static/phrase-evidence-data.mjs":"3b82dc29c234dbabbfc06598b31cb6130fd152e5724baabdd8c18de0a1a84a72","static/phrase-evidence.mjs":"fc7a62396cb34b44eb55361266e830679ae245e2c8f45d69d10cc7cf66f3d45b","static/play-archive.mjs":"d8d4a22de37717decb4ab3130a2aa0c2ecb19d1ddc0470a091ce2a9a1b17ac00","static/play-feedback.mjs":"52a927c9980afb418f52bb227cf57160c246ee8101f755d36c5a06c4058a7191","static/play-record-merge.mjs":"0608776576a4ea2f659532d51358bee0d679d69150f699568ca904cf359844f8","static/playable-vocabulary.mjs":"b8b06f2c682fe2995202c3388b1e161f9da0c329008d28673645434e622a52ec","static/practice-scorecard.mjs":"6f59bf41ff31270732a7ab65d15fa7c4545d44e04240f80b841d6fc0ed3f2c04","static/progressive-model.mjs":"07399ba46aa3bf7575e8508c2fcc85a613239a153e7ca69f3420cf03bd2b6970","static/public-course.mjs":"3e9f65614415935702888e3dcf363225574c3d74753728cdec02dfa7a88d2264","static/public-manifest.mjs":"9f3d0ed2d851683a5c98a78f2cf69e0ca61b36f51ce06309abc6c158a2e23028","static/reset-personal-play.mjs":"c13ab7c78d318c53097e9dbe6ba199d39a35b4974b92e6a1d625d6b6427c801c","static/result-map-camera.mjs":"beb1f7bf7493d3eafcc4d6a1eb77ad41158ae6824fe6c913ea3bf12ab4c95411","static/result-presentation.mjs":"53c0f394e3a9e00833a0de3cbf54748b28ea119892449216171d9f6f895199f9","static/rolling-course.mjs":"48906246654370a4455f20039e610619a1e368f10e73c6c46716fe3bcb010103","static/rolling-manifest.mjs":"98503f34d2351010b27cc75380067ac89c33495b5f45fdd8fc6b9995e1c25a11","static/rolling-schedule.mjs":"92e0c0aa2f8f1dd6a70c499063ca597277abff046285c037e818c3283a968000","static/rolling-ui.mjs":"3aec2219500685208ed666780dbcd125694ae8a11e018e4d82f67d0cc9ef1b53","static/round-summary.mjs":"b5708405a47aa764cfc449892d8bb1042545a1a6b97da091a8b05987b7d1c790","static/route-review.mjs":"7ee2b40ad42d002490832c0293ff66637caa4e00ea21a84c908327eaf2927b47","static/saved-holes.mjs":"5cbc539b2663131fab76f5bc33778f556d3306c992c05e463dc4a9e47b8a8788","static/score-stretch.mjs":"703cd8e081951145b7797fdb096fb0544783caac6a17f9f984b09699ec2b743f","static/scoring-status.mjs":"0657c960eaf3c8f3d8a7cfa4a8fcd7953427857e16a770cb4ce820078799d62f","static/semantic-analysis.mjs":"abda2e86f71ceee6331aef0c5cb55680cf8a5938df8df4364b84d2049b30c074","static/semantic-bunker-map.mjs":"ce4aefbc81ab24ce8fb5482e383d04434debe8b3339dd6c8577d3068602366bf","static/semantic-bunker.mjs":"04f8275fd0f8a9f48d8d8b210bec0923a6b18b3fdfb4c0c08a853a6be61ef39f","static/semantic-journey.mjs":"f4f175e42b938d3d0b3de39f7bf29b50dadfe912fc50571743fd343a2e0cb09c","static/semantic-panel.mjs":"40f08a2c4e45879c85a94189a7840a6cd7ce2aa25dc97942fbd0494d11f9dad5","static/semantic-profile-store.mjs":"a3d0ce555597b478bdfbb1b21f0df6f95c2897ee482f975dd9d459088e0c1332","static/short-leg-recovery.mjs":"39c9de9b433394d9fd570b9fb37b48e68385410a3d9c665752d6e1fbae31f3f6","static/shot-motion.mjs":"81bc923f777a9a44edc290a8f28854b32cfdf1a72ae78d0b19d13fc1431f17af","static/simulation-comparison.mjs":"c38d09bc8bfe2af740154421eefa101ded15202ca3ec5af88cc3140e17ce36f9","static/simulation-panel.mjs":"a2125f098221fbc414153140638c5f80a1ed5ab12b860e8ce795acc52123a1a7","static/skill-feedback.mjs":"64ca9f1b32e9860b7e76d9a91ddb625cd96c75042848dbca475f3187ede31a10","static/skill.mjs":"f20d37ada654822635ac85b4d618f176dd11705ab2fcf32d71824fe6814b770b","static/spelling-equivalence.mjs":"6a6d77ae800d2f295242228d7d5d385443d3e9e58a71820eca7b89c220e453ce","static/startup.mjs":"0258db77c6becaf0d2417bcf607356febaf059190f6e68adbb62818805882d5b","static/stroke-play.mjs":"7f2aa00eb1e1bc9e00761c6420eb12346ceded22688188e114ea82af28f4c983","static/success-mode.mjs":"12516c4db18933b8fedabe2539f59ffe4b42c5767959693b370f2f950a8494ff","static/tour-course.mjs":"73815d9426f2b65fd55b976492fb2fd586b45f734b066e02ba820fce07aac1bb","static/tour-manifest.mjs":"e9b12f30c846b2ad25ed1bdf89b6d55e14635659375829fabe22abedcb145922","static/tour-schedule.mjs":"03da9bd8ef6fe6ef564e7009360e7c29067097693dd3b87cbb60df166328bdfb","static/tour-ui.mjs":"32915226d3b259871990a3824ae54b47e9d105052f1097312f9b1d80871d912e","static/typing-layout.mjs":"8e1d9427220ae778991a8cae234d92c2fbe98cb680a1cd5b8755751761010a19","static/unified-pair-data-v1.mjs":"229a2109374ebdd780fd537bb690a10d666a2ad207d1e5c5dfa718f9671e241d","static/unified-pair-data-v10.mjs":"693ccca28216e2b3ee43698efc21885daeac8a6f13ce51b3901e901b2e24e478","static/unified-pair-data-v11.mjs":"d0e359a3eef05fcb0a766ff23008b39140f486d241ce1cfcb6d3c85a196cd197","static/unified-pair-data-v2.mjs":"38fd4cd12b18d848a2ccd34ff810eacb578fd0b685f8d309aae91248a1590640","static/unified-pair-data-v3.mjs":"5b129ebe8fee71950b5702dfc5fe07ea0a8a8333bd20b751c6a349ddd2f5da40","static/unified-pair-data-v4.mjs":"804fa7ce6337831dc00e9d9527affb9242a92938b144dee386f56bbd7b651bbb","static/unified-pair-data-v5.mjs":"896f024ace165084a43fb4d483460aef4b0e9f0c9175648c92ef397a822e53cf","static/unified-pair-data-v6.mjs":"a97319573c652640a41c306347f81475a43b65f8edc6b79615c68e861b081721","static/unified-pair-data-v7.mjs":"d3d96605285d69c5999297a74e1a678d6874ffa57236800236a724246af85613","static/unified-pair-data-v8.mjs":"5aa7bdcc8a5e556f91bc8df66e6d32e62a8092c1d5f1a68d938327c3171f88c6","static/unified-pair-data-v9.mjs":"27debedfaea57870995bc1c20282b161ca0f821c62caf918b4856b9c6404105c","static/unified-pair-data.mjs":"61fd67ea6ca4197d8588d0b047a4a037ef48fe306d157b39b259a31de4c00889","static/unified-pairs.mjs":"71058d97d3e38d834e6a1b43b75c4487eab2a53e3d4d311834994880f3d7abdb","static/vector-cleverness/association-core.mjs":"628308689a00767df6f554b6322c0beee08cd252d397f6eabbe8b9cc3a610821","static/vector-cleverness/band-free.mjs":"3b7fc54255676e4b9753078dd1311d6c3d053de2c4d993a55b6fe9afa3b2e8cb","static/vector-cleverness/cleverness-v4.mjs":"ddc84e162c53ae8b09827323c0bb0d6153b40b4cd471b438e5364e90a1062382","static/vector-cleverness/cleverness-v5.mjs":"b400c6a2b0f026f518bf4d0162c04b6da0d116340dc22145bde924dd8a7fe48d","static/vector-cleverness/cleverness-v6.4.mjs":"ad10e3fa7a940538b6ea3260f17486bfd09c16effeb03517783b324fe733c615","static/vector-cleverness/cleverness-v6.5.mjs":"01638bc42a4995bcf7afc9f0cbabe4d146eb15648535fd71c6e0e6d30e8e0b53","static/vector-cleverness/cleverness-v6.6.mjs":"9807dbfafb49122cb1ff506d8076cc9e0414b52bf5e5c62a04f82aaf27c50697","static/vector-cleverness/cleverness-v6.7.mjs":"c847782caa376dfc0e0c515d08c9dd87bbe518548dd35e05a77d6e42328491f6","static/vector-cleverness/cleverness-v6.mjs":"94c8aceb94bee7e0d883b4ddfe183c1fa33ef93eebe0f98af31eb220820ac6d1","static/vector-cleverness/cleverness.mjs":"2cc44490dc75826fbcdafb9fc7fea05136c00073227fd342bfb394a7898b168a","static/vector-cleverness/evidence.mjs":"2538fe2bbfccb73aba2635d9937615254ad4bf1a768d32bcb4c6b0832d49a59d","static/vector-cleverness/index.mjs":"03a05c99db6ad54bf81f9d17d805cf09bab7f0f757a8394dd64248b079734c49","static/viewport-diagnostics.mjs":"0092fc3e9fa1ad41d770cbe8af2731cc9ead8edd8f937eb6fe89a6297a5c0dd4","static/vocabulary-release.mjs":"6bbfc612fd6ec7dbe81769188ce051146ed195f2a9e4aa0f5927f1ada3f07e4e","static/waypoint-assessment.mjs":"9688a65b4d8caa178f04d76905b91303ddba940a7258741fa3eed9e10674e496","static/waypoint-map.mjs":"27a53802ca0a3f4d01224631c493b21286fa44806206bfb228dc099c5263c6ef","static/word-families.mjs":"f31f20065ecd316029cacf02fe7e895836418e1d5736e8f84ec81ab3954ce956","static/word-lies.mjs":"756110097fde6c95c1344c9dfd53b191e5662cb048eeae39f729ffbe0438243d","static/word-model.mjs":"04f82c53d337b5daf8abd0185750e8cd41b88d348bed49ee3c9915b1da133640","static/word-taps.mjs":"063ab63d90c76a18b7429dcc7b42d6f83d1a37ff01cc5db73e60dee4beae3bbf","static/wordnet-evidence-data.mjs":"013f89df485bfc0ef8579b55037b0378e953b34ffb5372b8e0d08b33b637f05b","static/wordnet-evidence.mjs":"5eaa796b2673fb1d28231e68629a72e64b15d12606073b3b608fd1c5d1dc72ca"}}
+2026-12-30T01:15:08.5763525Z {"holes":100,"enumerated":3812800,"allowed":3800700,"nativeEligible":57907,"listedEligible":1382,"directShots":169915,"contactChanges":0,"suppressedArrivals":186,"unchangedArrivals":3661,"misses":160870,"normalProgress":5198}
+2026-12-30T01:15:23.6161348Z {"holes":200,"enumerated":7625600,"allowed":7601400,"nativeEligible":112822,"listedEligible":2579,"directShots":224830,"contactChanges":0,"suppressedArrivals":334,"unchangedArrivals":5820,"misses":213478,"normalProgress":5198}
+2026-12-30T01:15:38.7448727Z {"holes":300,"enumerated":11438400,"allowed":11402099,"nativeEligible":172817,"listedEligible":3575,"directShots":284825,"contactChanges":0,"suppressedArrivals":404,"unchangedArrivals":8555,"misses":270668,"normalProgress":5198}
+2026-12-30T01:15:53.6786224Z {"holes":400,"enumerated":15251200,"allowed":15202799,"nativeEligible":231712,"listedEligible":4715,"directShots":343720,"contactChanges":0,"suppressedArrivals":500,"unchangedArrivals":10593,"misses":327429,"normalProgress":5198}
+2026-12-30T01:16:08.5758942Z {"holes":500,"enumerated":19064000,"allowed":19003499,"nativeEligible":290620,"listedEligible":5490,"directShots":402628,"contactChanges":0,"suppressedArrivals":593,"unchangedArrivals":13610,"misses":383227,"normalProgress":5198}
+2026-12-30T01:16:23.5375379Z {"holes":600,"enumerated":22876800,"allowed":22804198,"nativeEligible":347217,"listedEligible":6238,"directShots":459225,"contactChanges":0,"suppressedArrivals":633,"unchangedArrivals":15843,"misses":437551,"normalProgress":5198}
+2026-12-30T01:16:38.4478459Z {"holes":700,"enumerated":26689600,"allowed":26604897,"nativeEligible":407507,"listedEligible":7424,"directShots":519515,"contactChanges":0,"suppressedArrivals":769,"unchangedArrivals":18348,"misses":495200,"normalProgress":5198}
+2026-12-30T01:16:53.4544407Z {"holes":800,"enumerated":30502400,"allowed":30405596,"nativeEligible":469323,"listedEligible":8502,"directShots":581331,"contactChanges":0,"suppressedArrivals":942,"unchangedArrivals":21853,"misses":553338,"normalProgress":5198}
+2026-12-30T01:17:08.3813699Z {"holes":900,"enumerated":34315200,"allowed":34206295,"nativeEligible":530023,"listedEligible":9367,"directShots":642031,"contactChanges":0,"suppressedArrivals":993,"unchangedArrivals":24087,"misses":611753,"normalProgress":5198}
+2026-12-30T01:17:23.4651605Z {"holes":1000,"enumerated":38128000,"allowed":38006995,"nativeEligible":592475,"listedEligible":10732,"directShots":704483,"contactChanges":0,"suppressedArrivals":1172,"unchangedArrivals":27986,"misses":670127,"normalProgress":5198}
+2026-12-30T01:17:32.3909532Z {"status":"passed","counts":{"holes":1060,"enumerated":40415680,"allowed":40287415,"nativeEligible":627521,"listedEligible":11413,"directShots":739529,"contactChanges":0,"suppressedArrivals":1233,"unchangedArrivals":29563,"misses":703535,"normalProgress":5198}}
+2026-12-30T01:18:31.8359028Z {"holes":100,"words":3774672,"exactShots":383019,"held":280,"heldReachable":280,"normalEvents":382739,"missAims":101,"geometryChecks":1120,"recoveryWitnesses":99,"nativeFollowups":181,"weakRecoveryControls":0,"entryFinished":1}
+2026-12-30T01:19:24.3363311Z {"holes":200,"words":7549344,"exactShots":663321,"held":465,"heldReachable":465,"normalEvents":662856,"missAims":245,"geometryChecks":1860,"recoveryWitnesses":184,"nativeFollowups":281,"weakRecoveryControls":0,"entryFinished":2}
+2026-12-30T01:20:13.5339712Z {"holes":300,"words":11285888,"exactShots":953434,"held":601,"heldReachable":601,"normalEvents":952833,"missAims":450,"geometryChecks":2404,"recoveryWitnesses":302,"nativeFollowups":299,"weakRecoveryControls":0,"entryFinished":4}
+2026-12-30T01:21:05.6298952Z {"holes":400,"words":15060560,"exactShots":1240089,"held":741,"heldReachable":741,"normalEvents":1239348,"missAims":681,"geometryChecks":2964,"recoveryWitnesses":385,"nativeFollowups":356,"weakRecoveryControls":0,"entryFinished":5}
+2026-12-30T01:21:54.2677074Z {"holes":500,"words":18873360,"exactShots":1504157,"held":820,"heldReachable":820,"normalEvents":1503337,"missAims":754,"geometryChecks":3280,"recoveryWitnesses":462,"nativeFollowups":358,"weakRecoveryControls":0,"entryFinished":5}
+2026-12-30T01:22:44.7522585Z {"holes":600,"words":22686160,"exactShots":1789107,"held":933,"heldReachable":933,"normalEvents":1788174,"missAims":906,"geometryChecks":3732,"recoveryWitnesses":511,"nativeFollowups":422,"weakRecoveryControls":0,"entryFinished":5}
+2026-12-30T01:23:44.2495851Z {"holes":700,"words":26460832,"exactShots":2070546,"held":1266,"heldReachable":1266,"normalEvents":2069280,"missAims":1089,"geometryChecks":5064,"recoveryWitnesses":744,"nativeFollowups":522,"weakRecoveryControls":0,"entryFinished":6}
+2026-12-30T01:24:35.5894034Z {"holes":800,"words":30273632,"exactShots":2360347,"held":1380,"heldReachable":1380,"normalEvents":2358967,"missAims":1348,"geometryChecks":5520,"recoveryWitnesses":838,"nativeFollowups":542,"weakRecoveryControls":0,"entryFinished":6}
+2026-12-30T01:25:26.5467039Z {"holes":900,"words":33972048,"exactShots":2652098,"held":1514,"heldReachable":1514,"normalEvents":2650584,"missAims":1578,"geometryChecks":6056,"recoveryWitnesses":933,"nativeFollowups":581,"weakRecoveryControls":0,"entryFinished":9}
+2026-12-30T01:26:16.4317486Z {"holes":1000,"words":37784848,"exactShots":2930614,"held":1589,"heldReachable":1589,"normalEvents":2929025,"missAims":1679,"geometryChecks":6356,"recoveryWitnesses":991,"nativeFollowups":598,"weakRecoveryControls":0,"entryFinished":9}
+2026-12-30T01:26:47.3314558Z {"status":"passed","counts":{"holes":1060,"words":40072528,"exactShots":3100838,"held":1664,"heldReachable":1664,"normalEvents":3099174,"missAims":1810,"geometryChecks":6656,"recoveryWitnesses":1032,"nativeFollowups":632,"weakRecoveryControls":1,"entryFinished":9}}
+2026-12-30T01:26:47.8006691Z Complete certified collection with preserved thresholds, current authoring rules and zero direct finishes.
+2026-12-30T01:26:47.8264785Z Post job cleanup.
+2026-12-30T01:26:47.9221762Z [command]/usr/bin/git version
+2026-12-30T01:26:47.9269880Z git version 2.56.1
+2026-12-30T01:26:47.9314028Z Temporarily overriding HOME='/home/runner/work/_temp/6fbf2d79-51e5-4880-8a64-dd3dc0848c3d' before making global git config changes
+2026-12-30T01:26:47.9315755Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T01:26:47.9321924Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/escape-velocity/escape-velocity/.published-before-stronger-outgoing
+2026-12-30T01:26:47.9371788Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T01:26:47.9416913Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T01:26:47.9777832Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T01:26:47.9837254Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T01:26:48.0229925Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T01:26:48.0281774Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T01:26:48.0825916Z Post job cleanup.
+2026-12-30T01:26:48.1777750Z [command]/usr/bin/git version
+2026-12-30T01:26:48.1835972Z git version 2.56.1
+2026-12-30T01:26:48.1886464Z Temporarily overriding HOME='/home/runner/work/_temp/ad219790-4347-4d0b-8363-629c05e72d75' before making global git config changes
+2026-12-30T01:26:48.1888265Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T01:26:48.1892599Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/escape-velocity/escape-velocity/.published-authoring-dec28
+2026-12-30T01:26:48.1960303Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T01:26:48.2048804Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T01:26:48.2639209Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T01:26:48.2713628Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T01:26:48.3087460Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T01:26:48.3131410Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T01:26:48.3634400Z Post job cleanup.
+2026-12-30T01:26:48.4561307Z [command]/usr/bin/git version
+2026-12-30T01:26:48.4609767Z git version 2.56.1
+2026-12-30T01:26:48.4652544Z Temporarily overriding HOME='/home/runner/work/_temp/a981a303-4aef-437a-9cbf-dc6c5a7660c6' before making global git config changes
+2026-12-30T01:26:48.4654471Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T01:26:48.4658954Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/escape-velocity/escape-velocity
+2026-12-30T01:26:48.4710881Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T01:26:48.4756989Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T01:26:48.5186502Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T01:26:48.5196565Z http.https://github.com/.extraheader
+2026-12-30T01:26:48.5198688Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-30T01:26:48.5242695Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T01:26:48.5791907Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T01:26:48.5836805Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T01:26:48.6345146Z Cleaning up orphan processes
+2026-12-30T01:26:48.6763039Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+
